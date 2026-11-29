@@ -1,5 +1,6 @@
 ﻿<?xml version="1.0"?>
 <Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- DamageAmount x0.75 applied -->
 
 
   <Tag_Kinetic>false</Tag_Kinetic>
@@ -38,7 +39,7 @@
   <LoopAnimation>1</LoopAnimation>
   
   <!-- Projectile Information -->
-  <DamageAmount>509600</DamageAmount>
+  <DamageAmount>382200</DamageAmount>
   <ProjectileSpeed>4200</ProjectileSpeed>
   <Light>Orange</Light>
   <Scale>1</Scale>

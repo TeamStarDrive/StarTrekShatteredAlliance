@@ -1,5 +1,6 @@
 ﻿<?xml version="1.0"?>
 <Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- DamageAmount x0.75 applied -->
 
   <UID>PlasmaTorpedo</UID>
   
@@ -36,7 +37,7 @@
   <EffectVsArmor>1.5</EffectVsArmor>
   <!-- EffectVsShields>.5</EffectVsShields -->
   <!-- Projectile Information -->
-  <DamageAmount>7200</DamageAmount>
+  <DamageAmount>5400</DamageAmount>
   <ArmorPen>1</ArmorPen>
   <ExplosionRadius>30</ExplosionRadius> <!-- This projectile explodes -->
   

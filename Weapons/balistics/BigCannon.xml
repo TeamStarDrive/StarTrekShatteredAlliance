@@ -1,4 +1,5 @@
 ﻿<Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- DamageAmount x0.75 applied -->
 
   <Tag_Kinetic>true</Tag_Kinetic>
   <Tag_Energy>false</Tag_Energy>
@@ -33,7 +34,7 @@
  <!-- <ToggleSoundName>sd_weapon_vulcan_spinloop_01</ToggleSoundName> -->
 
   <!-- Projectile Information -->
-  <DamageAmount>84600</DamageAmount>
+  <DamageAmount>63450</DamageAmount>
   <EffectVsShields>0.4</EffectVsShields>  
   <Scale>1.2</Scale>
   <MuzzleFlash>BallisticMuzzle</MuzzleFlash>

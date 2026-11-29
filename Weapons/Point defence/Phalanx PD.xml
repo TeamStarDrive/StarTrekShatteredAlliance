@@ -1,4 +1,5 @@
 ﻿<Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- DamageAmount x0.75 applied -->
 
   <Tag_Kinetic>true</Tag_Kinetic>
   <Tag_Energy>false</Tag_Energy>
@@ -35,7 +36,7 @@
   <FireCueName>sd_weapon_vulcan_alt02_01</FireCueName>
 
   <!-- Projectile Information -->
-  <DamageAmount>3</DamageAmount>
+  <DamageAmount>2.25</DamageAmount>
   <SalvoCount>9</SalvoCount>
   <SalvoTimer>0.6</SalvoTimer>
   <Scale>0.5</Scale>

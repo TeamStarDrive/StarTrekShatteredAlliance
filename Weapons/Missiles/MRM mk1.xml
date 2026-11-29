@@ -1,5 +1,6 @@
 ﻿<?xml version="1.0"?>
 <Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- DamageAmount x0.75 applied -->
  
  <Tag_Kinetic>false</Tag_Kinetic>
   <Tag_Energy>false</Tag_Energy>
@@ -31,7 +32,7 @@
   <TerminalPhaseSpeedMod>3.5</TerminalPhaseSpeedMod>  
   
 <!-- Projectile stats -->
-  <DamageAmount>6400</DamageAmount>
+  <DamageAmount>4800</DamageAmount>
   <ProjectileSpeed>1200</ProjectileSpeed>
   <ExplosionRadius>30</ExplosionRadius> <!-- This projectile explodes -->
   <SalvoCount>1</SalvoCount>

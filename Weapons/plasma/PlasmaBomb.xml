@@ -1,5 +1,6 @@
 ﻿<?xml version="1.0"?>
 <Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- DamageAmount x0.75 applied -->
 
   <Tag_Kinetic>false</Tag_Kinetic>
   <Tag_Energy>false</Tag_Energy>
@@ -32,7 +33,7 @@
   <DieCue>Explo1</DieCue>
   <InFlightCue>sd_weapon_rocket_flight_01</InFlightCue>
   <!-- Projectile Information -->
-  <DamageAmount>2000</DamageAmount>
+  <DamageAmount>1500</DamageAmount>
   <ProjectileSpeed>700</ProjectileSpeed>
   <Light>Green</Light>
 

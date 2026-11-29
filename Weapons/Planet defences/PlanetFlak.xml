@@ -1,4 +1,5 @@
 ﻿<Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- DamageAmount x0.75 applied -->
 
   <Tag_Cannon>true</Tag_Cannon>
   <Tag_Kinetic>true</Tag_Kinetic>
@@ -14,7 +15,7 @@
   <FireCueName>sd_weapon_flakcannon_01</FireCueName>
   <DieCue>sd_weapon_flakcannon_explode_01</DieCue>
 
-  <DamageAmount>7000</DamageAmount>
+  <DamageAmount>5250</DamageAmount>
   <ProjectileSpeed>1200</ProjectileSpeed>
   <ExplosionRadius>25</ExplosionRadius> <!-- This Projectile Explodes --> 
 

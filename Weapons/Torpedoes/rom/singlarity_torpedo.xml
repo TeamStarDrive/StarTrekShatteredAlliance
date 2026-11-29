@@ -1,4 +1,5 @@
 ﻿<Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- DamageAmount x0.75 applied -->
  
   <Tag_Kinetic>false</Tag_Kinetic>
   <Tag_Energy>true</Tag_Energy>
@@ -31,7 +32,7 @@
   <!-- name of XACT audio cue to play on firing this weapon -->
   
   <!-- Projectile Information -->
-  <DamageAmount>40000</DamageAmount>
+  <DamageAmount>30000</DamageAmount>
   <MuzzleFlash>Yes</MuzzleFlash>
   <ProjectileSpeed>2300</ProjectileSpeed>
 

@@ -1,4 +1,5 @@
 ﻿<Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- DamageAmount x0.75 applied -->
 
   <Tag_Kinetic>false</Tag_Kinetic>
   <Tag_Energy>true</Tag_Energy>
@@ -42,7 +43,7 @@
   <RepulsionDamage>9000</RepulsionDamage>
   <EMPDamage>350</EMPDamage>
   <ShieldPenChance>100</ShieldPenChance>
-  <DamageAmount>35500</DamageAmount>
+  <DamageAmount>26625</DamageAmount>
   <Scale>3.6</Scale>
   <MuzzleFlash>Yes</MuzzleFlash>
   <ProjectileSpeed>1000</ProjectileSpeed>

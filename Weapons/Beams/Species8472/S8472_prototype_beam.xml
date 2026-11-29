@@ -1,5 +1,6 @@
 ﻿<?xml version="1.0"?>
 <Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- DamageAmount x0.75 applied -->
 
   <Tag_Beam>true</Tag_Beam>
 
@@ -25,7 +26,7 @@
   <BeamTexture>beam_yellow_green</BeamTexture>
   <EffectVsArmor>1.25</EffectVsArmor>
   <EffectVsShields>1</EffectVsShields>
-  <DamageAmount>50</DamageAmount>
+  <DamageAmount>37.5</DamageAmount>
   <BeamThickness>20</BeamThickness>
   <BeamPowerCostPerSecond>1020</BeamPowerCostPerSecond>
   <ShieldPenChance>10</ShieldPenChance>

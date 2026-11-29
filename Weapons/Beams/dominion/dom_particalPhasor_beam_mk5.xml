@@ -1,5 +1,6 @@
 ﻿<?xml version="1.0"?>
 <Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- DamageAmount x0.75 applied -->
 
   <Tag_Beam>true</Tag_Beam>
 
@@ -23,7 +24,7 @@
   
   <!-- Projectile Information -->
   <BeamTexture>dom_polaronbeam</BeamTexture>
-  <DamageAmount>110</DamageAmount>
+  <DamageAmount>82.5</DamageAmount>
   <BeamThickness>30</BeamThickness>
   <BeamPowerCostPerSecond>1720</BeamPowerCostPerSecond>
   <ShieldPenChance>40</ShieldPenChance>

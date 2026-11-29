@@ -1,5 +1,6 @@
 ﻿<?xml version="1.0"?>
 <Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- DamageAmount x0.75 applied -->
 
   <Tag_Beam>true</Tag_Beam>
 
@@ -25,7 +26,7 @@
   <BeamTexture>kling_disruptorbeam</BeamTexture>
   <EffectVsShields>1.40</EffectVsShields> 
   
-  <DamageAmount>175</DamageAmount>
+  <DamageAmount>131.25</DamageAmount>
   <BeamThickness>35</BeamThickness>
   <ShieldPenChance>15</ShieldPenChance>
   <EffectVsArmor>1.90</EffectVsArmor>

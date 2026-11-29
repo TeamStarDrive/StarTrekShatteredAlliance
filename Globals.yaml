@@ -86,7 +86,7 @@ Globals:
     UseVanillaModules: true
     UseVanillaWeapons: true
     UseVanillaBuildings: true
-    UseVanillaRaces: true
+    UseVanillaRaces: false
 
     # TODO: DEPRECATED FLAG leaving here for compatibility, duplicates `UseVanillaTechs` and can be removed eventually
     ClearVanillaTechs: false

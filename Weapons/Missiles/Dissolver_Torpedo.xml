@@ -1,5 +1,6 @@
 <?xml version="1.0"?>
 <Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- DamageAmount x0.75 applied -->
   <Tag_Kinetic>false</Tag_Kinetic>
   <Tag_Energy>false</Tag_Energy>
   <Tag_Guided>true</Tag_Guided>
@@ -30,7 +31,7 @@
   <OrdinanceRequiredToFire>144</OrdinanceRequiredToFire>
  
 <!-- Projectile stats -->
-  <DamageAmount>4000</DamageAmount>
+  <DamageAmount>3000</DamageAmount>
   <ProjectileSpeed>1050</ProjectileSpeed>
   <ExplosionRadius>32</ExplosionRadius> <!-- This projectile explodes -->
   <ProjectileRadius>15</ProjectileRadius>

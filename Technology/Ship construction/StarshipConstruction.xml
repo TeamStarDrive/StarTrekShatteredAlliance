@@ -129,40 +129,12 @@
       <ShipType>fed</ShipType>
     </UnlockedHull>
     <UnlockedHull>
-      <ShipType>Kulrathi</ShipType>
-      <Name>Kulrathi/Kuma Sukoshi</Name>
-    </UnlockedHull>
-    <UnlockedHull>
       <ShipType>Vulfen</ShipType>
       <Name>Vulfen/Type WI</Name>
     </UnlockedHull>
     <UnlockedHull>
-      <Name>Opteris/Creeper</Name>
-      <ShipType>Opteris</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Opteris/Drone</Name>
-      <ShipType>Opteris</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
       <Name>Terran/Shuttle</Name>
       <ShipType>Terran</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Ralyeh/Inquisitor</Name>
-      <ShipType>Ralyeh</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Ralyeh/Vessel S</Name>
-      <ShipType>Ralyeh</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Pollops/Thorn</Name>
-      <ShipType>Pollops</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Pollops/Seeder</Name>
-      <ShipType>Pollops</ShipType>
     </UnlockedHull>
     <UnlockedHull>
       <Name>Cordrazine/Ving</Name>
@@ -173,20 +145,8 @@
       <ShipType>Cordrazine</ShipType>
     </UnlockedHull>
     <UnlockedHull>
-      <Name>Kulrathi/Fang</Name>
-      <ShipType>Kulrathi</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
       <Name>Vulfen/Type I</Name>
       <ShipType>Vulfen</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Draylok/Wisp</Name>
-      <ShipType>Draylok</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Draylok/Draylok Tx Small</Name>
-      <ShipType>Draylok</ShipType>
     </UnlockedHull>
     <UnlockedHull>
       <Name>Platforms/Platform Base</Name>

@@ -11,12 +11,12 @@
       <NumTilesToMakeHabitable>4</NumTilesToMakeHabitable>
       <ChangeBaseMaxFertility>1.0</ChangeBaseMaxFertility>
       <TroopsGranted>
-        <string>klingon</string>
-        <string>klingon</string>
-        <string>klingon</string>
+        <string>Klingon</string>
+        <string>Klingon</string>
+        <string>Klingon</string>
       </TroopsGranted>
       <RemoveTrigger>true</RemoveTrigger>
-      <Image>Encounters/st_15_The_Grain_Treaty.png</Image>
+      <Image>Encounters/4.png</Image>
       <ConfirmText>Sign the treaty</ConfirmText>
     </Outcome>
     <Outcome>
@@ -27,10 +27,10 @@
       <NumTilesToMakeHabitable>2</NumTilesToMakeHabitable>
       <ChangeBaseMaxFertility>0.6</ChangeBaseMaxFertility>
       <TroopsGranted>
-        <string>klingon</string>
+        <string>Klingon</string>
       </TroopsGranted>
       <RemoveTrigger>true</RemoveTrigger>
-      <Image>Encounters/st_15_The_Grain_Treaty.png</Image>
+      <Image>Encounters/3.png</Image>
       <ConfirmText>Wave them off</ConfirmText>
     </Outcome>
   </PotentialOutcomes>

@@ -1,5 +1,6 @@
 ﻿<?xml version="1.0"?>
 <Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- DamageAmount x0.75 applied -->
 
   <Tag_Beam>true</Tag_Beam>
 
@@ -27,7 +28,7 @@
   <BeamTexture>beam_shinysaphir</BeamTexture>
   <PowerDamage>1500</PowerDamage>
   <SiphonDamage>600</SiphonDamage>
-  <DamageAmount>4</DamageAmount>
+  <DamageAmount>3</DamageAmount>
   <BeamThickness>34</BeamThickness>
   <BeamPowerCostPerSecond>420</BeamPowerCostPerSecond>
   <WeaponRotation>3</WeaponRotation>

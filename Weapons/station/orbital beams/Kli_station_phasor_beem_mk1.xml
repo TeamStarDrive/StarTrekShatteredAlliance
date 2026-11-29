@@ -1,5 +1,6 @@
 ﻿<?xml version="1.0"?>
 <Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- DamageAmount x0.75 applied -->
 
   <Tag_Beam>true</Tag_Beam>
 
@@ -19,7 +20,7 @@
   
   <!-- Projectile Information -->
   <BeamTexture>beam_purple3</BeamTexture>
-  <DamageAmount>415</DamageAmount>
+  <DamageAmount>311.25</DamageAmount>
   <ShieldPenChance>0.4</ShieldPenChance>
   <BeamThickness>28</BeamThickness>
   <BeamPowerCostPerSecond>2120</BeamPowerCostPerSecond>

@@ -71,25 +71,5 @@
       <Name>Cordrazine/Radving</Name>
       <ShipType>Cordrazine</ShipType>
     </UnlockedHull>
-    <UnlockedHull>
-      <Name>Draylok/Reaper</Name>
-      <ShipType>Draylok</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Kulrathi/Chela</Name>
-      <ShipType>Kulrathi</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Opteris/Soldier10</Name>
-      <ShipType>Opteris</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Pollops/Cycad</Name>
-      <ShipType>Pollops</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Ralyeh/Devotee</Name>
-      <ShipType>Ralyeh</ShipType>
-    </UnlockedHull>
   </HullsUnlocked>
 </Technology>

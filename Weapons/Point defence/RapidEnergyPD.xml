@@ -1,5 +1,6 @@
 ﻿<?xml version="1.0"?>
 <Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- DamageAmount x0.75 applied -->
 
   <Tag_Energy>true</Tag_Energy>
   <Tag_Cannon>true</Tag_Cannon>
@@ -18,7 +19,7 @@
   <FireCueName>sd_weapon_laser_burst_01</FireCueName> -->
   <FireCueName>energy_light_1</FireCueName>
   <!-- Projectile Information -->
-  <DamageAmount>3</DamageAmount>
+  <DamageAmount>2.25</DamageAmount>
   <SalvoCount>9</SalvoCount>
   <SalvoTimer>0.6</SalvoTimer>
   <ProjectileSpeed>2000</ProjectileSpeed>

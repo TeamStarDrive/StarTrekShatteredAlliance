@@ -1,5 +1,6 @@
 ﻿<?xml version="1.0"?>
 <Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- DamageAmount x0.75 applied -->
 
   <Tag_Energy>true</Tag_Energy>
   <Tag_Cannon>true</Tag_Cannon>
@@ -21,7 +22,7 @@
   <!--<FireCueName>heavylaser1</FireCueName>-->
   <FireCueName>energy_light_1</FireCueName>
   <!-- Projectile Information -->
-  <DamageAmount>20</DamageAmount>
+  <DamageAmount>15</DamageAmount>
   <ProjectileSpeed>2000</ProjectileSpeed>
   <ProjectileRadius>48</ProjectileRadius>  
   

@@ -1,5 +1,6 @@
 ﻿<?xml version="1.0"?>
 <Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- DamageAmount x0.75 applied -->
   <Tag_Kinetic>false</Tag_Kinetic>
   <Tag_Energy>true</Tag_Energy>
   <Tag_Guided>false</Tag_Guided>
@@ -26,7 +27,7 @@
   <FireCueName>sd_weapon_flame_start_01</FireCueName>
   <Name>Plasma Projector</Name>
   <!-- Projectile Information -->
-  <DamageAmount>7500</DamageAmount>
+  <DamageAmount>5625</DamageAmount>
   <ProjectileSpeed>2000</ProjectileSpeed>
   <Scale>1</Scale>
   <FireArc>20</FireArc>  

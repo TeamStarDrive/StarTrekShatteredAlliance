@@ -1,5 +1,6 @@
 ﻿<?xml version="1.0"?>
 <Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- DamageAmount x0.75 applied -->
 
   <Tag_Beam>true</Tag_Beam>
 
@@ -28,7 +29,7 @@
   <EMPDamage>1650</EMPDamage>
   <ShieldPenChance>100</ShieldPenChance>
   <BeamTexture>borg_holdingbeam</BeamTexture>
-  <DamageAmount>9</DamageAmount>
+  <DamageAmount>6.75</DamageAmount>
   <BeamThickness>74</BeamThickness>
   <BeamPowerCostPerSecond>1520</BeamPowerCostPerSecond>
   <WeaponRotation>3</WeaponRotation>

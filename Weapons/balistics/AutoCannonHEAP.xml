@@ -1,4 +1,5 @@
 ﻿<Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- DamageAmount x0.75 applied -->
   <UID>AutoCannonHEAP</UID>
   <Tag_Cannon>true</Tag_Cannon>
   <Tag_Kinetic>true</Tag_Kinetic>
@@ -15,7 +16,7 @@
   <DieCue>sd_impact_bullet_small_01</DieCue>
 
   <!-- Projectile Information -->
-  <DamageAmount>20880</DamageAmount>
+  <DamageAmount>15660</DamageAmount>
   <EffectVsArmor>0.4</EffectVsArmor>
   <ExplosionRadius>44</ExplosionRadius> <!-- This projectile explodes -->
   <Scale>0.8</Scale>

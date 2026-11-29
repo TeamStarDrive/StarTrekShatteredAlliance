@@ -1,5 +1,6 @@
 ﻿<?xml version="1.0"?>
 <Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- DamageAmount x0.75 applied -->
 
   <Tag_Kinetic>false</Tag_Kinetic>
   <Tag_Energy>false</Tag_Energy>
@@ -33,7 +34,7 @@
   <!-- Projectile Information -->
   <BeamTexture>beam_blue</BeamTexture>
   
-  <DamageAmount>20</DamageAmount>
+  <DamageAmount>15</DamageAmount>
   <BeamThickness>30</BeamThickness>
   <BeamPowerCostPerSecond>1742</BeamPowerCostPerSecond>
   <EffectVsArmor>1.10</EffectVsArmor>

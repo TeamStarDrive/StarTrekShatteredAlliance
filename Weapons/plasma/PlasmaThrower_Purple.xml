@@ -1,5 +1,6 @@
 ﻿<?xml version="1.0"?>
 <Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- DamageAmount x0.75 applied -->
 
   <Tag_Plasma>true</Tag_Plasma>
   <Tag_Cannon>true</Tag_Cannon>
@@ -14,7 +15,7 @@
   <ToggleSoundName>sd_weapon_flame_loop_01</ToggleSoundName>
   <Name>PlasmaThrower</Name>
   <!-- Projectile Information -->
-  <DamageAmount>560</DamageAmount>
+  <DamageAmount>420</DamageAmount>
   
   <ProjectileSpeed>1500</ProjectileSpeed>
   <EffectVsShields>1.4</EffectVsShields>

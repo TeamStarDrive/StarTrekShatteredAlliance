@@ -1,4 +1,5 @@
 ﻿<Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- DamageAmount x0.75 applied -->
   <UID>ACAP</UID>
   <Tag_Cannon>true</Tag_Cannon>
   <Tag_Kinetic>true</Tag_Kinetic>
@@ -15,7 +16,7 @@
 
 
   <!-- Projectile Information -->
-  <DamageAmount>19600</DamageAmount>
+  <DamageAmount>14700</DamageAmount>
   <EffectVsArmor>0.4</EffectVsArmor>
   <Scale>0.8</Scale>
   <MuzzleFlash>Yes</MuzzleFlash>

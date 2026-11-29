@@ -9,12 +9,12 @@
       <MoneyGranted>200</MoneyGranted>
       <ScienceBonus>0.02</ScienceBonus>
       <TroopsGranted>
-        <string>klingon</string>
-        <string>klingon</string>
+        <string>Klingon</string>
+        <string>Klingon</string>
       </TroopsGranted>
       <RemoveTrigger>true</RemoveTrigger>
       <ReplaceWith>Gorkons Legacy</ReplaceWith>
-      <Image>Encounters/st_29_Warriors_Camp.png</Image>
+      <Image>Encounters/4.png</Image>
       <ConfirmText>Share the feast</ConfirmText>
     </Outcome>
     <Outcome>
@@ -23,11 +23,11 @@
       <DescriptionText>Their champion challenges our captain to a duel. The captain accepts, which is why we have a captain.</DescriptionText>
       <MoneyGranted>300</MoneyGranted>
       <TroopsToSpawn>
-        <string>klingon</string>
+        <string>Klingon</string>
       </TroopsToSpawn>
       <RemoveTrigger>true</RemoveTrigger>
       <ReplaceWith>Gorkons Legacy</ReplaceWith>
-      <Image>Encounters/st_29_Warriors_Camp.png</Image>
+      <Image>Encounters/pirates2.png</Image>
       <ConfirmText>Take the challenge</ConfirmText>
     </Outcome>
   </PotentialOutcomes>

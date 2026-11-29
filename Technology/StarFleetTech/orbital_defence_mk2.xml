@@ -34,31 +34,7 @@
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>orbital_RepairDrone</ModuleUID>
-      <Type>Draylok</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>orbital_RepairDrone</ModuleUID>
-      <Type>Kulrathi</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>orbital_RepairDrone</ModuleUID>
-      <Type>Opteris</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>orbital_RepairDrone</ModuleUID>
-      <Type>Pollops</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>orbital_RepairDrone</ModuleUID>
-      <Type>Ralyeh</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>orbital_RepairDrone</ModuleUID>
       <Type>Remnant</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>orbital_RepairDrone</ModuleUID>
-      <Type>Revoran</Type>
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>orbital_RepairDrone</ModuleUID>
@@ -118,31 +94,7 @@
 	</UnlockedMod>
 	<UnlockedMod>
 	  <ModuleUID>orbital_defence_torpedo</ModuleUID>
-	  <Type>Draylok</Type>
-	</UnlockedMod>
-	<UnlockedMod>
-	  <ModuleUID>orbital_defence_torpedo</ModuleUID>
-	  <Type>Kulrathi</Type>
-	</UnlockedMod>
-	<UnlockedMod>
-	  <ModuleUID>orbital_defence_torpedo</ModuleUID>
-	  <Type>Opteris</Type>
-	</UnlockedMod>
-	<UnlockedMod>
-	  <ModuleUID>orbital_defence_torpedo</ModuleUID>
-	  <Type>Pollops</Type>
-	</UnlockedMod>
-	<UnlockedMod>
-	  <ModuleUID>orbital_defence_torpedo</ModuleUID>
-	  <Type>Ralyeh</Type>
-	</UnlockedMod>
-	<UnlockedMod>
-	  <ModuleUID>orbital_defence_torpedo</ModuleUID>
 	  <Type>Remnant</Type>
-	</UnlockedMod>
-	<UnlockedMod>
-	  <ModuleUID>orbital_defence_torpedo</ModuleUID>
-	  <Type>Revoran</Type>
 	</UnlockedMod>
 	<UnlockedMod>
 	  <ModuleUID>orbital_defence_torpedo</ModuleUID>
