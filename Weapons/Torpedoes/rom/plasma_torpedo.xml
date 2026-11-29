@@ -20,22 +20,20 @@
   <ExcludesCorvettes>true</ExcludesCorvettes>
 
   <UID>plasma_torpedo</UID>
-  <Range>15400</Range>
-  <PowerRequiredToFire>15200</PowerRequiredToFire>
-  <OrdinanceRequiredToFire>120</OrdinanceRequiredToFire>
+  <Range>14000</Range>
+  <PowerRequiredToFire>1400</PowerRequiredToFire>
+  <OrdinanceRequiredToFire>150</OrdinanceRequiredToFire>
   <RotationRadsPerSecond>2</RotationRadsPerSecond>
-  <HitPoints>12</HitPoints>
-  <SalvoCount>1</SalvoCount>
-  <SalvoTimer>8</SalvoTimer>
+  <HitPoints>30</HitPoints>
+  <SalvoCount>4</SalvoCount>
+  <SalvoTimer>7</SalvoTimer>
 
   <!-- name of XACT audio cue to play on firing this weapon -->
   
   <!-- Projectile Information -->
-  <DamageAmount>1029696</DamageAmount>
-  <ExplosionRadius>100</ExplosionRadius>
-  <ShieldPenChance>0.2</ShieldPenChance>
+  <DamageAmount>40000</DamageAmount>
   <MuzzleFlash>Yes</MuzzleFlash>
-  <ProjectileSpeed>2900</ProjectileSpeed>
+  <ProjectileSpeed>1000</ProjectileSpeed>
 
   <!-- Animation Information -->
   <Light>Red</Light>
@@ -48,6 +46,7 @@
   <!-- Explosion Information -->
   <explodes>true</explodes>
   <ExpColor>Blue_1</ExpColor>
+  <DamageRadius>80</DamageRadius>
   
   <ProjectileTexturePath>projBall_01_orange</ProjectileTexturePath>
   <ModelPath>projBall</ModelPath>
@@ -56,8 +55,6 @@
 
 
   <DieCue>Explo1</DieCue>
-  <FireCueName>sd_weapon_pulse_alt15_01</FireCueName>
-  <FireDelay>56</FireDelay>
-  <EffectVsArmor>1.12</EffectVsArmor>
-  <PowerDamage>2320</PowerDamage>
+  <FireCueName>st_romulan_torpedo_plasma</FireCueName>
+  <FireDelay>15</FireDelay>
 </Weapon>

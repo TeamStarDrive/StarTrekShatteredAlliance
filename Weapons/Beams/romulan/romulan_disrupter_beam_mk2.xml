@@ -21,23 +21,22 @@
 
   <UID>romulan_disrupter_beam_mk2</UID>
   <IsBeam>true</IsBeam>
-  <FireDelay>7.2</FireDelay>
-  <Range>8000</Range>
+  <FireDelay>5</FireDelay>
+  <Range>9000</Range>
   <PowerRequiredToFire>70</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <BeamDuration>0.8</BeamDuration>
+  <BeamDuration>2</BeamDuration>
   <!-- name of XACT audio cue to play on firing this weapon -->
 
-  <FireCueName>sd_weapon_flame_start_01</FireCueName>
-  <ToggleSoundName>sd_weapon_phasor_01</ToggleSoundName>
-  <BeamTexture>fed_phaser</BeamTexture>
+  <FireCueName>st_romulan_disruptor</FireCueName>
+  <ToggleSoundName>st_romulan_disruptor</ToggleSoundName>
+  <BeamTexture>rom_disruptorbeam</BeamTexture>
   
   <!-- Projectile Information -->
-  <DamageAmount>372</DamageAmount>
-  <ShieldPenChance>0.2</ShieldPenChance>
+  <DamageAmount>26</DamageAmount>
   <BeamThickness>10</BeamThickness>
-  <BeamPowerCostPerSecond>550</BeamPowerCostPerSecond>
-  <EffectVsArmor>1.30</EffectVsArmor>
+  <BeamPowerCostPerSecond>287</BeamPowerCostPerSecond>
+  <EffectVsArmor>1.35</EffectVsArmor>
   <WeaponRotation>2</WeaponRotation>
  
 

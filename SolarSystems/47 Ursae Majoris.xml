@@ -16,6 +16,16 @@
       <Station>Yes</Station>  
     </Ring>
     <Ring>
+      <Planet>47 Ursae Majoris Alpha</Planet>
+      <SpecialDescription>47 Ursae Majoris Alpha is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
+      <Planet>47 Ursae Majoris Beta</Planet>
+      <SpecialDescription>47 Ursae Majoris Beta is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
       <Planet>Bear</Planet>
       <SpecialDescription>Settled in the  year 2243 by the urss Alabama under captin Robert.E.Lee after a 
 voyage of 230 years> Coyote is one of 6 moons of the vast Gasgiant Bear and the only one capable of suporting life.

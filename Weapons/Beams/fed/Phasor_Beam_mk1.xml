@@ -21,22 +21,22 @@
 
   <UID>Phasor_Beam_mk1</UID>
   <IsBeam>true</IsBeam>
-  <FireDelay>6.2</FireDelay>
-  <Range>6600</Range>
-  <PowerRequiredToFire>50</PowerRequiredToFire>
+  <FireDelay>5</FireDelay>
+  <Range>7000</Range>
+  <PowerRequiredToFire>0</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <BeamDuration>0.8</BeamDuration>
+  <BeamDuration>2</BeamDuration>
   <!-- name of XACT audio cue to play on firing this weapon -->
 
-  <FireCueName>sd_weapon_flame_start_01</FireCueName>
-  <ToggleSoundName>sd_weapon_phasor_01</ToggleSoundName>
+  <FireCueName>st_federation_phaser</FireCueName>
+  <ToggleSoundName>st_federation_phaser</ToggleSoundName>
   <BeamTexture>fed_phaser</BeamTexture>
   
   <!-- Projectile Information -->
-  <DamageAmount>105</DamageAmount>
+  <DamageAmount>16</DamageAmount>
   <BeamThickness>20</BeamThickness>
-  <BeamPowerCostPerSecond>468</BeamPowerCostPerSecond>
-  <EffectVsArmor>1.15</EffectVsArmor>
+  <BeamPowerCostPerSecond>387</BeamPowerCostPerSecond>
+  <EffectVsArmor>0.15</EffectVsArmor>
   <WeaponRotation>2</WeaponRotation>
  
 
@@ -46,5 +46,4 @@
   <WeaponShieldHitEffect>Beam_Hit_Shield</WeaponShieldHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>
 
-  <EffectVsShields>1.06</EffectVsShields>
 </Weapon>

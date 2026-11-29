@@ -17,6 +17,16 @@
       <Station>Yes</Station>  
     </Ring>
     <Ring>
+      <Planet>Polmar Alpha</Planet>
+      <SpecialDescription>Polmar Alpha is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
+      <Planet>Polmar Beta</Planet>
+      <SpecialDescription>Polmar Beta is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
       <Planet>Brightmoon</Planet>
       <SpecialDescription>Brightmoon gains its name from the brilliance of it and its crystalline rings in the night sky of Sporl. It has captivated the imaginations of billions of Pollops since time immemorial. </SpecialDescription>
       <WhichPlanet>21</WhichPlanet>

@@ -1,0 +1,48 @@
+﻿<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <Cost>190</Cost>
+  <!-- common traits shared by all ship modules -->
+  <XSize>2</XSize>
+  <YSize>7</YSize>
+  <ModuleType>MissileLauncher</ModuleType>
+  <Name>Spore Torpedo Mk4</Name>
+  <Restrictions>O</Restrictions>
+  <UID>S8472_PhotonTorpedoMk4</UID> 
+  <Version>2</Version>
+
+  <IconTexturePath>Modules/Car_PhotonTorpedoMk4</IconTexturePath>
+  <Mass>350</Mass>
+  <HealthMax>25500</HealthMax>
+  <Description>A living warhead that homes in on the target and bursts on contact. Grown, not built: it draws less power than other powers' weapons of its size.</Description>
+  
+  
+  <PowerDraw>4.2</PowerDraw>
+  <TechLevel>5</TechLevel>  
+  <!-- for shield items -->
+  
+  <ShieldPowerMax>0</ShieldPowerMax>
+  <ShieldRechargeDelay>0</ShieldRechargeDelay>
+  <ShieldRechargeRate>0</ShieldRechargeRate>
+  <ShieldRadius>0</ShieldRadius>
+  <radius>0</radius>
+
+  <NameIndex>64086</NameIndex>
+  <DescriptionIndex>64087</DescriptionIndex>
+
+  <!-- for PowerPlant Items -->
+  
+  <PowerFlowMax>0</PowerFlowMax>
+  <PowerStoreMax>0</PowerStoreMax>
+
+  <!-- for Weapons -->
+  <WeaponType>S8472_PhotonTorpedoMk4</WeaponType>
+  <OrdinanceCapacity>150</OrdinanceCapacity>
+  <FieldOfFire>360</FieldOfFire>
+
+  <!-- for Engines -->
+  <Thrust>0</Thrust>
+
+
+
+</ShipModule>

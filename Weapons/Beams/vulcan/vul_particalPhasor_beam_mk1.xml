@@ -21,21 +21,21 @@
 
   <UID>vul_particalPhasor_beam_mk1</UID>
   <IsBeam>true</IsBeam>
-  <FireDelay>6.2</FireDelay>
-  <Range>6600</Range>
+  <FireDelay>5</FireDelay>
+  <Range>6000</Range>
   <PowerRequiredToFire>50</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <BeamDuration>0.8</BeamDuration>
+  <BeamDuration>2</BeamDuration>
   <!-- name of XACT audio cue to play on firing this weapon -->
 
-  <FireCueName>sd_weapon_flame_start_01</FireCueName>
-  <ToggleSoundName>sd_weapon_phasor_01</ToggleSoundName>
+  <FireCueName>st_vulcan_phaser</FireCueName>
+  <ToggleSoundName>st_vulcan_phaser</ToggleSoundName>
   <BeamTexture>vul_phaser</BeamTexture>
   
   <!-- Projectile Information -->
-  <DamageAmount>152</DamageAmount>
+  <DamageAmount>14</DamageAmount>
   <BeamThickness>10</BeamThickness>
-  <BeamPowerCostPerSecond>468</BeamPowerCostPerSecond>
+  <BeamPowerCostPerSecond>187</BeamPowerCostPerSecond>
   <EffectVsArmor>1.15</EffectVsArmor>
   <WeaponRotation>2</WeaponRotation>
  
@@ -46,5 +46,4 @@
   <WeaponShieldHitEffect>Beam_Hit_Shield</WeaponShieldHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>
 
-  <ShieldPenChance>0.024</ShieldPenChance>
 </Weapon>

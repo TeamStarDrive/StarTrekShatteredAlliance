@@ -1,0 +1,60 @@
+﻿Version=1
+HullName=Species8472/S8472_Battlecruiser
+VisibleName=Sunderer
+Role=battleship
+Style=Species8472
+Size=14,46
+MeshOffset=0,0
+IconPath=ShipIcons/S8472_Battlecruiser
+ModelPath=mod Model/Species8472/Species8472_Battlecruiser
+Animated=false
+IsShipyard=false
+IsOrbitalDefense=false
+#Thruster PosX,PosY,PosZ,Scale
+Slots
+___|O  |___|___|___|___|___|___|___|___|___|___|O  |___
+___|O  |___|___|___|___|IO |IO |___|___|___|___|O  |___
+___|O  |___|___|___|___|IO |IO |___|___|___|___|O  |___
+___|O  |O  |___|___|___|IO |IO |___|___|___|O  |O  |___
+___|O  |O  |___|___|___|IO |IO |___|___|___|O  |O  |___
+___|O  |O  |___|___|___|IO |IO |___|___|___|O  |O  |___
+___|O  |O  |___|___|___|IO |IO |___|___|___|O  |O  |___
+___|___|O  |O  |___|___|IO |IO |___|___|O  |O  |___|___
+___|___|O  |O  |___|___|IO |IO |___|___|O  |O  |___|___
+___|___|___|O  |O  |___|IO |IO |___|O  |O  |___|___|___
+___|___|___|O  |O  |___|IO |IO |___|O  |O  |___|___|___
+___|___|___|___|O  |O  |IO |IC |O  |O  |___|___|___|___
+___|___|___|___|O  |O  |IO |IO |O  |O  |___|___|___|___
+___|___|___|___|___|O  |IO |IO |O  |___|___|___|___|___
+___|___|___|___|___|O  |IO |IO |O  |___|___|___|___|___
+___|___|___|___|___|O  |IO |IO |O  |___|___|___|___|___
+___|___|___|___|___|O  |IO |IO |O  |___|___|___|___|___
+___|___|___|___|___|O  |IO |IO |O  |___|___|___|___|___
+___|___|___|___|O  |O  |IO |IO |O  |O  |___|___|___|___
+___|___|___|___|O  |IO |IO |IO |IO |O  |___|___|___|___
+___|___|___|O  |O  |IO |I  |I  |IO |O  |O  |___|___|___
+___|___|___|O  |O  |IO |I  |I  |IO |O  |O  |___|___|___
+___|___|___|___|O  |IO |I  |I  |IO |O  |___|___|___|___
+___|___|___|O  |O  |IO |I  |I  |IO |O  |O  |___|___|___
+___|___|___|O  |IO |IO |I  |I  |IO |IO |O  |___|___|___
+___|___|___|O  |IO |I  |I  |I  |I  |IO |O  |___|___|___
+___|___|___|O  |IO |I  |I  |I  |I  |IO |O  |___|___|___
+___|___|___|O  |IO |I  |I  |I  |I  |IO |O  |___|___|___
+___|___|O  |O  |IO |I  |I  |I  |I  |IO |O  |O  |___|___
+___|O  |O  |IO |IO |I  |I  |I  |I  |IO |IO |O  |O  |___
+___|O  |IO |IO |I  |I  |I  |I  |I  |I  |IO |IO |O  |___
+O  |O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  |O  
+O  |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |O  
+O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  
+O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  
+O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  
+O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  
+O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  
+O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  
+O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  
+O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  
+O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  
+E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  
+E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  
+___|E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |___
+___|___|___|___|E  |E  |E  |E  |E  |E  |___|___|___|___

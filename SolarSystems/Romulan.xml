@@ -17,6 +17,16 @@
 	  <MaxPopDefined>20.0</MaxPopDefined>
     </Ring>
     <Ring>
+      <Planet>Romulan Alpha</Planet>
+      <SpecialDescription>Romulan Alpha is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
+      <Planet>Romulan Beta</Planet>
+      <SpecialDescription>Romulan Beta is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
       <Planet>Remus</Planet>
       <SpecialDescription> Home Planet of the Remans</SpecialDescription>
       <WhichPlanet>25</WhichPlanet>

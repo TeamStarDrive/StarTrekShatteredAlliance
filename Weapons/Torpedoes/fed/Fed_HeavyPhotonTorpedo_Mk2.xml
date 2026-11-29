@@ -20,28 +20,27 @@
   <ExcludesCorvettes>true</ExcludesCorvettes>  
   
   <UID>Fed_HeavyPhotonTorpedo_Mk2</UID>
-  <FireDelay>53</FireDelay>
+  <FireDelay>8</FireDelay>
   <Range>11000</Range>
-  <PowerRequiredToFire>12000</PowerRequiredToFire>
-  <OrdinanceRequiredToFire>240</OrdinanceRequiredToFire>
-  <HitPoints>125</HitPoints>
-  <SalvoCount>1</SalvoCount>
+  <PowerRequiredToFire>4000</PowerRequiredToFire>
+  <OrdinanceRequiredToFire>20</OrdinanceRequiredToFire>
+  <HitPoints>30</HitPoints>
+  <SalvoCount>2</SalvoCount>
   <SalvoTimer>7</SalvoTimer>
  
   
   <!-- name of XACT audio cue to play on firing this weapon -->
-  <FireCueName>sd_weapon_pulse_alt15_01</FireCueName>
+  <FireCueName>st_federation_torpedo_photon</FireCueName>
   <DieCue>Explo1</DieCue>
  <!-- <ToggleSoundName>sd_weapon_vulcan_spinloop_01</ToggleSoundName> -->
 
   <!-- Projectile Information -->
-  <DamageAmount>1534408</DamageAmount>
-  <DamageRadius>40</DamageRadius>
+  <DamageAmount>90000</DamageAmount>
   <Scale>4.5</Scale>
   <MuzzleFlash>Yes</MuzzleFlash>
-  <ProjectileSpeed>1800</ProjectileSpeed>
+  <ProjectileSpeed>1700</ProjectileSpeed>
   <ProjectileRadius>10</ProjectileRadius>
-  <ExplosionRadius>100</ExplosionRadius> <!-- This projectile explodes -->
+  <ExplosionRadius>150</ExplosionRadius> <!-- This projectile explodes -->
   <Animated>1</Animated>
   <Frames>16</Frames>
   <AnimationPath>fed_torpedo_heavy/fed_torpedo_heavy_cc_</AnimationPath>

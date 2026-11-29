@@ -5,28 +5,31 @@
 
   <UID>borg_holding_beam_mk1</UID>
   <IsBeam>true</IsBeam>
-  <FireDelay>8.2</FireDelay>
+  <FireDelay>7</FireDelay>
   <Range>5000</Range>
   <PowerRequiredToFire>90</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <BeamDuration>0.8</BeamDuration>
+  <BeamDuration>2</BeamDuration>
   <!-- name of XACT audio cue to play on firing this weapon -->
 
 
-  <ToggleSoundName>sd_weapon_beam_fusion_med</ToggleSoundName>
+  <FireCueName>st_borg_beam_holding</FireCueName>
+
+
+  <ToggleSoundName>st_borg_beam_holding</ToggleSoundName>
   
   
   <!-- Projectile Information -->
-  <TroopDamageChance>2.4</TroopDamageChance>
-  <RepulsionDamage>8000</RepulsionDamage>
-  <EMPDamage>900</EMPDamage>
+  <TroopDamageChance>3</TroopDamageChance>
+  <RepulsionDamage>4000</RepulsionDamage>
+  <EMPDamage>450</EMPDamage>
   <ShieldPenChance>70</ShieldPenChance>
   <BeamTexture>beam_shinysaphir</BeamTexture>
-  <PowerDamage>3900</PowerDamage>
-  <SiphonDamage>1200</SiphonDamage>
-  <DamageAmount>10</DamageAmount>
+  <PowerDamage>1500</PowerDamage>
+  <SiphonDamage>600</SiphonDamage>
+  <DamageAmount>4</DamageAmount>
   <BeamThickness>34</BeamThickness>
-  <BeamPowerCostPerSecond>1050</BeamPowerCostPerSecond>
+  <BeamPowerCostPerSecond>420</BeamPowerCostPerSecond>
   <WeaponRotation>3</WeaponRotation>
   <OffPowerMod>0.01</OffPowerMod>
 

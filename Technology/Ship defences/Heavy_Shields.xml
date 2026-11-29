@@ -87,6 +87,10 @@
       <Type>Cardassia</Type>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>S8472_Shield_10KW</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>Dom_Shield_10KW</ModuleUID>
       <Type>dominion</Type>
     </UnlockedMod>
@@ -165,6 +169,10 @@
     <UnlockedMod>
       <ModuleUID>Car_freighter_sheaild</ModuleUID>
       <Type>Cardassia</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_freighter_sheaild</ModuleUID>
+      <Type>Species8472</Type>
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>Dom_freighter_sheaild</ModuleUID>

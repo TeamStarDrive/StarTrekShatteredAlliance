@@ -1,0 +1,53 @@
+﻿<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <DroneModule>false</DroneModule>
+  <FighterModule>true</FighterModule>
+  <CorvetteModule>true</CorvetteModule>
+  <FrigateModule>false</FrigateModule>
+  <DestroyerModule>false</DestroyerModule>
+  <CruiserModule>false</CruiserModule>
+  <BattleshipModule>false</BattleshipModule>
+  <CapitalModule>false</CapitalModule>
+  
+  <FreighterModule>false</FreighterModule>
+  <PlatformModule>true</PlatformModule>
+  <StationModule>false</StationModule>
+  
+  
+  <Cost>17</Cost>
+  <!-- Tech Level Used by AI for Upgrading Ships -->
+  <TechLevel>4</TechLevel>
+  <RepairDifficulty>2</RepairDifficulty>
+  <!-- common traits shared by all ship modules -->
+
+  <ModuleType>Shield</ModuleType>
+  <XSize>1</XSize>
+  <YSize>2</YSize>
+  <Name>Transphasic Dart Membrane</Name>
+  <Restrictions>IO</Restrictions>
+  <UID>S8472_transphasic_fighter_shealds</UID> 
+  <Version>2</Version>
+
+  <IconTexturePath>Modules/transphasic_fighter_shealds</IconTexturePath>
+  <Mass>12</Mass>
+  <HealthMax>4800</HealthMax>
+  
+  <Description>A membrane tuned to the strange fields the bioships live in. Living membrane: it slowly regrows its own damage between fights, and recharges a little faster.</Description>
+  
+  
+  <PowerDraw>60</PowerDraw>
+
+  <NameIndex>64064</NameIndex>
+  <DescriptionIndex>64065</DescriptionIndex>
+
+  <!-- for shield items -->
+  <ShieldPowerMax>17000</ShieldPowerMax>
+  <ShieldRechargeDelay>3</ShieldRechargeDelay>
+  <ShieldRechargeRate>178.2</ShieldRechargeRate>
+  <ShieldRechargeCombatRate>160</ShieldRechargeCombatRate>
+  <ShieldRadius>120</ShieldRadius>
+  <ShieldEnergyResist>0.79</ShieldEnergyResist>
+  <ShieldBeamResist>0.79</ShieldBeamResist>
+  <ShieldKineticResist>-0.1</ShieldKineticResist>
+  <Regenerate>9.6</Regenerate>
+</ShipModule>

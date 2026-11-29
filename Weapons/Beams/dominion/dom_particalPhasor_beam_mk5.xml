@@ -5,26 +5,28 @@
 
   <UID>dom_particalPhasor_beam_mk5</UID>
   <IsBeam>true</IsBeam>
-  <FireDelay>6.56</FireDelay>
-  <Range>12600</Range>
+  <FireDelay>5</FireDelay>
+  <Range>14000</Range>
   <PowerRequiredToFire>90</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <BeamDuration>1.04</BeamDuration>
+  <BeamDuration>2.6</BeamDuration>
   <ExcludesFighters>true</ExcludesFighters>  
   <ExcludesCorvettes>true</ExcludesCorvettes>
   <!-- name of XACT audio cue to play on firing this weapon -->
 
 
-  <ToggleSoundName>sd_weapon_beam_fusion_med</ToggleSoundName>
+  <FireCueName>st_dominion_beam</FireCueName>
+
+
+  <ToggleSoundName>st_dominion_beam</ToggleSoundName>
   
   
   <!-- Projectile Information -->
   <BeamTexture>dom_polaronbeam</BeamTexture>
-  <DamageAmount>660</DamageAmount>
-  <EffectVsArmor>1.25</EffectVsArmor>
+  <DamageAmount>110</DamageAmount>
   <BeamThickness>30</BeamThickness>
-  <BeamPowerCostPerSecond>4300</BeamPowerCostPerSecond>
-  <ShieldPenChance>20</ShieldPenChance>
+  <BeamPowerCostPerSecond>1720</BeamPowerCostPerSecond>
+  <ShieldPenChance>40</ShieldPenChance>
   <WeaponRotation>2</WeaponRotation>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
@@ -34,6 +36,4 @@
   <WeaponDeathEffect></WeaponDeathEffect>
 
   
-  <EffectVsShields>1.21</EffectVsShields>
-  <RepulsionDamage>2500</RepulsionDamage>
 </Weapon>

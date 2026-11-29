@@ -170,6 +170,15 @@
       <Name>Draylok/Crescent</Name>
       <ShipType>Draylok</ShipType>
     </UnlockedHull>
+  
+    <UnlockedHull>
+      <Name>Species8472/S8472_Fighter</Name>
+      <ShipType>Species8472</ShipType>
+    </UnlockedHull>
+    <UnlockedHull>
+      <Name>Species8472/S8472_Patrol</Name>
+      <ShipType>Species8472</ShipType>
+    </UnlockedHull>
   </HullsUnlocked>
   <UnlockedAtGameStart>
     <RaceRequirements>

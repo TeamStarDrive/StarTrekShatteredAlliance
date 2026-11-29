@@ -29,6 +29,16 @@
       <Station>Yes</Station>
     </Ring>
     <Ring>
+      <Planet>Cordron Alpha</Planet>
+      <SpecialDescription>Cordron Alpha is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
+      <Planet>Cordron Beta</Planet>
+      <SpecialDescription>Cordron Beta is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
       <Planet>Cordron VII</Planet>
       <WhichPlanet>8</WhichPlanet>
       <HasRings>Yes</HasRings>

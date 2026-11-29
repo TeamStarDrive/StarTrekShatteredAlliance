@@ -79,6 +79,10 @@
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>warpcore_2x2</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>warpcore_2x2</ModuleUID>
       <Type>dominion</Type>
     </UnlockedMod>
     <UnlockedMod>

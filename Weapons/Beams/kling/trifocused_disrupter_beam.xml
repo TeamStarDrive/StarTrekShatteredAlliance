@@ -5,27 +5,31 @@
 
   <UID>trifocused_disrupter_beam</UID>
   <IsBeam>true</IsBeam>
-  <FireDelay>6.56</FireDelay>
-  <Range>12600</Range>
-  <PowerRequiredToFire>90</PowerRequiredToFire>
+  <FireDelay>2</FireDelay>
+  <Range>13500</Range>
+  <PowerRequiredToFire>70</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <BeamDuration>1.04</BeamDuration>
+  <BeamDuration>2.6</BeamDuration>
   <ExcludesFighters>true</ExcludesFighters>  
   <ExcludesCorvettes>true</ExcludesCorvettes>
   <!-- name of XACT audio cue to play on firing this weapon -->
 
 
-  <ToggleSoundName>sd_weapon_beam_fusion_med</ToggleSoundName>
+  <FireCueName>st_klingon_disruptor</FireCueName>
+
+
+  <ToggleSoundName>st_klingon_disruptor</ToggleSoundName>
   
   
   <!-- Projectile Information -->
   <BeamTexture>kling_disruptorbeam</BeamTexture>
+  <EffectVsShields>1.60</EffectVsShields> 
   
-  <DamageAmount>222</DamageAmount>
+  <DamageAmount>265</DamageAmount>
   <BeamThickness>25</BeamThickness>
-  <ShieldPenChance>20</ShieldPenChance>
-  <EffectVsArmor>1.25</EffectVsArmor>
-  <BeamPowerCostPerSecond>4300</BeamPowerCostPerSecond>
+  <ShieldPenChance>55</ShieldPenChance>
+  <EffectVsArmor>0.95</EffectVsArmor>
+  <BeamPowerCostPerSecond>1750</BeamPowerCostPerSecond>
   <WeaponRotation>2</WeaponRotation>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
@@ -35,5 +39,4 @@
   <WeaponDeathEffect></WeaponDeathEffect>
 
   
-  <TroopDamageChance>5</TroopDamageChance>
 </Weapon>

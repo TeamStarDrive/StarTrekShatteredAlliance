@@ -1,0 +1,41 @@
+﻿<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <UID>S8472_prototype_beam</UID> 
+  <Version>2</Version>
+  <OffPowerMod>0.35</OffPowerMod>
+  <Cost>131</Cost>
+  <!-- Tech Level Used by AI for Upgrading Ships -->
+  <TechLevel>5</TechLevel>
+
+  
+  <!-- common traits shared by all ship modules -->
+  <XSize>4</XSize>
+  <YSize>4</YSize>
+  <ModuleType>Turret</ModuleType>
+  <Name>Experimental Lash</Name>
+  <Restrictions>O</Restrictions>
+
+  <IconTexturePath>Modules/cardasian_prototype_beam</IconTexturePath>3
+
+
+  <NameIndex>64074</NameIndex>
+  <DescriptionIndex>64075</DescriptionIndex>
+
+
+  <!-- Mass and Health -->
+  <Mass>8</Mass>
+  <HealthMax>25920</HealthMax>
+
+  <!-- Power Drawn -->
+  <PowerDraw>4.2</PowerDraw>
+
+  <!-- for Weapons -->
+  <WeaponType>S8472_prototype_beam</WeaponType>
+  <FieldOfFire>60</FieldOfFire>
+
+  <!-- Description -->
+  <Description>A test growth of the bio-plasma lash. Grown, not built: it draws less power than other powers' weapons of its size.</Description>
+  
+
+</ShipModule>

@@ -1,0 +1,48 @@
+﻿Version=1
+Name=S8472 Stinger mk1
+Hull=Species8472/S8472_Patrol
+Role=corvette
+ModName=Star Trek
+Style=Species8472
+Size=4,9
+GridCenter=2,4
+DefaultCombatState=AttackRuns
+ShipCategory=Unclassified
+HangarDesignation=General
+IsShipyard=false
+IsOrbitalDefense=false
+IsCarrierOnly=false
+# Maps module UIDs to Index, first UID has index 0
+ModuleUIDs=SteelArmorSmall;SteelArmorMed;WarpEngine_1x1;Internal Bulkhead;Bridge;Cockpit;NuclearReactorSmall;NuclearReactorMed;LaserBeamTurret2x2;energy_torpedo_mk1;Shield_1KW;BasicFuelCell;Engine;Maneuvering_Thruster_1x1
+Modules=30
+# gridX,gridY;moduleUIDIndex;sizeX,sizeY;turretAngle;moduleRot;hangarShipUID
+0,0;0
+1,0;0
+2,0;0
+3,0;0
+0,1;0
+1,1;0
+2,1;0
+3,1;0
+0,2;0
+1,2;8;2,2
+3,2;0
+0,3;0
+3,3;0
+0,4;0
+1,4;6
+2,4;5
+3,4;0
+0,5;8;2,2
+2,5;0
+3,5;0
+2,6;6
+3,6;0
+0,7;12
+1,7;12
+2,7;12
+3,7;13
+0,8;0
+1,8;2
+2,8;12
+3,8;0

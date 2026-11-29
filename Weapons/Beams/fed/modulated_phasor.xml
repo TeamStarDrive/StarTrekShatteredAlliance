@@ -5,28 +5,31 @@
 
   <UID>modulated_phasor</UID>
   <IsBeam>true</IsBeam>
-  <FireDelay>6.56</FireDelay>
-  <Range>15400</Range>
-  <PowerRequiredToFire>90</PowerRequiredToFire>
+  <FireDelay>2</FireDelay>
+  <Range>14200</Range>
+  <PowerRequiredToFire>100</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <BeamDuration>1.04</BeamDuration>
+  <BeamDuration>5</BeamDuration>
   <ExcludesFighters>true</ExcludesFighters>  
   <ExcludesCorvettes>true</ExcludesCorvettes>
   <!-- name of XACT audio cue to play on firing this weapon -->
 
 
-  <ToggleSoundName>sd_weapon_beam_fusion_med</ToggleSoundName>
+  <FireCueName>st_federation_phaser</FireCueName>
+
+
+  <ToggleSoundName>st_federation_phaser</ToggleSoundName>
   
   
   <!-- Projectile Information -->
   <BeamTexture>fed_phaser</BeamTexture>
-  <EffectVsArmor>1.25</EffectVsArmor>
-  <ShieldPenChance>20</ShieldPenChance>
-  <DamageAmount>510</DamageAmount>
+  <EffectVsArmor>1.65</EffectVsArmor>
+  <ShieldPenChance>65</ShieldPenChance>
+  <DamageAmount>55</DamageAmount>
   <BeamThickness>35</BeamThickness>
-  <BeamPowerCostPerSecond>4300</BeamPowerCostPerSecond>
+  <BeamPowerCostPerSecond>950</BeamPowerCostPerSecond>
   <WeaponRotation>1</WeaponRotation>
-  <PowerDamage>345</PowerDamage>
+  <PowerDamage>110</PowerDamage>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
   <WeaponType>Energy Beam</WeaponType>
@@ -35,5 +38,4 @@
   <WeaponDeathEffect></WeaponDeathEffect>
 
   
-  <EffectVsShields>1.14</EffectVsShields>
 </Weapon>

@@ -156,5 +156,10 @@
       <Name>Draylok/Scythe</Name>
       <ShipType>Draylok</ShipType>
     </UnlockedHull>
+  
+    <UnlockedHull>
+      <Name>Species8472/S8472_Frigate</Name>
+      <ShipType>Species8472</ShipType>
+    </UnlockedHull>
   </HullsUnlocked>
 </Technology>

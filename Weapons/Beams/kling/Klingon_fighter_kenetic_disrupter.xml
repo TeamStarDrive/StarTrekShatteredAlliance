@@ -5,28 +5,31 @@
 
   <UID>Klingon_fighter_kenetic_disrupter</UID>
   <IsBeam>true</IsBeam>
-  <FireDelay>3.5</FireDelay>
-  <Range>5600</Range>
+  <FireDelay>2</FireDelay>
+  <Range>6200</Range>
   <PowerRequiredToFire>100</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <BeamDuration>1</BeamDuration>
+  <BeamDuration>2.5</BeamDuration>
   <ExcludesFighters>true</ExcludesFighters>  
   <ExcludesCorvettes>true</ExcludesCorvettes>
   <!-- name of XACT audio cue to play on firing this weapon -->
 
 
-  <ToggleSoundName>sd_weapon_beam_fusion_med</ToggleSoundName>
+  <FireCueName>st_klingon_disruptor</FireCueName>
+
+
+  <ToggleSoundName>st_klingon_disruptor</ToggleSoundName>
   
   
   <!-- Projectile Information -->
   <BeamTexture>kling_disruptorbeam</BeamTexture>
   <EffectVsShields>1.40</EffectVsShields> 
   
-  <DamageAmount>108</DamageAmount>
+  <DamageAmount>35</DamageAmount>
   <BeamThickness>25</BeamThickness>
   <ShieldPenChance>15</ShieldPenChance>
   <EffectVsArmor>1.30</EffectVsArmor>
-  <BeamPowerCostPerSecond>4375</BeamPowerCostPerSecond>
+  <BeamPowerCostPerSecond>1750</BeamPowerCostPerSecond>
   <WeaponRotation>2</WeaponRotation>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
@@ -36,5 +39,4 @@
   <WeaponDeathEffect></WeaponDeathEffect>
 
   
-  <TroopDamageChance>5</TroopDamageChance>
 </Weapon>

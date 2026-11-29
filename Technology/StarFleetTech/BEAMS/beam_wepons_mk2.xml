@@ -30,6 +30,10 @@
       <ModuleUID>Car_DisruptorBeamMk2</ModuleUID>
       <Type>Cardassia</Type>
     </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_DisruptorBeamMk2</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
 	<UnlockedMod>
       <ModuleUID>romulan_disrupter_beam_mk2</ModuleUID>
       <Type>Romulan</Type>

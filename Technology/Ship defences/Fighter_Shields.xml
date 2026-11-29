@@ -81,6 +81,10 @@
       <Type>Cardassia</Type>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>S8472_Fighter_Shield</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>Dom_Fighter_Shield</ModuleUID>
       <Type>dominion</Type>
     </UnlockedMod>

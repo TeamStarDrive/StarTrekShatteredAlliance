@@ -77,6 +77,10 @@
       <Type>Cardassia</Type>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>S8472_advanced_crusier_sheaild</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>Dom_advanced_crusier_sheaild</ModuleUID>
       <Type>dominion</Type>
     </UnlockedMod>

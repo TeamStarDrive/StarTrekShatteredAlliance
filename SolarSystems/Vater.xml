@@ -16,6 +16,11 @@
       <Station>Yes</Station>  
     </Ring>
     <Ring>
+      <Planet>Vater Alpha</Planet>
+      <SpecialDescription>Vater Alpha is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
       <Planet>Vater IV</Planet>
       <WhichPlanet>25</WhichPlanet>
       <HasRings>Yes</HasRings>

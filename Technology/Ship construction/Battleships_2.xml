@@ -89,5 +89,10 @@
       <Name>Ralyeh/Apostle</Name>
       <ShipType>Ralyeh</ShipType>
     </UnlockedHull>
+  
+    <UnlockedHull>
+      <Name>Species8472/S8472_Battleship</Name>
+      <ShipType>Species8472</ShipType>
+    </UnlockedHull>
   </HullsUnlocked>
 </Technology>

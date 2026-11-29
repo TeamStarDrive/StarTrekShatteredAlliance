@@ -22,6 +22,10 @@
       <ModuleUID>Car_DisruptorBeamMk1</ModuleUID>
       <Type>Cardassia</Type>
     </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_DisruptorBeamMk1</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
 	<UnlockedMod>
       <ModuleUID>Kling_DisruptorBeamMk1</ModuleUID>
       <Type>Klingon</Type>

@@ -5,27 +5,30 @@
 
   <UID>Phasor_Beam_mk2</UID>
   <IsBeam>true</IsBeam>
-  <FireDelay>7.2</FireDelay>
-  <Range>8800</Range>
+  <FireDelay>6</FireDelay>
+  <Range>8000</Range>
   <PowerRequiredToFire>70</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <BeamDuration>0.8</BeamDuration>
+  <BeamDuration>3.5</BeamDuration>
   <ExcludesFighters>true</ExcludesFighters>  
   <ExcludesCorvettes>false</ExcludesCorvettes>
   <!-- name of XACT audio cue to play on firing this weapon -->
 
 
-  <ToggleSoundName>sd_weapon_beam_fusion_med</ToggleSoundName>
+  <FireCueName>st_federation_phaser</FireCueName>
+
+
+  <ToggleSoundName>st_federation_phaser</ToggleSoundName>
   
   
   <!-- Projectile Information -->
   <BeamTexture>fed_phaser</BeamTexture>
-  <EffectVsArmor>1.30</EffectVsArmor> 
+  <EffectVsArmor>1.25</EffectVsArmor> 
   
-  <DamageAmount>250</DamageAmount>
+  <DamageAmount>30</DamageAmount>
   <BeamThickness>20</BeamThickness>
-  <BeamPowerCostPerSecond>550</BeamPowerCostPerSecond>
-  <ShieldPenChance>0.2</ShieldPenChance>
+  <BeamPowerCostPerSecond>720</BeamPowerCostPerSecond>
+  <ShieldPenChance>10</ShieldPenChance>
   <EffectVsArmor>1.20</EffectVsArmor>
   <WeaponRotation>2</WeaponRotation>
 
@@ -36,5 +39,4 @@
   <WeaponDeathEffect></WeaponDeathEffect>
 
   
-  <EffectVsShields>1.1</EffectVsShields>
 </Weapon>

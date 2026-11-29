@@ -9,6 +9,16 @@
       <Station>Yes</Station>
 	  <MaxPopDefined>25.0</MaxPopDefined>
     </Ring>
+    <Ring>
+      <Planet>Klinzhai Alpha</Planet>
+      <SpecialDescription>Klinzhai Alpha is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
+      <Planet>Klinzhai Beta</Planet>
+      <SpecialDescription>Klinzhai Beta is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
 	<Ring>
       <Asteroids>Yes</Asteroids>
     </Ring>

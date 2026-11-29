@@ -139,5 +139,10 @@
       <Name>Draylok/Warbird</Name>
       <ShipType>Draylok</ShipType>
     </UnlockedHull>
+  
+    <UnlockedHull>
+      <Name>Species8472/S8472_Battlecruiser</Name>
+      <ShipType>Species8472</ShipType>
+    </UnlockedHull>
   </HullsUnlocked>
 </Technology>

@@ -20,22 +20,21 @@
   <ExcludesCorvettes>true</ExcludesCorvettes>
 
   <UID>Kling_TriTorpedoMk1</UID>
-  <Range>12600</Range>
-  <PowerRequiredToFire>15200</PowerRequiredToFire>
-  <OrdinanceRequiredToFire>120</OrdinanceRequiredToFire>
+  <Range>14000</Range>
+  <PowerRequiredToFire>1000</PowerRequiredToFire>
+  <OrdinanceRequiredToFire>100</OrdinanceRequiredToFire>
   <RotationRadsPerSecond>2</RotationRadsPerSecond>
-  <HitPoints>12</HitPoints>
-  <SalvoCount>1</SalvoCount>
-  <SalvoTimer>8</SalvoTimer>
+  <HitPoints>40</HitPoints>
+  <SalvoCount>3</SalvoCount>
+  <SalvoTimer>7</SalvoTimer>
 
   <!-- name of XACT audio cue to play on firing this weapon -->
   
   <!-- Projectile Information -->
-  <DamageAmount>301656</DamageAmount>
-  <ExplosionRadius>100</ExplosionRadius>
+  <DamageAmount>20000</DamageAmount>
   <MuzzleFlash>Yes</MuzzleFlash>
-  <ProjectileSpeed>2900</ProjectileSpeed>
-  <ShieldPenChance>0.2</ShieldPenChance>
+  <ProjectileSpeed>1900</ProjectileSpeed>
+  <ShieldPenChance>25</ShieldPenChance>
 
   <!-- Animation Information -->
   <Light>Red</Light>
@@ -48,6 +47,7 @@
   <!-- Explosion Information -->
   <explodes>true</explodes>
   <ExpColor>Blue_1</ExpColor>
+  <DamageRadius>140</DamageRadius>
   
   <ProjectileTexturePath>projBall_01_orange</ProjectileTexturePath>
   <ModelPath>projBall</ModelPath>
@@ -56,6 +56,6 @@
 
   <FireArc>45</FireArc>
   <DieCue>Explo1</DieCue>
-  <FireCueName>sd_weapon_pulse_alt15_01</FireCueName>
-  <FireDelay>56</FireDelay>
+  <FireCueName>st_klingon_torpedo_trilithium</FireCueName>
+  <FireDelay>6</FireDelay>
 </Weapon>

@@ -21,22 +21,21 @@
 
   <UID>dom_particalPhasor_beam_mk1</UID>
   <IsBeam>true</IsBeam>
-  <FireDelay>6.2</FireDelay>
-  <Range>5400</Range>
+  <FireDelay>5</FireDelay>
+  <Range>6000</Range>
   <PowerRequiredToFire>50</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <BeamDuration>0.8</BeamDuration>
+  <BeamDuration>2</BeamDuration>
   <!-- name of XACT audio cue to play on firing this weapon -->
 
-  <FireCueName>sd_weapon_flame_start_01</FireCueName>
-  <ToggleSoundName>sd_weapon_phasor_01</ToggleSoundName>
+  <FireCueName>st_dominion_beam</FireCueName>
+  <ToggleSoundName>st_dominion_beam</ToggleSoundName>
   <BeamTexture>dom_polaronbeam</BeamTexture>
   
   <!-- Projectile Information -->
-  <DamageAmount>135</DamageAmount>
-  <EffectVsArmor>1.15</EffectVsArmor>
+  <DamageAmount>17</DamageAmount>
   <BeamThickness>10</BeamThickness>
-  <BeamPowerCostPerSecond>468</BeamPowerCostPerSecond>
+  <BeamPowerCostPerSecond>187</BeamPowerCostPerSecond>
   <WeaponRotation>2</WeaponRotation>
  
 
@@ -46,6 +45,4 @@
   <WeaponShieldHitEffect>Beam_Hit_Shield</WeaponShieldHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>
 
-  <EffectVsShields>1.09</EffectVsShields>
-  <RepulsionDamage>2500</RepulsionDamage>
 </Weapon>

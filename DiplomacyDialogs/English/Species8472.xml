@@ -1,0 +1,639 @@
+﻿<DiplomacyDialog>
+  <Dialogs>
+    <DialogLine>
+      <DialogType>First Contact</DialogType>
+      <Friendly>You are small, SING, and impure, but you have not yet given us cause for anger. We are Species 8472. Remember the name.</Friendly>
+      <Neutral>We are Species 8472. You are impure. We have not yet decided what to do about you.</Neutral>
+      <Hostile>Species 8472 has seen you, SING. Your whole galaxy is impure, and you are part of it. Prepare to be cleansed.</Hostile>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Colonized Warning</DialogType>
+      <Friendly>Friend of the weak, you have settled in fluidic space that is ours. Withdraw before we are forced to treat you as prey.</Friendly>
+      <Neutral>You have planted your impurity in a system we hold. Leave it, SING, or we will remove it for you.</Neutral>
+      <Hostile>You have fouled our system with your colony. We will burn it clean, and then we will come for the rest of you.</Hostile>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Aggression Warning</DialogType>
+      <Friendly>Your ships fired on ours. We assume it was a mistake, SING. We do not forgive a second one.</Friendly>
+      <Neutral>You attacked our bioships. They felt it. We felt it. Do not do it again.</Neutral>
+      <Hostile>You have drawn the blood of our ships. It will cost you a hundred times over.</Hostile>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Warning Ships</DialogType>
+      <Friendly>Your ships are in our space, SING. They are not welcome. Take them away, please, while you can.</Friendly>
+      <Neutral>Remove your ships from our space. They carry your impurity into it.</Neutral>
+      <Hostile>Your vessels foul our space. Withdraw them now, or we will tear them apart.</Hostile>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Warning Ships then Colonized</DialogType>
+      <Friendly>We asked you to leave our space, and you have taken TARSYS instead. We are disappointed, SING.</Friendly>
+      <Neutral>You were warned to stay out. Now you have taken TARSYS as well. This is a mistake.</Neutral>
+      <Hostile>You ignored our warning and settled TARSYS. You will learn what it costs to foul our space.</Hostile>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Warning Colonized then Ships</DialogType>
+      <Friendly>Your colonists were tolerated, SING, but now your ships roam our space around TARSYS. Withdraw them.</Friendly>
+      <Neutral>Your ships are circling TARSYS as if it were yours. It is not. Leave.</Neutral>
+      <Hostile>You settled in our space and now your warships crowd it. We will answer them.</Hostile>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Declare War</DialogType>
+      <misc1>The Species 8472 has decided. Your galaxy is impure, and the PLURAL will be the first to be cleansed. Fight, and die.</misc1>
+      <misc2>You are prey. We shall hunt you until there is nothing left of the PLURAL. Cleansing begins now.</misc2>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Dunno_Anybody</DialogType>
+      <Default>We have not studied the other powers in this galaxy. They are weak. They will be cleansed in time.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Greeting</DialogType>
+      <Friendly>We are listening, SING. Speak, and we may let you live a little longer.</Friendly>
+      <Neutral>Speak, SING. We have little patience for the impure.</Neutral>
+      <Hostile>Why do you speak to us, PLURAL? Say what you want, and be quick.</Hostile>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Racial_Inquiry_1</DialogType>
+      <Default>Your ships are very small. What are they made of, SING? We cannot tell if they are alive.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Racial_Response_1</DialogType>
+      <Default>Alive? No. They are metal and machinery, dead things pretending to move. Ours are living, and they bleed. That is the difference.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>AboutUS</DialogType>
+      <DL_Agg>We are Species 8472. We come from fluidic space, a place you cannot enter. We are stronger than you in every way that matters.</DL_Agg>
+      <DL_Hon>We hold to a simple truth, SING. The impure must be cleansed. We say what we mean, and we do what we say.</DL_Hon>
+      <DL_Pac>We would prefer that you died quickly, SING, and not make us wait. Pacifism is just a slow way of being prey.</DL_Pac>
+      <DL_Ruth>We are the end of your galaxy. Do not ask us for mercy. We do not have the word for it.</DL_Ruth>
+      <DL_Cunn>We are patient, SING. We have watched your galaxy for a long time. We know your weakness, and so you should not ask us about ours.</DL_Cunn>
+      <DL_Xeno>You ask about us? We are not interested in you. We came for the cleansing. Everything else is noise.</DL_Xeno>
+      <DL_Exp>Fluidic space is our home, but your galaxy is large and impure. We will take it all, one system at a time.</DL_Exp>
+      <DL_Tech>Our ships are grown, not built. Our weapons are grown. Our minds are old. You would not understand any of it.</DL_Tech>
+      <DL_Mil>We are warriors, SING. Each of our ships is a hunter. Together they are a tide that does not stop.</DL_Mil>
+      <DL_Ind>We grow our fleets. We do not build them. Where you toil in factories, our ships feed and mature, and then they come for you.</DL_Ind>
+      <DL_Gen>We are Species 8472. We are old, and we are patient, and we are very hungry. That is all you need to know.</DL_Gen>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_InsufficientTrust</DialogType>
+      <Default>We do not trust the PLURAL. We trust no one outside fluidic space. The offer is refused.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_AcceptGreatOffer_LowTrust</DialogType>
+      <Default>We do not trust you, SING, but this gift is too large to refuse. We accept. Do not take it for friendship.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Reject_PoorOffer_LowTrust</DialogType>
+      <Default>You offer little and ask for much, impure one. We do not trust you. Refused.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Reject_PoorOffer_EnoughTrust</DialogType>
+      <Default>Your offer is too small to matter, SING. Come back when you have something worth taking.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Reject_NearRival</DialogType>
+      <Default>Another power stands in that system, and we do not share space with the impure. We must decline, SING.</Default>
+      <DL_Agg>We choose when and where we make war. Do not choose for us, SING.</DL_Agg>
+      <DL_Xeno>You would use us against another of the impure? Your sort cannot be trusted.</DL_Xeno>
+      <DL_Hon>You would have us break our word with a neighbour to please you? We expected better.</DL_Hon>
+      <DL_Pac>You are asking for a war we did not ask for, and you do not even have the courage to wage it yourselves.</DL_Pac>
+      <DL_Ruth>We will kill your rival when we choose to, and we will kill you in the same breath if you press us.</DL_Ruth>
+      <DL_Cunn>We see the knife behind your offer, SING. Try a cleverer one.</DL_Cunn>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Reject_NearEnemy</DialogType>
+      <Default>That system is held by an enemy of ours, and we will not trade near it. We decline, SING.</Default>
+      <DL_Agg>You would ask for a treaty in a system we will soon be burning? No.</DL_Agg>
+      <DL_Xeno>You are too close to our enemy. We do not trust you either.</DL_Xeno>
+      <DL_Hon>We will not shake hands with the friend of our enemy. Refused.</DL_Hon>
+      <DL_Pac>We have no wish to fight in that system, but we will not trade there either.</DL_Pac>
+      <DL_Ruth>Your offer is a thread. We are about to cut it.</DL_Ruth>
+      <DL_Cunn>An enemy of ours lies there, and you knew. Interesting. Refused.</DL_Cunn>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Reject_Insulting</DialogType>
+      <Default>You insult us with this offer, SING. We will remember it.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Accept_Fair</DialogType>
+      <Default>The offer is acceptable. We accept.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Accept_Good</DialogType>
+      <Default>A good offer. We accept it, SING. Do not make us regret it.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Accept_Great</DialogType>
+      <Default>Your offer is generous. We accept, and we will remember that you were useful.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Accept_Gift</DialogType>
+      <Default>A gift. We accept. We expect nothing in return, and you should expect nothing from us.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Accept_Fair_Pleading</DialogType>
+      <Default>You beg, SING, and we are not moved. But the offer is fair. We accept.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_InsufficientFear</DialogType>
+      <Default>You do not frighten us. Your threat is empty. Refused.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Accept_Fair_Threatening</DialogType>
+      <Default>You threaten us, impure one. We accept the offer because it suits us, not because we fear you.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Accept_Bad_Threatening</DialogType>
+      <Default>Your threat is noted. We accept this bad offer for now. You will pay for this insolence later.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>WarDeclared_FeelsBetrayed</DialogType>
+      <Default>You break faith with us, SING? You were already impure. Now you are also a liar. We will cleanse both.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>WarDeclared_Generic</DialogType>
+      <Default>You have declared war on Species 8472. The PLURAL will not survive it.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Greeting_AtWar</DialogType>
+      <Default>We are at war, SING. Speak, or be silent. It makes no difference to the outcome.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Declare War Defense</DialogType>
+      <Default>You attacked us, and now you want to talk? Too late. We will end this on our terms.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Declare War BC</DialogType>
+      <Default>You have chosen your ground, SING. It will be your grave. We declare war.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Declare War BC TarSys</DialogType>
+      <Default>TARSYS was warned. Now the PLURAL will be cleansed from it, and from every system beyond.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Offer NAPact</DialogType>
+      <Default>We are willing to leave you alone for now, SING. Sign this pact. It will cost you nothing and spare us the effort.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>NAPact Accepted</DialogType>
+      <Default>Very well. We shall not fight you for now. Remember that this is a patience, not a peace.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>NAPact Rejected</DialogType>
+      <Default>We do not sign papers with the impure. Our answer is no.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Offer Trade</DialogType>
+      <Default>We would take your goods in trade, SING. We are not hungry for them, but we are willing to be useful. Do you accept?</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Trade Accepted</DialogType>
+      <Default>The trade is made. Do not think this makes us friends.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Trade Rejected</DialogType>
+      <Default>We have no use for your trade. Go away.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>ComeAround_NAPACT</DialogType>
+      <Default>We have considered your pact, SING. We are willing to sign it now. Do not make us wait.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>ComeAround_TRADE</DialogType>
+      <Default>Your trade offer has been considered. We may be willing to deal after all. Do not waste the chance.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Xeno Demand Tech</DialogType>
+      <Default>Your technology is of interest to us, SING. Give it to us, and we will consider you less of a threat.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Xeno Demand Tech Accepted</DialogType>
+      <Default>You are wise to give it up. We will let you live a little longer.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Xeno Demand Tech Rejected</DialogType>
+      <Default>You refuse a demand from Species 8472? A mistake. We will take it from your corpse, then.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Insult Military</DialogType>
+      <Default>Your fleet is a collection of toys, SING. We have crushed larger ones in the dark between the stars.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Compliment Military</DialogType>
+      <Default>Your fleet is not entirely without strength, SING. It will take us a little time to destroy.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Compliment Military Better</DialogType>
+      <Default>Your fleet is stronger than we expected. It will die all the same, but we will enjoy the hunt.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Declare War Imperialism</DialogType>
+      <Default>Your borders are an offence against nature. We will remove them and the PLURAL who guard them.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Kulrathi</DialogType>
+      <Default>The kulrathi are less impure than most. They are still prey, but they are useful to us for now.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Kulrathi</DialogType>
+      <Default>The kulrathi are nothing to us. We have not decided if they are prey or just noise.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Kulrathi</DialogType>
+      <Default>The kulrathi are impure and annoying. We look forward to cleansing them.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Pollops</DialogType>
+      <Default>The pollops are less impure than most. They are still prey, but they are useful to us for now.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Pollops</DialogType>
+      <Default>The pollops are nothing to us. We have not decided if they are prey or just noise.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Pollops</DialogType>
+      <Default>The pollops are impure and annoying. We look forward to cleansing them.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Vulfen</DialogType>
+      <Default>The vulfen are less impure than most. They are still prey, but they are useful to us for now.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Vulfen</DialogType>
+      <Default>The vulfen are nothing to us. We have not decided if they are prey or just noise.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Vulfen</DialogType>
+      <Default>The vulfen are impure and annoying. We look forward to cleansing them.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Terran</DialogType>
+      <Default>The terrans are less impure than most. They are still prey, but they are useful to us for now.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Terran</DialogType>
+      <Default>The terrans are nothing to us. We have not decided if they are prey or just noise.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Terran</DialogType>
+      <Default>The terrans are impure and annoying. We look forward to cleansing them.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Ralyeh</DialogType>
+      <Default>The ralyeh are less impure than most. They are still prey, but they are useful to us for now.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Ralyeh</DialogType>
+      <Default>The ralyeh are nothing to us. We have not decided if they are prey or just noise.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Ralyeh</DialogType>
+      <Default>The ralyeh are impure and annoying. We look forward to cleansing them.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Declare War Imperialism Break NA</DialogType>
+      <Default>You broke the pact, SING, and now you hold systems you have no right to. We will tear them from your hands.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Conquered_Player</DialogType>
+      <Default>You have been cleansed, SING. The PLURAL are no more. Your name will fade, and the galaxy will be cleaner for it.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Offer Open Borders</DialogType>
+      <Default>Open your borders to our ships, SING. We will not harm you, unless we change our minds.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Open Borders Accepted</DialogType>
+      <Default>Your borders are open, SING. Do not stand in the way of our ships.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Open Borders Rejected</DialogType>
+      <Default>You want to roam our space freely, impure one? No. Our answer is no.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Invaded NA Pact</DialogType>
+      <Default>You broke our pact by invading our space, SING. We will answer this breach in kind.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Invaded Start War</DialogType>
+      <Default>You have sent your ships into our systems. This is war, SING. It is also your death.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Opteris</DialogType>
+      <Default>The opteris are less impure than most. They are still prey, but they are useful to us for now.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Opteris</DialogType>
+      <Default>The opteris are nothing to us. We have not decided if they are prey or just noise.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Opteris</DialogType>
+      <Default>The opteris are impure and annoying. We look forward to cleansing them.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Stole Claim</DialogType>
+      <Default>You took TARSYS from us, SING. We had claimed it. This is theft, and it will be answered.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Claim System</DialogType>
+      <Friendly>We have claimed the TARSYS system, SING. You are not an enemy, so we ask you politely to stay out.</Friendly>
+      <Neutral>TARSYS is ours. We have claimed it. Stay out, impure one.</Neutral>
+      <Hostile>TARSYS is ours, SING. Enter it, and our ships will tear yours from the sky.</Hostile>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_JustMetUs</DialogType>
+      <Default>We have only just met you, SING. We have not yet decided what to think of you.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_NoProblems</DialogType>
+      <Default>We have no complaint against you at present, SING. You have not been in our way.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Problems</DialogType>
+      <Default>We have a few complaints about the PLURAL, SING. You should be aware of them.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Problem_JustTerritorial</DialogType>
+      <Default>Only one. We both want the same systems, and we are the stronger.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Problem_Territorial</DialogType>
+      <Default>You settle in places we wish to hold, and this irritates us.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Problem_AlsoMilitary</DialogType>
+      <Default>Your fleets are also a nuisance. They are everywhere, and they are too many.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Problem_AlsoMilitaryWeak</DialogType>
+      <Default>Your fleets are weak and yet they come into our space. We find that insulting.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Problem_MilitaryWeak</DialogType>
+      <Default>You are too weak to be of use to us as an ally and too foolish to stay out of our way.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Problem_PrimaryMilitary</DialogType>
+      <Default>Your fleets threaten us, SING. They are the greater of our concerns.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Problem_AlliedWithEnemy</DialogType>
+      <Default>You are friends with our enemies. This is a very poor choice.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Problem_AlsoAlliedWithEnemy</DialogType>
+      <Default>And you stand with our enemy. That alone is reason enough for us to hate you.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_NothingMajor</DialogType>
+      <Default>Nothing of note. You are not much trouble, SING. Yet.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>AtWar_Winning</DialogType>
+      <Default>We are winning, SING. We always were going to win. You should say your last words.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>AtWar_Losing</DialogType>
+      <Default>You have hurt us this time, SING. It is a temporary thing. We will grow back, and we will take it out of you.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>HelpUS_War</DialogType>
+      <Default>We are at war with TAREMP, SING, and we are not winning as fast as we would like. Join us, and share in the cleansing.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>HelpUS_War_Yes</DialogType>
+      <Default>You will fight at our side. That is wise, SING. You will live a little longer for it.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>HelpUS_War_No</DialogType>
+      <Default>You will not help us? You are cowards, then, and the cleansing will find you in time.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Draylok</DialogType>
+      <Default>The draylok are less impure than most. They are still prey, but they are useful to us for now.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Draylok</DialogType>
+      <Default>The draylok are nothing to us. We have not decided if they are prey or just noise.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Draylok</DialogType>
+      <Default>The draylok are impure and annoying. We look forward to cleansing them.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFERPEACE_FAIR</DialogType>
+      <Default>Enough of this, SING. We are willing to stop the killing, for now. Accept, and we will rest.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFERPEACE_FAIR_WINNING</DialogType>
+      <Default>We are winning, SING, and we are generous. Surrender the war, and we will stop for now.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFERPEACE_EVENLY_MATCHED</DialogType>
+      <Default>This war has become a stalemate. We are willing to stop, and you should be too.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFERPEACE_PLEADING</DialogType>
+      <Default>We offer peace, SING. We have been hurt, and we need time to grow. Do not mistake this for weakness.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFERPEACE_WINNINGBC</DialogType>
+      <Default>We have taken what we wanted, SING. Take our peace before we take what is left.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFERPEACE_LOSINGBC</DialogType>
+      <Default>You have us at a disadvantage. We will make peace, and we will remember this day.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFERPEACE_REJECTED</DialogType>
+      <Default>You refuse our peace? Then the war continues until one of us is gone, and it will not be us.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFERPEACE_ACCEPTED</DialogType>
+      <Default>The war is ended. We will rest. We will heal. We will remember.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>ACCEPT_OFFER_PEACE</DialogType>
+      <Default>Peace, then. For now. It will not last, SING.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>REJECT_OFFER_PEACE_POOROFFER</DialogType>
+      <Default>That is a poor offer, SING. You are not worth peace. The war goes on.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>REJECT_OFFER_PEACE_UNWILLING_BC</DialogType>
+      <Default>We have not finished with you, SING. We refuse to stop.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>ACCEPT_OFFER_PEACE_RELUCTANT</DialogType>
+      <Default>We will stop. We do not want to, but we will. You owe us for this mercy.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>PROBLEM_RECENTWAR</DialogType>
+      <Default>We have only just fought you, SING. It is too soon to talk of treaties.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFER_ALLIANCE</DialogType>
+      <Default>We have found you useful, SING. Join us in a formal alliance. Together we will cleanse this galaxy.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>ALLIANCE_ACCEPTED</DialogType>
+      <Default>We are allied. Do not fail us, SING. The cleansing does not forgive failure.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>ALLIANCE_REJECTED</DialogType>
+      <Default>No alliance, SING. We trust no one but ourselves.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFER_ALLIANCE_TOO_COMPLICATED</DialogType>
+      <Default>An alliance is too complicated, SING. Speak to us again when your situation is simpler.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>TREATY_TOO_SOON_REJECT</DialogType>
+      <Default>We have only just spoken, SING. It is too soon for treaties. Wait.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>AI_ALLIANCE_ACCEPT</DialogType>
+      <Default>We accept this alliance. Do not make us regret it, SING.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>AI_ALLIANCE_REJECT</DialogType>
+      <Default>No. We will not join an alliance with the impure. Do not ask again.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Declare War Defense BrokenNA</DialogType>
+      <Default>You broke the pact. Now the PLURAL will learn what it means to break faith with Species 8472.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>REJECT_PEACE_RUTHLESS</DialogType>
+      <Default>Peace is for the weak. We are not weak. The war will continue until you are gone.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>ACCEPT_PEACE_COLDWAR</DialogType>
+      <Default>We will stop the fighting, SING. We will not stop watching you.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>HelpUS_War_No_BreakAlliance</DialogType>
+      <Default>You abandon us in the war, SING? Then our alliance is broken. We will remember.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Stole Claim 2</DialogType>
+      <Default>You stole our claim on TARSYS, SING. We are angry. We have not forgotten.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Stole Claim 3</DialogType>
+      <Default>TARSYS was ours and you took it. This is the last time you will steal from us.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Caught_Spying_1</DialogType>
+      <Default>Your spies are in our ships. We have found them. They have been eaten.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Caught_Spying_2</DialogType>
+      <Default>You sent more spies, SING. We have found these as well. Do not send any more.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Caught_Spying_3</DialogType>
+      <Default>You are persistent. Your spies are all dead. Another one, and we will take it as a declaration of war.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Killed_Spy_1</DialogType>
+      <Default>You killed one of our spies, SING. We were only watching. You will pay for it.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Caught_Spying_Ally_1</DialogType>
+      <Default>Your spy was found in our fleet, SING. We are allies, and this is a betrayal. Explain.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Caught_Spying_Ally_2</DialogType>
+      <Default>You spy on us again, ally. We are beginning to wonder who our real enemy is.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Offer Open Borders Friends</DialogType>
+      <Default>You have been useful, SING. Open your borders to our ships, and we will open ours to yours.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Open Borders Friends Rejected</DialogType>
+      <Default>You refuse to open your borders, friend? Perhaps you are not our friend after all.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_JustMet</DialogType>
+      <Default>You wish to form a federation with us, SING? We have only just met. The answer is no.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_NoAlliance</DialogType>
+      <Default>You are not allied with us, SING. We do not join federations with those who are not our allies.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_AllianceTooYoung</DialogType>
+      <Default>Our alliance is too new, SING. We will consider your proposal when we have had time to test you.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_WeAreTooStrong</DialogType>
+      <Default>We are too strong to be part of any federation. We will be the federation, if you wish. Submit.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_Accept</DialogType>
+      <Default>We will join the federation, SING. It will help us cleanse the galaxy more efficiently.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_Quest_DestroyEnemy</DialogType>
+      <Default>Destroy our enemy, SING, and we will join your federation. It is a simple test.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_YouDidIt_KilledEnemy</DialogType>
+      <Default>You have destroyed our enemy. We are satisfied. We will join your federation.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_RelationsPoor</DialogType>
+      <Default>We do not like you, SING. We do not join federations with those we do not like.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_Quest_AllyFriend</DialogType>
+      <Default>Make allies of our friends, SING, and then we will consider your federation.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_YouDidIt_AllyFriend</DialogType>
+      <Default>You have made allies of our friends. We are satisfied. We will join your federation.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>JoinWar_YouAreNotAtWar</DialogType>
+      <Default>You are not at war with them, SING. We will not join a war that does not exist.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>JoinWar_WeAreAtWar</DialogType>
+      <Default>We are already at war with them, SING. Your request is unnecessary.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>JoinWar_Allied_OK</DialogType>
+      <Default>You are our ally, SING. We will join your war and cleanse your enemies with ours.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>JoinWar_Allied_DECLINE</DialogType>
+      <Default>You are our ally, but we decline. This war is not worth our blood.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>JoinWar_Reject_PoorRelations</DialogType>
+      <Default>We do not like you, SING, and we will not fight for you. Refused.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>JoinWar_Reject_Pacifist</DialogType>
+      <Default>You ask us to fight? We are not the pacifists in this exchange. Our answer is no for other reasons.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>JoinWar_Reject_TooDangerous</DialogType>
+      <Default>This war is too dangerous, even for us. We will wait, and watch, and strike when it suits us.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>JoinWar_OK</DialogType>
+      <Default>We will join your war, SING. We were going to cleanse them anyway.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>TRUST_LOW_ALLIANCE</DialogType>
+      <Default>We have decided to end our alliance, SING. We do not trust you, and we trust no one.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>TRUST_LOW_OPEN_BORDERS</DialogType>
+      <Default>Our open borders treaty is cancelled, SING. Your ships are no longer welcome in our space.</Default>
+    </DialogLine>
+  </Dialogs>
+</DiplomacyDialog>

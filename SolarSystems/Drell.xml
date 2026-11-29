@@ -16,6 +16,16 @@
       <Station>Yes</Station>  
     </Ring>
     <Ring>
+      <Planet>Drell Alpha</Planet>
+      <SpecialDescription>Drell Alpha is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
+      <Planet>Drell Beta</Planet>
+      <SpecialDescription>Drell Beta is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
       <Planet>Drell IV</Planet>
       <WhichPlanet>41</WhichPlanet>
     </Ring>

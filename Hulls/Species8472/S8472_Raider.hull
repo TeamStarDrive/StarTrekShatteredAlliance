@@ -1,0 +1,28 @@
+﻿Version=1
+HullName=Species8472/S8472_Raider
+VisibleName=Lancer
+Role=corvette
+Style=Species8472
+Size=3,14
+MeshOffset=0,0
+IconPath=ShipIcons/S8472_Raider
+ModelPath=mod Model/Species8472/Species8472_Raider
+Animated=false
+IsShipyard=false
+IsOrbitalDefense=false
+#Thruster PosX,PosY,PosZ,Scale
+Slots
+___|___|___
+___|IO |___
+___|IO |___
+IO |IO |IO 
+IO |IC |IO 
+IO |IO |IO 
+___|IO |___
+___|IO |___
+___|IO |___
+___|IO |___
+IO |IO |IO 
+IO |IO |IO 
+E  |E  |E  
+___|E  |___

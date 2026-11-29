@@ -122,5 +122,10 @@
       <Name>Draylok/Sentinel</Name>
       <ShipType>Draylok</ShipType>
     </UnlockedHull>
+  
+    <UnlockedHull>
+      <Name>Species8472/S8472_Titan</Name>
+      <ShipType>Species8472</ShipType>
+    </UnlockedHull>
   </HullsUnlocked>
 </Technology>

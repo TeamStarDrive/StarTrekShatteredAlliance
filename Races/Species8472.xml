@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EmpireData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <PortraitName>Species8472</PortraitName>
+  <MusicCue>Ralyeh_03_loop</MusicCue>
+  <DiplomacyDialogPath>Species8472</DiplomacyDialogPath>
+  <StartingShip>S8472 Tendril mk1</StartingShip>
+  <StartingScout>S8472 Dart mk1</StartingScout>
+  <PrototypeShip>S8472 Harvester mk1</PrototypeShip>
+  <DefaultSmallTransport>Small Transport</DefaultSmallTransport>
+  <DefaultTroopShip>Human Troop</DefaultTroopShip>
+  <DefaultColonyShip>Colony Ship</DefaultColonyShip>
+  <DefaultConstructor>Terran Constructor</DefaultConstructor>
+  <DefaultAssaultShuttle>Terran Assault Shuttle</DefaultAssaultShuttle>
+  <DefaultSupplyShuttle>Terran-Supply</DefaultSupplyShuttle>
+  <DefaultResearchStation>Basic Research Station</DefaultResearchStation>
+  <DefaultMiningShip>basic mining ship mk1</DefaultMiningShip>
+  <DefaultMiningStation>Basic Mining Station</DefaultMiningStation>
+  <DefaultSalvageShip>Terran salvage ship</DefaultSalvageShip>
+  <ThrustColor0R>255</ThrustColor0R>
+  <ThrustColor0G>170</ThrustColor0G>
+  <ThrustColor0B>50</ThrustColor0B>
+  <ThrustColor1R>255</ThrustColor1R>
+  <ThrustColor1G>220</ThrustColor1G>
+  <ThrustColor1B>120</ThrustColor1B>
+
+  <PersonalityTraitsWeights>
+    <string>Aggressive</string>
+    <string>Aggressive</string>
+    <string>Aggressive</string>
+    <string>Ruthless</string>
+    <string>Ruthless</string>
+    <string>Ruthless</string>
+    <string>Ruthless</string>
+    <string>Xenophobic</string>
+    <string>Xenophobic</string>
+    <string>Xenophobic</string>
+    <string>Xenophobic</string>
+    <string>Cunning</string>
+    <string>Cunning</string>
+  </PersonalityTraitsWeights>
+
+  <EconomicTraitsWeights>
+    <string>Militarists</string>
+    <string>Militarists</string>
+    <string>Militarists</string>
+    <string>Technologists</string>
+    <string>Technologists</string>
+    <string>Expansionists</string>
+    <string>Expansionists</string>
+    <string>Industrialists</string>
+    <string>Generalists</string>
+  </EconomicTraitsWeights>
+  <!-- Rebel Faction data.-->
+  <RebelName>Fluidic Dissidents</RebelName>
+  <RebelSing>Dissident</RebelSing>
+  <RebelPlur>Dissidents</RebelPlur>
+  <TroopNameIndex>2083</TroopNameIndex>
+  <TroopDescriptionIndex>2092</TroopDescriptionIndex>
+
+  <Traits>
+    <Name>Species 8472</Name>
+    <Singular>Species 8472</Singular>
+    <Plural>Species 8472</Plural>
+    <VideoPath>Species8472</VideoPath>
+    <ShipType>Species8472</ShipType>
+    <Adj1>alien</Adj1>
+    <Adj2>organic</Adj2>
+    <HomeSystemName>Fluidic Space</HomeSystemName>
+    <HomeworldName>The Nexus</HomeworldName>
+    <FlagIndex>8</FlagIndex>
+    <R>176</R>
+    <G>122</G>
+    <B>46</B>
+    <TraitSets> <!-- Savage 2, Reflexes 2, Eagle Eyed 2, Skilled Engineers 2, Smart 3, Naval Tradition 2, Militaristic 2, Efficient Metabolism 2, Oceanic Homeworld 1, Prototype Flagship 2, Repulsive -2, Less Fertile -3 = 15 -->
+      <TraitSet>
+        <TraitOptions>
+          <string>Savage</string>
+          <string>Reflexes</string>
+          <string>Eagle Eyed</string>
+          <string>Skilled Engineers</string>
+          <string>Smart</string>
+          <string>Naval Tradition</string>
+          <string>Militaristic</string>
+          <string>Efficient Metabolism</string>
+          <string>Oceanic Homeworld</string>
+          <string>Prototype Flagship</string>
+          <string>Repulsive</string>
+          <string>Less Fertile</string>
+        </TraitOptions>
+      </TraitSet>
+    </TraitSets>
+  </Traits>
+</EmpireData>

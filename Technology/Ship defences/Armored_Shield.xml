@@ -81,6 +81,10 @@
       <Type>Cardassia</Type>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>S8472_ArmoredShield4x4</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>Dom_ArmoredShield4x4</ModuleUID>
       <Type>dominion</Type>
     </UnlockedMod>

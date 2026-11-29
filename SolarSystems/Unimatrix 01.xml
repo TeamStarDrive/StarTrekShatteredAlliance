@@ -18,6 +18,16 @@
 	  <MaxPopDefined>35.0</MaxPopDefined>
     </Ring>
     <Ring>
+      <Planet>Unimatrix 01 Alpha</Planet>
+      <SpecialDescription>Unimatrix 01 Alpha is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
+      <Planet>Unimatrix 01 Beta</Planet>
+      <SpecialDescription>Unimatrix 01 Beta is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
       <Planet>Three of Seven</Planet>
       <WhichPlanet>7</WhichPlanet>
     </Ring>

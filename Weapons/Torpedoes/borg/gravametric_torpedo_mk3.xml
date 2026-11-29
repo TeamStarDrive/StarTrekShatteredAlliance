@@ -21,12 +21,12 @@
   <OffPowerMod>0.35</OffPowerMod>
   
   <UID>gravametric_torpedo_mk3</UID>
-  <Range>14400</Range>
-  <PowerRequiredToFire>35200</PowerRequiredToFire>
-  <OrdinanceRequiredToFire>6400</OrdinanceRequiredToFire>
+  <Range>16000</Range>
+  <PowerRequiredToFire>2200</PowerRequiredToFire>
+  <OrdinanceRequiredToFire>400</OrdinanceRequiredToFire>
   <RotationRadsPerSecond>2</RotationRadsPerSecond>
-  <HitPoints>112</HitPoints>
-  <SalvoCount>1</SalvoCount>
+  <HitPoints>45</HitPoints>
+  <SalvoCount>4</SalvoCount>
   <SalvoTimer>8</SalvoTimer>
   
   <!-- name of XACT audio cue to play on firing this weapon -->
@@ -39,10 +39,10 @@
   <LoopAnimation>1</LoopAnimation>
 
   <!-- Projectile Information -->
-  <RepulsionDamage>115200</RepulsionDamage>
-  <EMPDamage>12000</EMPDamage>
+  <RepulsionDamage>9000</RepulsionDamage>
+  <EMPDamage>350</EMPDamage>
   <ShieldPenChance>100</ShieldPenChance>
-  <DamageAmount>6487600</DamageAmount>
+  <DamageAmount>35500</DamageAmount>
   <Scale>3.6</Scale>
   <MuzzleFlash>Yes</MuzzleFlash>
   <ProjectileSpeed>1000</ProjectileSpeed>
@@ -58,6 +58,6 @@
   
   <FireArc>260</FireArc>
   <DieCue>Explo1</DieCue>
-  <FireCueName>sd_weapon_pulse_alt15_01</FireCueName>
-  <FireDelay>64</FireDelay>
+  <FireCueName>st_borg_torpedo_gravimetric</FireCueName>
+  <FireDelay>10</FireDelay>
 </Weapon>

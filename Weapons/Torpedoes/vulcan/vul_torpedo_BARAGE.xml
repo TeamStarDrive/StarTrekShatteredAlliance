@@ -20,21 +20,21 @@
   <ExcludesCorvettes>true</ExcludesCorvettes>  
   
   <UID>vul_torpedo_BARAGE</UID>
-  <FireDelay>62</FireDelay>
+  <FireDelay>8</FireDelay>
   <Range>11000</Range>
-  <PowerRequiredToFire>45000</PowerRequiredToFire>
-  <OrdinanceRequiredToFire>150</OrdinanceRequiredToFire>
-  <HitPoints>62</HitPoints>  
-  <SalvoCount>8</SalvoCount>
+  <PowerRequiredToFire>3000</PowerRequiredToFire>
+  <OrdinanceRequiredToFire>10</OrdinanceRequiredToFire>
+  <HitPoints>25</HitPoints>  
+  <SalvoCount>30</SalvoCount>
   <SalvoTimer>10</SalvoTimer>
   
   <!-- name of XACT audio cue to play on firing this weapon -->
-  <FireCueName>sd_weapon_pulse_alt15_01</FireCueName>
+  <FireCueName>st_vulcan_torpedo_transphasic</FireCueName>
   <DieCue>Explo1</DieCue>
  <!-- <ToggleSoundName>sd_weapon_vulcan_spinloop_01</ToggleSoundName> -->
 
   <!-- Projectile Information -->
-  <DamageAmount>2275440</DamageAmount>
+  <DamageAmount>15000</DamageAmount>
   <Scale>1</Scale>
   <MuzzleFlash>Yes</MuzzleFlash>
   <ProjectileSpeed>2500</ProjectileSpeed>
@@ -42,7 +42,7 @@
   <ExplosionRadius>60</ExplosionRadius> <!-- This projectile explodes -->
   <Animated>1</Animated>
   <Frames>16</Frames>
-  <AnimationPath>car_torpedo_heavy/car_torpedo_heavy_cc_</AnimationPath>
+  <AnimationPath>vul_torpedo_transphasic/vul_torpedo_transphasic_cc_</AnimationPath>
   <LoopAnimation>1</LoopAnimation>      
   
   <Light>Blue</Light>

@@ -19,11 +19,11 @@
   <Tag_Cannon>true</Tag_Cannon>
   
   <UID>Kling_DisruptorCannonMk1</UID>
-  <Range>4000</Range>
-  <PowerRequiredToFire>1600</PowerRequiredToFire>
+  <Range>4800</Range>
+  <PowerRequiredToFire>125</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <SalvoCount>1</SalvoCount>
-  <SalvoTimer>3</SalvoTimer>
+  <SalvoCount>3</SalvoCount>
+  <SalvoTimer>5</SalvoTimer>
   
   <!-- name of XACT audio cue to play on firing this weapon -->
   
@@ -34,17 +34,16 @@
   <LoopAnimation>1</LoopAnimation>
   
   <!-- Projectile Information -->
-  <DamageAmount>29680</DamageAmount>
-  <ProjectileSpeed>4200</ProjectileSpeed>
+  <DamageAmount>350</DamageAmount>
+  <ProjectileSpeed>1200</ProjectileSpeed>
   <Light>Green</Light>
   <Scale>1.0</Scale>
-  <DamageRadius>10</DamageRadius>
+  <DamageRadius>15</DamageRadius>
   <explodes>false</explodes>
   <ProjectileTexturePath>projTear_01_green</ProjectileTexturePath>
   <ModelPath>projTear</ModelPath>
   <WeaponEffectType>DisruptorCannon</WeaponEffectType>
   <WeaponType>Disruptor Cannons</WeaponType>
-  <FireCueName>disruptor</FireCueName>
-  <FireDelay>25</FireDelay>
-  <EffectVsArmor>1.06</EffectVsArmor>
+  <FireCueName>st_klingon_disruptor_cannon</FireCueName>
+  <FireDelay>2</FireDelay>
 </Weapon>

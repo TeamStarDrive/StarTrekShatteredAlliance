@@ -74,6 +74,10 @@
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>warpcore_6x6</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>warpcore_6x6</ModuleUID>
       <Type>dominion</Type>
     </UnlockedMod>
     <UnlockedMod>
@@ -151,6 +155,10 @@
     <UnlockedMod>
       <ModuleUID>warpcore_5x5</ModuleUID>
       <Type>Cardassia</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>warpcore_5x5</ModuleUID>
+      <Type>Species8472</Type>
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>warpcore_5x5</ModuleUID>

@@ -20,21 +20,21 @@
   <ExcludesCorvettes>true</ExcludesCorvettes>  
   
   <UID>cardassian_prototype_torpedo</UID>
-  <FireDelay>45</FireDelay>
-  <Range>15300</Range>
-  <PowerRequiredToFire>22800</PowerRequiredToFire>
-  <OrdinanceRequiredToFire>180</OrdinanceRequiredToFire>
-  <HitPoints>75</HitPoints>
-  <SalvoCount>2</SalvoCount>
+  <FireDelay>6</FireDelay>
+  <Range>17000</Range>
+  <PowerRequiredToFire>1900</PowerRequiredToFire>
+  <OrdinanceRequiredToFire>15</OrdinanceRequiredToFire>
+  <HitPoints>30</HitPoints>
+  <SalvoCount>6</SalvoCount>
   <SalvoTimer>7</SalvoTimer>
   
   <!-- name of XACT audio cue to play on firing this weapon -->
-  <FireCueName>sd_weapon_pulse_alt15_01</FireCueName>
+  <FireCueName>st_cardassian_torpedo</FireCueName>
   <DieCue>Explo1</DieCue>
  <!-- <ToggleSoundName>sd_weapon_vulcan_spinloop_01</ToggleSoundName> -->
 
   <!-- Projectile Information -->
-  <DamageAmount>3571284</DamageAmount>
+  <DamageAmount>45000</DamageAmount>
   <ShieldPenChance>25</ShieldPenChance>
   <Scale>2</Scale>
   <MuzzleFlash>Yes</MuzzleFlash>

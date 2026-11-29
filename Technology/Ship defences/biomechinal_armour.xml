@@ -78,6 +78,10 @@
       <Type>Cardassia</Type>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>S8472_ablative_ship_armor_Small</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>Dom_ablative_ship_armor_Small</ModuleUID>
       <Type>dominion</Type>
     </UnlockedMod>
@@ -158,6 +162,10 @@
       <Type>Cardassia</Type>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>S8472_ablative_ship_armor_med</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>Dom_ablative_ship_armor_med</ModuleUID>
       <Type>dominion</Type>
     </UnlockedMod>
@@ -236,6 +244,10 @@
     <UnlockedMod>
       <ModuleUID>Car_ablative_ship_armor_large</ModuleUID>
       <Type>Cardassia</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_ablative_ship_armor_large</ModuleUID>
+      <Type>Species8472</Type>
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>Dom_ablative_ship_armor_large</ModuleUID>

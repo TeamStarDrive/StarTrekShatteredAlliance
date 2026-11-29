@@ -21,22 +21,21 @@
 
 
   <UID>borg_torpedo</UID>
-  <Range>4500</Range>
-  <PowerRequiredToFire>6400</PowerRequiredToFire>
-  <OrdinanceRequiredToFire>80</OrdinanceRequiredToFire>
+  <Range>5000</Range>
+  <PowerRequiredToFire>600</PowerRequiredToFire>
+  <OrdinanceRequiredToFire>10</OrdinanceRequiredToFire>
   <RotationRadsPerSecond>2</RotationRadsPerSecond>
-  <HitPoints>25</HitPoints>
-  <SalvoCount>1</SalvoCount>
+  <HitPoints>10</HitPoints>
+  <SalvoCount>2</SalvoCount>
   <SalvoTimer>7</SalvoTimer>
 
   <!-- name of XACT audio cue to play on firing this weapon -->
   
   
   <!-- Projectile Information -->
-  <DamageAmount>479728</DamageAmount>
-  <ExplosionRadius>50</ExplosionRadius>
+  <DamageAmount>11000</DamageAmount>
   <MuzzleFlash>Yes</MuzzleFlash>
-  <ProjectileSpeed>2500</ProjectileSpeed>
+  <ProjectileSpeed>2700</ProjectileSpeed>
 
 
   <!-- Animation Information -->
@@ -50,6 +49,7 @@
   <!-- Explosion Information -->
   <explodes>true</explodes>
   <ExpColor>Blue_1</ExpColor>
+  <DamageRadius>20</DamageRadius>
   
   <ProjectileTexturePath>projBall_01_red</ProjectileTexturePath>
   <ModelPath>projBall</ModelPath>
@@ -57,6 +57,6 @@
 
   <FireArc>90</FireArc>
   <DieCue>sd_weapon_rocket_explode_01</DieCue>
-  <FireCueName>sd_weapon_pulse_alt15_01</FireCueName>
-  <FireDelay>53</FireDelay>
+  <FireCueName>st_borg_torpedo_photon</FireCueName>
+  <FireDelay>8</FireDelay>
 </Weapon>

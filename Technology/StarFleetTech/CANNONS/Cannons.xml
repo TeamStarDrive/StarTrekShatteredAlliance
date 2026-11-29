@@ -25,6 +25,10 @@
       <ModuleUID>Car_DisruptorCannonMk1</ModuleUID>
       <Type>Cardassia</Type>
     </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_DisruptorCannonMk1</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
 	<UnlockedMod>
       <ModuleUID>romulan_disrupter_cannon</ModuleUID>
       <Type>Romulan</Type>
@@ -66,11 +70,11 @@
       <Type>Terran</Type>
     </UnlockedMod>
 	<UnlockedMod>
-      <ModuleUID>dom_phased_cannon</ModuleUID>
+      <ModuleUID>phased_cannon</ModuleUID>
       <Type>dominion</Type>
     </UnlockedMod>
 	<UnlockedMod>
-      <ModuleUID>vul_phased_cannon</ModuleUID>
+      <ModuleUID>phased_cannon</ModuleUID>
       <Type>vulcan</Type>
     </UnlockedMod>
   </ModulesUnlocked>

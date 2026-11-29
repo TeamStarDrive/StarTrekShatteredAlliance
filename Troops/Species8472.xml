@@ -1,0 +1,31 @@
+﻿<Troop>
+  <Name>Species8472</Name>
+  <Description>Biological shock troops grown in the bioships' own tissue. They are few, but each one is stronger than a soldier of the other powers.</Description>
+  <TexturePath>S8472_idle0000</TexturePath>
+  <Icon>Species8472</Icon>
+
+  <RaceType>Species8472</RaceType>
+  <first_frame>0</first_frame>
+  <num_idle_frames>4</num_idle_frames>
+  <num_attack_frames>10</num_attack_frames>
+  <animated>true</animated>
+  <idle_x_offset>16</idle_x_offset>
+  <idle_y_offset>16</idle_y_offset>
+  <attack_width>96</attack_width>
+  <idle_path>S8472_idle00</idle_path>
+  <attack_path>S8472_attack00</attack_path>
+
+  <sound_attack>sd_ground_humantrooper_01</sound_attack>
+
+  <Cost>60</Cost>
+  <Strength>14</Strength>
+  <MaxStrength>14</MaxStrength>
+  <MaintenanceCost>1</MaintenanceCost>
+  <Range>1</Range>
+  <HardAttack>40</HardAttack>
+  <BoardingStrength>60</BoardingStrength>
+  <SoftAttack>45</SoftAttack>
+  <TargetType>Soft</TargetType>
+  <Class>Infantry</Class>
+  <MovementCue>sd_mech_march_03</MovementCue>
+</Troop>

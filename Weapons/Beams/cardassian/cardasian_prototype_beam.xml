@@ -5,26 +5,29 @@
 
   <UID>cardasian_prototype_beam</UID>
   <IsBeam>true</IsBeam>
-  <FireDelay>3.5</FireDelay>
-  <Range>7200</Range>
+  <FireDelay>2</FireDelay>
+  <Range>8000</Range>
   <PowerRequiredToFire>70</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <BeamDuration>1</BeamDuration>
+  <BeamDuration>2.5</BeamDuration>
   <ExcludesFighters>true</ExcludesFighters>  
   <ExcludesCorvettes>true</ExcludesCorvettes>
   <!-- name of XACT audio cue to play on firing this weapon -->
 
 
-  <ToggleSoundName>sd_weapon_beam_fusion_med</ToggleSoundName>
+  <FireCueName>st_cardassian_disruptor</FireCueName>
+
+
+  <ToggleSoundName>st_cardassian_disruptor</ToggleSoundName>
   
   
   <!-- Projectile Information -->
   <BeamTexture>car_disruptorbeam</BeamTexture>
   <EffectVsArmor>1.25</EffectVsArmor>
   <EffectVsShields>1</EffectVsShields>
-  <DamageAmount>272</DamageAmount>
+  <DamageAmount>50</DamageAmount>
   <BeamThickness>20</BeamThickness>
-  <BeamPowerCostPerSecond>2550</BeamPowerCostPerSecond>
+  <BeamPowerCostPerSecond>1020</BeamPowerCostPerSecond>
   <ShieldPenChance>10</ShieldPenChance>
   <WeaponRotation>2</WeaponRotation>
 

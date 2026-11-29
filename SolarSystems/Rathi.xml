@@ -18,6 +18,16 @@
       <Station>Yes</Station>
     </Ring>
     <Ring>
+      <Planet>Rathi Alpha</Planet>
+      <SpecialDescription>Rathi Alpha is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
+      <Planet>Rathi Beta</Planet>
+      <SpecialDescription>Rathi Beta is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
       <Planet>Bul</Planet>
       <SpecialDescription>The planet of Bul is hostile planet of near-perpetual winter. The Kulrathi have long coveted this world, knowing that their thick fur and hearty dispositions would suit them well in such a harsh environment. </SpecialDescription>
       <WhichPlanet>11</WhichPlanet>

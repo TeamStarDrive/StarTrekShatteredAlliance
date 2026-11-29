@@ -1,0 +1,41 @@
+﻿<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <UID>S8472_fighter_beam</UID> 
+  <Version>2</Version>
+  <OffPowerMod>0.35</OffPowerMod>
+  <Cost>51</Cost>
+  <!-- Tech Level Used by AI for Upgrading Ships -->
+  <TechLevel>4</TechLevel>
+
+  
+  <!-- common traits shared by all ship modules -->
+  <XSize>2</XSize>
+  <YSize>1</YSize>
+  <ModuleType>Turret</ModuleType>
+  <Name>Dart Lash</Name>
+  <Restrictions>O</Restrictions>
+
+  <IconTexturePath>Modules/cardasian_fighter_beam</IconTexturePath>3
+
+
+  <NameIndex>64076</NameIndex>
+  <DescriptionIndex>64077</DescriptionIndex>
+
+
+  <!-- Mass and Health -->
+  <Mass>8</Mass>
+  <HealthMax>9920</HealthMax>
+
+  <!-- Power Drawn -->
+  <PowerDraw>4.2</PowerDraw>
+
+  <!-- for Weapons -->
+  <WeaponType>S8472_fighter_beam</WeaponType>
+  <FieldOfFire>45</FieldOfFire>
+
+  <!-- Description -->
+  <Description>A bio-plasma lash small enough for the smallest bioships. Grown, not built: it draws less power than other powers' weapons of its size.</Description>
+  
+
+</ShipModule>

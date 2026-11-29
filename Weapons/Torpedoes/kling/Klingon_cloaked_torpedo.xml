@@ -21,19 +21,19 @@
 
 
   <UID>Klingon_cloaked_torpedo</UID>
-  <Range>15300</Range>
-  <PowerRequiredToFire>31200</PowerRequiredToFire>
-  <OrdinanceRequiredToFire>4800</OrdinanceRequiredToFire>
+  <Range>17000</Range>
+  <PowerRequiredToFire>2600</PowerRequiredToFire>
+  <OrdinanceRequiredToFire>400</OrdinanceRequiredToFire>
   <RotationRadsPerSecond>2</RotationRadsPerSecond>
-  <HitPoints>1000</HitPoints>
-  <SalvoCount>2</SalvoCount>
+  <HitPoints>400</HitPoints>
+  <SalvoCount>6</SalvoCount>
   <SalvoTimer>7</SalvoTimer>
 
   <!-- name of XACT audio cue to play on firing this weapon -->
   
   
   <!-- Projectile Information -->
-  <DamageAmount>678732</DamageAmount>
+  <DamageAmount>15000</DamageAmount>
   <MuzzleFlash>Yes</MuzzleFlash>
   <ProjectileSpeed>5200</ProjectileSpeed>
 
@@ -56,6 +56,6 @@
 
   <FireArc>180</FireArc>
   <DieCue>sd_weapon_rocket_explode_01</DieCue>
-  <FireCueName>sd_weapon_pulse_alt15_01</FireCueName>
-  <FireDelay>61</FireDelay>
+  <FireCueName>st_klingon_torpedo_photon</FireCueName>
+  <FireDelay>10</FireDelay>
 </Weapon>

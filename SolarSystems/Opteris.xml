@@ -24,6 +24,16 @@
       <Station>Yes</Station>  
     </Ring>
     <Ring>
+      <Planet>Opteris Alpha</Planet>
+      <SpecialDescription>Opteris Alpha is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
+      <Planet>Opteris Beta</Planet>
+      <SpecialDescription>Opteris Beta is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
       <Planet>Opteris V</Planet>
       <WhichPlanet>3</WhichPlanet>
     </Ring>

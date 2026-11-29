@@ -5,25 +5,28 @@
 
   <UID>vul_particalPhasor_beam_mk2</UID>
   <IsBeam>true</IsBeam>
-  <FireDelay>7.2</FireDelay>
-  <Range>8800</Range>
+  <FireDelay>6</FireDelay>
+  <Range>8000</Range>
   <PowerRequiredToFire>70</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <BeamDuration>0.8</BeamDuration>
+  <BeamDuration>2</BeamDuration>
   <ExcludesFighters>true</ExcludesFighters>  
   <ExcludesCorvettes>false</ExcludesCorvettes>
   <!-- name of XACT audio cue to play on firing this weapon -->
 
 
-  <ToggleSoundName>sd_weapon_beam_fusion_med</ToggleSoundName>
+  <FireCueName>st_vulcan_phaser</FireCueName>
+
+
+  <ToggleSoundName>st_vulcan_phaser</ToggleSoundName>
   
   
   <!-- Projectile Information -->
   <BeamTexture>vul_phaser</BeamTexture>
-  <DamageAmount>372</DamageAmount>
+  <DamageAmount>35</DamageAmount>
   <BeamThickness>10</BeamThickness>
-  <BeamPowerCostPerSecond>550</BeamPowerCostPerSecond>
-  <ShieldPenChance>0.24</ShieldPenChance>
+  <BeamPowerCostPerSecond>220</BeamPowerCostPerSecond>
+  <ShieldPenChance>0.2</ShieldPenChance>
   <EffectVsArmor>1.30</EffectVsArmor>
   <WeaponRotation>2</WeaponRotation>
 

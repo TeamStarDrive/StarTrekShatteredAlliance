@@ -19,11 +19,11 @@
   <Tag_Cannon>true</Tag_Cannon>
   
   <UID>Car_DisruptorCannonMk3</UID>
-  <Range>6300</Range>
-  <PowerRequiredToFire>18000</PowerRequiredToFire>
+  <Range>6000</Range>
+  <PowerRequiredToFire>500</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <SalvoCount>2</SalvoCount>
-  <SalvoTimer>3</SalvoTimer>
+  <SalvoCount>5</SalvoCount>
+  <SalvoTimer>4</SalvoTimer>
   
   <!-- name of XACT audio cue to play on firing this weapon -->
   
@@ -34,17 +34,16 @@
   <LoopAnimation>1</LoopAnimation>
   
   <!-- Projectile Information -->
-  <DamageAmount>70680</DamageAmount>
+  <DamageAmount>1295</DamageAmount>
   <ProjectileSpeed>4200</ProjectileSpeed>
   <Light>Green</Light>
   <Scale>2.0</Scale>
-  <DamageRadius>10</DamageRadius>
+  <DamageRadius>15</DamageRadius>
   <explodes>false</explodes>
   <ProjectileTexturePath>projTear_01_green</ProjectileTexturePath>
   <ModelPath>projTear</ModelPath>
   <WeaponEffectType>DisruptorCannon</WeaponEffectType>
   <WeaponType>Disruptor Cannons</WeaponType>
-  <FireCueName>disruptor</FireCueName>
-  <FireDelay>33</FireDelay>
-  <ShieldPenChance>0.056</ShieldPenChance>
+  <FireCueName>st_cardassian_cannon</FireCueName>
+  <FireDelay>3</FireDelay>
 </Weapon>

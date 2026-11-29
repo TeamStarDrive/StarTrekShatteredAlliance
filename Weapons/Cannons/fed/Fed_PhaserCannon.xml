@@ -20,13 +20,13 @@
   
   <UID>Fed_PhaserCannon</UID>
   <Range>4000</Range>
-  <PowerRequiredToFire>6000</PowerRequiredToFire>
+  <PowerRequiredToFire>500</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <SalvoCount>1</SalvoCount>
+  <SalvoCount>3</SalvoCount>
   <SalvoTimer>6</SalvoTimer>
   
   <!-- name of XACT audio cue to play on firing this weapon -->
-  <FireCueName>sd_weapon_pulse_alt2_01</FireCueName>
+  <FireCueName>st_federation_phaser_cannon</FireCueName>
   <DieCue>sd_weapon_flakcannon_explode_01</DieCue>
   <InFlightCue>sd_weapon_photon_flight_01</InFlightCue>
   <PlaySoundOncePerSalvo>false</PlaySoundOncePerSalvo>
@@ -38,7 +38,7 @@
   <LoopAnimation>1</LoopAnimation>
   
   <!-- Projectile Information -->
-  <DamageAmount>15564</DamageAmount>
+  <DamageAmount>190</DamageAmount>
   <ProjectileSpeed>3200</ProjectileSpeed>
   <Light>Orange</Light>
   <Scale>1</Scale>
@@ -48,5 +48,5 @@
   <ModelPath>projTear</ModelPath>
   <WeaponEffectType>DisruptorCannon</WeaponEffectType>
   <WeaponType>Phaser Cannons</WeaponType>
-  <FireDelay>34</FireDelay>
+  <FireDelay>4</FireDelay>
 </Weapon>

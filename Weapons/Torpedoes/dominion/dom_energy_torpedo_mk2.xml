@@ -20,21 +20,21 @@
   <ExcludesCorvettes>false</ExcludesCorvettes>  
   
   <UID>dom_energy_torpedo_mk2</UID>
-  <FireDelay>53</FireDelay>
-  <Range>7200</Range>
-  <PowerRequiredToFire>12000</PowerRequiredToFire>
-  <OrdinanceRequiredToFire>120</OrdinanceRequiredToFire>
-  <HitPoints>38</HitPoints>  
-  <SalvoCount>1</SalvoCount>
+  <FireDelay>8</FireDelay>
+  <Range>8000</Range>
+  <PowerRequiredToFire>1000</PowerRequiredToFire>
+  <OrdinanceRequiredToFire>10</OrdinanceRequiredToFire>
+  <HitPoints>15</HitPoints>  
+  <SalvoCount>3</SalvoCount>
   <SalvoTimer>7</SalvoTimer>
   
   <!-- name of XACT audio cue to play on firing this weapon -->
-  <FireCueName>sd_weapon_pulse_alt15_01</FireCueName>
+  <FireCueName>st_dominion_torpedo_polaron</FireCueName>
   <DieCue>Explo1</DieCue>
  <!-- <ToggleSoundName>sd_weapon_vulcan_spinloop_01</ToggleSoundName> -->
 
   <!-- Projectile Information -->
-  <DamageAmount>1655148</DamageAmount>
+  <DamageAmount>15500</DamageAmount>
   <ShieldPenChance>10</ShieldPenChance>
   <Scale>1.5</Scale>
   <MuzzleFlash>Yes</MuzzleFlash>

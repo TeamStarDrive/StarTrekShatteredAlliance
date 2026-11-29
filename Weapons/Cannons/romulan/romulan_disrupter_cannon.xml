@@ -20,13 +20,13 @@
   
   <UID>romulan_disrupter_cannon</UID>
   <Range>4000</Range>
-  <PowerRequiredToFire>1600</PowerRequiredToFire>
+  <PowerRequiredToFire>100</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <SalvoCount>1</SalvoCount>
-  <SalvoTimer>3</SalvoTimer>
+  <SalvoCount>4</SalvoCount>
+  <SalvoTimer>5</SalvoTimer>
   
   <!-- name of XACT audio cue to play on firing this weapon -->
-  <FireCueName>sd_weapon_pulse_alt2_01</FireCueName>
+  <FireCueName>st_romulan_disruptor_cannon</FireCueName>
   <DieCue>sd_weapon_flakcannon_explode_01</DieCue>
   <InFlightCue>sd_weapon_photon_flight_01</InFlightCue>
   <PlaySoundOncePerSalvo>false</PlaySoundOncePerSalvo>
@@ -38,7 +38,7 @@
   <LoopAnimation>1</LoopAnimation>
   
   <!-- Projectile Information -->
-  <DamageAmount>62480</DamageAmount>
+  <DamageAmount>500</DamageAmount>
   <ProjectileSpeed>4200</ProjectileSpeed>
   <Light>Orange</Light>
   <Scale>0.6</Scale>
@@ -48,5 +48,5 @@
   <ModelPath>projTear</ModelPath>
   <WeaponEffectType>DisruptorCannon</WeaponEffectType>
   <WeaponType>Disruptor Cannons</WeaponType>
-  <FireDelay>25</FireDelay>
+  <FireDelay>4</FireDelay>
 </Weapon>

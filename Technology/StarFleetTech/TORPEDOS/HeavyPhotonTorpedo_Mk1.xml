@@ -28,6 +28,10 @@
       <ModuleUID>Car_HeavyPhotonTorpedoMk1</ModuleUID>
       <Type>Cardassia</Type>
     </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_HeavyPhotonTorpedoMk1</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
 	<UnlockedMod>
       <ModuleUID>hevey_torpedo_mk1</ModuleUID>
       <Type>Romulan</Type>
@@ -68,11 +72,11 @@
       <ModuleUID>torpedo_bomb_mk1</ModuleUID>
     </UnlockedMod>
 	<UnlockedMod>
-      <ModuleUID>dom_hevey_torpedo_mk1</ModuleUID>
+      <ModuleUID>hevey_torpedo_mk1</ModuleUID>
       <Type>dominion</Type>
     </UnlockedMod>
 	<UnlockedMod>
-      <ModuleUID>vul_hevey_torpedo_mk1</ModuleUID>
+      <ModuleUID>hevey_torpedo_mk1</ModuleUID>
       <Type>vulcan</Type>
     </UnlockedMod>
   </ModulesUnlocked>

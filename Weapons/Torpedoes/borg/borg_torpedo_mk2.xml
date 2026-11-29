@@ -22,12 +22,12 @@
 
 
   <UID>borg_torpedo_mk2</UID>
-  <Range>7200</Range>
-  <PowerRequiredToFire>12000</PowerRequiredToFire>
-  <OrdinanceRequiredToFire>120</OrdinanceRequiredToFire>
+  <Range>10000</Range>
+  <PowerRequiredToFire>1500</PowerRequiredToFire>
+  <OrdinanceRequiredToFire>20</OrdinanceRequiredToFire>
   <RotationRadsPerSecond>2</RotationRadsPerSecond>
-  <HitPoints>38</HitPoints>
-  <SalvoCount>1</SalvoCount>
+  <HitPoints>40</HitPoints>
+  <SalvoCount>3</SalvoCount>
   <SalvoTimer>7</SalvoTimer>
 
 
@@ -35,7 +35,7 @@
   
   
   <!-- Projectile Information -->
-  <DamageAmount>1593372</DamageAmount>
+  <DamageAmount>15500</DamageAmount>
   <ShieldPenChance>10</ShieldPenChance>
   <Scale>1.5</Scale>
   <MuzzleFlash>Yes</MuzzleFlash>
@@ -54,6 +54,7 @@
   <!-- Explosion Information -->
   <explodes>true</explodes>
   <ExpColor>Blue_1</ExpColor>
+  <DamageRadius>30</DamageRadius>
   
   <ProjectileTexturePath>projBall_01_red</ProjectileTexturePath>
   <ModelPath>projBall</ModelPath>
@@ -61,6 +62,6 @@
 
   <FireArc>90</FireArc>
   <DieCue>sd_weapon_rocket_explode_01</DieCue>
-  <FireCueName>sd_weapon_pulse_alt15_01</FireCueName>
-  <FireDelay>53</FireDelay>
+  <FireCueName>st_borg_torpedo_photon</FireCueName>
+  <FireDelay>8</FireDelay>
 </Weapon>

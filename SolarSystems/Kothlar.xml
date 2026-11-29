@@ -23,6 +23,16 @@
       <Station>Yes</Station>  
     </Ring>
     <Ring>
+      <Planet>Kothlar Alpha</Planet>
+      <SpecialDescription>Kothlar Alpha is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
+      <Planet>Kothlar Beta</Planet>
+      <SpecialDescription>Kothlar Beta is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
       <Planet>Kothlar IV</Planet>
       <WhichPlanet>21</WhichPlanet>
       <HasRings>Yes</HasRings>

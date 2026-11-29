@@ -13,6 +13,16 @@
       <Station>Yes</Station>
 	  <MaxPopDefined>20.0</MaxPopDefined>
     </Ring>
+    <Ring>
+      <Planet>Vulcan Alpha</Planet>
+      <SpecialDescription>Vulcan Alpha is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
+      <Planet>Vulcan Beta</Planet>
+      <SpecialDescription>Vulcan Beta is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
 	<Ring>
       <Planet>Vega</Planet>
       <WhichPlanet>30</WhichPlanet>

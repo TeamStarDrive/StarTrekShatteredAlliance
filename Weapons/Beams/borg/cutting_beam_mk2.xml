@@ -5,27 +5,30 @@
 
   <UID>cutting_beam_mk2</UID>
   <IsBeam>true</IsBeam>
-  <FireDelay>7.2</FireDelay>
-  <Range>8000</Range>
-  <PowerRequiredToFire>70</PowerRequiredToFire>
+  <FireDelay>4</FireDelay>
+  <Range>11000</Range>
+  <PowerRequiredToFire>80</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <BeamDuration>0.8</BeamDuration>
+  <BeamDuration>2.4</BeamDuration>
   <OffPowerMod>0.35</OffPowerMod>
   <!-- name of XACT audio cue to play on firing this weapon -->
 
 
-  <ToggleSoundName>sd_weapon_beam_fusion_med</ToggleSoundName>
+  <FireCueName>st_borg_beam_cutting</FireCueName>
+
+
+  <ToggleSoundName>st_borg_beam_cutting</ToggleSoundName>
   
   
   <!-- Projectile Information -->
   <BeamTexture>beam_greenA</BeamTexture>
-  <EffectVsArmor>1.495</EffectVsArmor>
-  <DamageAmount>318</DamageAmount>
-  <ShieldPenChance>0.2</ShieldPenChance>
+  <EffectVsShields>0.90</EffectVsShields> 
+  <EffectVsArmor>1.60</EffectVsArmor>
+  <DamageAmount>120</DamageAmount>
   <BeamThickness>25</BeamThickness>
-  <BeamPowerCostPerSecond>550</BeamPowerCostPerSecond>
+  <BeamPowerCostPerSecond>720</BeamPowerCostPerSecond>
   <WeaponRotation>2</WeaponRotation>
-  <TroopDamageChance>19.2</TroopDamageChance>
+  <TroopDamageChance>15</TroopDamageChance>
 
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->

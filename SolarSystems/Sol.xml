@@ -29,6 +29,16 @@
       </Moons>
     </Ring>
     <Ring>
+      <Planet>Sol Alpha</Planet>
+      <SpecialDescription>Sol Alpha is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
+      <Planet>Sol Beta</Planet>
+      <SpecialDescription>Sol Beta is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
       <Planet>Mars</Planet>
       <SpecialDescription>The inhabitants of Earth have looked to the Red Planet for centuries as the first logical step for extraplanetary colonization. The martian soil is comprised of a reddish-brown dust that is completely inorganic. Its methane atomsphere makes Mars fairly inhospitable. Colonization here would require extensive biodome structures or terraforming machinery. </SpecialDescription>
       <WhichPlanet>14</WhichPlanet>

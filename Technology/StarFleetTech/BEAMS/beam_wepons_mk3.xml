@@ -35,6 +35,10 @@
       <ModuleUID>Car_DisruptorBeamMk3</ModuleUID>
       <Type>Cardassia</Type>
     </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_DisruptorBeamMk3</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
 	<UnlockedMod>
       <ModuleUID>particalPhasor_beam_mk3</ModuleUID>
       <Type>Vulfen</Type>

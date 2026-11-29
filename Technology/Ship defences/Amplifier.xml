@@ -82,6 +82,10 @@
       <Type>Cardassia</Type>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>S8472_Amplifier</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>Dom_Amplifier</ModuleUID>
       <Type>dominion</Type>
     </UnlockedMod>

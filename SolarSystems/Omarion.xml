@@ -15,6 +15,16 @@
 	  <MaxPopDefined>20.0</MaxPopDefined>
     </Ring>
     <Ring>
+      <Planet>Omarion Alpha</Planet>
+      <SpecialDescription>Omarion Alpha is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
+      <Planet>Omarion Beta</Planet>
+      <SpecialDescription>Omarion Beta is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
       <Planet>Karemma</Planet>
       <SpecialDescription>A small M class planet know for trade.</SpecialDescription>
       <WhichPlanet>22</WhichPlanet>

@@ -19,34 +19,34 @@
   <Tag_Cannon>true</Tag_Cannon>
   
   <UID>borg_gravametric_cannon_mk1</UID>
-  <Range>3600</Range>
-  <PowerRequiredToFire>1600</PowerRequiredToFire>
+  <Range>5500</Range>
+  <PowerRequiredToFire>200</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <SalvoCount>1</SalvoCount>
+  <SalvoCount>6</SalvoCount>
   <SalvoTimer>3</SalvoTimer>
   
   <!-- name of XACT audio cue to play on firing this weapon -->
-  <FireCueName>sd_weapon_pulse_alt2_01</FireCueName>
+  <FireCueName>st_borg_torpedo_gravimetric</FireCueName>
   <DieCue>sd_weapon_flakcannon_explode_01</DieCue>
   <InFlightCue>sd_weapon_photon_flight_01</InFlightCue>
   <PlaySoundOncePerSalvo>false</PlaySoundOncePerSalvo>
   
   <!-- Animation Information -->
   <Animated>1</Animated>
-  <Frames>4</Frames>
-  <AnimationPath>fed_phasercannon/fed_phasercannon_cc_</AnimationPath>
+  <Frames>16</Frames>
+  <AnimationPath>borg_torpedo_gravimetric/borg_torpedo_gravimetric_cc_</AnimationPath>
   <LoopAnimation>1</LoopAnimation>
   
   <!-- Projectile Information -->
-  <DamageAmount>52912</DamageAmount>
+  <DamageAmount>180</DamageAmount>
   <ProjectileSpeed>4200</ProjectileSpeed>
   <Light>Orange</Light>
   <Scale>0.7</Scale>
-  <DamageRadius>10</DamageRadius>
+  <DamageRadius>15</DamageRadius>
   <explodes>false</explodes>
   <ProjectileTexturePath>projTear_01_orange</ProjectileTexturePath>
   <ModelPath>projTear</ModelPath>
   <WeaponEffectType>DisruptorCannon</WeaponEffectType>
   <WeaponType>Phaser Cannons</WeaponType>
-  <FireDelay>25</FireDelay>
+  <FireDelay>3</FireDelay>
 </Weapon>

@@ -81,6 +81,10 @@
       <Type>Cardassia</Type>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>S8472_SteelArmorSmall</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>Dom_SteelArmorSmall</ModuleUID>
       <Type>dominion</Type>
     </UnlockedMod>
@@ -161,6 +165,10 @@
       <Type>Cardassia</Type>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>S8472_SteelArmorMed</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>Dom_SteelArmorMed</ModuleUID>
       <Type>dominion</Type>
     </UnlockedMod>
@@ -239,6 +247,10 @@
     <UnlockedMod>
       <ModuleUID>Car_SteelArmorLarge</ModuleUID>
       <Type>Cardassia</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_SteelArmorLarge</ModuleUID>
+      <Type>Species8472</Type>
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>Dom_SteelArmorLarge</ModuleUID>

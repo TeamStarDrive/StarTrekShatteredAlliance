@@ -35,6 +35,16 @@
 	  <MaxPopDefined>30.0</MaxPopDefined>
     </Ring>
     <Ring>
+      <Planet>Cardassia Alpha</Planet>
+      <SpecialDescription>Cardassia Alpha is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
+      <Planet>Cardassia Beta</Planet>
+      <SpecialDescription>Cardassia Beta is a temperate Earth-type world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
       <Asteroids>Yes</Asteroids>
     </Ring>
   </RingList>

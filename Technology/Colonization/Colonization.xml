@@ -26,23 +26,27 @@
   </ModulesUnlocked>
   <TroopsUnlocked>
   <UnlockedTroop>
-      <Name>Jem'Hadar Soldier</Name>
+      <Name>dominion</Name>
       <Type>dominion</Type>
     </UnlockedTroop>
   <UnlockedTroop>
-      <Name>Vulcan Security Guard</Name>
+      <Name>vulcan</Name>
       <Type>vulcan</Type>
     </UnlockedTroop>
   <UnlockedTroop>
-      <Name>Cardassian Guard</Name>
+      <Name>Species8472</Name>
+      <Type>Species8472</Type>
+    </UnlockedTroop>
+  <UnlockedTroop>
+      <Name>Cardassia</Name>
       <Type>Cardassia</Type>
     </UnlockedTroop>
   <UnlockedTroop>
-      <Name>Liberated Drone</Name>
+      <Name>FreeBorg</Name>
       <Type>FreeBorg</Type>
     </UnlockedTroop>
   <UnlockedTroop>
-      <Name>Klingon Warrior</Name>
+      <Name>Klingon</Name>
       <Type>Klingon</Type>
     </UnlockedTroop>
     <UnlockedTroop>
@@ -50,11 +54,11 @@
       <Type>Terran</Type>
     </UnlockedTroop>
 	<UnlockedTroop>
-      <Name>Romulan Legionary</Name>
+      <Name>Romulan</Name>
       <Type>Romulan</Type>
     </UnlockedTroop>
 	<UnlockedTroop>
-      <Name>Starfleet Security Detail</Name>
+      <Name>Fed_Security</Name>
       <Type>fed</Type>
     </UnlockedTroop>
     <UnlockedTroop>

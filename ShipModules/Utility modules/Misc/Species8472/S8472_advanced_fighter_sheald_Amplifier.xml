@@ -1,0 +1,38 @@
+﻿<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <Cost>392</Cost>
+    <FighterModule>false</FighterModule>
+    <!-- Tech Level -->
+    <TechLevel>4</TechLevel>
+    <TechBranch>Shield</TechBranch>
+    <!-- common traits shared by all ship modules -->
+    <XSize>2</XSize>
+    <YSize>1</YSize>
+    <ModuleType>Shield</ModuleType>
+    <Name>Advanced Dart Amplifier</Name>
+    <UID>S8472_advanced_fighter_sheald_Amplifier</UID> 
+  <Version>2</Version>
+
+    <IconTexturePath>Modules/advanced_fighter_sheald_Amplifier</IconTexturePath>
+    <NameIndex>64050</NameIndex>
+    <DescriptionIndex>64051</DescriptionIndex>
+    <!-- Mass and Health -->
+    <Mass>8</Mass>
+    <HealthMax>12760</HealthMax>
+    <RepairDifficulty>6</RepairDifficulty>                          
+    <!-- Power Drawn -->
+    <PowerDraw>190</PowerDraw>
+    <PowerDrawAtWarp>-90</PowerDrawAtWarp>
+    <!-- Armor resistance -->
+    <!-- for PowerPlant Items -->
+    
+    <AmplifyShields>42500</AmplifyShields>
+
+    <!-- Crew Reqs -->
+    
+    
+    <!-- for Weapons -->
+    <!-- Description -->
+    <Description>A neural cluster that boosts the membrane around the smallest bioships. Living membrane: it slowly regrows its own damage between fights, and recharges a little faster.</Description>
+  <Regenerate>25.5</Regenerate>
+</ShipModule>

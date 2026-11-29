@@ -28,6 +28,10 @@
       <Type>Cardassia</Type>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>S8472_ADVANCED_prototype_beam</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>borg_gravametric_distortion_beam</ModuleUID>
       <Type>FreeBorg</Type>
     </UnlockedMod>

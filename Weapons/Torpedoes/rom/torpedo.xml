@@ -20,19 +20,18 @@
   <ExcludesCorvettes>false</ExcludesCorvettes>
 
   <UID>torpedo</UID>
-  <Range>5500</Range>
-  <PowerRequiredToFire>6400</PowerRequiredToFire>
-  <OrdinanceRequiredToFire>80</OrdinanceRequiredToFire>
+  <Range>5000</Range>
+  <PowerRequiredToFire>800</PowerRequiredToFire>
+  <OrdinanceRequiredToFire>10</OrdinanceRequiredToFire>
   <RotationRadsPerSecond>2</RotationRadsPerSecond>
-  <HitPoints>25</HitPoints>
-  <SalvoCount>1</SalvoCount>
+  <HitPoints>10</HitPoints>
+  <SalvoCount>2</SalvoCount>
   <SalvoTimer>7</SalvoTimer>
 
   <!-- name of XACT audio cue to play on firing this weapon -->
   
   <!-- Projectile Information -->
-  <DamageAmount>720792</DamageAmount>
-  <ExplosionRadius>50</ExplosionRadius>
+  <DamageAmount>10500</DamageAmount>
   <MuzzleFlash>Yes</MuzzleFlash>
   <ProjectileSpeed>2500</ProjectileSpeed>
 
@@ -47,6 +46,7 @@
   <!-- Explosion Information -->
   <explodes>true</explodes>
   <ExpColor>Blue_1</ExpColor>
+  <DamageRadius>40</DamageRadius>
   
   <ProjectileTexturePath>projBall_01_orange</ProjectileTexturePath>
   <ModelPath>projBall</ModelPath>
@@ -55,6 +55,6 @@
 
   <FireArc>45</FireArc>
   <DieCue>Explo1</DieCue>
-  <FireCueName>sd_weapon_pulse_alt15_01</FireCueName>
-  <FireDelay>53</FireDelay>
+  <FireCueName>st_romulan_torpedo_photon</FireCueName>
+  <FireDelay>15</FireDelay>
 </Weapon>

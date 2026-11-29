@@ -19,14 +19,14 @@
   <Tag_Cannon>true</Tag_Cannon>
   
   <UID>dom_phased_cannon_mk2</UID>
-  <Range>4500</Range>
-  <PowerRequiredToFire>10800</PowerRequiredToFire>
+  <Range>5000</Range>
+  <PowerRequiredToFire>900</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <SalvoCount>2</SalvoCount>
+  <SalvoCount>6</SalvoCount>
   <SalvoTimer>3</SalvoTimer>
   
   <!-- name of XACT audio cue to play on firing this weapon -->
-  <FireCueName>sd_weapon_pulse_alt2_01</FireCueName>
+  <FireCueName>st_dominion_beam</FireCueName>
   <DieCue>sd_weapon_flakcannon_explode_01</DieCue>
   <InFlightCue>sd_weapon_photon_flight_01</InFlightCue>
   <PlaySoundOncePerSalvo>false</PlaySoundOncePerSalvo>
@@ -38,7 +38,7 @@
   <LoopAnimation>1</LoopAnimation>
   
   <!-- Projectile Information -->
-  <DamageAmount>93756</DamageAmount>
+  <DamageAmount>690</DamageAmount>
   <ProjectileSpeed>4200</ProjectileSpeed>
   <Light>Orange</Light>
   <Scale>1</Scale>
@@ -50,6 +50,5 @@
   <ModelPath>projTear</ModelPath>
   <WeaponEffectType>DisruptorCannon</WeaponEffectType>
   <WeaponType>Phaser Cannons</WeaponType>
-  <FireDelay>29</FireDelay>
-  <EffectVsShields>1.15</EffectVsShields>
+  <FireDelay>5</FireDelay>
 </Weapon>

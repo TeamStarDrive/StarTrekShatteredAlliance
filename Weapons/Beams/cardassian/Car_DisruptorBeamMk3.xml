@@ -5,26 +5,29 @@
 
   <UID>Car_DisruptorBeamMk3</UID>
   <IsBeam>true</IsBeam>
-  <FireDelay>7.44</FireDelay>
+  <FireDelay>2</FireDelay>
   <Range>9000</Range>
-  <PowerRequiredToFire>80</PowerRequiredToFire>
+  <PowerRequiredToFire>70</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <BeamDuration>0.96</BeamDuration>
+  <BeamDuration>2.5</BeamDuration>
   <ExcludesFighters>true</ExcludesFighters>  
   <ExcludesCorvettes>true</ExcludesCorvettes>
   <!-- name of XACT audio cue to play on firing this weapon -->
 
 
-  <ToggleSoundName>sd_weapon_beam_fusion_med</ToggleSoundName>
+  <FireCueName>st_cardassian_disruptor</FireCueName>
+
+
+  <ToggleSoundName>st_cardassian_disruptor</ToggleSoundName>
   
   
   <!-- Projectile Information -->
   <BeamTexture>car_disruptorbeam</BeamTexture>
-  <DamageAmount>272</DamageAmount>
-  <EffectVsArmor>1.25</EffectVsArmor>
+  <EffectVsShields>0.6</EffectVsShields>
+  <DamageAmount>40</DamageAmount>
   <BeamThickness>15</BeamThickness>
-  <BeamPowerCostPerSecond>1800</BeamPowerCostPerSecond>
-  <ShieldPenChance>5</ShieldPenChance>
+  <BeamPowerCostPerSecond>720</BeamPowerCostPerSecond>
+  <ShieldPenChance>10</ShieldPenChance>
   <WeaponRotation>2</WeaponRotation>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
@@ -34,5 +37,4 @@
   <WeaponDeathEffect></WeaponDeathEffect>
 
   
-  <SiphonDamage>250</SiphonDamage>
 </Weapon>

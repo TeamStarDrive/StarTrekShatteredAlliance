@@ -7384,3 +7384,303 @@ ExoticResourceAetheriumDesc:
 CodexExpansionExoticResourcesText:
  Id: 100179
  ENG: "Some gas giants hold an exotic gas. Mine it, refine it at a station in orbit, and your whole empire gets a bonus, from faster shield recharge to more credits.\n\n<color=Caption>Where they are</color>Each such gas giant holds one of six resources, drawn with equal odds, and a richness from 1 to 6: how much one mining ship gathers there per turn. The exotic systems list shows every one you have found.\n<li>Verteron: shield recharge, up to +50%.</li>\n<li>Latinum: credits, up to +50%.</li>\n<li>Trellium-D: damage reduction, up to +50%.</li>\n<li>Deuterium: production, up to +25%.</li>\n<li>Metaphasic Compound: repair rate, up to +100%.</li>\n<li>Dilithium: warp speed, up to +100%.</li>\n\n<color=Caption>Mining stations</color>With the technology, a mining station can be placed in orbit, by hand from the deep space build window or by the automation. Up to four stations fit around one planet. The first empire to set up operations owns the planet's mining, and no one else can add a station there. The claim passes to another empire that boards every station present, and lapses when the owner's last station is gone, or may while it comes apart, to whoever holds the most planets in the system.\n<li>The station launches mining ships from its mining bays, which need ordnance to launch. They gather the raw resource at the planet and bring it back to the station's hold, landing on the station to unload. From the moment a mining ship leaves the station until it has taken off from the planet again, nothing can harm or board it; it can be attacked only on its flight back to the station.</li>\n<li>Each turn the station refines raw material from its hold, up to its refining rate, and gets the refined resource at the resource's refine ratio: 0.5 to start, raised by the Refining Efficiency technology. It never refines more than the empire still needs.</li>\n<li>Refining eats food, or production for a cybernetic race, brought by freighters. A station without supplies, or without raw material yet, sits inactive. Richness, Refining and Costs has the numbers.</li>\n\n<color=Caption>What the empire does with it</color>Each resource has a consumption that grows with your empire: credits with your population, production with your gross production, damage reduction with the surface area of all your ships, warp speed with their total warp thrust, and shield recharge and repair with what was actually recharged or repaired that turn.\n<li>The bonus each turn is the refined amount, capped at consumption, plus what is in store, divided by consumption, times the resource's maximum. Meet consumption and you have the full bonus.</li>\n<li>Refining beyond consumption goes into the empire's exotic store, a tenth of your colonies' total storage before racial and technology modifiers. When the store is full, output throttles down to consumption, which is why a busy station can show low output.</li>\n<li>When consumption outgrows refining, the store drains and the bonus falls with it. Add stations.</li>\n\n<color=Caption>Reading the panel</color>Output is refining done against what your stations could refine. Refining against consumption shows whether the store is filling or draining. Ops counts active stations, all built stations, and stations under construction or on their way. Mining can be switched off for a whole game in the rule options."
+BB_Tech_Borg_Matrix_Station_Name:
+ Id: 60020
+ ENG: "Borg Matrix"
+BB_Tech_Borg_Matrix_Station_Desc:
+ Id: 60021
+ ENG: "Five Borg Diamonds fused into one vast starbase hull: the Matrix. Unlocks the Borg Matrix hull."
+S8472_S8472_Shield_10KW_Name:
+ Id: 40042
+ ENG: "Heavy Bio-Field Membrane"
+S8472_S8472_Shield_10KW_Desc:
+ Id: 40043
+ ENG: "A thick, many-layered membrane that spreads a hit across the whole hull."
+S8472_S8472_freighter_sheaild_Name:
+ Id: 40044
+ ENG: "Hive Membrane"
+S8472_S8472_freighter_sheaild_Desc:
+ Id: 40045
+ ENG: "A broad membrane for slow bioships that carry brood."
+S8472_S8472_advanced_CanopyShields_Name:
+ Id: 40046
+ ENG: "Advanced Cortical Canopy"
+S8472_S8472_advanced_CanopyShields_Desc:
+ Id: 40047
+ ENG: "A stronger sheath of living tissue over the bioship's sensitive organs."
+S8472_S8472_advanced_crusier_sheaild_Name:
+ Id: 40048
+ ENG: "Harvester Membrane"
+S8472_S8472_advanced_crusier_sheaild_Desc:
+ Id: 40049
+ ENG: "A heavy membrane for the larger bioships."
+S8472_S8472_advanced_fighter_sheald_Amplifier_Name:
+ Id: 40050
+ ENG: "Advanced Dart Amplifier"
+S8472_S8472_advanced_fighter_sheald_Amplifier_Desc:
+ Id: 40051
+ ENG: "A neural cluster that boosts the membrane around the smallest bioships."
+S8472_S8472_advanced_fighter_sheaild_Name:
+ Id: 40052
+ ENG: "Advanced Dart Membrane"
+S8472_S8472_advanced_fighter_sheaild_Desc:
+ Id: 40053
+ ENG: "A reinforced membrane grown for the smallest attack bioships."
+S8472_S8472_ablative_ship_armor_Small_Name:
+ Id: 40054
+ ENG: "Sloughing Hide (Small)"
+S8472_S8472_ablative_ship_armor_Small_Desc:
+ Id: 40055
+ ENG: "Outer hide that is shed under fire and regrown from within."
+S8472_S8472_ablative_ship_armor_med_Name:
+ Id: 40056
+ ENG: "Sloughing Hide (Medium)"
+S8472_S8472_ablative_ship_armor_med_Desc:
+ Id: 40057
+ ENG: "Outer hide that is shed under fire and regrown from within."
+S8472_S8472_ablative_ship_armor_large_Name:
+ Id: 40058
+ ENG: "Sloughing Hide (Large)"
+S8472_S8472_ablative_ship_armor_large_Desc:
+ Id: 40059
+ ENG: "Outer hide that is shed under fire and regrown from within. Heavier fittings protect more but weigh more."
+S8472_S8472_frigate_shealds_Name:
+ Id: 40060
+ ENG: "Tendril Membrane"
+S8472_S8472_frigate_shealds_Desc:
+ Id: 40061
+ ENG: "A membrane sized for medium bioships."
+S8472_S8472_prototype_fighter_shealds_Name:
+ Id: 40062
+ ENG: "Experimental Dart Membrane"
+S8472_S8472_prototype_fighter_shealds_Desc:
+ Id: 40063
+ ENG: "An early membrane grown for the smallest bioships, still unstable."
+S8472_S8472_transphasic_fighter_shealds_Name:
+ Id: 40064
+ ENG: "Transphasic Dart Membrane"
+S8472_S8472_transphasic_fighter_shealds_Desc:
+ Id: 40065
+ ENG: "A membrane tuned to the strange fields the bioships live in."
+S8472_S8472_ADVANCED_prototype_beam_Name:
+ Id: 40066
+ ENG: "Advanced Experimental Lash"
+S8472_S8472_ADVANCED_prototype_beam_Desc:
+ Id: 40067
+ ENG: "A refined test growth of the bio-plasma lash."
+S8472_S8472_DisruptorBeamMk1_Name:
+ Id: 40068
+ ENG: "Bio-Plasma Lash Mk1"
+S8472_S8472_DisruptorBeamMk1_Desc:
+ Id: 40069
+ ENG: "A lash of bio-plasma spat along a bundle of tentacles."
+S8472_S8472_DisruptorBeamMk2_Name:
+ Id: 40070
+ ENG: "Bio-Plasma Lash Mk2"
+S8472_S8472_DisruptorBeamMk2_Desc:
+ Id: 40071
+ ENG: "A lash of bio-plasma spat along a bundle of tentacles."
+S8472_S8472_DisruptorBeamMk3_Name:
+ Id: 40072
+ ENG: "Bio-Plasma Lash Mk3"
+S8472_S8472_DisruptorBeamMk3_Desc:
+ Id: 40073
+ ENG: "A lash of bio-plasma spat along a bundle of tentacles."
+S8472_S8472_prototype_beam_Name:
+ Id: 40074
+ ENG: "Experimental Lash"
+S8472_S8472_prototype_beam_Desc:
+ Id: 40075
+ ENG: "A test growth of the bio-plasma lash."
+S8472_S8472_fighter_beam_Name:
+ Id: 40076
+ ENG: "Dart Lash"
+S8472_S8472_fighter_beam_Desc:
+ Id: 40077
+ ENG: "A bio-plasma lash small enough for the smallest bioships."
+S8472_S8472_DisruptorCannonMk1_Name:
+ Id: 40078
+ ENG: "Spore Cannon Mk1"
+S8472_S8472_DisruptorCannonMk1_Desc:
+ Id: 40079
+ ENG: "A muscular organ that spits charged spores at the enemy."
+S8472_S8472_DisruptorCannonMk2_Name:
+ Id: 40080
+ ENG: "Spore Cannon Mk2"
+S8472_S8472_DisruptorCannonMk2_Desc:
+ Id: 40081
+ ENG: "A muscular organ that spits charged spores at the enemy."
+S8472_S8472_DisruptorCannonMk3_Name:
+ Id: 40082
+ ENG: "Spore Cannon Mk3"
+S8472_S8472_DisruptorCannonMk3_Desc:
+ Id: 40083
+ ENG: "A muscular organ that spits charged spores at the enemy."
+S8472_S8472_PhotonTorpedoMk3_Name:
+ Id: 40084
+ ENG: "Spore Torpedo Mk3"
+S8472_S8472_PhotonTorpedoMk3_Desc:
+ Id: 40085
+ ENG: "A living warhead that homes in on the target and bursts on contact."
+S8472_S8472_PhotonTorpedoMk4_Name:
+ Id: 40086
+ ENG: "Spore Torpedo Mk4"
+S8472_S8472_PhotonTorpedoMk4_Desc:
+ Id: 40087
+ ENG: "A living warhead that homes in on the target and bursts on contact."
+S8472_S8472_HeavyPhotonTorpedoMk1_Name:
+ Id: 40088
+ ENG: "Heavy Spore Torpedo Mk1"
+S8472_S8472_HeavyPhotonTorpedoMk1_Desc:
+ Id: 40089
+ ENG: "A living warhead that homes in on the target and bursts on contact."
+S8472_S8472_HeavyPhotonTorpedoMk2_Name:
+ Id: 40090
+ ENG: "Heavy Spore Torpedo Mk2"
+S8472_S8472_HeavyPhotonTorpedoMk2_Desc:
+ Id: 40091
+ ENG: "A living warhead that homes in on the target and bursts on contact."
+S8472_S8472_PhotonTorpedoMk1_Name:
+ Id: 40092
+ ENG: "Spore Torpedo Mk1"
+S8472_S8472_PhotonTorpedoMk1_Desc:
+ Id: 40093
+ ENG: "A living warhead that homes in on the target and bursts on contact."
+S8472_S8472_PhotonTorpedoMk2_Name:
+ Id: 40094
+ ENG: "Spore Torpedo Mk2"
+S8472_S8472_PhotonTorpedoMk2_Desc:
+ Id: 40095
+ ENG: "A living warhead that homes in on the target and bursts on contact."
+S8472_S8472_prototype_torpedo_Name:
+ Id: 40096
+ ENG: "Experimental Spore Torpedo"
+S8472_S8472_prototype_torpedo_Desc:
+ Id: 40097
+ ENG: "An unstable brood warhead grown as a test."
+S8472_S8472_PlaSteelArmorSmall_Name:
+ Id: 64000
+ ENG: "Hardened Chitin (Small)"
+S8472_S8472_PlaSteelArmorSmall_Desc:
+ Id: 64001
+ ENG: "Chitin plating laid down in denser layers and left to harden."
+S8472_S8472_PlaSteelArmorMed_Name:
+ Id: 64002
+ ENG: "Hardened Chitin (Medium)"
+S8472_S8472_PlaSteelArmorMed_Desc:
+ Id: 64003
+ ENG: "Chitin plating laid down in denser layers and left to harden."
+S8472_S8472_PlaSteelArmorLarge_Name:
+ Id: 64004
+ ENG: "Hardened Chitin (Large)"
+S8472_S8472_PlaSteelArmorLarge_Desc:
+ Id: 64005
+ ENG: "Chitin plating laid down in denser layers and left to harden. Heavier fittings protect more but weigh more."
+S8472_S8472_AdvAmplifier_Name:
+ Id: 64006
+ ENG: "Advanced Membrane Amplifier"
+S8472_S8472_AdvAmplifier_Desc:
+ Id: 64007
+ ENG: "A neural node that makes the whole membrane respond faster."
+S8472_S8472_Amplifier_Name:
+ Id: 64008
+ ENG: "Membrane Amplifier"
+S8472_S8472_Amplifier_Desc:
+ Id: 64009
+ ENG: "A neural node that makes the membrane respond faster."
+S8472_S8472_SteelArmorSmall_Name:
+ Id: 64010
+ ENG: "Chitin Plating (Small)"
+S8472_S8472_SteelArmorSmall_Desc:
+ Id: 64011
+ ENG: "Hull tissue grown as thick chitin plates over the bioship frame."
+S8472_S8472_SteelArmorMed_Name:
+ Id: 64012
+ ENG: "Chitin Plating (Medium)"
+S8472_S8472_SteelArmorMed_Desc:
+ Id: 64013
+ ENG: "Hull tissue grown as thick chitin plates over the bioship frame."
+S8472_S8472_SteelArmorLarge_Name:
+ Id: 64014
+ ENG: "Chitin Plating (Large)"
+S8472_S8472_SteelArmorLarge_Desc:
+ Id: 64015
+ ENG: "Hull tissue grown as thick chitin plates over the bioship frame. Heavier fittings protect more but weigh more."
+S8472_S8472_ArmoredShield4x4_Name:
+ Id: 64016
+ ENG: "Armoured Membrane"
+S8472_S8472_ArmoredShield4x4_Desc:
+ Id: 64017
+ ENG: "A membrane grown through a lattice of chitin."
+S8472_S8472_CanopyShield_Name:
+ Id: 64018
+ ENG: "Cortical Canopy"
+S8472_S8472_CanopyShield_Desc:
+ Id: 64019
+ ENG: "A sheath of living tissue over the bioship's sensitive organs."
+S8472_S8472_Ceramic_Armor_Small_Name:
+ Id: 64020
+ ENG: "Ossified Plating (Small)"
+S8472_S8472_Ceramic_Armor_Small_Desc:
+ Id: 64021
+ ENG: "Bone-like plates that harden as the bioship ages, shrugging off glancing fire."
+S8472_S8472_Ceramic_Armor_Med_Name:
+ Id: 64022
+ ENG: "Ossified Plating (Medium)"
+S8472_S8472_Ceramic_Armor_Med_Desc:
+ Id: 64023
+ ENG: "Bone-like plates that harden as the bioship ages, shrugging off glancing fire."
+S8472_S8472_Ceramic_Armor_Large_Name:
+ Id: 64024
+ ENG: "Ossified Plating (Large)"
+S8472_S8472_Ceramic_Armor_Large_Desc:
+ Id: 64025
+ ENG: "Bone-like plates that harden as the bioship ages, shrugging off glancing fire. Heavier fittings protect more but weigh more."
+S8472_S8472_CompositeAlloys_Small_Name:
+ Id: 64026
+ ENG: "Layered Carapace (Small)"
+S8472_S8472_CompositeAlloys_Small_Desc:
+ Id: 64027
+ ENG: "Many thin layers of living tissue, each one sealing the wound beneath it."
+S8472_S8472_CompositeAlloys_Med_Name:
+ Id: 64028
+ ENG: "Layered Carapace (Medium)"
+S8472_S8472_CompositeAlloys_Med_Desc:
+ Id: 64029
+ ENG: "Many thin layers of living tissue, each one sealing the wound beneath it."
+S8472_S8472_CompositeAlloys_Large_Name:
+ Id: 64030
+ ENG: "Layered Carapace (Large)"
+S8472_S8472_CompositeAlloys_Large_Desc:
+ Id: 64031
+ ENG: "Many thin layers of living tissue, each one sealing the wound beneath it. Heavier fittings protect more but weigh more."
+S8472_S8472_Crystal_Armor_Small_Name:
+ Id: 64032
+ ENG: "Crystalline Scale (Small)"
+S8472_S8472_Crystal_Armor_Small_Desc:
+ Id: 64033
+ ENG: "Scales of grown crystal that scatter energy across the hull."
+S8472_S8472_Crystal_Armor_Med_Name:
+ Id: 64034
+ ENG: "Crystalline Scale (Medium)"
+S8472_S8472_Crystal_Armor_Med_Desc:
+ Id: 64035
+ ENG: "Scales of grown crystal that scatter energy across the hull."
+S8472_S8472_Crystal_Armor_Large_Name:
+ Id: 64036
+ ENG: "Crystalline Scale (Large)"
+S8472_S8472_Crystal_Armor_Large_Desc:
+ Id: 64037
+ ENG: "Scales of grown crystal that scatter energy across the hull. Heavier fittings protect more but weigh more."
+S8472_S8472_Shield_1KW_Name:
+ Id: 64038
+ ENG: "Bio-Field Membrane"
+S8472_S8472_Shield_1KW_Desc:
+ Id: 64039
+ ENG: "A thin living membrane that bleeds off incoming energy."
+S8472_S8472_Fighter_Shield_Name:
+ Id: 64040
+ ENG: "Dart Membrane"
+S8472_S8472_Fighter_Shield_Desc:
+ Id: 64041
+ ENG: "A small membrane grown for the smallest attack bioships."

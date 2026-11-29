@@ -1,0 +1,36 @@
+﻿<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <Cost>12</Cost>
+    <!-- Tech Level -->
+    <TechLevel>4</TechLevel>
+    <TechBranch>Armor</TechBranch>
+    <!-- common traits shared by all ship modules -->
+    <XSize>2</XSize>
+    <YSize>2</YSize>
+    <ModuleType>Armor</ModuleType>
+    <Name>Layered Carapace (Medium)</Name>
+    <Restrictions>O</Restrictions>
+    <UID>S8472_CompositeAlloys_Med</UID> 
+  <Version>2</Version>
+
+    <TexturePath>Textures/transparent</TexturePath>
+    <IconTexturePath>Modules/CompositeAlloys Med</IconTexturePath>
+    <NameIndex>64028</NameIndex>
+    <DescriptionIndex>64029</DescriptionIndex>
+    <!-- Mass and Health -->
+    <Mass>28</Mass>
+    <HealthMax>22560</HealthMax>
+    <RepairDifficulty>0.5</RepairDifficulty>
+    <Deflection>0</Deflection>
+    <!-- Armor resistance -->
+    <KineticResist>0.08</KineticResist>
+    <BeamResist>0</BeamResist>
+    <EnergyResist>0</EnergyResist>    
+    <PlasmaResist>0</PlasmaResist>
+    <ExplosiveResist>0.16</ExplosiveResist>
+
+    <!-- Description -->
+    <Description>Many thin layers of living tissue, each one sealing the wound beneath it. Living tissue: it slowly grows back while the ship is alive, and repairs easily.</Description>
+    <APResist>1</APResist>    
+  <Regenerate>45.1</Regenerate>
+</ShipModule>
