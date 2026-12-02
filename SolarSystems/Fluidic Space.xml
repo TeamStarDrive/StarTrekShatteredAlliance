@@ -1,0 +1,58 @@
+<SolarSystemData>
+  <Name>Undine Prime </Name>
+  <RingList>
+    <Ring>
+      <Planet>The Nexus</Planet>
+      <WhichPlanet>25</WhichPlanet>
+      <Station>Yes</Station>
+      <HasRings>Yes</HasRings>
+      <Asteroids>Yes</Asteroids>
+      <SpecialDescription>a tare in the fabric of our dimension alowd speciese 8472 native  enviment flood in held in place by gravatational edies caused by the local moods 
+alowen them to colonize and expand.....</SpecialDescription>
+      <MaxPop>28</MaxPop>
+      <Moons>13</Moons>
+    </Ring>
+    <Ring>
+      <Planet>The Apex</Planet>
+      <WhichPlanet>21</WhichPlanet>
+      <HomePlanet>true</HomePlanet>
+      <Station>Yes</Station>
+      <HasRings>Yes</HasRings>
+      <MaxPop>29</MaxPop>
+      <Asteroids>No</Asteroids>
+      <SpecialDescription>A quantum singularity tore open the fabric of space, allowing the organic liquid of Species 8472's fluidic space to flood into our dimension, held in place by gravitational eddies from the local moons so they could colonize and expand</SpecialDescription>
+      <Moons>12</Moons>
+      <Moon>24</Moon>
+    </Ring>
+    <Ring>
+      <Planet>Undine 2</Planet>
+      <WhichPlanet>5</WhichPlanet>
+    </Ring>
+    <Ring>
+      <Planet>Undine 3</Planet>
+      <WhichPlanet>26</WhichPlanet>
+    </Ring>
+    <Ring>
+      <Planet>Undine 4</Planet>
+      <WhichPlanet>26</WhichPlanet>
+    </Ring>
+    <Ring>
+      <Planet>the node</Planet>
+      <WhichPlanet>17</WhichPlanet>
+    </Ring>
+    <Ring>
+      <Planet>The Crucible</Planet>
+      <WhichPlanet>22</WhichPlanet>
+      <Asteroids>Yes</Asteroids>
+    </Ring>
+    <Ring>
+      <Planet>ceres</Planet>
+      <WhichPlanet>17</WhichPlanet>
+      <Station>Yes</Station>
+      <SpecialDescription>a tare in the fabric of the univers alowed 8472 native enviroment to floos in and its held in place by gravatational eddies alowing them to colonize </SpecialDescription>
+      <Asteroids>Yes</Asteroids>
+      <HasRings>Yes</HasRings>
+      <MaxPop>19</MaxPop>
+    </Ring>
+  </RingList>
+</SolarSystemData>

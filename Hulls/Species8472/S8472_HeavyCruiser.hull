@@ -21,7 +21,7 @@ ___|O  |___|IO |___|O  |___
 ___|O  |___|IO |___|O  |___
 ___|O  |___|IO |___|O  |___
 ___|O  |___|IO |___|O  |___
-___|O  |___|IC |___|O  |___
+___|O  |___|IO |___|O  |___
 ___|___|IO |IO |IO |___|___
 ___|___|IO |IO |IO |___|___
 ___|___|IO |IO |IO |___|___
@@ -32,7 +32,7 @@ O  |O  |IO |IO |IO |O  |O
 ___|O  |IO |IO |IO |O  |___
 ___|O  |IO |IO |IO |O  |___
 O  |O  |IO |I  |IO |O  |O  
-O  |IO |IO |I  |IO |IO |O  
+O  |IO |IO |IC |IO |IO |O  
 O  |IO |I  |I  |I  |IO |O  
 O  |IO |I  |I  |I  |IO |O  
 O  |IO |I  |I  |I  |IO |O  
