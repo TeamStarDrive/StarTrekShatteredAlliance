@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Version>2</Version>
+  <UID>Event Quests</UID>
+  <TechnologyType>General</TechnologyType>
+  <Cost>50</Cost>
+  <RootNode>11</RootNode>
+  <Secret>true</Secret>
+  <NameIndex>64160</NameIndex>
+  <DescriptionIndex>64161</DescriptionIndex>
+  <IconPath>icons_techroot_science</IconPath>
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>Smuggling Interdiction</UID>
+    </LeadsToTech>
+    <LeadsToTech>
+      <UID>Neutral Zone Protocols</UID>
+    </LeadsToTech>
+    <LeadsToTech>
+      <UID>Vulcan Philosophy</UID>
+    </LeadsToTech>
+    <LeadsToTech>
+      <UID>Borg Technology Analysis</UID>
+    </LeadsToTech>
+    <LeadsToTech>
+      <UID>Genesis Matrix Theory</UID>
+    </LeadsToTech>
+    <LeadsToTech>
+      <UID>Quadrotriticale Cultivation</UID>
+    </LeadsToTech>
+    <LeadsToTech>
+      <UID>Continuum Studies</UID>
+    </LeadsToTech>
+    <LeadsToTech>
+      <UID>Dominion Combat Doctrine</UID>
+    </LeadsToTech>
+    <LeadsToTech>
+      <UID>Chroniton Detection</UID>
+    </LeadsToTech>
+    <LeadsToTech>
+      <UID>Kitomer Salvage Techniques</UID>
+    </LeadsToTech>
+    <LeadsToTech>
+      <UID>Quantum Mirror Theory</UID>
+    </LeadsToTech>
+    <LeadsToTech>
+      <UID>Temporal Mechanics Study</UID>
+    </LeadsToTech>
+  </LeadsTo>
+  <ModulesUnlocked />
+  <BuildingsUnlocked />
+  <BonusUnlocked />
+  <TroopsUnlocked />
+  <HullsUnlocked />
+</Technology>

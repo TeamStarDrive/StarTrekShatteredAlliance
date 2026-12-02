@@ -81,10 +81,6 @@
         <ModuleUID>Car_advanced_fighter_sheaild</ModuleUID>
         <Type>Cardassia</Type>
       </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>S8472_advanced_fighter_sheaild</ModuleUID>
-      <Type>Species8472</Type>
-    </UnlockedMod>
       <UnlockedMod>
         <ModuleUID>Dom_advanced_fighter_sheaild</ModuleUID>
         <Type>dominion</Type>
@@ -97,6 +93,10 @@
         <ModuleUID>Bor_advanced_fighter_sheaild</ModuleUID>
         <Type>FreeBorg</Type>
       </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_advanced_fighter_sheaild</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />
   <BonusUnlocked />

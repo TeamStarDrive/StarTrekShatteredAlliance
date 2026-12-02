@@ -23,7 +23,31 @@
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>ablative_armor_Large</ModuleUID>
+      <Type>Draylok</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>ablative_armor_Large</ModuleUID>
+      <Type>Kulrathi</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>ablative_armor_Large</ModuleUID>
+      <Type>Opteris</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>ablative_armor_Large</ModuleUID>
+      <Type>Pollops</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>ablative_armor_Large</ModuleUID>
+      <Type>Ralyeh</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>ablative_armor_Large</ModuleUID>
       <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>ablative_armor_Large</ModuleUID>
+      <Type>Revoran</Type>
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>ablative_armor_Large</ModuleUID>
@@ -62,6 +86,10 @@
       <Type>vulcan</Type>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>S8472_ablative_armor_Large</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>Bor_ablative_armor_Large</ModuleUID>
       <Type>FreeBorg</Type>
     </UnlockedMod>
@@ -79,7 +107,31 @@
 	</UnlockedMod>
 	<UnlockedMod>
 	  <ModuleUID>ablative_armor_Med</ModuleUID>
+	  <Type>Draylok</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>ablative_armor_Med</ModuleUID>
+	  <Type>Kulrathi</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>ablative_armor_Med</ModuleUID>
+	  <Type>Opteris</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>ablative_armor_Med</ModuleUID>
+	  <Type>Pollops</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>ablative_armor_Med</ModuleUID>
+	  <Type>Ralyeh</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>ablative_armor_Med</ModuleUID>
 	  <Type>Remnant</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>ablative_armor_Med</ModuleUID>
+	  <Type>Revoran</Type>
 	</UnlockedMod>
 	<UnlockedMod>
 	  <ModuleUID>ablative_armor_Med</ModuleUID>
@@ -117,6 +169,10 @@
 	  <ModuleUID>Vul_ablative_armor_Med</ModuleUID>
 	  <Type>vulcan</Type>
 	</UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_ablative_armor_Med</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
 	<UnlockedMod>
 	  <ModuleUID>Bor_ablative_armor_Med</ModuleUID>
 	  <Type>FreeBorg</Type>
@@ -135,7 +191,31 @@
 	</UnlockedMod>
 	<UnlockedMod>
 	  <ModuleUID>ablative_armor_Small</ModuleUID>
+	  <Type>Draylok</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>ablative_armor_Small</ModuleUID>
+	  <Type>Kulrathi</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>ablative_armor_Small</ModuleUID>
+	  <Type>Opteris</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>ablative_armor_Small</ModuleUID>
+	  <Type>Pollops</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>ablative_armor_Small</ModuleUID>
+	  <Type>Ralyeh</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>ablative_armor_Small</ModuleUID>
 	  <Type>Remnant</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>ablative_armor_Small</ModuleUID>
+	  <Type>Revoran</Type>
 	</UnlockedMod>
 	<UnlockedMod>
 	  <ModuleUID>ablative_armor_Small</ModuleUID>
@@ -173,6 +253,10 @@
 	  <ModuleUID>Vul_ablative_armor_Small</ModuleUID>
 	  <Type>vulcan</Type>
 	</UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_ablative_armor_Small</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
 	<UnlockedMod>
 	  <ModuleUID>Bor_ablative_armor_Small</ModuleUID>
 	  <Type>FreeBorg</Type>

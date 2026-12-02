@@ -1,5 +1,4 @@
-﻿<Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-  <!-- DamageAmount x0.75 applied -->
+<Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
  
   <Tag_Kinetic>false</Tag_Kinetic>
   <Tag_Energy>true</Tag_Energy>
@@ -32,17 +31,17 @@
   <!-- name of XACT audio cue to play on firing this weapon -->
   
   <!-- Projectile Information -->
-  <DamageAmount>31500</DamageAmount>
+  <DamageAmount>42000</DamageAmount>
   <MuzzleFlash>Yes</MuzzleFlash>
   <ProjectileSpeed>1800</ProjectileSpeed>
   <ExplosionRadius>100</ExplosionRadius> <!-- This projectile explodes -->
 
   <!-- Animation Information -->
-  <Light>Red</Light>
-  <Scale>4.7</Scale>
+  <Light>Blue</Light>
+  <Scale>3.0</Scale>
   <Animated>1</Animated>
   <Frames>16</Frames>
-  <AnimationPath>dom_torpedo/dom_torpedo_cc_/dom_torpedo_heavy_cc_</AnimationPath>
+  <AnimationPath>dom_torpedo_heavy/dom_torpedo_heavy_cc_</AnimationPath>
   <LoopAnimation>1</LoopAnimation>
 
   <!-- Explosion Information -->
@@ -50,13 +49,13 @@
   <ExpColor>Blue_1</ExpColor>
   <DamageRadius>40</DamageRadius>
   
-  <ProjectileTexturePath>projBall_01_orange</ProjectileTexturePath>
+  <ProjectileTexturePath>projBall_01_cyan</ProjectileTexturePath>
   <ModelPath>projBall</ModelPath>
   <WeaponType>Energy Torpedo</WeaponType>
 
 
   <FireArc>45</FireArc>
   <DieCue>Explo1</DieCue>
-  <FireCueName>st_dominion_torpedo_polaron</FireCueName>
+  <FireCueName>sd_weapon_pulse_alt15_01</FireCueName>
   <FireDelay>8</FireDelay>
 </Weapon>

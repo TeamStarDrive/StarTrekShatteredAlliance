@@ -1,4 +1,4 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
     <Cost>9</Cost>
     <!-- Tech Level -->
@@ -19,12 +19,12 @@
     <DescriptionIndex>64023</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>24</Mass>
-    <HealthMax>15600</HealthMax>
+    <HealthMax>23400</HealthMax>
     <RepairDifficulty>0.5</RepairDifficulty>
     <Deflection>0</Deflection>
     <!-- Armor resistance -->
     <KineticResist>0.06</KineticResist>
-    <BeamResist>0</BeamResist>  
+    <BeamResist>0.282</BeamResist>  
     <PlasmaResist>0</PlasmaResist>
     <ExplosiveResist>0.12</ExplosiveResist>
 
@@ -32,4 +32,6 @@
     <Description>Bone-like plates that harden as the bioship ages, shrugging off glancing fire. Living tissue: it slowly grows back while the ship is alive, and repairs easily.</Description>
     <APResist>1</APResist>
   <Regenerate>31.2</Regenerate>
+  <EnergyResist>0.282</EnergyResist>
+  <EMPProtection>200</EMPProtection>
 </ShipModule>

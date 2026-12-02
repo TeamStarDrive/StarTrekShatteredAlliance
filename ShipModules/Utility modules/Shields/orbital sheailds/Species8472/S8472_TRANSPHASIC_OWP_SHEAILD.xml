@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <DroneModule>false</DroneModule>
+  <FighterModule>false</FighterModule>
+  <CorvetteModule>false</CorvetteModule>
+  <FrigateModule>false</FrigateModule>
+  <DestroyerModule>false</DestroyerModule>
+  <CruiserModule>false</CruiserModule>
+  <BattleshipModule>false</BattleshipModule>
+  <CapitalModule>false</CapitalModule>
+  <FreighterModule>false</FreighterModule>
+  <PlatformModule>true</PlatformModule>
+  <StationModule>true</StationModule>
+  <Cost>188</Cost>
+  <RepairDifficulty>8</RepairDifficulty>
+  
+  <!-- common traits shared by all ship modules -->
+  <ModuleType>Shield</ModuleType>
+  <XSize>2</XSize>
+  <YSize>2</YSize>
+  <UID>S8472_TRANSPHASIC_OWP_SHEAILD</UID> 
+  <Version>2</Version>
+
+  <Restrictions>IO</Restrictions>
+  <Name>Fluidic Platform Membrane</Name>
+  <IconTexturePath>Modules/orbs_s8472_3</IconTexturePath>
+  <Mass>7000</Mass>
+  <HealthMax>60188</HealthMax>
+  
+  <Description>A membrane of fluidic space that protects an orbital weapons platform.</Description>
+  
+  
+  <PowerDraw>450</PowerDraw>
+
+  <NameIndex>31028</NameIndex>
+  <DescriptionIndex>31029</DescriptionIndex>
+
+  <!-- for shield items -->
+  <ShieldPowerMax>75000</ShieldPowerMax>
+  <ShieldRechargeDelay>5</ShieldRechargeDelay>
+  <ShieldRechargeRate>3150</ShieldRechargeRate>
+  <ShieldRadius>150</ShieldRadius>
+  <ShieldRechargeCombatRate>600</ShieldRechargeCombatRate>
+  <ShieldEnergyResist>0.69</ShieldEnergyResist>
+  <ShieldBeamResist>0.69</ShieldBeamResist>
+  <ShieldKineticResist>0.67</ShieldKineticResist>
+  <PlasmaResist>1.03</PlasmaResist>
+  <Deflection>90</Deflection>
+</ShipModule>

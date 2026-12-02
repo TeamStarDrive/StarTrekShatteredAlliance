@@ -4,7 +4,7 @@
   <UID>fighter_power_drain_phasor</UID> 
   <Version>2</Version>
   <OffPowerMod>0.35</OffPowerMod>
-  <Cost>49</Cost>
+  <Cost>41</Cost>
   <!-- Tech Level Used by AI for Upgrading Ships -->
   <TechLevel>4</TechLevel>
 
@@ -12,7 +12,7 @@
   <!-- common traits shared by all ship modules -->
   <XSize>2</XSize>
   <YSize>1</YSize>
-  <ModuleType>Turret</ModuleType>
+  <ModuleType>MainGun</ModuleType>
   <Name>Starfleet Fighter Phaser Drain Array</Name>
   <Restrictions>O</Restrictions>
 
@@ -25,7 +25,7 @@
 
   <!-- Mass and Health -->
   <Mass>28</Mass>
-  <HealthMax>21790</HealthMax>
+  <HealthMax>13120</HealthMax>
 
   <!-- Power Drawn -->
   <PowerDraw>15</PowerDraw>
@@ -35,7 +35,7 @@
   <FieldOfFire>90</FieldOfFire>
 
   <!-- Description -->
-  <Description>A compact phaser for fighters that bleeds the power grid of whatever it hits.</Description>
+  <Description>A compact phaser for fighters that bleeds the power grid of whatever it hits. Of the Starfleet beam weapons, it hits the hardest and fires the fastest, but is the costliest for its size.</Description>
   
 
 </ShipModule>

@@ -1,6 +1,5 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-  <!-- DamageAmount x0.75 applied -->
 
 
   <Tag_Kinetic>false</Tag_Kinetic>
@@ -20,31 +19,33 @@
   <Tag_Cannon>true</Tag_Cannon>
   
   <UID>Car_DisruptorCannonMk2</UID>
-  <Range>5000</Range>
+  <Range>6000</Range>
   <PowerRequiredToFire>250</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <SalvoCount>5</SalvoCount>
-  <SalvoTimer>3</SalvoTimer>
+  <SalvoCount>4</SalvoCount>
+  <SalvoTimer>0.8</SalvoTimer>
   
   <!-- name of XACT audio cue to play on firing this weapon -->
   
   <!-- Animation Information -->
   <Animated>1</Animated>
   <Frames>4</Frames>
-  <AnimationPath>car_disruptorcannon/car_disruptorcannon_cc_</AnimationPath>
+  <AnimationPath>phc_car/phc_car_cc_</AnimationPath>
   <LoopAnimation>1</LoopAnimation>
   
   <!-- Projectile Information -->
-  <DamageAmount>671.25</DamageAmount>
-  <ProjectileSpeed>4200</ProjectileSpeed>
-  <Light>Green</Light>
-  <Scale>1.5</Scale>
-  <DamageRadius>15</DamageRadius>
+  <DamageAmount>100</DamageAmount>
+  <ProjectileSpeed>7000</ProjectileSpeed>
+  <Light>Orange</Light>
+  <Scale>0.5</Scale>
+  <DamageRadius>6</DamageRadius>
   <explodes>false</explodes>
-  <ProjectileTexturePath>projTear_01_green</ProjectileTexturePath>
+  <ProjectileTexturePath>projTear_01_orange</ProjectileTexturePath>
   <ModelPath>projTear</ModelPath>
   <WeaponEffectType>DisruptorCannon</WeaponEffectType>
   <WeaponType>Disruptor Cannons</WeaponType>
-  <FireCueName>st_cardassian_cannon</FireCueName>
-  <FireDelay>3</FireDelay>
+  <FireCueName>disruptor</FireCueName>
+  <FireDelay>2</FireDelay>
+  <EffectVsArmor>0.4</EffectVsArmor>
+  <EffectVsShields>0.2</EffectVsShields>
 </Weapon>

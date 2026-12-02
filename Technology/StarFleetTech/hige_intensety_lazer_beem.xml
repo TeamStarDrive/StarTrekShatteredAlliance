@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema">
+  <Version>2</Version>
+  <UID>hige_intensety_lazer_beem</UID>
+  <TechnologyType>ShipWeapons</TechnologyType>
+  <Cost>3300</Cost>
+  <NameIndex>5107</NameIndex>
+  <DescriptionIndex>5108</DescriptionIndex>
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>fusion_beems</UID>
+    </LeadsToTech>
+  </LeadsTo>
+  <ModulesUnlocked>
+    <UnlockedMod>
+      <ModuleUID>LaserBeam2x3</ModuleUID>
+    </UnlockedMod>
+  
+    <UnlockedMod>
+      <ModuleUID>IG_UVLaser</ModuleUID>
+    </UnlockedMod>
+  </ModulesUnlocked>
+  <BuildingsUnlocked />
+  <BonusUnlocked />
+  <TroopsUnlocked />
+  <HullsUnlocked />
+</Technology>

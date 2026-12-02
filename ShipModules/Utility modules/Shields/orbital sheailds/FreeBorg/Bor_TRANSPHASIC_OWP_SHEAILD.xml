@@ -1,4 +1,4 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <DroneModule>false</DroneModule>
   <FighterModule>false</FighterModule>
@@ -11,7 +11,7 @@
   <FreighterModule>false</FreighterModule>
   <PlatformModule>true</PlatformModule>
   <StationModule>true</StationModule>
-  <Cost>216</Cost>
+  <Cost>188</Cost>
   <RepairDifficulty>8</RepairDifficulty>
   
   <!-- common traits shared by all ship modules -->
@@ -23,11 +23,11 @@
 
   <Restrictions>IO</Restrictions>
   <Name>Borg Phase-Compression Platform Field</Name>
-  <IconTexturePath>Modules/TRANSPHASIC_OWP_SHEAILD</IconTexturePath>
+  <IconTexturePath>Modules/orbs_borg_3</IconTexturePath>
   <Mass>7000</Mass>
-  <HealthMax>67531</HealthMax>
+  <HealthMax>60188</HealthMax>
   
-  <Description>A platform field that records the phase compression pulse of enemy weapons and remodulates against them. Strong protection against kinetic rounds, beams, energy fire and plasma.</Description>
+  <Description>A platform field that records the phase compression pulse of enemy weapons and remodulates against them. Strong protection against kinetic rounds, beams, energy fire and plasma. Of the Borg platform shields, size for size, it covers the widest area, but draws the most power.</Description>
   
   
   <PowerDraw>450</PowerDraw>
@@ -36,16 +36,14 @@
   <DescriptionIndex>30685</DescriptionIndex>
 
   <!-- for shield items -->
-  <ShieldPowerMax>110000</ShieldPowerMax>
+  <ShieldPowerMax>100000</ShieldPowerMax>
   <ShieldRechargeDelay>5</ShieldRechargeDelay>
   <ShieldRechargeRate>4200</ShieldRechargeRate>
   <ShieldRadius>150</ShieldRadius>
   <ShieldRechargeCombatRate>800</ShieldRechargeCombatRate>
-  <ShieldEnergyResist>0.75</ShieldEnergyResist>
-  <ShieldBeamResist>0.75</ShieldBeamResist>
+  <ShieldEnergyResist>0.69</ShieldEnergyResist>
+  <ShieldBeamResist>0.69</ShieldBeamResist>
   <ShieldKineticResist>0.67</ShieldKineticResist>
   <PlasmaResist>1.03</PlasmaResist>
   <Deflection>90</Deflection>
-  <ShieldPlasmaResist>0.536</ShieldPlasmaResist>
-  <ShieldExplosiveResist>0.06</ShieldExplosiveResist>
 </ShipModule>

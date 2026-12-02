@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema">
+  <Version>2</Version>
+  <UID>fusion_beems</UID>
+  <TechnologyType>ShipWeapons</TechnologyType>
+  <Cost>3800</Cost>
+  <NameIndex>5105</NameIndex>
+  <DescriptionIndex>5106</DescriptionIndex>
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>ig_ion_gun</UID>
+    </LeadsToTech>
+  </LeadsTo>
+  <ModulesUnlocked>
+    <UnlockedMod>
+      <ModuleUID>FusionBeam2x4</ModuleUID>
+    </UnlockedMod>
+  
+    <UnlockedMod>
+      <ModuleUID>IG_UVPulseLaser</ModuleUID>
+    </UnlockedMod>
+  </ModulesUnlocked>
+  <BuildingsUnlocked />
+  <BonusUnlocked />
+  <TroopsUnlocked />
+  <HullsUnlocked />
+</Technology>

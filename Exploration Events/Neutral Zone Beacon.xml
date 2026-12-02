@@ -6,6 +6,7 @@
       <Chance>50</Chance>
       <TitleText>A Ship in Need</TitleText>
       <DescriptionText>A Miranda-class science vessel, adrift for three weeks, answers our hail. Her crew are alive and grateful. Before the tow ships arrive her captain passes us a coded rendezvous: a Romulan officer wants to talk. Research Neutral Zone Protocols to follow this lead up.</DescriptionText>
+      <SecretTechDiscovered>Neutral Zone Protocols</SecretTechDiscovered>
       <MoneyGranted>200</MoneyGranted>
       <ScienceBonus>0.02</ScienceBonus>
       <RemoveTrigger>true</RemoveTrigger>
@@ -30,6 +31,7 @@
       <Chance>20</Chance>
       <TitleText>Smugglers' Bait</TitleText>
       <DescriptionText>The beacon belongs to an Orion Syndicate crew who have been working this lane for months. They sell us the real rendezvous coordinates to avoid a fight, then try to take them back. Research Neutral Zone Protocols to follow this lead up.</DescriptionText>
+      <SecretTechDiscovered>Neutral Zone Protocols</SecretTechDiscovered>
       <MoneyGranted>100</MoneyGranted>
       <PirateShipsToSpawn>
         <string>Corsair-Mk3</string>

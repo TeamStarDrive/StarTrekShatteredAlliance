@@ -749,6 +749,7 @@
     <Description>119401</Description>
     <DiplomacyMod>0.2</DiplomacyMod>
     <ResearchBenefitFromAlliance>0.05</ResearchBenefitFromAlliance>
+    <TaxMod>0.1</TaxMod>
     <Excludes>
 		<string>Isolationist Doctrine</string>
 	</Excludes>

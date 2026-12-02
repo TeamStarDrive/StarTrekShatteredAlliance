@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <EmpireData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <PortraitName>Vulfen</PortraitName>
   <MusicCue>sd_races_Wulv_01</MusicCue>
@@ -119,7 +119,10 @@
 				<string>Eagle Eyed</string>
 				<string>Industrious</string>
 				<string>Ice Homeworld</string>		
-			</TraitOptions>	
+				<string>Warrior Culture</string>
+				<string>Salvagers</string>
+				<string>Manifest Destiny</string>
+</TraitOptions>	
 		</TraitSet>
 	</TraitSets>	
   </Traits>

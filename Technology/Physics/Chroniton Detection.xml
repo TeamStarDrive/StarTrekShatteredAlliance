@@ -4,6 +4,7 @@
   <UID>Chroniton Detection</UID>
   <TechnologyType>General</TechnologyType>
   <Cost>3200</Cost>
+  <Secret>true</Secret>
   <NameIndex>40000</NameIndex>
   <DescriptionIndex>40001</DescriptionIndex>
   <LeadsTo />

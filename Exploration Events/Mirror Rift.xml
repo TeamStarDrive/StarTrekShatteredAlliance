@@ -6,6 +6,7 @@
       <Chance>40</Chance>
       <TitleText>A Familiar Ship</TitleText>
       <DescriptionText>A Defiant-class vessel in Terran Empire grey slides out of the rift with its running lights off. Its crew assume we are the ones who are wrong, and we agree not to argue. Research Quantum Mirror Theory to follow this lead up.</DescriptionText>
+      <SecretTechDiscovered>Quantum Mirror Theory</SecretTechDiscovered>
       <ScienceBonus>0.02</ScienceBonus>
       <FriendlyShipsToSpawn>
         <string>Defiant mk5</string>
@@ -32,6 +33,7 @@
       <Chance>20</Chance>
       <TitleText>A Cracked Mirror</TitleText>
       <DescriptionText>The rift stays closed. Instead, a tangle of impossible geometry hangs over the site and teaches us more about subspace than a decade of research. Research Quantum Mirror Theory to follow this lead up.</DescriptionText>
+      <SecretTechDiscovered>Quantum Mirror Theory</SecretTechDiscovered>
       <ScienceBonus>0.05</ScienceBonus>
       <GrantArtifact>true</GrantArtifact>
       <RemoveTrigger>true</RemoveTrigger>

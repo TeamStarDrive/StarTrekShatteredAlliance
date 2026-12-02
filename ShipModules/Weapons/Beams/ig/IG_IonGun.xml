@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UID>IG_IonGun</UID>
+  <Version>2</Version>
+  <OffPowerMod>0.35</OffPowerMod>
+  <Cost>105</Cost>
+  <TechLevel>3</TechLevel>
+  <XSize>2</XSize>
+  <YSize>5</YSize>
+  <ModuleType>Turret</ModuleType>
+  <Name>Ion Gun</Name>
+  <Restrictions>O</Restrictions>
+  <IconTexturePath>Modules/IG_IonGun</IconTexturePath>
+  <NameIndex>64126</NameIndex>
+  <DescriptionIndex>64127</DescriptionIndex>
+  <Mass>18</Mass>
+  <HealthMax>17120</HealthMax>
+  <PowerDraw>10</PowerDraw>
+  <WeaponType>IG_IonGun</WeaponType>
+  <FieldOfFire>45</FieldOfFire>
+  <Description>The Ion Gun fires streams of positive and negatively charged ions. The streams collapse in a large blast on impact.</Description>
+</ShipModule>

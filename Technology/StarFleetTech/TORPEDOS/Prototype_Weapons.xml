@@ -23,10 +23,6 @@
       <ModuleUID>cardassian_prototype_torpedo</ModuleUID>
       <Type>Cardassia</Type>
     </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>S8472_prototype_torpedo</ModuleUID>
-      <Type>Species8472</Type>
-    </UnlockedMod>
 	<UnlockedMod>
       <ModuleUID>gravametric_torpedo_mk3</ModuleUID>
       <Type>FreeBorg</Type>
@@ -64,12 +60,16 @@
       <Type>Terran</Type>
     </UnlockedMod>
 	<UnlockedMod>
-      <ModuleUID>torpedo_BARAGE</ModuleUID>
+      <ModuleUID>vul_torpedo_BARAGE</ModuleUID>
       <Type>vulcan</Type>
     </UnlockedMod>
 	<UnlockedMod>
-      <ModuleUID>torpedo_BARAGE</ModuleUID>
+      <ModuleUID>dom_torpedo_BARAGE</ModuleUID>
       <Type>dominion</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_prototype_torpedo</ModuleUID>
+      <Type>Species8472</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

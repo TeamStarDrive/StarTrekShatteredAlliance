@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UID>IG_PlasmaGun</UID>
+  <Version>2</Version>
+  <OffPowerMod>0.35</OffPowerMod>
+  <Cost>110</Cost>
+  <TechLevel>4</TechLevel>
+  <XSize>3</XSize>
+  <YSize>8</YSize>
+  <ModuleType>Turret</ModuleType>
+  <Name>Plasma Gun</Name>
+  <Restrictions>O</Restrictions>
+  <IconTexturePath>Modules/IG_PlasmaGun</IconTexturePath>
+  <NameIndex>64130</NameIndex>
+  <DescriptionIndex>64131</DescriptionIndex>
+  <Mass>28</Mass>
+  <HealthMax>25120</HealthMax>
+  <PowerDraw>15</PowerDraw>
+  <WeaponType>IG_PlasmaGun</WeaponType>
+  <FieldOfFire>90</FieldOfFire>
+  <Description>The Plasma Gun fires a burst of superheated matter. A direct hit shatters hull plates with heat, and it also disables electrical systems.</Description>
+</ShipModule>

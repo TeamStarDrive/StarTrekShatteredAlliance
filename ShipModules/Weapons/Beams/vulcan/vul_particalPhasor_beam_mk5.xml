@@ -4,7 +4,7 @@
   <UID>vul_particalPhasor_beam_mk5</UID> 
   <Version>2</Version>
   <OffPowerMod>0.35</OffPowerMod>
-  <Cost>190</Cost>
+  <Cost>141</Cost>
   <!-- Tech Level Used by AI for Upgrading Ships -->
   <TechLevel>5</TechLevel>
 
@@ -12,7 +12,7 @@
   <!-- common traits shared by all ship modules -->
   <XSize>3</XSize>
   <YSize>6</YSize>
-  <ModuleType>Turret</ModuleType>
+  <ModuleType>MainGun</ModuleType>
   <Name>Vulcan Command Ship Particle Array</Name>
   <Restrictions>O</Restrictions>
 
@@ -25,7 +25,7 @@
 
   <!-- Mass and Health -->
   <Mass>32</Mass>
-  <HealthMax>49698</HealthMax>
+  <HealthMax>30120</HealthMax>
 
   <!-- Power Drawn -->
   <PowerDraw>10</PowerDraw>
@@ -35,7 +35,7 @@
   <FieldOfFire>60</FieldOfFire>
 
   <!-- Description -->
-  <Description>The heaviest particle array, for the High Command's command ships.</Description>
+  <Description>The heaviest particle array, for the High Command's command ships. Of the Vulcan beam weapons, it hits the hardest and reaches the farthest, but is the frailest for its size.</Description>
   
 
 </ShipModule>

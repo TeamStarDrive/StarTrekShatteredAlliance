@@ -1,9 +1,9 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <DroneModule>false</DroneModule>
 
-  <Cost>52</Cost>
+  <Cost>40</Cost>
   <TechLevel>2</TechLevel>
   <!-- common traits shared by all ship modules -->
   <ModuleType>Turret</ModuleType>
@@ -14,8 +14,8 @@
   <UID>romulan_disrupter_cannon</UID>
   <IconTexturePath>Modules/romulan_disrupter_cannon</IconTexturePath>
   <Mass>10</Mass>
-  <HealthMax>7657</HealthMax>
-  <Description>A disruptor cannon for the Star Empire's raiders.</Description>
+  <HealthMax>10375</HealthMax>
+  <Description>A disruptor cannon for the Star Empire's raiders. Of the Romulan cannon weapons, it is the sturdiest for its size, but hits the softest.</Description>
   
   
   <PowerDraw>4</PowerDraw>
@@ -39,7 +39,7 @@
   
   <!-- for Weapons -->
   <WeaponType>romulan_disrupter_cannon</WeaponType>
-  <FieldOfFire>180</FieldOfFire>
+  <FieldOfFire>360</FieldOfFire>
   <OrdinanceCapacity>0</OrdinanceCapacity>
   
   <!-- for Engines -->
@@ -47,4 +47,5 @@
   
   
 
+  <AccuracyPercent>0.98</AccuracyPercent>
 </ShipModule>

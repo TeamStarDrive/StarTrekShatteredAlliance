@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <EmpireData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <PortraitName>Cordrazine</PortraitName>
   <MusicCue>Colomn_03_loop</MusicCue>
@@ -86,7 +86,9 @@
 				<string>Efficient</string>
 				<string>Tundra Homeworld</string>
 				<string>Orbital Constructors</string>
-			</TraitOptions>	
+				<string>Research Collaborators</string>
+				<string>Collective Adaptation</string>
+</TraitOptions>	
 		</TraitSet>
 	</TraitSets>			
   </Traits>

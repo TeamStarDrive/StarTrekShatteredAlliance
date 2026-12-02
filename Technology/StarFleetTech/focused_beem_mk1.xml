@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema">
+  <Version>2</Version>
+  <UID>focused_beem_mk1</UID>
+  <TechnologyType>ShipWeapons</TechnologyType>
+  <Cost>100</Cost>
+  <NameIndex>5103</NameIndex>
+  <DescriptionIndex>5104</DescriptionIndex>
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>beam_wepons</UID>
+    </LeadsToTech>
+  </LeadsTo>
+  <ModulesUnlocked>
+    <UnlockedMod>
+      <ModuleUID>LaserBeam2x3</ModuleUID>
+    </UnlockedMod>
+  </ModulesUnlocked>
+  <BuildingsUnlocked />
+  <BonusUnlocked />
+  <TroopsUnlocked />
+  <HullsUnlocked />
+</Technology>

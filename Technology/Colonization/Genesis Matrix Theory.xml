@@ -4,6 +4,7 @@
   <UID>Genesis Matrix Theory</UID>
   <TechnologyType>General</TechnologyType>
   <Cost>4500</Cost>
+  <Secret>true</Secret>
   <NameIndex>40178</NameIndex>
   <DescriptionIndex>40179</DescriptionIndex>
   <LeadsTo />

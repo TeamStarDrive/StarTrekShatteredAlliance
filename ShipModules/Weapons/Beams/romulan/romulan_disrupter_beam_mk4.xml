@@ -4,7 +4,7 @@
   <UID>romulan_disrupter_beam_mk4</UID> 
   <Version>2</Version>
   <OffPowerMod>0.35</OffPowerMod>
-  <Cost>171</Cost>
+  <Cost>131</Cost>
   <!-- Tech Level Used by AI for Upgrading Ships -->
   <TechLevel>5</TechLevel>
 
@@ -12,7 +12,7 @@
   <!-- common traits shared by all ship modules -->
   <XSize>3</XSize>
   <YSize>6</YSize>
-  <ModuleType>Turret</ModuleType>
+  <ModuleType>MainGun</ModuleType>
   <Name>Romulan Disruptor Beam Mk4</Name>
   <Restrictions>O</Restrictions>
 
@@ -25,7 +25,7 @@
 
   <!-- Mass and Health -->
   <Mass>25</Mass>
-  <HealthMax>20598</HealthMax>
+  <HealthMax>25120</HealthMax>
 
   <!-- Power Drawn -->
   <PowerDraw>10</PowerDraw>
@@ -35,7 +35,7 @@
   <FieldOfFire>45</FieldOfFire>
 
   <!-- Description -->
-  <Description>A disruptor array reserved for the ships of the Tal Shiar.</Description>
+  <Description>A disruptor array reserved for the ships of the Tal Shiar. Of the Romulan beam weapons, it is the cheapest for its size, but is the frailest for its size.</Description>
   
 
 </ShipModule>

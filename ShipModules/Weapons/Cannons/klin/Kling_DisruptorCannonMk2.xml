@@ -1,7 +1,7 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
-  <Cost>34</Cost>
+  <Cost>25</Cost>
   <TechLevel>2</TechLevel>
   <!-- common traits shared by all ship modules -->
   <ModuleType>Turret</ModuleType>
@@ -14,8 +14,8 @@
 
   <IconTexturePath>Modules/Kling_DisruptorCannonMk2</IconTexturePath>
   <Mass>21</Mass>
-  <HealthMax>5578</HealthMax>
-  <Description>A heavier disruptor cannon, mounted on the battle cruisers of the Empire.</Description>
+  <HealthMax>10760</HealthMax>
+  <Description>A heavier disruptor cannon, mounted on the battle cruisers of the Empire. Of the Klingon cannon weapons, it fires the slowest.</Description>
   <CrewRequired>12</CrewRequired>
   
   <PowerDraw>11</PowerDraw>
@@ -41,7 +41,7 @@
   
   <!-- for Weapons -->
   <WeaponType>Kling_DisruptorCannonMk2</WeaponType>
-  <FieldOfFire>180</FieldOfFire>
+  <FieldOfFire>360</FieldOfFire>
    
   
   <!-- for Engines -->
@@ -49,4 +49,5 @@
   
   
 
+  <AccuracyPercent>0.98</AccuracyPercent>
 </ShipModule>

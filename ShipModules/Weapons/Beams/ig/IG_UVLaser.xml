@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UID>IG_UVLaser</UID>
+  <Version>2</Version>
+  <OffPowerMod>0.35</OffPowerMod>
+  <Cost>60</Cost>
+  <TechLevel>3</TechLevel>
+  <XSize>2</XSize>
+  <YSize>4</YSize>
+  <ModuleType>Turret</ModuleType>
+  <Name>UV Laser</Name>
+  <Restrictions>O</Restrictions>
+  <IconTexturePath>Modules/IG_UVLaser</IconTexturePath>
+  <NameIndex>64122</NameIndex>
+  <DescriptionIndex>64123</DescriptionIndex>
+  <Mass>13</Mass>
+  <HealthMax>13000</HealthMax>
+  <PowerDraw>7</PowerDraw>
+  <WeaponType>IG_UVLaser</WeaponType>
+  <FieldOfFire>30</FieldOfFire>
+  <Description>Advances in high wavelength focusing techniques allow the UV Laser to deliver significantly higher energy output.</Description>
+</ShipModule>

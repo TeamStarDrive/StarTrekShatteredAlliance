@@ -4,7 +4,7 @@
   <UID>romulan_disrupter_beam_mk2</UID> 
   <Version>2</Version>
   <OffPowerMod>0.35</OffPowerMod>
-  <Cost>144</Cost>
+  <Cost>110</Cost>
   <!-- Tech Level Used by AI for Upgrading Ships -->
   <TechLevel>3</TechLevel>
 
@@ -12,7 +12,7 @@
   <!-- common traits shared by all ship modules -->
   <XSize>2</XSize>
   <YSize>4</YSize>
-  <ModuleType>Turret</ModuleType>
+  <ModuleType>MainGun</ModuleType>
   <Name>Romulan Disruptor Beam Mk2</Name>
   <Restrictions>O</Restrictions>
 
@@ -25,7 +25,7 @@
 
   <!-- Mass and Health -->
   <Mass>18</Mass>
-  <HealthMax>14858</HealthMax>
+  <HealthMax>18120</HealthMax>
 
   <!-- Power Drawn -->
   <PowerDraw>5</PowerDraw>
@@ -35,7 +35,7 @@
   <FieldOfFire>15</FieldOfFire>
 
   <!-- Description -->
-  <Description>A heavier bank for the warbirds, firing a beam of charged particles.</Description>
+  <Description>A heavier bank for the warbirds, firing a beam of charged particles. Of the Romulan beam weapons, it does the most to armour.</Description>
   
 
 </ShipModule>

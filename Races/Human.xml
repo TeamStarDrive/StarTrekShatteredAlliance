@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <EmpireData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <PortraitName>Human</PortraitName>
   <MusicCue>sd_races_Terran</MusicCue>
@@ -54,11 +54,11 @@
   </EconomicTraitsWeights>  
   
   <!-- Rebel Faction data.-->
-  <RebelName>Terran Resistance</RebelName>
-  <RebelSing>Resistance Fighter</RebelSing>
-  <RebelPlur>Resistance Fighters</RebelPlur>
-  <TroopNameIndex>40102</TroopNameIndex>
-  <TroopDescriptionIndex>40103</TroopDescriptionIndex>
+  <RebelName>Confederate Rebels</RebelName>
+  <RebelSing>Confederate</RebelSing>
+  <RebelPlur>Confederates</RebelPlur>
+  <TroopNameIndex>2083</TroopNameIndex>
+  <TroopDescriptionIndex>2092</TroopDescriptionIndex>
 
   <Traits>
     <Name>The United Federation</Name>
@@ -85,7 +85,9 @@
 				<string>Corrupt</string>
 				<string>Industrious</string>
 				<string>Terran Homeworld</string>
-			</TraitOptions>		
+				<string>Warrior Culture</string>
+				<string>Skilled Engineers</string>
+</TraitOptions>		
 		</TraitSet>
 	</TraitSets>	
   </Traits>

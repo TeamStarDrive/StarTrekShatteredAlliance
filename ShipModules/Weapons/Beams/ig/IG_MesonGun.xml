@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UID>IG_MesonGun</UID>
+  <Version>2</Version>
+  <OffPowerMod>0.35</OffPowerMod>
+  <Cost>130</Cost>
+  <TechLevel>5</TechLevel>
+  <XSize>3</XSize>
+  <YSize>8</YSize>
+  <ModuleType>Turret</ModuleType>
+  <Name>Meson Gun</Name>
+  <Restrictions>O</Restrictions>
+  <IconTexturePath>Modules/IG_MesonGun</IconTexturePath>
+  <NameIndex>64132</NameIndex>
+  <DescriptionIndex>64133</DescriptionIndex>
+  <Mass>28</Mass>
+  <HealthMax>25120</HealthMax>
+  <PowerDraw>15</PowerDraw>
+  <WeaponType>IG_MesonGun</WeaponType>
+  <FieldOfFire>90</FieldOfFire>
+  <Description>The ultimate weapon, the Meson Gun sprays short lived micro-singularities, easily crippling fleets of fighter craft.</Description>
+</ShipModule>

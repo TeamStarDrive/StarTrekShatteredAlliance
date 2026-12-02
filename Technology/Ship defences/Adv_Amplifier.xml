@@ -81,10 +81,6 @@
       <Type>Cardassia</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>S8472_AdvAmplifier</ModuleUID>
-      <Type>Species8472</Type>
-    </UnlockedMod>
-    <UnlockedMod>
       <ModuleUID>Dom_AdvAmplifier</ModuleUID>
       <Type>dominion</Type>
     </UnlockedMod>
@@ -95,6 +91,10 @@
     <UnlockedMod>
       <ModuleUID>Bor_AdvAmplifier</ModuleUID>
       <Type>FreeBorg</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_AdvAmplifier</ModuleUID>
+      <Type>Species8472</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

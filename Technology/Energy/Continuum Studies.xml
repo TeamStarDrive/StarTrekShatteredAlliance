@@ -4,6 +4,7 @@
   <UID>Continuum Studies</UID>
   <TechnologyType>General</TechnologyType>
   <Cost>3500</Cost>
+  <Secret>true</Secret>
   <NameIndex>40206</NameIndex>
   <DescriptionIndex>40207</DescriptionIndex>
   <LeadsTo />

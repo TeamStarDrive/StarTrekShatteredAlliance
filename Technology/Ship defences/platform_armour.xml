@@ -26,7 +26,31 @@
 	</UnlockedMod>
 	<UnlockedMod>
 	  <ModuleUID>small_polirised_orbital_armor</ModuleUID>
+	  <Type>Draylok</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>small_polirised_orbital_armor</ModuleUID>
+	  <Type>Kulrathi</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>small_polirised_orbital_armor</ModuleUID>
+	  <Type>Opteris</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>small_polirised_orbital_armor</ModuleUID>
+	  <Type>Pollops</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>small_polirised_orbital_armor</ModuleUID>
+	  <Type>Ralyeh</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>small_polirised_orbital_armor</ModuleUID>
 	  <Type>Remnant</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>small_polirised_orbital_armor</ModuleUID>
+	  <Type>Revoran</Type>
 	</UnlockedMod>
 	<UnlockedMod>
 	  <ModuleUID>small_polirised_orbital_armor</ModuleUID>
@@ -64,6 +88,10 @@
 	  <ModuleUID>Vul_small_polirised_orbital_armor</ModuleUID>
 	  <Type>vulcan</Type>
 	</UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_small_polirised_orbital_armor</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
 	<UnlockedMod>
 	  <ModuleUID>Bor_small_polirised_orbital_armor</ModuleUID>
 	  <Type>FreeBorg</Type>
@@ -82,7 +110,31 @@
 	</UnlockedMod>
 	<UnlockedMod>
 	  <ModuleUID>med_polirised_orbital_armor</ModuleUID>
+	  <Type>Draylok</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>med_polirised_orbital_armor</ModuleUID>
+	  <Type>Kulrathi</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>med_polirised_orbital_armor</ModuleUID>
+	  <Type>Opteris</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>med_polirised_orbital_armor</ModuleUID>
+	  <Type>Pollops</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>med_polirised_orbital_armor</ModuleUID>
+	  <Type>Ralyeh</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>med_polirised_orbital_armor</ModuleUID>
 	  <Type>Remnant</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>med_polirised_orbital_armor</ModuleUID>
+	  <Type>Revoran</Type>
 	</UnlockedMod>
 	<UnlockedMod>
 	  <ModuleUID>med_polirised_orbital_armor</ModuleUID>
@@ -120,6 +172,10 @@
 	  <ModuleUID>Vul_med_polirised_orbital_armor</ModuleUID>
 	  <Type>vulcan</Type>
 	</UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_med_polirised_orbital_armor</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
 	<UnlockedMod>
 	  <ModuleUID>Bor_med_polirised_orbital_armor</ModuleUID>
 	  <Type>FreeBorg</Type>
@@ -138,7 +194,31 @@
 	</UnlockedMod>
 	<UnlockedMod>
 	  <ModuleUID>large_polirised_orbital_armor</ModuleUID>
+	  <Type>Draylok</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>large_polirised_orbital_armor</ModuleUID>
+	  <Type>Kulrathi</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>large_polirised_orbital_armor</ModuleUID>
+	  <Type>Opteris</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>large_polirised_orbital_armor</ModuleUID>
+	  <Type>Pollops</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>large_polirised_orbital_armor</ModuleUID>
+	  <Type>Ralyeh</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>large_polirised_orbital_armor</ModuleUID>
 	  <Type>Remnant</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>large_polirised_orbital_armor</ModuleUID>
+	  <Type>Revoran</Type>
 	</UnlockedMod>
 	<UnlockedMod>
 	  <ModuleUID>large_polirised_orbital_armor</ModuleUID>
@@ -176,6 +256,10 @@
 	  <ModuleUID>Vul_large_polirised_orbital_armor</ModuleUID>
 	  <Type>vulcan</Type>
 	</UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_large_polirised_orbital_armor</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
 	<UnlockedMod>
 	  <ModuleUID>Bor_large_polirised_orbital_armor</ModuleUID>
 	  <Type>FreeBorg</Type>

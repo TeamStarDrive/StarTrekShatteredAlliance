@@ -4,7 +4,7 @@
   <UID>Phasor_Beam_mk1</UID> 
   <Version>2</Version>
   <OffPowerMod>0.35</OffPowerMod>
-  <Cost>25</Cost>
+  <Cost>21</Cost>
   <!-- Tech Level Used by AI for Upgrading Ships -->
   <TechLevel>2</TechLevel>
 
@@ -12,7 +12,7 @@
   <!-- common traits shared by all ship modules -->
   <XSize>1</XSize>
   <YSize>4</YSize>
-  <ModuleType>Turret</ModuleType>
+  <ModuleType>MainGun</ModuleType>
   <Name>Starfleet Phaser Array Mk1</Name>
   <Restrictions>O</Restrictions>
 
@@ -25,7 +25,7 @@
 
   <!-- Mass and Health -->
   <Mass>8</Mass>
-  <HealthMax>16807</HealthMax>
+  <HealthMax>10120</HealthMax>
 
   <!-- Power Drawn -->
   <PowerDraw>5</PowerDraw>
@@ -35,7 +35,7 @@
   <FieldOfFire>15</FieldOfFire>
 
   <!-- Description -->
-  <Description>A phased array that fires a stream of nadion-charged energy, with each emitter fed from the warp plasma grid.</Description>
+  <Description>A phased array that fires a stream of nadion-charged energy, with each emitter fed from the warp plasma grid. Of the Starfleet beam weapons, it hits the softest.</Description>
   
 
 </ShipModule>

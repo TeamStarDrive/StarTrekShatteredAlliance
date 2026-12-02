@@ -1,4 +1,4 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <DroneModule>false</DroneModule>
   <FighterModule>false</FighterModule>
@@ -12,7 +12,7 @@
   <PlatformModule>true</PlatformModule>
   <StationModule>true</StationModule>
 
-  <Cost>156</Cost>
+  <Cost>120</Cost>
   <TechLevel>5</TechLevel>
   <!-- common traits shared by all ship modules -->
   <ModuleType>Turret</ModuleType>
@@ -21,10 +21,10 @@
   <Name>Rom_orbital_cannons_mk3</Name>
   <Restrictions>O</Restrictions>
   <UID>Rom_orbital_cannons_mk3</UID>
-  <IconTexturePath>Modules/orbital_cannons_mk3</IconTexturePath>
+  <IconTexturePath>Modules/orbc_romulan_4</IconTexturePath>
   <Mass>50000</Mass>
-  <HealthMax>28496</HealthMax>
-  <Description>A battery for a Praetorate station.</Description>
+  <HealthMax>38612</HealthMax>
+  <Description>A battery for a Praetorate station. Of the Romulan orbital cannon weapons, it is the cheapest for its size and has the fastest shots, but is the frailest for its size.</Description>
   
   
   <PowerDraw>40</PowerDraw>
@@ -47,7 +47,7 @@
   <PowerStoreMax>0</PowerStoreMax>
   
   <!-- for Weapons -->
-  <WeaponType>Rom_orbital_cannons_mk3</WeaponType>
+  <WeaponType>orbital_cannons_mk3</WeaponType>
   <FieldOfFire>360</FieldOfFire>
   <OrdinanceCapacity>0</OrdinanceCapacity>
   

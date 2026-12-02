@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema"> 
   <Version>2</Version>
   <UID>Colonization</UID>
@@ -26,27 +26,23 @@
   </ModulesUnlocked>
   <TroopsUnlocked>
   <UnlockedTroop>
-      <Name>dominion</Name>
+      <Name>Jem'Hadar Soldier</Name>
       <Type>dominion</Type>
     </UnlockedTroop>
   <UnlockedTroop>
-      <Name>vulcan</Name>
+      <Name>Vulcan Security Guard</Name>
       <Type>vulcan</Type>
     </UnlockedTroop>
   <UnlockedTroop>
-      <Name>Species8472</Name>
-      <Type>Species8472</Type>
-    </UnlockedTroop>
-  <UnlockedTroop>
-      <Name>Cardassia</Name>
+      <Name>Cardassian Guard</Name>
       <Type>Cardassia</Type>
     </UnlockedTroop>
   <UnlockedTroop>
-      <Name>FreeBorg</Name>
+      <Name>Liberated Drone</Name>
       <Type>FreeBorg</Type>
     </UnlockedTroop>
   <UnlockedTroop>
-      <Name>Klingon</Name>
+      <Name>Klingon Warrior</Name>
       <Type>Klingon</Type>
     </UnlockedTroop>
     <UnlockedTroop>
@@ -54,11 +50,11 @@
       <Type>Terran</Type>
     </UnlockedTroop>
 	<UnlockedTroop>
-      <Name>Romulan</Name>
+      <Name>Romulan Legionary</Name>
       <Type>Romulan</Type>
     </UnlockedTroop>
 	<UnlockedTroop>
-      <Name>Fed_Security</Name>
+      <Name>Starfleet Security Detail</Name>
       <Type>fed</Type>
     </UnlockedTroop>
     <UnlockedTroop>
@@ -88,6 +84,10 @@
     <UnlockedTroop>
       <Name>Pollop Skroderiders</Name>
       <Type>Pollops</Type>
+    </UnlockedTroop>
+    <UnlockedTroop>
+      <Name>Species8472</Name>
+      <Type>Species8472</Type>
     </UnlockedTroop>
   </TroopsUnlocked>
   <BuildingsUnlocked>

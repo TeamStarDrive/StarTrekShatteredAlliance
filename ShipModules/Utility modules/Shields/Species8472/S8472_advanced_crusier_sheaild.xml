@@ -1,4 +1,4 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <DroneModule>false</DroneModule>
   <FighterModule>false</FighterModule>
@@ -40,11 +40,11 @@
   <DescriptionIndex>64049</DescriptionIndex>
 
   <!-- for shield items -->
-  <ShieldPowerMax>65000</ShieldPowerMax>
+  <ShieldPowerMax>48750</ShieldPowerMax>
   <ShieldRechargeDelay>13</ShieldRechargeDelay>
-  <ShieldRechargeRate>1092.5</ShieldRechargeRate>
+  <ShieldRechargeRate>712.5</ShieldRechargeRate>
   <ShieldRadius>270</ShieldRadius>
-  <ShieldRechargeCombatRate>450</ShieldRechargeCombatRate>
+  <ShieldRechargeCombatRate>337.5</ShieldRechargeCombatRate>
   <ShieldEnergyResist>0.68</ShieldEnergyResist>
   <ShieldBeamResist>0.60</ShieldBeamResist>
   <ShieldKineticResist>-0.20</ShieldKineticResist>

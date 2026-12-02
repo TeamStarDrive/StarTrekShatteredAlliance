@@ -4,7 +4,7 @@
   <UID>cardasian_prototype_beam</UID> 
   <Version>2</Version>
   <OffPowerMod>0.35</OffPowerMod>
-  <Cost>111</Cost>
+  <Cost>131</Cost>
   <!-- Tech Level Used by AI for Upgrading Ships -->
   <TechLevel>5</TechLevel>
 
@@ -12,7 +12,7 @@
   <!-- common traits shared by all ship modules -->
   <XSize>4</XSize>
   <YSize>4</YSize>
-  <ModuleType>Turret</ModuleType>
+  <ModuleType>MainGun</ModuleType>
   <Name>Cardassian Prototype Disruptor Array</Name>
   <Restrictions>O</Restrictions>
 
@@ -25,7 +25,7 @@
 
   <!-- Mass and Health -->
   <Mass>8</Mass>
-  <HealthMax>10886</HealthMax>
+  <HealthMax>25920</HealthMax>
 
   <!-- Power Drawn -->
   <PowerDraw>5</PowerDraw>
@@ -35,7 +35,7 @@
   <FieldOfFire>60</FieldOfFire>
 
   <!-- Description -->
-  <Description>A trial array built for the Central Command's testing yards. Hand-tuned, and not yet ready for the line.</Description>
+  <Description>A trial array built for the Central Command's testing yards. Hand-tuned, and not yet ready for the line. Of the Cardassian beam weapons, it hits the hardest and fires the fastest, but is the frailest for its size.</Description>
   
 
 </ShipModule>

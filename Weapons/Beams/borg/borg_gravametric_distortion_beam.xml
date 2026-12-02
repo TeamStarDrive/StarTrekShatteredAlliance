@@ -1,6 +1,5 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-  <!-- DamageAmount x0.75 applied -->
 
   <Tag_Beam>true</Tag_Beam>
 
@@ -17,16 +16,13 @@
   <!-- name of XACT audio cue to play on firing this weapon -->
 
 
-  <FireCueName>st_borg_beam_holding</FireCueName>
-
-
-  <ToggleSoundName>st_borg_beam_holding</ToggleSoundName>
+  <ToggleSoundName>sd_weapon_beam_fusion_med</ToggleSoundName>
   
   
   <!-- Projectile Information -->
-  <BeamTexture>vul_phaser</BeamTexture>
+  <BeamTexture>beam_greenA</BeamTexture>
   <EffectVsArmor>1.00</EffectVsArmor>
-  <DamageAmount>217.5</DamageAmount>
+  <DamageAmount>290</DamageAmount>
   <BeamThickness>25</BeamThickness>
   <BeamPowerCostPerSecond>3050</BeamPowerCostPerSecond>
   <WeaponRotation>2</WeaponRotation>

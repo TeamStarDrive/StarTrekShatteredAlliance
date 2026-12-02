@@ -27,7 +27,31 @@
   	</UnlockedMod>
   	<UnlockedMod>
   	  <ModuleUID>starbase_sheailds</ModuleUID>
+  	  <Type>Draylok</Type>
+  	</UnlockedMod>
+  	<UnlockedMod>
+  	  <ModuleUID>starbase_sheailds</ModuleUID>
+  	  <Type>Kulrathi</Type>
+  	</UnlockedMod>
+  	<UnlockedMod>
+  	  <ModuleUID>starbase_sheailds</ModuleUID>
+  	  <Type>Opteris</Type>
+  	</UnlockedMod>
+  	<UnlockedMod>
+  	  <ModuleUID>starbase_sheailds</ModuleUID>
+  	  <Type>Pollops</Type>
+  	</UnlockedMod>
+  	<UnlockedMod>
+  	  <ModuleUID>starbase_sheailds</ModuleUID>
+  	  <Type>Ralyeh</Type>
+  	</UnlockedMod>
+  	<UnlockedMod>
+  	  <ModuleUID>starbase_sheailds</ModuleUID>
   	  <Type>Remnant</Type>
+  	</UnlockedMod>
+  	<UnlockedMod>
+  	  <ModuleUID>starbase_sheailds</ModuleUID>
+  	  <Type>Revoran</Type>
   	</UnlockedMod>
   	<UnlockedMod>
   	  <ModuleUID>starbase_sheailds</ModuleUID>
@@ -65,6 +89,10 @@
   	  <ModuleUID>Vul_starbase_sheailds</ModuleUID>
   	  <Type>vulcan</Type>
   	</UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_starbase_sheailds</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
   	<UnlockedMod>
   	  <ModuleUID>Bor_starbase_sheailds</ModuleUID>
   	  <Type>FreeBorg</Type>

@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UID>IG_NeutronGun</UID>
+  <Version>2</Version>
+  <OffPowerMod>0.35</OffPowerMod>
+  <Cost>108</Cost>
+  <TechLevel>4</TechLevel>
+  <XSize>3</XSize>
+  <YSize>6</YSize>
+  <ModuleType>Turret</ModuleType>
+  <Name>Neutron Gun</Name>
+  <Restrictions>O</Restrictions>
+  <IconTexturePath>Modules/IG_NeutronGun</IconTexturePath>
+  <NameIndex>64128</NameIndex>
+  <DescriptionIndex>64129</DescriptionIndex>
+  <Mass>23</Mass>
+  <HealthMax>21000</HealthMax>
+  <PowerDraw>12</PowerDraw>
+  <WeaponType>IG_NeutronGun</WeaponType>
+  <FieldOfFire>60</FieldOfFire>
+  <Description>The Neutron Gun is an improvement on the Ion Gun. It fires neutral particles instead of charged ions, which improves beam cohesion and fire rate.</Description>
+</ShipModule>

@@ -12,7 +12,7 @@
   <!-- common traits shared by all ship modules -->
   <XSize>3</XSize>
   <YSize>4</YSize>
-  <ModuleType>Turret</ModuleType>
+  <ModuleType>MainGun</ModuleType>
   <Name>particalPhasor_beam_mk3</Name>
   <Restrictions>O</Restrictions>
 

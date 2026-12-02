@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema">
+  <Version>2</Version>
+  <UID>ig_ion_gun</UID>
+  <TechnologyType>ShipWeapons</TechnologyType>
+  <Cost>4200</Cost>
+  <NameIndex>64140</NameIndex>
+  <DescriptionIndex>64141</DescriptionIndex>
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>ig_neutron_gun</UID>
+    </LeadsToTech>
+  </LeadsTo>
+  <ModulesUnlocked>
+    <UnlockedMod>
+      <ModuleUID>IG_IonGun</ModuleUID>
+    </UnlockedMod>
+  </ModulesUnlocked>
+  <BuildingsUnlocked />
+  <BonusUnlocked />
+  <TroopsUnlocked />
+  <HullsUnlocked />
+</Technology>

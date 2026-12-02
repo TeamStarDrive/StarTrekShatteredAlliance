@@ -1,4 +1,4 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
     <Cost>28</Cost>
     <FighterModule>false</FighterModule>
@@ -20,13 +20,13 @@
     <DescriptionIndex>64031</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>63</Mass>
-    <HealthMax>60912</HealthMax>
+    <HealthMax>91368</HealthMax>
     <RepairDifficulty>0.5</RepairDifficulty>
     <Deflection>0</Deflection>                
     <!-- Armor resistance -->
     <KineticResist>0.08</KineticResist>
-    <BeamResist>0</BeamResist>
-    <EnergyResist>0</EnergyResist>    
+    <BeamResist>0.403</BeamResist>
+    <EnergyResist>0.403</EnergyResist>    
     <PlasmaResist>0</PlasmaResist>
     <ExplosiveResist>0.16</ExplosiveResist>
 
@@ -34,4 +34,5 @@
     <Description>Many thin layers of living tissue, each one sealing the wound beneath it. Heavier fittings protect more but weigh more. Living tissue: it slowly grows back while the ship is alive, and repairs easily.</Description>
     <APResist>1</APResist>    
   <Regenerate>121.8</Regenerate>
+  <EMPProtection>450</EMPProtection>
 </ShipModule>

@@ -23,7 +23,31 @@
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>TRANSPHASIC_OWP_SHEAILD</ModuleUID>
+      <Type>Draylok</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>TRANSPHASIC_OWP_SHEAILD</ModuleUID>
+      <Type>Kulrathi</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>TRANSPHASIC_OWP_SHEAILD</ModuleUID>
+      <Type>Opteris</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>TRANSPHASIC_OWP_SHEAILD</ModuleUID>
+      <Type>Pollops</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>TRANSPHASIC_OWP_SHEAILD</ModuleUID>
+      <Type>Ralyeh</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>TRANSPHASIC_OWP_SHEAILD</ModuleUID>
       <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>TRANSPHASIC_OWP_SHEAILD</ModuleUID>
+      <Type>Revoran</Type>
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>TRANSPHASIC_OWP_SHEAILD</ModuleUID>
@@ -60,6 +84,10 @@
     <UnlockedMod>
       <ModuleUID>Vul_TRANSPHASIC_OWP_SHEAILD</ModuleUID>
       <Type>vulcan</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_TRANSPHASIC_OWP_SHEAILD</ModuleUID>
+      <Type>Species8472</Type>
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>Bor_TRANSPHASIC_OWP_SHEAILD</ModuleUID>

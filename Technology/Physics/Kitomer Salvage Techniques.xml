@@ -4,6 +4,7 @@
   <UID>Kitomer Salvage Techniques</UID>
   <TechnologyType>General</TechnologyType>
   <Cost>1200</Cost>
+  <Secret>true</Secret>
   <NameIndex>40202</NameIndex>
   <DescriptionIndex>40203</DescriptionIndex>
   <LeadsTo />

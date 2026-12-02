@@ -1,4 +1,4 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <DroneModule>false</DroneModule>
   <FighterModule>false</FighterModule>
@@ -12,7 +12,7 @@
   <FreighterModule>false</FreighterModule>
   <PlatformModule>true</PlatformModule>
   <StationModule>true</StationModule>
-  <Cost>374</Cost>
+  <Cost>288</Cost>
   <RepairDifficulty>9</RepairDifficulty>
   
   <!-- common traits shared by all ship modules -->
@@ -24,11 +24,11 @@
 
   <Restrictions>IO</Restrictions>
   <Name>Romulan Listening Post Emitter</Name>
-  <IconTexturePath>Modules/small_station_sheaild_mk1</IconTexturePath>
+  <IconTexturePath>Modules/orbs_romulan_4</IconTexturePath>
   <Mass>9000</Mass>
-  <HealthMax>41467</HealthMax>
+  <HealthMax>56188</HealthMax>
   
-  <Description>A shield emitter for a listening post, whose first job is to be forgotten. Strong protection against kinetic rounds, beams, energy fire and plasma.</Description>
+  <Description>A shield emitter for a listening post, whose first job is to be forgotten. Strong protection against kinetic rounds, beams, energy fire and plasma. Of the Romulan station shields, size for size, it draws the least power and is the cheapest to build, but holds the least energy.</Description>
   
   
   <PowerDraw>900</PowerDraw>
@@ -37,18 +37,15 @@
   <DescriptionIndex>30691</DescriptionIndex>
 
   <!-- for shield items -->
-  <ShieldPowerMax>605000</ShieldPowerMax>
+  <ShieldPowerMax>550000</ShieldPowerMax>
   <ShieldRechargeDelay>10</ShieldRechargeDelay>
   <ShieldRechargeRate>1200</ShieldRechargeRate>
   <ShieldRadius>340</ShieldRadius>
   <ShieldRechargeCombatRate>600</ShieldRechargeCombatRate>
-  <ShieldEnergyResist>0.45</ShieldEnergyResist>
-  <ShieldBeamResist>0.45</ShieldBeamResist>
+  <ShieldEnergyResist>0.39</ShieldEnergyResist>
+  <ShieldBeamResist>0.39</ShieldBeamResist>
   <ShieldKineticResist>0.39</ShieldKineticResist>
   <PlasmaResist>0.43</PlasmaResist>
   <Deflection>200</Deflection>
   <ShieldKineticResist>0.6</ShieldKineticResist>
-  <ShieldPlasmaResist>0.312</ShieldPlasmaResist>
-  <ShieldExplosiveResist>0.06</ShieldExplosiveResist>
-  <ShieldDeflection>500</ShieldDeflection>
 </ShipModule>

@@ -9,6 +9,9 @@
   <DescriptionIndex>5084</DescriptionIndex>
   <LeadsTo>
     <LeadsToTech>
+      <UID>Xeno Hull Studies</UID>
+    </LeadsToTech>
+    <LeadsToTech>
       <UID>legendery tech</UID>
     </LeadsToTech>
   </LeadsTo>

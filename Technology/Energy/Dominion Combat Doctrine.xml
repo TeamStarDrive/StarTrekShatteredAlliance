@@ -4,6 +4,7 @@
   <UID>Dominion Combat Doctrine</UID>
   <TechnologyType>General</TechnologyType>
   <Cost>1500</Cost>
+  <Secret>true</Secret>
   <NameIndex>40190</NameIndex>
   <DescriptionIndex>40191</DescriptionIndex>
   <LeadsTo />

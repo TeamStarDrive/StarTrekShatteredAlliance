@@ -147,36 +147,15 @@
       <ShipType>Cordrazine</ShipType>
     </UnlockedHull>
     <UnlockedHull>
-      <Name>Ralyeh/Missionary</Name>
-      <ShipType>Ralyeh</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Opteris/Worker</Name>
-      <ShipType>Opteris</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Kulrathi/Razor</Name>
-      <ShipType>Kulrathi</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
       <Name>Vulfen/Type III</Name>
       <ShipType>Vulfen</ShipType>
     </UnlockedHull>
     <UnlockedHull>
-      <Name>Pollops/Thicket</Name>
-      <ShipType>Pollops</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Draylok/Crescent</Name>
-      <ShipType>Draylok</ShipType>
-    </UnlockedHull>
-  
-    <UnlockedHull>
-      <Name>Species8472/S8472_Fighter</Name>
+      <Name>Species8472/S8472_Patrol</Name>
       <ShipType>Species8472</ShipType>
     </UnlockedHull>
     <UnlockedHull>
-      <Name>Species8472/S8472_Patrol</Name>
+      <Name>Species8472/S8472_Raider</Name>
       <ShipType>Species8472</ShipType>
     </UnlockedHull>
   </HullsUnlocked>

@@ -10,12 +10,9 @@
   <IconPath>icons_techroot_physics</IconPath>
   <LeadsTo>
     <LeadsToTech>
-      <UID>FusionReactor</UID>
-    </LeadsToTech>
-    <LeadsToTech>
       <UID>Durability</UID>
     </LeadsToTech>
-	<LeadsToTech>
+    <LeadsToTech>
       <UID>Nanoweave Metallurgy</UID>
     </LeadsToTech>
     <LeadsToTech>

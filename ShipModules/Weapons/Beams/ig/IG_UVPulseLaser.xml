@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UID>IG_UVPulseLaser</UID>
+  <Version>2</Version>
+  <OffPowerMod>0.35</OffPowerMod>
+  <Cost>100</Cost>
+  <TechLevel>3</TechLevel>
+  <XSize>2</XSize>
+  <YSize>5</YSize>
+  <ModuleType>Turret</ModuleType>
+  <Name>UV Pulse Laser</Name>
+  <Restrictions>O</Restrictions>
+  <IconTexturePath>Modules/IG_UVPulseLaser</IconTexturePath>
+  <NameIndex>64124</NameIndex>
+  <DescriptionIndex>64125</DescriptionIndex>
+  <Mass>18</Mass>
+  <HealthMax>17120</HealthMax>
+  <PowerDraw>10</PowerDraw>
+  <WeaponType>IG_UVPulseLaser</WeaponType>
+  <FieldOfFire>45</FieldOfFire>
+  <Description>This is the most powerful laser available. It is the Pulse Laser upgraded with the UV focusing system.</Description>
+</ShipModule>

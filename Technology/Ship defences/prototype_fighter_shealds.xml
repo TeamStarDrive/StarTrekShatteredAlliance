@@ -81,10 +81,6 @@
         <ModuleUID>Car_prototype_fighter_shealds</ModuleUID>
         <Type>Cardassia</Type>
       </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>S8472_prototype_fighter_shealds</ModuleUID>
-      <Type>Species8472</Type>
-    </UnlockedMod>
       <UnlockedMod>
         <ModuleUID>Dom_prototype_fighter_shealds</ModuleUID>
         <Type>dominion</Type>
@@ -97,6 +93,10 @@
         <ModuleUID>Bor_prototype_fighter_shealds</ModuleUID>
         <Type>FreeBorg</Type>
       </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_prototype_fighter_shealds</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />
   <BonusUnlocked />

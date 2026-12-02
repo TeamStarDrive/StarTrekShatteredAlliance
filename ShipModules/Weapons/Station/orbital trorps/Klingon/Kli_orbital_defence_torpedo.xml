@@ -1,4 +1,4 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <DroneModule>false</DroneModule>
   <FighterModule>false</FighterModule>
@@ -12,7 +12,7 @@
   <PlatformModule>true</PlatformModule>
   <StationModule>true</StationModule>
   
-  <Cost>68</Cost>
+  <Cost>50</Cost>
   <TechLevel>2</TechLevel>
   <!-- common traits shared by all ship modules -->
   <XSize>3</XSize>
@@ -23,10 +23,10 @@
   <UID>Kli_orbital_defence_torpedo</UID> 
   <Version>2</Version>
 
-  <IconTexturePath>Modules/orbital_defence_torpedo</IconTexturePath>
+  <IconTexturePath>Modules/orbt_klingon_1</IconTexturePath>
   <Mass>19500</Mass>
-  <HealthMax>23998</HealthMax>
-  <Description>A fixed torpedo tube for a garrison.</Description>
+  <HealthMax>50500</HealthMax>
+  <Description>A fixed torpedo tube for a garrison. Of the Klingon orbital torpedo weapons, it fires the fastest and is the sturdiest for its size, but hits the softest.</Description>
   
   
   <PowerDraw>5</PowerDraw>
@@ -48,7 +48,7 @@
   <PowerStoreMax>0</PowerStoreMax>
 
   <!-- for Weapons -->
-  <WeaponType>Kli_orbital_defence_torpedo</WeaponType>
+  <WeaponType>orbital_defence_torpedo</WeaponType>
   <OrdinanceCapacity>1000</OrdinanceCapacity>
   <FieldOfFire>360</FieldOfFire>
 

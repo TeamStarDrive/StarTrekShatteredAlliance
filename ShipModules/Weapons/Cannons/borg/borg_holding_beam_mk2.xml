@@ -1,10 +1,10 @@
 ﻿<?xml version="1.0"?>
 <ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
-  <Cost>103</Cost>
+  <Cost>90</Cost>
   <TechLevel>3</TechLevel>
   <!-- common traits shared by all ship modules -->
-  <ModuleType>Turret</ModuleType>
+  <ModuleType>MainGun</ModuleType>
   <XSize>3</XSize>
   <YSize>3</YSize>
   <Name>Borg Shield-Draining Tractor Beam</Name>
@@ -14,7 +14,7 @@
 
   <IconTexturePath>Modules/borg_holding_beam_mk2</IconTexturePath>
   <Mass>35</Mass>
-  <HealthMax>17683</HealthMax>
+  <HealthMax>15760</HealthMax>
   <Description>A tractor beam tuned to drain the shields of the ship it holds, even a Galaxy-class ship.</Description>
   <CrewRequired>12</CrewRequired>
   

@@ -112,18 +112,6 @@
       <ShipType>fed</ShipType>
     </UnlockedHull>
     <UnlockedHull>
-      <Name>Kulrathi/Ravager</Name>
-      <ShipType>Kulrathi</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Ralyeh/Sceptre</Name>
-      <ShipType>Ralyeh</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Opteris/Hiver</Name>
-      <ShipType>Opteris</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
       <Name>Vulfen/Type XIII</Name>
       <ShipType>Vulfen</ShipType>
     </UnlockedHull>
@@ -132,14 +120,9 @@
       <ShipType>Cordrazine</ShipType>
     </UnlockedHull>
     <UnlockedHull>
-      <Name>Pollops/Corpse Flower</Name>
-      <ShipType>Pollops</ShipType>
+      <Name>Species8472/S8472_Battleship</Name>
+      <ShipType>Species8472</ShipType>
     </UnlockedHull>
-    <UnlockedHull>
-      <Name>Draylok/Warbird</Name>
-      <ShipType>Draylok</ShipType>
-    </UnlockedHull>
-  
     <UnlockedHull>
       <Name>Species8472/S8472_Battlecruiser</Name>
       <ShipType>Species8472</ShipType>

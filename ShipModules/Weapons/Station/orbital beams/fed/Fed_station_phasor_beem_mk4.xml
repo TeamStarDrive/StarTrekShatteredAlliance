@@ -1,4 +1,4 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <DroneModule>false</DroneModule>
   <FighterModule>false</FighterModule>
@@ -14,7 +14,7 @@
   <UID>Fed_station_phasor_beem_mk4</UID> 
   <Version>2</Version>
   <OffPowerMod>0.35</OffPowerMod>
-  <Cost>61</Cost>
+  <Cost>51</Cost>
   <PlatformModule>true</PlatformModule>
   <StationModule>true</StationModule>
   <!-- Tech Level Used by AI for Upgrading Ships -->
@@ -28,7 +28,7 @@
   <Name>Fed_station_phasor_beem_mk4</Name>
   <Restrictions>O</Restrictions>
 
-  <IconTexturePath>Modules/station_phasor_beem_mk4</IconTexturePath>3
+  <IconTexturePath>Modules/orbr_fed_4</IconTexturePath>3
 
 
   <NameIndex>30784</NameIndex>
@@ -37,7 +37,7 @@
 
   <!-- Mass and Health -->
   <Mass>19120</Mass>
-  <HealthMax>108151</HealthMax>
+  <HealthMax>65120</HealthMax>
 
   <!-- Power Drawn -->
   <PowerDraw>9</PowerDraw>
@@ -47,7 +47,7 @@
   <FieldOfFire>180</FieldOfFire>
 
   <!-- Description -->
-  <Description>The heavy lance of the Federation's defence grid, focused through a rotating phase discriminator.</Description>
+  <Description>The heavy lance of the Federation's defence grid, focused through a rotating phase discriminator. Of the Starfleet orbital beam weapons, it hits the hardest and reaches the farthest, but is the frailest for its size.</Description>
   
 
 </ShipModule>

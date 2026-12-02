@@ -1,4 +1,4 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
     <Cost>35</Cost>
     <FighterModule>false</FighterModule>
@@ -20,13 +20,13 @@
     <DescriptionIndex>64037</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>72</Mass>
-    <HealthMax>85530</HealthMax>
+    <HealthMax>128295</HealthMax>
     <RepairDifficulty>0.5</RepairDifficulty>
     <Deflection>0</Deflection>                  
     <!-- Armor resistance -->
     <KineticResist>0.10</KineticResist>
-    <EnergyResist>0</EnergyResist>  
-    <BeamResist>0</BeamResist>
+    <EnergyResist>0.477</EnergyResist>  
+    <BeamResist>0.477</BeamResist>
     <ExplosiveResist>0.20</ExplosiveResist>      
     <PlasmaResist>0</PlasmaResist>
 
@@ -34,4 +34,5 @@
     <Description>Scales of grown crystal that scatter energy across the hull. Heavier fittings protect more but weigh more. Living tissue: it slowly grows back while the ship is alive, and repairs easily.</Description>
     <APResist>2</APResist>
   <Regenerate>171.1</Regenerate>
+  <EMPProtection>450</EMPProtection>
 </ShipModule>

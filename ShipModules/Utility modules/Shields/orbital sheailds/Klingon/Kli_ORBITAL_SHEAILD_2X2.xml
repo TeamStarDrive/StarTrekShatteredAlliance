@@ -1,4 +1,4 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <DroneModule>false</DroneModule>
   <FighterModule>false</FighterModule>
@@ -11,7 +11,7 @@
   <FreighterModule>false</FreighterModule>
   <PlatformModule>true</PlatformModule>
   <StationModule>true</StationModule>
-  <Cost>119</Cost>
+  <Cost>88</Cost>
   <RepairDifficulty>6</RepairDifficulty>
   
   <!-- common traits shared by all ship modules -->
@@ -23,11 +23,11 @@
 
   <Restrictions>IO</Restrictions>
   <Name>Klingon Outpost Deflector Generator</Name>
-  <IconTexturePath>Modules/ORBITAL_SHEAILD_2X2</IconTexturePath>
+  <IconTexturePath>Modules/orbs_klingon_1</IconTexturePath>
   <Mass>5000</Mass>
-  <HealthMax>21949</HealthMax>
+  <HealthMax>46188</HealthMax>
   
-  <Description>A deflector generator for outposts on the frontier. Strong protection against kinetic rounds, beams, energy fire and plasma.</Description>
+  <Description>A deflector generator for outposts on the frontier. Strong protection against kinetic rounds, beams, energy fire and plasma. Of the Klingon platform shields, size for size, it holds the most energy and recharges the fastest, but covers the narrowest area.</Description>
   
   
   <PowerDraw>100</PowerDraw>
@@ -36,15 +36,14 @@
   <DescriptionIndex>30647</DescriptionIndex>
 
   <!-- for shield items -->
-  <ShieldPowerMax>54000</ShieldPowerMax>
+  <ShieldPowerMax>60000</ShieldPowerMax>
   <ShieldRechargeDelay>5</ShieldRechargeDelay>
-  <ShieldRechargeRate>1760</ShieldRechargeRate>
+  <ShieldRechargeRate>2200</ShieldRechargeRate>
   <ShieldRadius>90</ShieldRadius>
-  <ShieldRechargeCombatRate>320</ShieldRechargeCombatRate>
+  <ShieldRechargeCombatRate>400</ShieldRechargeCombatRate>
   <ShieldEnergyResist>0.39</ShieldEnergyResist>
   <ShieldBeamResist>0.39</ShieldBeamResist>
   <ShieldKineticResist>0.37</ShieldKineticResist>
   <PlasmaResist>1.03</PlasmaResist>
   <Deflection>90</Deflection>
-  <ShieldPlasmaResist>0.296</ShieldPlasmaResist>
 </ShipModule>

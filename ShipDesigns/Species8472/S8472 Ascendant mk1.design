@@ -13,7 +13,7 @@ IsShipyard=false
 IsOrbitalDefense=false
 IsCarrierOnly=false
 # Maps module UIDs to Index, first UID has index 0
-ModuleUIDs=SteelArmorSmall;SteelArmorMed;WarpEngine_1x1;Internal Bulkhead;Bridge;Cockpit;NuclearReactorSmall;NuclearReactorMed;LaserBeamTurret2x2;energy_torpedo_mk1;Shield_1KW;BasicFuelCell;Engine;Maneuvering_Thruster_1x1
+ModuleUIDs=S8472_SteelArmorSmall;S8472_SteelArmorMed;WarpEngine_1x1;Internal Bulkhead;Bridge;Cockpit;NuclearReactorSmall;NuclearReactorMed;LaserBeamTurret2x2;HeavyLaserCannon;S8472_Shield_1KW;BasicFuelCell;Engine;Maneuvering_Thruster_1x1
 Modules=1544
 # gridX,gridY;moduleUIDIndex;sizeX,sizeY;turretAngle;moduleRot;hangarShipUID
 0,0;0

@@ -4,7 +4,7 @@
   <UID>ADVANCED_cardasian_prototype_beam</UID> 
   <Version>2</Version>
   <OffPowerMod>0.35</OffPowerMod>
-  <Cost>120</Cost>
+  <Cost>141</Cost>
   <!-- Tech Level Used by AI for Upgrading Ships -->
   <TechLevel>6</TechLevel>
 
@@ -12,7 +12,7 @@
   <!-- common traits shared by all ship modules -->
   <XSize>4</XSize>
   <YSize>4</YSize>
-  <ModuleType>Turret</ModuleType>
+  <ModuleType>MainGun</ModuleType>
   <Name>Cardassian Advanced Prototype Disruptor Array</Name>
   <Restrictions>O</Restrictions>
 
@@ -25,7 +25,7 @@
 
   <!-- Mass and Health -->
   <Mass>80</Mass>
-  <HealthMax>12566</HealthMax>
+  <HealthMax>29920</HealthMax>
 
   <!-- Power Drawn -->
   <PowerDraw>7</PowerDraw>
@@ -35,7 +35,7 @@
   <FieldOfFire>60</FieldOfFire>
 
   <!-- Description -->
-  <Description>An experimental array that pushes the rapid nadion effect of Cardassian disruptors past its normal limit.</Description>
+  <Description>An experimental array that pushes the rapid nadion effect of Cardassian disruptors past its normal limit. Of the Cardassian beam weapons, it reaches the farthest and fires the fastest.</Description>
   
 
 </ShipModule>

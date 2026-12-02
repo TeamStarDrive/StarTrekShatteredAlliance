@@ -12,7 +12,7 @@
   <!-- common traits shared by all ship modules -->
   <XSize>2</XSize>
   <YSize>1</YSize>
-  <ModuleType>Turret</ModuleType>
+  <ModuleType>MainGun</ModuleType>
   <Name>Dart Lash</Name>
   <Restrictions>O</Restrictions>
 

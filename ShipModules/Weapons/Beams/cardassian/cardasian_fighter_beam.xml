@@ -4,7 +4,7 @@
   <UID>cardasian_fighter_beam</UID> 
   <Version>2</Version>
   <OffPowerMod>0.35</OffPowerMod>
-  <Cost>43</Cost>
+  <Cost>51</Cost>
   <!-- Tech Level Used by AI for Upgrading Ships -->
   <TechLevel>4</TechLevel>
 
@@ -12,7 +12,7 @@
   <!-- common traits shared by all ship modules -->
   <XSize>2</XSize>
   <YSize>1</YSize>
-  <ModuleType>Turret</ModuleType>
+  <ModuleType>MainGun</ModuleType>
   <Name>Cardassian Fighter Disruptor Array</Name>
   <Restrictions>O</Restrictions>
 
@@ -25,7 +25,7 @@
 
   <!-- Mass and Health -->
   <Mass>8</Mass>
-  <HealthMax>4166</HealthMax>
+  <HealthMax>9920</HealthMax>
 
   <!-- Power Drawn -->
   <PowerDraw>5</PowerDraw>
@@ -35,7 +35,7 @@
   <FieldOfFire>45</FieldOfFire>
 
   <!-- Description -->
-  <Description>Light disruptor array for Hideki-pattern fighters. Disruptors break down the target's molecular bonds, and this one does it from a small hull.</Description>
+  <Description>Light disruptor array for Hideki-pattern fighters. Disruptors break down the target's molecular bonds, and this one does it from a small hull. Of the Cardassian beam weapons, it fires the fastest and is the sturdiest for its size, but has the shortest reach.</Description>
   
 
 </ShipModule>

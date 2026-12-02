@@ -1,10 +1,10 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <UID>power_drain_phasor_beam_4x4</UID> 
   <Version>2</Version>
   <OffPowerMod>0.35</OffPowerMod>
-  <Cost>156</Cost>
+  <Cost>130</Cost>
   <!-- Tech Level Used by AI for Upgrading Ships -->
   <TechLevel>4</TechLevel>
 
@@ -25,7 +25,7 @@
 
   <!-- Mass and Health -->
   <Mass>28</Mass>
-  <HealthMax>21790</HealthMax>
+  <HealthMax>40192</HealthMax>
 
   <!-- Power Drawn -->
   <PowerDraw>15</PowerDraw>
@@ -35,7 +35,7 @@
   <FieldOfFire>90</FieldOfFire>
 
   <!-- Description -->
-  <Description>A heavy phaser lance tuned to overload a target's power grid rather than burn its hull.</Description>
+  <Description>A heavy phaser lance tuned to overload a target's power grid rather than burn its hull. Of the Starfleet beam weapons, it fires the fastest and does the most to armour, but has the shortest reach.</Description>
   
 
 </ShipModule>

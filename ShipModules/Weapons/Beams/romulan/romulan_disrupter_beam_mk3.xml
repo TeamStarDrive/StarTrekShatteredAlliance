@@ -4,7 +4,7 @@
   <UID>romulan_disrupter_beam_mk3</UID> 
   <Version>2</Version>
   <OffPowerMod>0.35</OffPowerMod>
-  <Cost>157</Cost>
+  <Cost>121</Cost>
   <!-- Tech Level Used by AI for Upgrading Ships -->
   <TechLevel>4</TechLevel>
 
@@ -12,7 +12,7 @@
   <!-- common traits shared by all ship modules -->
   <XSize>2</XSize>
   <YSize>4</YSize>
-  <ModuleType>Turret</ModuleType>
+  <ModuleType>MainGun</ModuleType>
   <Name>Romulan Disruptor Beam Mk3</Name>
   <Restrictions>O</Restrictions>
 
@@ -25,7 +25,7 @@
 
   <!-- Mass and Health -->
   <Mass>28</Mass>
-  <HealthMax>16498</HealthMax>
+  <HealthMax>20120</HealthMax>
 
   <!-- Power Drawn -->
   <PowerDraw>5</PowerDraw>

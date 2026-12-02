@@ -15,15 +15,15 @@
       <ModuleUID>modulated_phasor</ModuleUID>
       <Type>fed</Type>
     </UnlockedMod>
-	<UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>zero_point_disrupter_beam</ModuleUID>
       <Type>Romulan</Type>
     </UnlockedMod>
-	<UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>trifocused_disrupter_beam</ModuleUID>
       <Type>Klingon</Type>
     </UnlockedMod>
-	<UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>ADVANCED_cardasian_prototype_beam</ModuleUID>
       <Type>Cardassia</Type>
     </UnlockedMod>
@@ -35,43 +35,43 @@
       <ModuleUID>borg_gravametric_distortion_beam</ModuleUID>
       <Type>FreeBorg</Type>
     </UnlockedMod>
-	<UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>particalPhasor_beam_mk5</ModuleUID>
       <Type>Vulfen</Type>
     </UnlockedMod>
-	<UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>particalPhasor_beam_mk5</ModuleUID>
       <Type>Cordrazine</Type>
     </UnlockedMod>
-	<UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>particalPhasor_beam_mk5</ModuleUID>
       <Type>Draylok</Type>
     </UnlockedMod>
-	<UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>particalPhasor_beam_mk5</ModuleUID>
       <Type>Kulrathi</Type>
     </UnlockedMod>
-	<UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>particalPhasor_beam_mk5</ModuleUID>
       <Type>Opteris</Type>
     </UnlockedMod>
-	<UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>particalPhasor_beam_mk5</ModuleUID>
       <Type>Pollops</Type>
     </UnlockedMod>
-	<UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>particalPhasor_beam_mk5</ModuleUID>
       <Type>Ralyeh</Type>
     </UnlockedMod>
-	<UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>particalPhasor_beam_mk5</ModuleUID>
       <Type>Terran</Type>
     </UnlockedMod>
-	<UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>vul_particalPhasor_beam_mk5</ModuleUID>
       <Type>vulcan</Type>
     </UnlockedMod>
-	<UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>dom_particalPhasor_beam_mk5</ModuleUID>
       <Type>dominion</Type>
     </UnlockedMod>

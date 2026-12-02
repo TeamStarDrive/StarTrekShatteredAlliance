@@ -1,0 +1,39 @@
+﻿<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  
+  <UID>LaserBeam1x4</UID> 
+  <Version>2</Version>
+
+  <Cost>11</Cost>
+  <!-- Tech Level Used by AI for Upgrading Ships -->
+  <TechLevel>1</TechLevel>
+
+  <!-- common traits shared by all ship modules -->
+  <XSize>1</XSize>
+  <YSize>4</YSize>
+  <ModuleType>MainGun</ModuleType>
+  <Name>Long Laser Beam</Name>
+  <NameIndex>64102</NameIndex>
+  <DescriptionIndex>64103</DescriptionIndex>
+  <Restrictions>O</Restrictions>
+
+  <IconTexturePath>Modules/beamcannon_2x3</IconTexturePath>3
+
+
+  <!-- Mass and Health -->
+  <Mass>28</Mass>
+  <HealthMax>2400</HealthMax>
+
+  <!-- Power Drawn -->
+  <PowerDraw>5</PowerDraw>
+
+  <!-- for Weapons -->
+  
+  <WeaponType>FocusLaserBeam</WeaponType>
+  <FieldOfFire>15</FieldOfFire>
+ <AccuracyPercent>0.28</AccuracyPercent>
+  <!-- Description -->
+  <Description>An early focused laser beam in a long, narrow mount. It is fixed along the ship's keel, so the whole ship must turn to aim it. Light and cheap, with a short reach.</Description>
+  
+
+</ShipModule>

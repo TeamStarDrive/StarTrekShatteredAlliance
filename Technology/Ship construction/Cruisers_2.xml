@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema"> 
   <Version>2</Version>
   <UID>Cruisers_2</UID>
@@ -67,37 +67,7 @@
       <ShipType>Cordrazine</ShipType>
     </UnlockedHull>
     <UnlockedHull>
-      <Name>Draylok/Vulture</Name>
-      <ShipType>Draylok</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Kulrathi/Lancer</Name>
-      <ShipType>Kulrathi</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Opteris/Chitin10</Name>
-      <ShipType>Opteris</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Pollops/Cocoon</Name>
-      <ShipType>Pollops</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Ralyeh/Partizan</Name>
-      <ShipType>Ralyeh</ShipType>
-    </UnlockedHull>
-  
-    <UnlockedHull>
       <Name>Species8472/S8472_Carrier</Name>
-      <ShipType>Species8472</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Species8472/S8472_HeavyCruiser</Name>
-      <ShipType>Species8472</ShipType>
-    </UnlockedHull>
-  
-    <UnlockedHull>
-      <Name>Species8472/S8472_Cruiser2</Name>
       <ShipType>Species8472</ShipType>
     </UnlockedHull>
   </HullsUnlocked>

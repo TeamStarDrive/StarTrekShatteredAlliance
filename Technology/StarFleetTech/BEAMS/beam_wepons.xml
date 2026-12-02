@@ -12,13 +12,16 @@
     <LeadsToTech>
       <UID>beam_wepons_mk2</UID>
     </LeadsToTech>
+    <LeadsToTech>
+      <UID>MassivePhasors</UID>
+    </LeadsToTech>
   </LeadsTo>
   <ModulesUnlocked>
     <UnlockedMod>
       <ModuleUID>cutting_beam</ModuleUID>
       <Type>FreeBorg</Type>
     </UnlockedMod>
-	<UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>Car_DisruptorBeamMk1</ModuleUID>
       <Type>Cardassia</Type>
     </UnlockedMod>
@@ -26,55 +29,55 @@
       <ModuleUID>S8472_DisruptorBeamMk1</ModuleUID>
       <Type>Species8472</Type>
     </UnlockedMod>
-	<UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>Kling_DisruptorBeamMk1</ModuleUID>
       <Type>Klingon</Type>
     </UnlockedMod>
-	<UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>romulan_disrupter_beam</ModuleUID>
       <Type>Romulan</Type>
     </UnlockedMod>
-	<UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>Phasor_Beam_mk1</ModuleUID>
       <Type>fed</Type>
     </UnlockedMod>
-	<UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>particalPhasor_beam_mk1</ModuleUID>
       <Type>Vulfen</Type>
     </UnlockedMod>
-	<UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>particalPhasor_beam_mk1</ModuleUID>
       <Type>Cordrazine</Type>
     </UnlockedMod>
-	<UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>particalPhasor_beam_mk1</ModuleUID>
       <Type>Draylok</Type>
     </UnlockedMod>
-	<UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>particalPhasor_beam_mk1</ModuleUID>
       <Type>Kulrathi</Type>
     </UnlockedMod>
-	<UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>particalPhasor_beam_mk1</ModuleUID>
       <Type>Opteris</Type>
     </UnlockedMod>
-	<UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>particalPhasor_beam_mk1</ModuleUID>
       <Type>Pollops</Type>
     </UnlockedMod>
-	<UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>particalPhasor_beam_mk1</ModuleUID>
       <Type>Ralyeh</Type>
     </UnlockedMod>
-	<UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>particalPhasor_beam_mk1</ModuleUID>
       <Type>Terran</Type>
     </UnlockedMod>
-	<UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>vul_particalPhasor_beam_mk1</ModuleUID>
       <Type>vulcan</Type>
     </UnlockedMod>
-	<UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>dom_particalPhasor_beam_mk1</ModuleUID>
       <Type>dominion</Type>
     </UnlockedMod>

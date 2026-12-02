@@ -23,7 +23,31 @@
 	</UnlockedMod>
 	<UnlockedMod>
 	  <ModuleUID>station_deflector_mk2</ModuleUID>
+	  <Type>Draylok</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>station_deflector_mk2</ModuleUID>
+	  <Type>Kulrathi</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>station_deflector_mk2</ModuleUID>
+	  <Type>Opteris</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>station_deflector_mk2</ModuleUID>
+	  <Type>Pollops</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>station_deflector_mk2</ModuleUID>
+	  <Type>Ralyeh</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>station_deflector_mk2</ModuleUID>
 	  <Type>Remnant</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>station_deflector_mk2</ModuleUID>
+	  <Type>Revoran</Type>
 	</UnlockedMod>
 	<UnlockedMod>
 	  <ModuleUID>station_deflector_mk2</ModuleUID>
@@ -61,6 +85,10 @@
 	  <ModuleUID>Vul_station_deflector_mk2</ModuleUID>
 	  <Type>vulcan</Type>
 	</UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_station_deflector_mk2</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
 	<UnlockedMod>
 	  <ModuleUID>Bor_station_deflector_mk2</ModuleUID>
 	  <Type>FreeBorg</Type>

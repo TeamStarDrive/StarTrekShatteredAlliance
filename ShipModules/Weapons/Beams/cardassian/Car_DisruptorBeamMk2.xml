@@ -4,7 +4,7 @@
   <UID>Car_DisruptorBeamMk2</UID> 
   <Version>2</Version>
   <OffPowerMod>0.35</OffPowerMod>
-  <Cost>94</Cost>
+  <Cost>110</Cost>
   <!-- Tech Level Used by AI for Upgrading Ships -->
   <TechLevel>2</TechLevel>
 
@@ -12,7 +12,7 @@
   <!-- common traits shared by all ship modules -->
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <ModuleType>Turret</ModuleType>
+  <ModuleType>MainGun</ModuleType>
   <Name>Cardassian Disruptor Array Mk2</Name>
   <Restrictions>O</Restrictions>
 
@@ -25,7 +25,7 @@
 
   <!-- Mass and Health -->
   <Mass>8</Mass>
-  <HealthMax>5090</HealthMax>
+  <HealthMax>12120</HealthMax>
 
   <!-- Power Drawn -->
   <PowerDraw>5</PowerDraw>
@@ -35,7 +35,7 @@
   <FieldOfFire>30</FieldOfFire>
 
   <!-- Description -->
-  <Description>The array carried by Galor-class cruisers, the workhorse of the Cardassian fleet.</Description>
+  <Description>The array carried by Galor-class cruisers, the workhorse of the Cardassian fleet. Of the Cardassian beam weapons, it fires the fastest, but does the least to armour.</Description>
   
 
 </ShipModule>

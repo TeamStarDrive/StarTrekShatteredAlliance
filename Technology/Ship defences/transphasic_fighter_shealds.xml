@@ -82,10 +82,6 @@
       <Type>Cardassia</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>S8472_transphasic_fighter_shealds</ModuleUID>
-      <Type>Species8472</Type>
-    </UnlockedMod>
-    <UnlockedMod>
       <ModuleUID>Dom_transphasic_fighter_shealds</ModuleUID>
       <Type>dominion</Type>
     </UnlockedMod>
@@ -96,6 +92,10 @@
     <UnlockedMod>
       <ModuleUID>Bor_transphasic_fighter_shealds</ModuleUID>
       <Type>FreeBorg</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_transphasic_fighter_shealds</ModuleUID>
+      <Type>Species8472</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

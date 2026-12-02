@@ -1,0 +1,21 @@
+﻿Version=1
+HullName=Species8472/S8472_Scout
+VisibleName=Wisp
+Role=scout
+Style=Species8472
+Size=2,7
+MeshOffset=0,0
+IconPath=ShipIcons/S8472_Fighter
+ModelPath=mod Model/Species8472/Species8472_Fighter
+Animated=false
+IsShipyard=false
+IsOrbitalDefense=false
+#Thruster PosX,PosY,PosZ,Scale
+Slots
+___|___
+IO |IO 
+IO |IC 
+IO |IO 
+IO |IO 
+IO |IO 
+E  |E  

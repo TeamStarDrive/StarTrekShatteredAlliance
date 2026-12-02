@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Tag_Beam>true</Tag_Beam>
+  <UID>IG_NeutronGun</UID>
+  <IsBeam>true</IsBeam>
+  <FireDelay>4</FireDelay>
+  <Range>9000</Range>
+  <PowerRequiredToFire>84</PowerRequiredToFire>
+  <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
+  <BeamDuration>4.2</BeamDuration>
+  <ToggleSoundName>sd_weapon_beam_fusion_med</ToggleSoundName>
+  <BeamTexture>ig_neutron</BeamTexture>
+  <EffectVsArmor>1.2</EffectVsArmor>
+  <ShieldPenChance>15</ShieldPenChance>
+  <DamageAmount>42</DamageAmount>
+  <BeamThickness>28</BeamThickness>
+  <BeamPowerCostPerSecond>830</BeamPowerCostPerSecond>
+  <WeaponRotation>1</WeaponRotation>
+  <WeaponType>Energy Beam</WeaponType>
+  <WeaponHitEffect>Beam_Hit_Armor</WeaponHitEffect>
+  <WeaponShieldHitEffect>Beam_Hit_Shield</WeaponShieldHitEffect>
+  <WeaponDeathEffect></WeaponDeathEffect>
+</Weapon>

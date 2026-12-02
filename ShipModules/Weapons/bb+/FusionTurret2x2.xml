@@ -1,4 +1,4 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <UID>FusionTurret2x2</UID> 
@@ -13,13 +13,13 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Turret</ModuleType>
-  <Name>Fusion Beam Turret</Name>
+  <Name>Pulse Laser Turret (2x2)</Name>
   <Restrictions>O</Restrictions>
 
   <IconTexturePath>Modules/fusionbeam_2x2</IconTexturePath>3
 
-  <NameIndex>964</NameIndex>
-  <DescriptionIndex>965</DescriptionIndex>
+  <NameIndex>64170</NameIndex>
+  <DescriptionIndex>64171</DescriptionIndex>
 
 
 
@@ -35,7 +35,7 @@
   <FieldOfFire>90</FieldOfFire>
 
   <!-- Description -->
-  <Description>Fusion particle beams gain increased damage over laser beams but are much less efficient. This particular model is mounted on a swivel to achieve a 45 degree field of fire.</Description>
+  <Description>A compact turret version of the Imperium Pulse Laser. It fires the same rapid pulses, and its small size lets it cover the flanks of light ships.</Description>
   
 
 </ShipModule>

@@ -1,5 +1,4 @@
-﻿<Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-  <!-- DamageAmount x0.75 applied -->
+<Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
  
   <Tag_Kinetic>false</Tag_Kinetic>
   <Tag_Energy>true</Tag_Energy>
@@ -36,14 +35,14 @@
   
   
   <!-- Projectile Information -->
-  <DamageAmount>31500</DamageAmount>
+  <DamageAmount>42000</DamageAmount>
   <MuzzleFlash>Yes</MuzzleFlash>
   <ProjectileSpeed>1800</ProjectileSpeed>
   <ExplosionRadius>100</ExplosionRadius>
 
   <!-- Animation Information -->
-  <Light>Red</Light>
-  <Scale>3.4</Scale>
+  <Light>Green</Light>
+  <Scale>3.0</Scale>
   <Animated>1</Animated>
   <Frames>16</Frames>
   <AnimationPath>borg_torpedo_heavy/borg_torpedo_heavy_cc_</AnimationPath>
@@ -54,12 +53,12 @@
   <ExpColor>Blue_1</ExpColor>
   <DamageRadius>50</DamageRadius>
   
-  <ProjectileTexturePath>projBall_01_red</ProjectileTexturePath>
+  <ProjectileTexturePath>projBall_01_green</ProjectileTexturePath>
   <ModelPath>projBall</ModelPath>
   <WeaponType>Photon Torpedoes</WeaponType>
 
   <FireArc>90</FireArc>
   <DieCue>sd_weapon_rocket_explode_01</DieCue>
-  <FireCueName>st_borg_torpedo_photon</FireCueName>
+  <FireCueName>sd_weapon_pulse_alt15_01</FireCueName>
   <FireDelay>10</FireDelay>
 </Weapon>

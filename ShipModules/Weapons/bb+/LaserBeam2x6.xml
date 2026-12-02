@@ -1,0 +1,39 @@
+﻿<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  
+  <UID>LaserBeam2x6</UID> 
+  <Version>2</Version>
+
+  <Cost>34</Cost>
+  <!-- Tech Level Used by AI for Upgrading Ships -->
+  <TechLevel>1</TechLevel>
+
+  <!-- common traits shared by all ship modules -->
+  <XSize>2</XSize>
+  <YSize>6</YSize>
+  <ModuleType>MainGun</ModuleType>
+  <Name>Spinal Laser Beam</Name>
+  <NameIndex>64106</NameIndex>
+  <DescriptionIndex>64107</DescriptionIndex>
+  <Restrictions>O</Restrictions>
+
+  <IconTexturePath>Modules/beamcannon_2x3</IconTexturePath>3
+
+
+  <!-- Mass and Health -->
+  <Mass>84</Mass>
+  <HealthMax>7200</HealthMax>
+
+  <!-- Power Drawn -->
+  <PowerDraw>5</PowerDraw>
+
+  <!-- for Weapons -->
+  
+  <WeaponType>FocusLaserBeam</WeaponType>
+  <FieldOfFire>15</FieldOfFire>
+ <AccuracyPercent>0.28</AccuracyPercent>
+  <!-- Description -->
+  <Description>An early focused laser beam in a full spinal mount. It is fixed along the ship's keel, so the whole ship must turn to aim it. The sturdiest and heaviest of the early laser beams.</Description>
+  
+
+</ShipModule>

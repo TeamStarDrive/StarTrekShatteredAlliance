@@ -16,6 +16,9 @@
   </LeadsTo>
   <ModulesUnlocked>
     <UnlockedMod>
+      <ModuleUID>PhasorBeam2x5</ModuleUID>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>Phasor_Beam_mk3</ModuleUID>
       <Type>fed</Type>
     </UnlockedMod>

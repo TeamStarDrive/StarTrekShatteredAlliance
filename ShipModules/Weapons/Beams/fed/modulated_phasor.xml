@@ -4,7 +4,7 @@
   <UID>modulated_phasor</UID> 
   <Version>2</Version>
   <OffPowerMod>0.35</OffPowerMod>
-  <Cost>49</Cost>
+  <Cost>41</Cost>
   <!-- Tech Level Used by AI for Upgrading Ships -->
   <TechLevel>4</TechLevel>
 
@@ -12,7 +12,7 @@
   <!-- common traits shared by all ship modules -->
   <XSize>4</XSize>
   <YSize>4</YSize>
-  <ModuleType>Turret</ModuleType>
+  <ModuleType>MainGun</ModuleType>
   <Name>Starfleet Modulated Phaser Array</Name>
   <Restrictions>O</Restrictions>
 
@@ -25,7 +25,7 @@
 
   <!-- Mass and Health -->
   <Mass>28</Mass>
-  <HealthMax>55006</HealthMax>
+  <HealthMax>33120</HealthMax>
 
   <!-- Power Drawn -->
   <PowerDraw>15</PowerDraw>
@@ -35,7 +35,7 @@
   <FieldOfFire>360</FieldOfFire>
 
   <!-- Description -->
-  <Description>A phaser whose pulse is modulated across many frequencies at once, so it finds the gaps in a hull's plating.</Description>
+  <Description>A phaser whose pulse is modulated across many frequencies at once, so it finds the gaps in a hull's plating. Of the Starfleet beam weapons, it hits the hardest and reaches the farthest.</Description>
   
 
 </ShipModule>

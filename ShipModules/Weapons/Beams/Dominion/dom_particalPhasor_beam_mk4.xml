@@ -4,7 +4,7 @@
   <UID>dom_particalPhasor_beam_mk4</UID> 
   <Version>2</Version>
   <OffPowerMod>0.35</OffPowerMod>
-  <Cost>128</Cost>
+  <Cost>131</Cost>
   <!-- Tech Level Used by AI for Upgrading Ships -->
   <TechLevel>5</TechLevel>
 
@@ -12,7 +12,7 @@
   <!-- common traits shared by all ship modules -->
   <XSize>3</XSize>
   <YSize>5</YSize>
-  <ModuleType>Turret</ModuleType>
+  <ModuleType>MainGun</ModuleType>
   <Name>Dominion Battleship Polaron Array</Name>
   <Restrictions>O</Restrictions>
 
@@ -25,7 +25,7 @@
 
   <!-- Mass and Health -->
   <Mass>25</Mass>
-  <HealthMax>20850</HealthMax>
+  <HealthMax>25120</HealthMax>
 
   <!-- Power Drawn -->
   <PowerDraw>10</PowerDraw>
@@ -35,7 +35,7 @@
   <FieldOfFire>45</FieldOfFire>
 
   <!-- Description -->
-  <Description>The main polaron beams of the great Dominion battleships.</Description>
+  <Description>The main polaron beams of the great Dominion battleships. Of the Dominion beam weapons, it fires the slowest.</Description>
   
 
 </ShipModule>

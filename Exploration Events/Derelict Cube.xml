@@ -6,6 +6,7 @@
       <Chance>50</Chance>
       <TitleText>Clean Salvage</TitleText>
       <DescriptionText>The cube is cold and dark. Our engineers cut into the hull and bring out transwarp coils, adaptive armour plating and a data core that is still, impossibly, thinking. Research Borg Technology Analysis to follow this lead up.</DescriptionText>
+      <SecretTechDiscovered>Borg Technology Analysis</SecretTechDiscovered>
       <MoneyGranted>300</MoneyGranted>
       <ScienceBonus>0.02</ScienceBonus>
       <RemoveTrigger>true</RemoveTrigger>
@@ -16,6 +17,7 @@
       <Chance>30</Chance>
       <TitleText>Dormant Drones</TitleText>
       <DescriptionText>The drones in the maintenance alcoves open their eyes together. They do not speak. The away team fights its way out with a case of recovered components. Research Borg Technology Analysis to follow this lead up.</DescriptionText>
+      <SecretTechDiscovered>Borg Technology Analysis</SecretTechDiscovered>
       <MoneyGranted>150</MoneyGranted>
       <TroopsToSpawn>
         <string>FreeBorg</string>

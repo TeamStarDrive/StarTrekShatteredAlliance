@@ -1,5 +1,4 @@
-﻿<Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-  <!-- DamageAmount x0.75 applied -->
+<Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
  
   <Tag_Kinetic>false</Tag_Kinetic>
   <Tag_Energy>true</Tag_Energy>
@@ -34,16 +33,16 @@
   
   
   <!-- Projectile Information -->
-  <DamageAmount>11250</DamageAmount>
+  <DamageAmount>44000</DamageAmount>
   <MuzzleFlash>Yes</MuzzleFlash>
   <ProjectileSpeed>5200</ProjectileSpeed>
 
   <!-- Animation Information -->
   <Light>Red</Light>
-  <Scale>3.4</Scale>
+  <Scale>4.0</Scale>
   <Animated>1</Animated>
   <Frames>16</Frames>
-  <AnimationPath>kling_torpedo_heavy/kling_torpedo_heavy_cc_</AnimationPath>
+  <AnimationPath>kling_torpedo_trilithium/kling_torpedo_trilithium_cc_</AnimationPath>
   <LoopAnimation>1</LoopAnimation>
 
   <!-- Explosion Information -->
@@ -57,6 +56,6 @@
 
   <FireArc>180</FireArc>
   <DieCue>sd_weapon_rocket_explode_01</DieCue>
-  <FireCueName>st_klingon_torpedo_photon</FireCueName>
+  <FireCueName>sd_weapon_pulse_alt15_01</FireCueName>
   <FireDelay>10</FireDelay>
 </Weapon>

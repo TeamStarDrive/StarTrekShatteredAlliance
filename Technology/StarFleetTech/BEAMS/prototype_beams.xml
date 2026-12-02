@@ -43,17 +43,9 @@
       <ModuleUID>cardasian_prototype_beam</ModuleUID>
       <Type>Cardassia</Type>
     </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>S8472_prototype_beam</ModuleUID>
-      <Type>Species8472</Type>
-    </UnlockedMod>
 		<UnlockedMod>
       <ModuleUID>cardasian_fighter_beam</ModuleUID>
       <Type>Cardassia</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>S8472_fighter_beam</ModuleUID>
-      <Type>Species8472</Type>
     </UnlockedMod>
 	<UnlockedMod>
       <ModuleUID>romulan_fighter_disrupter_beam</ModuleUID>
@@ -106,6 +98,14 @@
 	<UnlockedMod>
       <ModuleUID>dom_particalPhasor_beam_mk4</ModuleUID>
       <Type>dominion</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_prototype_beam</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_fighter_beam</ModuleUID>
+      <Type>Species8472</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

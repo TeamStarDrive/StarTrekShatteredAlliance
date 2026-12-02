@@ -1,6 +1,5 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-  <!-- DamageAmount x0.75 applied -->
 
   <Tag_Beam>true</Tag_Beam>
 
@@ -16,17 +15,14 @@
   <!-- name of XACT audio cue to play on firing this weapon -->
 
 
-  <FireCueName>st_vulcan_phaser</FireCueName>
-
-
-  <ToggleSoundName>st_vulcan_phaser</ToggleSoundName>
+  <ToggleSoundName>sd_weapon_beam_fusion_med</ToggleSoundName>
   
   
   <!-- Projectile Information -->
-  <BeamTexture>vul_phaser</BeamTexture>
+  <BeamTexture>vul_copper</BeamTexture>
   <EffectVsArmor>1.25</EffectVsArmor> 
 
-  <DamageAmount>52.5</DamageAmount>
+  <DamageAmount>70</DamageAmount>
   <BeamThickness>30</BeamThickness>
   <BeamPowerCostPerSecond>1720</BeamPowerCostPerSecond>
   <ShieldPenChance>20</ShieldPenChance>

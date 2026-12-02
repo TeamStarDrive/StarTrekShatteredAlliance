@@ -4,7 +4,7 @@
   <UID>dom_particalPhasor_beam_mk5</UID> 
   <Version>2</Version>
   <OffPowerMod>0.35</OffPowerMod>
-  <Cost>138</Cost>
+  <Cost>141</Cost>
   <!-- Tech Level Used by AI for Upgrading Ships -->
   <TechLevel>5</TechLevel>
 
@@ -12,7 +12,7 @@
   <!-- common traits shared by all ship modules -->
   <XSize>3</XSize>
   <YSize>6</YSize>
-  <ModuleType>Turret</ModuleType>
+  <ModuleType>MainGun</ModuleType>
   <Name>Dominion Dominator Polaron Lance</Name>
   <Restrictions>O</Restrictions>
 
@@ -25,7 +25,7 @@
 
   <!-- Mass and Health -->
   <Mass>32</Mass>
-  <HealthMax>25000</HealthMax>
+  <HealthMax>30120</HealthMax>
 
   <!-- Power Drawn -->
   <PowerDraw>10</PowerDraw>
@@ -35,7 +35,7 @@
   <FieldOfFire>60</FieldOfFire>
 
   <!-- Description -->
-  <Description>A polaron lance reserved for the ships that carry a Vorta's orders.</Description>
+  <Description>A polaron lance reserved for the ships that carry a Vorta's orders. Of the Dominion beam weapons, it hits the hardest and reaches the farthest, but is the frailest for its size.</Description>
   
 
 </ShipModule>

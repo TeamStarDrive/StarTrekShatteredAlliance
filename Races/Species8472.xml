@@ -4,7 +4,7 @@
   <MusicCue>Ralyeh_03_loop</MusicCue>
   <DiplomacyDialogPath>Species8472</DiplomacyDialogPath>
   <StartingShip>S8472 Tendril mk1</StartingShip>
-  <StartingScout>S8472 Dart mk1</StartingScout>
+  <StartingScout>S8472 Scout mk1</StartingScout>
   <PrototypeShip>S8472 Harvester mk1</PrototypeShip>
   <DefaultSmallTransport>Small Transport</DefaultSmallTransport>
   <DefaultTroopShip>Human Troop</DefaultTroopShip>

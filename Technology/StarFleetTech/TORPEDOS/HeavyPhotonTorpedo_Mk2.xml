@@ -28,12 +28,8 @@
       <ModuleUID>Car_HeavyPhotonTorpedoMk2</ModuleUID>
       <Type>Cardassia</Type>
     </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>S8472_HeavyPhotonTorpedoMk2</ModuleUID>
-      <Type>Species8472</Type>
-    </UnlockedMod>
 	<UnlockedMod>
-      <ModuleUID>hevey_torpedo_mk2</ModuleUID>
+      <ModuleUID>rom_hevey_torpedo_mk2</ModuleUID>
       <Type>Romulan</Type>
     </UnlockedMod>
 	<UnlockedMod>
@@ -69,12 +65,16 @@
       <Type>Cordrazine</Type>
     </UnlockedMod>
 	<UnlockedMod>
-      <ModuleUID>hevey_torpedo_mk2</ModuleUID>
+      <ModuleUID>dom_hevey_torpedo_mk2</ModuleUID>
       <Type>dominion</Type>
     </UnlockedMod>
 	<UnlockedMod>
-      <ModuleUID>hevey_torpedo_mk2</ModuleUID>
+      <ModuleUID>vul_hevey_torpedo_mk2</ModuleUID>
       <Type>vulcan</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_HeavyPhotonTorpedoMk2</ModuleUID>
+      <Type>Species8472</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

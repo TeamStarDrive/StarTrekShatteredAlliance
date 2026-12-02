@@ -1,6 +1,5 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-  <!-- DamageAmount x0.75 applied -->
 
 
   <Tag_Kinetic>false</Tag_Kinetic>
@@ -20,34 +19,36 @@
   <Tag_Cannon>true</Tag_Cannon>
   
   <UID>borg_gravametric_cannon_mk1</UID>
-  <Range>5500</Range>
+  <Range>5000</Range>
   <PowerRequiredToFire>200</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <SalvoCount>6</SalvoCount>
-  <SalvoTimer>3</SalvoTimer>
+  <SalvoCount>3</SalvoCount>
+  <SalvoTimer>0.6</SalvoTimer>
   
   <!-- name of XACT audio cue to play on firing this weapon -->
-  <FireCueName>st_borg_torpedo_gravimetric</FireCueName>
+  <FireCueName>sd_weapon_pulse_alt2_01</FireCueName>
   <DieCue>sd_weapon_flakcannon_explode_01</DieCue>
   <InFlightCue>sd_weapon_photon_flight_01</InFlightCue>
   <PlaySoundOncePerSalvo>false</PlaySoundOncePerSalvo>
   
   <!-- Animation Information -->
   <Animated>1</Animated>
-  <Frames>16</Frames>
-  <AnimationPath>borg_torpedo_gravimetric/borg_torpedo_gravimetric_cc_</AnimationPath>
+  <Frames>4</Frames>
+  <AnimationPath>phc_bor/phc_bor_cc_</AnimationPath>
   <LoopAnimation>1</LoopAnimation>
   
   <!-- Projectile Information -->
-  <DamageAmount>135</DamageAmount>
-  <ProjectileSpeed>4200</ProjectileSpeed>
-  <Light>Orange</Light>
-  <Scale>0.7</Scale>
-  <DamageRadius>15</DamageRadius>
+  <DamageAmount>70</DamageAmount>
+  <ProjectileSpeed>6500</ProjectileSpeed>
+  <Light>Green</Light>
+  <Scale>0.45</Scale>
+  <DamageRadius>6</DamageRadius>
   <explodes>false</explodes>
-  <ProjectileTexturePath>projTear_01_orange</ProjectileTexturePath>
+  <ProjectileTexturePath>projTear_03_green</ProjectileTexturePath>
   <ModelPath>projTear</ModelPath>
   <WeaponEffectType>DisruptorCannon</WeaponEffectType>
   <WeaponType>Phaser Cannons</WeaponType>
-  <FireDelay>3</FireDelay>
+  <FireDelay>2</FireDelay>
+  <EffectVsArmor>0.4</EffectVsArmor>
+  <EffectVsShields>0.2</EffectVsShields>
 </Weapon>

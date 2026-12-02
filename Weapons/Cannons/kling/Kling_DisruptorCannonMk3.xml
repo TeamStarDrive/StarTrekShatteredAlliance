@@ -1,6 +1,5 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-  <!-- DamageAmount x0.75 applied -->
 
 
   <Tag_Kinetic>false</Tag_Kinetic>
@@ -20,31 +19,33 @@
   <Tag_Cannon>true</Tag_Cannon>
   
   <UID>Kling_DisruptorCannonMk3</UID>
-  <Range>6000</Range>
+  <Range>7000</Range>
   <PowerRequiredToFire>950</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
   <SalvoCount>5</SalvoCount>
-  <SalvoTimer>5</SalvoTimer>
+  <SalvoTimer>1.0</SalvoTimer>
   
   <!-- name of XACT audio cue to play on firing this weapon -->
   
   <!-- Animation Information -->
   <Animated>1</Animated>
   <Frames>4</Frames>
-  <AnimationPath>kling_disruptorcannon/kling_disruptorcannon_cc_</AnimationPath>
+  <AnimationPath>phc_kli/phc_kli_cc_</AnimationPath>
   <LoopAnimation>1</LoopAnimation>
   
   <!-- Projectile Information -->
-  <DamageAmount>862.5</DamageAmount>
-  <ProjectileSpeed>1400</ProjectileSpeed>
+  <DamageAmount>140</DamageAmount>
+  <ProjectileSpeed>8000</ProjectileSpeed>
   <Light>Green</Light>
-  <Scale>2.7</Scale>
-  <DamageRadius>25</DamageRadius>
+  <Scale>0.55</Scale>
+  <DamageRadius>6</DamageRadius>
   <explodes>false</explodes>
   <ProjectileTexturePath>projTear_01_green</ProjectileTexturePath>
   <ModelPath>projTear</ModelPath>
   <WeaponEffectType>DisruptorCannon</WeaponEffectType>
   <WeaponType>Disruptor Cannons</WeaponType>
-  <FireCueName>st_klingon_disruptor_cannon</FireCueName>
-  <FireDelay>4</FireDelay>
+  <FireCueName>disruptor</FireCueName>
+  <FireDelay>2</FireDelay>
+  <EffectVsArmor>0.4</EffectVsArmor>
+  <EffectVsShields>0.2</EffectVsShields>
 </Weapon>

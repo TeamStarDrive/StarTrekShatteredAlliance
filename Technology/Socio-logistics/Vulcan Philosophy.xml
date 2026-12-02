@@ -4,6 +4,7 @@
   <UID>Vulcan Philosophy</UID>
   <TechnologyType>General</TechnologyType>
   <Cost>1200</Cost>
+  <Secret>true</Secret>
   <NameIndex>40198</NameIndex>
   <DescriptionIndex>40199</DescriptionIndex>
   <LeadsTo />

@@ -1,7 +1,7 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
-  <Cost>338</Cost>
+  <Cost>250</Cost>
   <!-- common traits shared by all ship modules -->
   <XSize>3</XSize>
   <YSize>6</YSize>
@@ -13,8 +13,8 @@
 
   <IconTexturePath>Modules/Kling_TriTorpedoMk2</IconTexturePath>
   <Mass>350</Mass>
-  <HealthMax>4514</HealthMax>
-  <Description>The large, heavy form of the trilithium torpedo, with a warhead made to destroy stations and fortresses outright.</Description>
+  <HealthMax>27500</HealthMax>
+  <Description>The large, heavy form of the trilithium torpedo, with a warhead made to destroy stations and fortresses outright. Of the Klingon torpedo weapons, it is the frailest for its size.</Description>
   
   
   <PowerDraw>5</PowerDraw>

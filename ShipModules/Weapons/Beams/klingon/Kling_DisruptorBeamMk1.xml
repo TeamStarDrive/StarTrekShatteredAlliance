@@ -1,10 +1,10 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   
   <UID>Kling_DisruptorBeamMk1</UID> 
   <Version>2</Version>
 
-  <Cost>135</Cost>
+  <Cost>100</Cost>
   <!-- Tech Level Used by AI for Upgrading Ships -->
   <TechLevel>2</TechLevel>
   
@@ -23,7 +23,7 @@
 
   <!-- Mass and Health -->
   <Mass>60</Mass>
-  <HealthMax>7399</HealthMax>
+  <HealthMax>30360</HealthMax>
 
   <!-- Power Drawn -->
   <PowerDraw>5</PowerDraw>
@@ -34,7 +34,7 @@
   <FieldOfFire>15</FieldOfFire>
   <AccuracyPercent>0.58</AccuracyPercent>
   <!-- Description -->
-  <Description>The wing-mounted disruptor of a Bird-of-Prey, the weapon with which Klingon raiders do most of their work.</Description>
+  <Description>The wing-mounted disruptor of a Bird-of-Prey, the weapon with which Klingon raiders do most of their work. Of the Klingon beam weapons, it hits the softest.</Description>
   
 
 </ShipModule>

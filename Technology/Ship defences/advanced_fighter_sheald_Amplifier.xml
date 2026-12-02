@@ -78,10 +78,6 @@
       <Type>Cardassia</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>S8472_advanced_fighter_sheald_Amplifier</ModuleUID>
-      <Type>Species8472</Type>
-    </UnlockedMod>
-    <UnlockedMod>
       <ModuleUID>Dom_advanced_fighter_sheald_Amplifier</ModuleUID>
       <Type>dominion</Type>
     </UnlockedMod>
@@ -92,6 +88,10 @@
     <UnlockedMod>
       <ModuleUID>Bor_advanced_fighter_sheald_Amplifier</ModuleUID>
       <Type>FreeBorg</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_advanced_fighter_sheald_Amplifier</ModuleUID>
+      <Type>Species8472</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

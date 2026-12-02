@@ -1,4 +1,4 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <DroneModule>false</DroneModule>
   <FighterModule>false</FighterModule>
@@ -23,10 +23,10 @@
   <UID>Dom_orbital_defence_torpedo</UID> 
   <Version>2</Version>
 
-  <IconTexturePath>Modules/orbital_defence_torpedo</IconTexturePath>
+  <IconTexturePath>Modules/orbt_dominion_1</IconTexturePath>
   <Mass>19500</Mass>
-  <HealthMax>37724</HealthMax>
-  <Description>A fixed torpedo tube for outposts and garrisons.</Description>
+  <HealthMax>50500</HealthMax>
+  <Description>A fixed torpedo tube for outposts and garrisons. Of the Dominion orbital torpedo weapons, it fires the fastest and is the sturdiest for its size, but hits the softest.</Description>
   
   
   <PowerDraw>5</PowerDraw>
@@ -48,7 +48,7 @@
   <PowerStoreMax>0</PowerStoreMax>
 
   <!-- for Weapons -->
-  <WeaponType>Dom_orbital_defence_torpedo</WeaponType>
+  <WeaponType>orbital_defence_torpedo</WeaponType>
   <OrdinanceCapacity>1000</OrdinanceCapacity>
   <FieldOfFire>360</FieldOfFire>
 

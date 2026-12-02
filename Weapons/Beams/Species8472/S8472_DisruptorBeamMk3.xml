@@ -1,35 +1,31 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-  <!-- DamageAmount x0.75 applied -->
 
   <Tag_Beam>true</Tag_Beam>
 
   <UID>S8472_DisruptorBeamMk3</UID>
   <IsBeam>true</IsBeam>
   <FireDelay>2</FireDelay>
-  <Range>9000</Range>
-  <PowerRequiredToFire>70</PowerRequiredToFire>
+  <Range>10000</Range>
+  <PowerRequiredToFire>100</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <BeamDuration>2.5</BeamDuration>
+  <BeamDuration>5</BeamDuration>
   <ExcludesFighters>true</ExcludesFighters>  
   <ExcludesCorvettes>true</ExcludesCorvettes>
   <!-- name of XACT audio cue to play on firing this weapon -->
 
 
-  <FireCueName>st_8472_beam</FireCueName>
-
-
-  <ToggleSoundName>st_8472_beam</ToggleSoundName>
+  <ToggleSoundName>sd_weapon_beam_fusion_med</ToggleSoundName>
   
   
   <!-- Projectile Information -->
-  <BeamTexture>beam_yellow_green</BeamTexture>
-  <EffectVsShields>0.6</EffectVsShields>
+  <BeamTexture>s8472_acid</BeamTexture>
+  <EffectVsArmor>1.25</EffectVsArmor>
+  <ShieldPenChance>25</ShieldPenChance>
   <DamageAmount>30</DamageAmount>
-  <BeamThickness>15</BeamThickness>
-  <BeamPowerCostPerSecond>720</BeamPowerCostPerSecond>
-  <ShieldPenChance>10</ShieldPenChance>
-  <WeaponRotation>2</WeaponRotation>
+  <BeamThickness>35</BeamThickness>
+  <BeamPowerCostPerSecond>950</BeamPowerCostPerSecond>
+  <WeaponRotation>1</WeaponRotation>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
   <WeaponType>Energy Beam</WeaponType>

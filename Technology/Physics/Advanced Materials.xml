@@ -11,9 +11,6 @@
       <UID>CeramicArmor</UID>
     </LeadsToTech>
 
-	<LeadsToTech>
-      <UID>platform_armour</UID>
-    </LeadsToTech>
   </LeadsTo>
   <ModulesUnlocked>
     <UnlockedMod>
@@ -83,10 +80,6 @@
     <UnlockedMod>
       <ModuleUID>Car_PlaSteelArmorSmall</ModuleUID>
       <Type>Cardassia</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>S8472_PlaSteelArmorSmall</ModuleUID>
-      <Type>Species8472</Type>
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>Dom_PlaSteelArmorSmall</ModuleUID>
@@ -169,10 +162,6 @@
       <Type>Cardassia</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>S8472_PlaSteelArmorMed</ModuleUID>
-      <Type>Species8472</Type>
-    </UnlockedMod>
-    <UnlockedMod>
       <ModuleUID>Dom_PlaSteelArmorMed</ModuleUID>
       <Type>dominion</Type>
     </UnlockedMod>
@@ -253,10 +242,6 @@
       <Type>Cardassia</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>S8472_PlaSteelArmorLarge</ModuleUID>
-      <Type>Species8472</Type>
-    </UnlockedMod>
-    <UnlockedMod>
       <ModuleUID>Dom_PlaSteelArmorLarge</ModuleUID>
       <Type>dominion</Type>
     </UnlockedMod>
@@ -267,6 +252,18 @@
     <UnlockedMod>
       <ModuleUID>Bor_PlaSteelArmorLarge</ModuleUID>
       <Type>FreeBorg</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_PlaSteelArmorSmall</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_PlaSteelArmorMed</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_PlaSteelArmorLarge</ModuleUID>
+      <Type>Species8472</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

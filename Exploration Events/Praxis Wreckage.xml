@@ -6,6 +6,7 @@
       <Chance>50</Chance>
       <TitleText>Honoured Dead</TitleText>
       <DescriptionText>Bat'leths lie among the wreckage and the survivors want to talk. They offer their swords to whoever respects their dead.</DescriptionText>
+      <SecretTechDiscovered>Kitomer Salvage Techniques</SecretTechDiscovered>
       <MoneyGranted>100</MoneyGranted>
       <TroopsGranted>
         <string>Klingon</string>
@@ -20,6 +21,7 @@
       <Chance>50</Chance>
       <TitleText>Ghosts of Kitomer</TitleText>
       <DescriptionText>The old battlefield is not quiet. Drones left by the last war activate as the team arrives, and they have not been told it has ended.</DescriptionText>
+      <SecretTechDiscovered>Kitomer Salvage Techniques</SecretTechDiscovered>
       <GrantArtifact>true</GrantArtifact>
       <RemnantShipsToSpawn>
         <string>Heavy Drone</string>

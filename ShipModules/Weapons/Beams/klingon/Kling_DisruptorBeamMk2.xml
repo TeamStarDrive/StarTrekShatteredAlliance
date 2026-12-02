@@ -1,10 +1,10 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   
   <UID>Kling_DisruptorBeamMk2</UID> 
   <Version>2</Version>
 
-  <Cost>148</Cost>
+  <Cost>110</Cost>
   <!-- Tech Level Used by AI for Upgrading Ships -->
   <TechLevel>2</TechLevel>
   
@@ -23,7 +23,7 @@
 
   <!-- Mass and Health -->
   <Mass>60</Mass>
-  <HealthMax>10630</HealthMax>
+  <HealthMax>58560</HealthMax>
 
   <!-- Power Drawn -->
   <PowerDraw>15</PowerDraw>
@@ -34,7 +34,7 @@
   <FieldOfFire>15</FieldOfFire>
   <AccuracyPercent>0.68</AccuracyPercent>
   <!-- Description -->
-  <Description>The disruptor banks of the K't'inga-class battlecruiser, which carries several along its hull.</Description>
+  <Description>The disruptor banks of the K't'inga-class battlecruiser, which carries several along its hull. Of the Klingon beam weapons, it fires the fastest and is the cheapest for its size, but is the frailest for its size.</Description>
   
 
 </ShipModule>

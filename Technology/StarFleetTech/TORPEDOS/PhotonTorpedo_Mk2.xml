@@ -31,10 +31,6 @@
       <ModuleUID>Car_PhotonTorpedoMk2</ModuleUID>
       <Type>Cardassia</Type>
     </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>S8472_PhotonTorpedoMk2</ModuleUID>
-      <Type>Species8472</Type>
-    </UnlockedMod>
 	<UnlockedMod>
       <ModuleUID>micro_torpedo</ModuleUID>
       <Type>Romulan</Type>
@@ -76,12 +72,16 @@
       <Type>Terran</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>energy_torpedo_mk2</ModuleUID>
+      <ModuleUID>dom_energy_torpedo_mk2</ModuleUID>
       <Type>dominion</Type>
     </UnlockedMod>
 	<UnlockedMod>
-      <ModuleUID>energy_torpedo_mk2</ModuleUID>
+      <ModuleUID>vul_energy_torpedo_mk2</ModuleUID>
       <Type>vulcan</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S8472_PhotonTorpedoMk2</ModuleUID>
+      <Type>Species8472</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

@@ -93,36 +93,15 @@
 
 
     <UnlockedHull>
-      <Name>Kulrathi/Yamamoto</Name>
-      <ShipType>Kulrathi</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Ralyeh/Godcaller</Name>
-      <ShipType>Ralyeh</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Opteris/Queen</Name>
-      <ShipType>Opteris</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
       <Name>Vulfen/Type XIX1</Name>
       <ShipType>Vulfen</ShipType>
     </UnlockedHull>
 
 
     <UnlockedHull>
-      <Name>Pollops/Entangler</Name>
-      <ShipType>Pollops</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
       <Name>Cordrazine/Mordaving</Name>
       <ShipType>Cordrazine</ShipType>
     </UnlockedHull>
-    <UnlockedHull>
-      <Name>Draylok/Sentinel</Name>
-      <ShipType>Draylok</ShipType>
-    </UnlockedHull>
-  
     <UnlockedHull>
       <Name>Species8472/S8472_Titan</Name>
       <ShipType>Species8472</ShipType>

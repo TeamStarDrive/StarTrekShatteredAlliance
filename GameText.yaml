@@ -2838,10 +2838,10 @@ FocusedPhasorBeam_Desc:
  ENG: "Phasor beams with tighter focus and higher output than lasers, good against shielded targets."
 Fusion_Beam_Name:
  Id: 18953
- ENG: "Fusion Beam"
+ ENG: "Pulse Laser"
 Fusion_Beam_Desc:
  Id: 18954
- ENG: "A beam powered directly by fusion reactors for sustained fire on a single target."
+ ENG: "The Pulse Laser is a simple upgrade, increasing the rate of fire. It delivers more energy to the target."
 LaserBeamTurrets_Name:
  Id: 18955
  ENG: "Laser Beam Turrets"
@@ -7684,3 +7684,573 @@ S8472_S8472_Fighter_Shield_Name:
 S8472_S8472_Fighter_Shield_Desc:
  Id: 64041
  ENG: "A small membrane grown for the smallest attack bioships."
+BB_Tech_orbital_weaponry_Name:
+ Id: 5050
+ ENG: "orbital weaponry"
+BB_Tech_orbital_weaponry_Desc:
+ Id: 5051
+ ENG: "huge weapons built specificly for defending planets from whole fleet"
+BB_Tech_orbital_weaponery_Name:
+ Id: 5089
+ ENG: "orbital weaponery"
+BB_Tech_orbital_weaponery_Desc:
+ Id: 5090
+ ENG: "huge weapons designed to defend whole planets from orbit"
+BB_Tech_NewTech_Name:
+ Id: 5091
+ ENG: "beem turets mk2"
+BB_Tech_NewTech_Desc:
+ Id: 5092
+ ENG: "beem turets mk2"
+BB_Tech_NewTech_2_Name:
+ Id: 5094
+ ENG: "beem mk3"
+BB_Tech_NewTech_2_Desc:
+ Id: 5095
+ ENG: "beem mk3"
+BB_Tech_NewTech_3_Name:
+ Id: 5101
+ ENG: "beem turets mk4"
+BB_Tech_NewTech_3_Desc:
+ Id: 5102
+ ENG: "beem turets mk4"
+BB_Tech_focused_beem_mk1_Name:
+ Id: 5103
+ ENG: "focused beems mk1"
+BB_Tech_focused_beem_mk1_Desc:
+ Id: 5104
+ ENG: "spinal beem mounts for longer range"
+S8472_Shield_10KW_Name:
+ Id: 64042
+ ENG: "Heavy Bio-Field Membrane"
+S8472_Shield_10KW_Desc:
+ Id: 64043
+ ENG: "A thick, many-layered membrane that spreads a hit across the whole hull. Living membrane: it slowly regrows its own damage between fights, and recharges a little faster."
+S8472_freighter_sheaild_Name:
+ Id: 64044
+ ENG: "Hive Membrane"
+S8472_freighter_sheaild_Desc:
+ Id: 64045
+ ENG: "A broad membrane for slow bioships that carry brood. Living membrane: it slowly regrows its own damage between fights, and recharges a little faster."
+S8472_advanced_CanopyShields_Name:
+ Id: 64046
+ ENG: "Advanced Cortical Canopy"
+S8472_advanced_CanopyShields_Desc:
+ Id: 64047
+ ENG: "A stronger sheath of living tissue over the bioship's sensitive organs. Living membrane: it slowly regrows its own damage between fights, and recharges a little faster."
+S8472_advanced_crusier_sheaild_Name:
+ Id: 64048
+ ENG: "Harvester Membrane"
+S8472_advanced_crusier_sheaild_Desc:
+ Id: 64049
+ ENG: "A heavy membrane for the larger bioships. Living membrane: it slowly regrows its own damage between fights, and recharges a little faster."
+S8472_advanced_fighter_sheald_Amplifier_Name:
+ Id: 64050
+ ENG: "Advanced Dart Amplifier"
+S8472_advanced_fighter_sheald_Amplifier_Desc:
+ Id: 64051
+ ENG: "A neural cluster that boosts the membrane around the smallest bioships. Living membrane: it slowly regrows its own damage between fights, and recharges a little faster."
+S8472_advanced_fighter_sheaild_Name:
+ Id: 64052
+ ENG: "Advanced Dart Membrane"
+S8472_advanced_fighter_sheaild_Desc:
+ Id: 64053
+ ENG: "A reinforced membrane grown for the smallest attack bioships. Living membrane: it slowly regrows its own damage between fights, and recharges a little faster."
+S8472_ablative_ship_armor_Small_Name:
+ Id: 64054
+ ENG: "Sloughing Hide (Small)"
+S8472_ablative_ship_armor_Small_Desc:
+ Id: 64055
+ ENG: "Outer hide that is shed under fire and regrown from within. Living tissue: it slowly grows back while the ship is alive, and repairs easily."
+S8472_ablative_ship_armor_med_Name:
+ Id: 64056
+ ENG: "Sloughing Hide (Medium)"
+S8472_ablative_ship_armor_med_Desc:
+ Id: 64057
+ ENG: "Outer hide that is shed under fire and regrown from within. Living tissue: it slowly grows back while the ship is alive, and repairs easily."
+S8472_ablative_ship_armor_large_Name:
+ Id: 64058
+ ENG: "Sloughing Hide (Large)"
+S8472_ablative_ship_armor_large_Desc:
+ Id: 64059
+ ENG: "Outer hide that is shed under fire and regrown from within. Heavier fittings protect more but weigh more. Living tissue: it slowly grows back while the ship is alive, and repairs easily."
+S8472_frigate_shealds_Name:
+ Id: 64060
+ ENG: "Tendril Membrane"
+S8472_frigate_shealds_Desc:
+ Id: 64061
+ ENG: "A membrane sized for medium bioships. Living membrane: it slowly regrows its own damage between fights, and recharges a little faster."
+S8472_prototype_fighter_shealds_Name:
+ Id: 64062
+ ENG: "Experimental Dart Membrane"
+S8472_prototype_fighter_shealds_Desc:
+ Id: 64063
+ ENG: "An early membrane grown for the smallest bioships, still unstable. Living membrane: it slowly regrows its own damage between fights, and recharges a little faster."
+S8472_transphasic_fighter_shealds_Name:
+ Id: 64064
+ ENG: "Transphasic Dart Membrane"
+S8472_transphasic_fighter_shealds_Desc:
+ Id: 64065
+ ENG: "A membrane tuned to the strange fields the bioships live in. Living membrane: it slowly regrows its own damage between fights, and recharges a little faster."
+S8472_ADVANCED_prototype_beam_Name:
+ Id: 64066
+ ENG: "Advanced Experimental Lash"
+S8472_ADVANCED_prototype_beam_Desc:
+ Id: 64067
+ ENG: "A refined test growth of the bio-plasma lash. Grown, not built: it draws less power than other powers' weapons of its size."
+S8472_DisruptorBeamMk1_Name:
+ Id: 64068
+ ENG: "Bio-Plasma Lash Mk1"
+S8472_DisruptorBeamMk1_Desc:
+ Id: 64069
+ ENG: "A lash of bio-plasma spat along a bundle of tentacles. Grown, not built: it draws less power than other powers' weapons of its size."
+S8472_DisruptorBeamMk2_Name:
+ Id: 64070
+ ENG: "Bio-Plasma Lash Mk2"
+S8472_DisruptorBeamMk2_Desc:
+ Id: 64071
+ ENG: "A lash of bio-plasma spat along a bundle of tentacles. Grown, not built: it draws less power than other powers' weapons of its size."
+S8472_DisruptorBeamMk3_Name:
+ Id: 64072
+ ENG: "Bio-Plasma Lash Mk3"
+S8472_DisruptorBeamMk3_Desc:
+ Id: 64073
+ ENG: "A lash of bio-plasma spat along a bundle of tentacles. Grown, not built: it draws less power than other powers' weapons of its size."
+S8472_prototype_beam_Name:
+ Id: 64074
+ ENG: "Experimental Lash"
+S8472_prototype_beam_Desc:
+ Id: 64075
+ ENG: "A test growth of the bio-plasma lash. Grown, not built: it draws less power than other powers' weapons of its size."
+S8472_fighter_beam_Name:
+ Id: 64076
+ ENG: "Dart Lash"
+S8472_fighter_beam_Desc:
+ Id: 64077
+ ENG: "A bio-plasma lash small enough for the smallest bioships. Grown, not built: it draws less power than other powers' weapons of its size."
+S8472_DisruptorCannonMk1_Name:
+ Id: 64078
+ ENG: "Spore Cannon Mk1"
+S8472_DisruptorCannonMk1_Desc:
+ Id: 64079
+ ENG: "A muscular organ that spits charged spores at the enemy. Grown, not built: it draws less power than other powers' weapons of its size."
+S8472_DisruptorCannonMk2_Name:
+ Id: 64080
+ ENG: "Spore Cannon Mk2"
+S8472_DisruptorCannonMk2_Desc:
+ Id: 64081
+ ENG: "A muscular organ that spits charged spores at the enemy. Grown, not built: it draws less power than other powers' weapons of its size."
+S8472_DisruptorCannonMk3_Name:
+ Id: 64082
+ ENG: "Spore Cannon Mk3"
+S8472_DisruptorCannonMk3_Desc:
+ Id: 64083
+ ENG: "A muscular organ that spits charged spores at the enemy. Grown, not built: it draws less power than other powers' weapons of its size."
+S8472_PhotonTorpedoMk3_Name:
+ Id: 64084
+ ENG: "Spore Torpedo Mk3"
+S8472_PhotonTorpedoMk3_Desc:
+ Id: 64085
+ ENG: "A living warhead that homes in on the target and bursts on contact. Grown, not built: it draws less power than other powers' weapons of its size."
+S8472_PhotonTorpedoMk4_Name:
+ Id: 64086
+ ENG: "Spore Torpedo Mk4"
+S8472_PhotonTorpedoMk4_Desc:
+ Id: 64087
+ ENG: "A living warhead that homes in on the target and bursts on contact. Grown, not built: it draws less power than other powers' weapons of its size."
+S8472_HeavyPhotonTorpedoMk1_Name:
+ Id: 64088
+ ENG: "Heavy Spore Torpedo Mk1"
+S8472_HeavyPhotonTorpedoMk1_Desc:
+ Id: 64089
+ ENG: "A living warhead that homes in on the target and bursts on contact. Grown, not built: it draws less power than other powers' weapons of its size."
+S8472_HeavyPhotonTorpedoMk2_Name:
+ Id: 64090
+ ENG: "Heavy Spore Torpedo Mk2"
+S8472_HeavyPhotonTorpedoMk2_Desc:
+ Id: 64091
+ ENG: "A living warhead that homes in on the target and bursts on contact. Grown, not built: it draws less power than other powers' weapons of its size."
+S8472_PhotonTorpedoMk1_Name:
+ Id: 64092
+ ENG: "Spore Torpedo Mk1"
+S8472_PhotonTorpedoMk1_Desc:
+ Id: 64093
+ ENG: "A living warhead that homes in on the target and bursts on contact. Grown, not built: it draws less power than other powers' weapons of its size."
+S8472_PhotonTorpedoMk2_Name:
+ Id: 64094
+ ENG: "Spore Torpedo Mk2"
+S8472_PhotonTorpedoMk2_Desc:
+ Id: 64095
+ ENG: "A living warhead that homes in on the target and bursts on contact. Grown, not built: it draws less power than other powers' weapons of its size."
+S8472_prototype_torpedo_Name:
+ Id: 64096
+ ENG: "Experimental Spore Torpedo"
+S8472_prototype_torpedo_Desc:
+ Id: 64097
+ ENG: "An unstable brood warhead grown as a test. Grown, not built: it draws less power than other powers' weapons of its size."
+LaserBeam1x3_Name:
+ Id: 64100
+ ENG: "Slim Laser Beam"
+LaserBeam1x3_Desc:
+ Id: 64101
+ ENG: "An early focused laser beam in a slim mount. It is fixed along the ship's keel, so the whole ship must turn to aim it. Light and cheap, with a short reach."
+LaserBeam1x4_Name:
+ Id: 64102
+ ENG: "Long Laser Beam"
+LaserBeam1x4_Desc:
+ Id: 64103
+ ENG: "An early focused laser beam in a long, narrow mount. It is fixed along the ship's keel, so the whole ship must turn to aim it. Light and cheap, with a short reach."
+LaserBeam2x2_Name:
+ Id: 64104
+ ENG: "Square Laser Beam"
+LaserBeam2x2_Desc:
+ Id: 64105
+ ENG: "An early focused laser beam in a compact square mount. It is fixed along the ship's keel, so the whole ship must turn to aim it. Light and cheap, with a short reach."
+LaserBeam2x6_Name:
+ Id: 64106
+ ENG: "Spinal Laser Beam"
+LaserBeam2x6_Desc:
+ Id: 64107
+ ENG: "An early focused laser beam in a full spinal mount. It is fixed along the ship's keel, so the whole ship must turn to aim it. The sturdiest and heaviest of the early laser beams."
+orbital_shield_emitters_Name:
+ Id: 64110
+ ENG: "Orbital Shield Emitters"
+orbital_shield_emitters_Desc:
+ Id: 64111
+ ENG: "Compact shield projectors that give an orbital platform its first layer of protection against enemy fire."
+BB_Tech_fusion_beems_Name:
+ Id: 5105
+ ENG: "UV Pulse Laser"
+BB_Tech_fusion_beems_Desc:
+ Id: 5106
+ ENG: "This is the most powerful laser available. It is the Pulse Laser upgraded with the UV focusing system."
+BB_Tech_hige_intensety_lazer_beem_Name:
+ Id: 5107
+ ENG: "UV Laser"
+BB_Tech_hige_intensety_lazer_beem_Desc:
+ Id: 5108
+ ENG: "Advances in high wavelength focusing techniques allow the UV Laser to deliver significantly higher energy output."
+BB_Tech_disintigrator_aray_Name:
+ Id: 5109
+ ENG: "Meson Gun"
+BB_Tech_disintigrator_aray_Desc:
+ Id: 5110
+ ENG: "The ultimate weapon, the Meson Gun sprays short lived micro-singularities, easily crippling fleets of fighter craft."
+Event_Quests_Name:
+ Id: 64160
+ ENG: "Event Quests"
+Event_Quests_Desc:
+ Id: 64161
+ ENG: "Research opened up by your discoveries on the frontier. Each line appears here once an expedition, wreck or encounter has led you to it."
+ig_ion_gun_Name:
+ Id: 64140
+ ENG: "Ion Gun"
+ig_ion_gun_Desc:
+ Id: 64141
+ ENG: "The Ion Gun fires streams of positive and negatively charged ions. The streams collapse in a large blast on impact."
+ig_neutron_gun_Name:
+ Id: 64142
+ ENG: "Neutron Gun"
+ig_neutron_gun_Desc:
+ Id: 64143
+ ENG: "The Neutron Gun is an improvement on the Ion Gun. It fires neutral particles instead of charged ions, which improves beam cohesion and fire rate."
+ig_plasma_gun_Name:
+ Id: 64144
+ ENG: "Plasma Gun"
+ig_plasma_gun_Desc:
+ Id: 64145
+ ENG: "The Plasma Gun fires a burst of superheated matter. A direct hit shatters hull plates with heat, and it also disables electrical systems."
+IG_PulseLaser_Name:
+ Id: 64120
+ ENG: "Pulse Laser"
+IG_PulseLaser_Desc:
+ Id: 64121
+ ENG: "The Pulse Laser is a simple upgrade, increasing the rate of fire. It delivers more energy to the target."
+IG_UVLaser_Name:
+ Id: 64122
+ ENG: "UV Laser"
+IG_UVLaser_Desc:
+ Id: 64123
+ ENG: "Advances in high wavelength focusing techniques allow the UV Laser to deliver significantly higher energy output."
+IG_UVPulseLaser_Name:
+ Id: 64124
+ ENG: "UV Pulse Laser"
+IG_UVPulseLaser_Desc:
+ Id: 64125
+ ENG: "This is the most powerful laser available. It is the Pulse Laser upgraded with the UV focusing system."
+IG_IonGun_Name:
+ Id: 64126
+ ENG: "Ion Gun"
+IG_IonGun_Desc:
+ Id: 64127
+ ENG: "The Ion Gun fires streams of positive and negatively charged ions. The streams collapse in a large blast on impact."
+IG_NeutronGun_Name:
+ Id: 64128
+ ENG: "Neutron Gun"
+IG_NeutronGun_Desc:
+ Id: 64129
+ ENG: "The Neutron Gun is an improvement on the Ion Gun. It fires neutral particles instead of charged ions, which improves beam cohesion and fire rate."
+IG_PlasmaGun_Name:
+ Id: 64130
+ ENG: "Plasma Gun"
+IG_PlasmaGun_Desc:
+ Id: 64131
+ ENG: "The Plasma Gun fires a burst of superheated matter. A direct hit shatters hull plates with heat, and it also disables electrical systems."
+IG_MesonGun_Name:
+ Id: 64132
+ ENG: "Meson Gun"
+IG_MesonGun_Desc:
+ Id: 64133
+ ENG: "The ultimate weapon, the Meson Gun sprays short lived micro-singularities, easily crippling fleets of fighter craft."
+rom_hevey_torpedo_mk1_Name:
+ Id: 64150
+ ENG: "Romulan Warbird Heavy Torpedo Mk1"
+rom_hevey_torpedo_mk1_Desc:
+ Id: 64151
+ ENG: "A heavy plasma-charged launcher for the Star Empire's Warbirds, firing a large warhead on a long reload."
+rom_hevey_torpedo_mk2_Name:
+ Id: 64152
+ ENG: "Romulan Warbird Heavy Torpedo Mk2"
+rom_hevey_torpedo_mk2_Desc:
+ Id: 64153
+ ENG: "The largest conventional launcher of the Star Empire, firing a huge green-fire warhead on a long reload."
+S8472_Organic_Bioplates_Small_Name:
+ Id: 31000
+ ENG: "Living Chitin Plate (Small)"
+S8472_Organic_Bioplates_Small_Desc:
+ Id: 31001
+ ENG: "Armour grown from living chitin that mends itself between battles."
+S8472_Organic_Bioplates_Med_Name:
+ Id: 31002
+ ENG: "Living Chitin Plate (Medium)"
+S8472_Organic_Bioplates_Med_Desc:
+ Id: 31003
+ ENG: "Armour grown from living chitin that mends itself between battles."
+S8472_Organic_Bioplates_Large_Name:
+ Id: 31004
+ ENG: "Living Chitin Plate (Large)"
+S8472_Organic_Bioplates_Large_Desc:
+ Id: 31005
+ ENG: "Armour grown from living chitin that mends itself between battles."
+S8472_ORBITAL_SHEAILD_2X2_MK2_Name:
+ Id: 31006
+ ENG: "Void-Membrane Field"
+S8472_ORBITAL_SHEAILD_2X2_MK2_Desc:
+ Id: 31007
+ ENG: "A broader membrane that covers a whole defence platform in a skin of bent space."
+S8472_small_station_sheaild_mk1_Name:
+ Id: 31008
+ ENG: "Outpost Membrane Emitter"
+S8472_small_station_sheaild_mk1_Desc:
+ Id: 31009
+ ENG: "Wraps a small outpost in a living field that bends weapon fire into fluidic space."
+S8472_small_polirised_orbital_armor_Name:
+ Id: 31010
+ ENG: "Hardened Chitin Ring Plate (Small)"
+S8472_small_polirised_orbital_armor_Desc:
+ Id: 31011
+ ENG: "Layered chitin plates grown in a ring around an orbital platform."
+S8472_med_polirised_orbital_armor_Name:
+ Id: 31012
+ ENG: "Hardened Chitin Ring Plate (Medium)"
+S8472_med_polirised_orbital_armor_Desc:
+ Id: 31013
+ ENG: "Layered chitin plates grown in a ring around an orbital platform."
+S8472_large_polirised_orbital_armor_Name:
+ Id: 31014
+ ENG: "Hardened Chitin Ring Plate (Large)"
+S8472_large_polirised_orbital_armor_Desc:
+ Id: 31015
+ ENG: "Layered chitin plates grown in a ring around an orbital platform."
+S8472_ablative_armor_Large_Name:
+ Id: 31016
+ ENG: "Regenerating Hide Plating (Large)"
+S8472_ablative_armor_Large_Desc:
+ Id: 31017
+ ENG: "Thick living hide that burns away under fire and regrows over the following hours."
+S8472_ablative_armor_Med_Name:
+ Id: 31018
+ ENG: "Regenerating Hide Plating (Medium)"
+S8472_ablative_armor_Med_Desc:
+ Id: 31019
+ ENG: "Thick living hide that burns away under fire and regrows over the following hours."
+S8472_ablative_armor_Small_Name:
+ Id: 31020
+ ENG: "Regenerating Hide Plating (Small)"
+S8472_ablative_armor_Small_Desc:
+ Id: 31021
+ ENG: "Thick living hide that burns away under fire and regrows over the following hours."
+S8472_Organic_cristal_Small_Name:
+ Id: 31022
+ ENG: "Crystalline Carapace Plate (Small)"
+S8472_Organic_cristal_Small_Desc:
+ Id: 31023
+ ENG: "A carapace of grown crystal, hard and brittle, shed and regrown as the hive repairs itself."
+S8472_Organic_cristal_Armor_Med_Name:
+ Id: 31024
+ ENG: "Crystalline Carapace Plate (Medium)"
+S8472_Organic_cristal_Armor_Med_Desc:
+ Id: 31025
+ ENG: "A carapace of grown crystal, hard and brittle, shed and regrown as the hive repairs itself."
+S8472_Organic_cristal_Armor_Large_Name:
+ Id: 31026
+ ENG: "Crystalline Carapace Plate (Large)"
+S8472_Organic_cristal_Armor_Large_Desc:
+ Id: 31027
+ ENG: "A carapace of grown crystal, hard and brittle, shed and regrown as the hive repairs itself."
+S8472_TRANSPHASIC_OWP_SHEAILD_Name:
+ Id: 31028
+ ENG: "Fluidic Platform Membrane"
+S8472_TRANSPHASIC_OWP_SHEAILD_Desc:
+ Id: 31029
+ ENG: "A membrane of fluidic space that protects an orbital weapons platform."
+S8472_station_deflector_mk2_Name:
+ Id: 31030
+ ENG: "Nexus Fortress Membrane"
+S8472_station_deflector_mk2_Desc:
+ Id: 31031
+ ENG: "The heaviest membrane the hive can grow, shielding a fortress-sized nexus."
+S8472_station_deflector_mk1_Name:
+ Id: 31032
+ ENG: "Station Membrane Array"
+S8472_station_deflector_mk1_Desc:
+ Id: 31033
+ ENG: "A grown array that holds a station inside a shell of bent space."
+S8472_starbase_sheailds_Name:
+ Id: 31034
+ ENG: "Hive Membrane Grid"
+S8472_starbase_sheailds_Desc:
+ Id: 31035
+ ENG: "A grid of membrane organs that shields a hive starbase."
+S8472_station_phasor_beem_mk1_Name:
+ Id: 31036
+ ENG: "Outpost Spore Lance"
+S8472_station_phasor_beem_mk1_Desc:
+ Id: 31037
+ ENG: "A lance of acid-bright energy spat from a grown organ on a small outpost."
+S8472_station_phasor_beem_mk2_Name:
+ Id: 31038
+ ENG: "Station Spore Array"
+S8472_station_phasor_beem_mk2_Desc:
+ Id: 31039
+ ENG: "Several spore organs firing together as one beam from an orbital station."
+S8472_station_phasor_beem_mk3_Name:
+ Id: 31040
+ ENG: "Hive Spore Array"
+S8472_station_phasor_beem_mk3_Desc:
+ Id: 31041
+ ENG: "A hive-scale array of spore organs focused into a single heavy beam."
+S8472_station_phasor_beem_mk4_Name:
+ Id: 31042
+ ENG: "Nexus Spore Lance"
+S8472_station_phasor_beem_mk4_Desc:
+ Id: 31043
+ ENG: "The great lance of a nexus, a beam that cuts through ships at long range."
+S8472_orbital_cannons_Name:
+ Id: 31044
+ ENG: "Defence Bio-Plasma Bank"
+S8472_orbital_cannons_Desc:
+ Id: 31045
+ ENG: "A bank of organs that spit bio-plasma at anything entering orbit."
+S8472_orbital_cannons_mk1_Name:
+ Id: 31046
+ ENG: "Orbital Bio-Plasma Cannon"
+S8472_orbital_cannons_mk1_Desc:
+ Id: 31047
+ ENG: "An orbital cannon that fires clots of bio-plasma."
+S8472_orbital_cannons_mk2_Name:
+ Id: 31048
+ ENG: "Ring Bio-Plasma Battery"
+S8472_orbital_cannons_mk2_Desc:
+ Id: 31049
+ ENG: "A battery of bio-plasma organs grown around a platform ring."
+S8472_orbital_cannons_mk3_Name:
+ Id: 31050
+ ENG: "Hive Bio-Plasma Battery"
+S8472_orbital_cannons_mk3_Desc:
+ Id: 31051
+ ENG: "A heavy battery of bio-plasma organs on a hive station."
+S8472_orbital_cannons_mk4_Name:
+ Id: 31052
+ ENG: "Nexus Bio-Plasma Battery"
+S8472_orbital_cannons_mk4_Desc:
+ Id: 31053
+ ENG: "The largest bio-plasma battery, fed by the whole nexus."
+S8472_orbital_weapons_platform_Name:
+ Id: 31054
+ ENG: "Sentinel Spore Array"
+S8472_orbital_weapons_platform_Desc:
+ Id: 31055
+ ENG: "A grown spore array that stands guard over a world."
+S8472_orbital_RepairDrone_Name:
+ Id: 31056
+ ENG: "Regenerative Drone Nest"
+S8472_orbital_RepairDrone_Desc:
+ Id: 31057
+ ENG: "A nest that sends out living drones to mend damaged station tissue."
+S8472_orbital_defence_torpedo_Name:
+ Id: 31058
+ ENG: "Defence Spore Tube"
+S8472_orbital_defence_torpedo_Desc:
+ Id: 31059
+ ENG: "A tube that fires spore torpedoes at ships approaching the planet."
+S8472_ORBITAL_SHEAILD_2X2_Name:
+ Id: 31060
+ ENG: "Void-Membrane Emitter"
+S8472_ORBITAL_SHEAILD_2X2_Desc:
+ Id: 31061
+ ENG: "A small membrane of bent space grown over an orbital platform."
+S8472_station_torpedo_launcher_mk1_Name:
+ Id: 31062
+ ENG: "Station Spore Launcher"
+S8472_station_torpedo_launcher_mk1_Desc:
+ Id: 31063
+ ENG: "A grown launcher that hurls spore torpedoes from a station."
+S8472_station_torpedo_launcher_mk2_Name:
+ Id: 31064
+ ENG: "Reinforced Spore Launcher"
+S8472_station_torpedo_launcher_mk2_Desc:
+ Id: 31065
+ ENG: "A larger launcher with thicker tissue and a faster reload."
+S8472_station_hevey_torpedo_mk1_Name:
+ Id: 31066
+ ENG: "Hive Spore Battery"
+S8472_station_hevey_torpedo_mk1_Desc:
+ Id: 31067
+ ENG: "A hive battery firing heavy spore torpedoes."
+S8472_station_adv_torpedo_mk1_Name:
+ Id: 31068
+ ENG: "Advanced Spore Torpedo Battery"
+S8472_station_adv_torpedo_mk1_Desc:
+ Id: 31069
+ ENG: "A battery of advanced spore launchers for the strongest stations."
+FusionTurret2x2_Name:
+ Id: 64170
+ ENG: "Pulse Laser Turret (2x2)"
+FusionTurret2x2_Desc:
+ Id: 64171
+ ENG: "A compact turret version of the Imperium Pulse Laser. It fires the same rapid pulses, and its small size lets it cover the flanks of light ships."
+FusionTurret3x3_Name:
+ Id: 64172
+ ENG: "Pulse Laser Turret (3x3)"
+FusionTurret3x3_Desc:
+ Id: 64173
+ ENG: "A larger turret version of the Imperium Pulse Laser. It delivers more energy to the target and covers more of the sky around the ship."
+LaserBeam2x3_Name:
+ Id: 64174
+ ENG: "UV Laser Mount"
+LaserBeam2x3_Desc:
+ Id: 64175
+ ENG: "A fixed heavy mount for the Imperium UV Laser. Its high wavelength focusing delivers far more energy than the pulse turrets, at longer range."
+FusionBeam2x4_Name:
+ Id: 64176
+ ENG: "UV Pulse Laser Mount"
+FusionBeam2x4_Desc:
+ Id: 64177
+ ENG: "The biggest laser mount the Imperium builds, a UV Laser mount with the pulse system added. Ideal for ships that fight at long range."
+DisintegratorArray_Name:
+ Id: 64178
+ ENG: "Meson Array"
+DisintegratorArray_Desc:
+ Id: 64179
+ ENG: "A heavy mount for the Imperium Meson Gun. It sprays short-lived micro-singularities that cripple fighter craft and chew through small ships."

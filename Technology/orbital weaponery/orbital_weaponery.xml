@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema">
+  <Version>2</Version>
+  <UID>orbital_weaponery</UID>
+  <TechnologyType>General</TechnologyType>
+  <Cost>50</Cost>
+  <RootNode>10</RootNode>
+  <Name>orbital_weaponery</Name>
+  <NameIndex>5089</NameIndex>
+  <DescriptionIndex>5090</DescriptionIndex>
+  <IconPath>icons_techroot_colonization</IconPath>
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>orbital_defence</UID>
+    </LeadsToTech>
+  </LeadsTo>
+  <ModulesUnlocked />
+  <BuildingsUnlocked />
+  <BonusUnlocked />
+  <TroopsUnlocked />
+  <HullsUnlocked />
+</Technology>
