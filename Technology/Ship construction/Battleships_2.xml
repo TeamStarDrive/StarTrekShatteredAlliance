@@ -33,27 +33,27 @@
       <Name>Vulfen/Alpha</Name>
       <ShipType>Vulfen</ShipType>
     </UnlockedHull>
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>Terran/Fed_Nebula</Name>
       <ShipType>fed</ShipType>
     </UnlockedHull>
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>Romulan/Rom_ShadowWing</Name>
       <ShipType>Romulan</ShipType>
     </UnlockedHull>
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>Romulan/Rom_Melak</Name>
       <ShipType>Romulan</ShipType>
     </UnlockedHull>
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>Klingon/Kling_QehRal</Name>
       <ShipType>Klingon</ShipType>
     </UnlockedHull>
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>FreeBorg/Borg_TacticalPyramid</Name>
       <ShipType>FreeBorg</ShipType>
     </UnlockedHull>
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>Cardassia/Car_Brinok</Name>
       <ShipType>Cardassia</ShipType>
     </UnlockedHull>
@@ -64,6 +64,10 @@
     <UnlockedHull>
       <Name>Cordrazine/Kodaving</Name>
       <ShipType>Cordrazine</ShipType>
+    </UnlockedHull>
+    <UnlockedHull>
+      <Name>Species8472/S8472_Titan</Name>
+      <ShipType>Species8472</ShipType>
     </UnlockedHull>
   </HullsUnlocked>
 </Technology>

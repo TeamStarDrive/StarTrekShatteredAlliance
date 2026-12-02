@@ -21,7 +21,7 @@
       <Name>vulcan/Vul_Sonyr</Name>
       <ShipType>vulcan</ShipType>
     </UnlockedHull>
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>vulcan/Vul_Vankara</Name>
       <ShipType>vulcan</ShipType>
     </UnlockedHull>
@@ -29,21 +29,19 @@
       <Name>Vulfen/Type IX</Name>
       <ShipType>Vulfen</ShipType>
     </UnlockedHull>
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>dominion/Dom_Virulent</Name>
       <ShipType>dominion</ShipType>
     </UnlockedHull>
-
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>Terran/Fed_Constellation</Name>
       <ShipType>fed</ShipType>
     </UnlockedHull>
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>Terran/Intrepid</Name>
       <ShipType>fed</ShipType>
     </UnlockedHull>
-
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>Romulan/Rom_V32Killerhawk</Name>
       <ShipType>Romulan</ShipType>
     </UnlockedHull>
@@ -63,13 +61,17 @@
       <Name>Cardassia/Car_GulVystan</Name>
       <ShipType>Cardassia</ShipType>
     </UnlockedHull>
-      <UnlockedHull>
+    <UnlockedHull>
       <Name>Terran/Destroyer</Name>
       <ShipType>Terran</ShipType>
     </UnlockedHull>
     <UnlockedHull>
       <Name>Cordrazine/Radving</Name>
       <ShipType>Cordrazine</ShipType>
+    </UnlockedHull>
+    <UnlockedHull>
+      <Name>Species8472/S8472_HeavyCruiser</Name>
+      <ShipType>Species8472</ShipType>
     </UnlockedHull>
   </HullsUnlocked>
 </Technology>

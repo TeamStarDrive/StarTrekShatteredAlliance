@@ -3,7 +3,7 @@ HullName=Species8472/S8472_Fighter
 VisibleName=Dart
 Role=fighter
 Style=Species8472
-Size=2,7
+Size=4,7
 MeshOffset=0,0
 IconPath=ShipIcons/S8472_Fighter
 ModelPath=mod Model/Species8472/Species8472_Fighter
@@ -12,10 +12,10 @@ IsShipyard=false
 IsOrbitalDefense=false
 #Thruster PosX,PosY,PosZ,Scale
 Slots
-___|___
-IO |IO 
-IO |IC 
-IO |IO 
-IO |IO 
-IO |IO 
-E  |E  
+___|___|___|___
+___|O  |O  |___
+___|O  |O  |___
+___|IO |IO |___
+O  |I  |I  |O  
+___|IE |IE |___
+___|E  |IE |___

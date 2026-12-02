@@ -12,31 +12,31 @@ IsShipyard=false
 IsOrbitalDefense=false
 #Thruster PosX,PosY,PosZ,Scale
 Slots
-___|___|___|___|___|___|___|___|___
+___|___|___|___|O  |___|___|___|___
 ___|___|___|___|IO |___|___|___|___
-___|___|___|___|IO |___|___|___|___
+___|___|___|O  |IO |O  |___|___|___
 ___|___|___|IO |IO |IO |___|___|___
 ___|___|___|IO |IO |IO |___|___|___
-___|___|___|IO |IO |IO |___|___|___
+___|___|O  |IO |IO |IO |O  |___|___
 ___|___|O  |IO |IO |IO |O  |___|___
 ___|___|O  |IO |IO |IO |O  |___|___
 ___|___|O  |IO |IC |IO |O  |___|___
-___|O  |___|IO |IO |IO |___|O  |___
-O  |O  |___|IO |IO |IO |___|O  |O  
-O  |O  |___|IO |IO |IO |___|O  |O  
-O  |O  |O  |IO |IO |IO |O  |O  |O  
+___|O  |IO |IO |IO |IO |IO |O  |___
 O  |O  |IO |IO |IO |IO |IO |O  |O  
-___|O  |IO |IO |I  |IO |IO |O  |___
-___|O  |O  |IO |I  |IO |O  |O  |___
+O  |O  |IO |IO |IO |IO |IO |O  |O  
+O  |O  |IE |IE |IO |IE |IE |O  |O  
+O  |O  |IE |IE |IO |IE |IE |O  |O  
+___|O  |IE |IE |I  |IE |IE |O  |___
+___|O  |IE |IE |I  |IE |IE |O  |___
 ___|___|O  |IO |I  |IO |O  |___|___
 ___|___|O  |IO |I  |IO |O  |___|___
+IO |___|O  |IO |I  |IO |O  |___|IO 
+IO |IO |O  |IO |I  |IO |O  |IO |IO 
+___|IO |O  |IO |I  |IO |O  |IO |___
 ___|___|O  |IO |I  |IO |O  |___|___
 ___|___|O  |IO |I  |IO |O  |___|___
-___|___|O  |IO |I  |IO |O  |___|___
-___|___|O  |IO |I  |IO |O  |___|___
-___|___|O  |IO |I  |IO |O  |___|___
-___|___|O  |IO |I  |IO |O  |___|___
-___|___|O  |IO |I  |IO |O  |___|___
-___|___|O  |IO |I  |IO |O  |___|___
+___|___|IE |IE |IE |IE |IE |___|___
+___|___|IE |IE |IE |IE |IE |___|___
+___|___|IE |IE |IE |IE |IE |___|___
 ___|___|E  |E  |E  |E  |E  |___|___
 ___|___|E  |E  |E  |E  |E  |___|___

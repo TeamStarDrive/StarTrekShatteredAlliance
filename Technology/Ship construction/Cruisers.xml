@@ -57,7 +57,7 @@
     <UnlockedHull>
       <Name>Remnant/Xeno Cruiser</Name>
       <ShipType>Remnant</ShipType>
-    </UnlockedHull>	
+    </UnlockedHull>
     <UnlockedHull>
       <Name>Corsairs/CorsairFlagShip</Name>
       <ShipType>Corsairs</ShipType>
@@ -66,46 +66,43 @@
       <Name>vulcan/Vul_Mirres</Name>
       <ShipType>vulcan</ShipType>
     </UnlockedHull>
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>vulcan/Vul_Sotek</Name>
       <ShipType>vulcan</ShipType>
     </UnlockedHull>
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>dominion/Dom_Leviathan</Name>
       <ShipType>dominion</ShipType>
     </UnlockedHull>
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>FreeBorg/Borg_Cylinder</Name>
       <ShipType>FreeBorg</ShipType>
     </UnlockedHull>
-
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>Cardassia/Car_Barkus</Name>
       <ShipType>Cardassia</ShipType>
     </UnlockedHull>
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>Cardassia/Car_Legate</Name>
       <ShipType>Cardassia</ShipType>
     </UnlockedHull>
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>Cardassia/Car_Makur</Name>
       <ShipType>Cardassia</ShipType>
     </UnlockedHull>
-
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>Klingon/Kling_SuQJagh</Name>
       <ShipType>Klingon</ShipType>
     </UnlockedHull>
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>Klingon/Kling_Vorcha</Name>
       <ShipType>Klingon</ShipType>
     </UnlockedHull>
-
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>Romulan/Rom_Griffin</Name>
       <ShipType>Romulan</ShipType>
     </UnlockedHull>
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>Romulan/Rom_Hveik</Name>
       <ShipType>Romulan</ShipType>
     </UnlockedHull>
@@ -113,16 +110,14 @@
       <Name>Terran/LightCruiser</Name>
       <ShipType>Terran</ShipType>
     </UnlockedHull>
-
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>Terran/Fed_Excelsior</Name>
       <ShipType>fed</ShipType>
     </UnlockedHull>
-   	<UnlockedHull>
+    <UnlockedHull>
       <Name>Terran/LightCarrier</Name>
       <ShipType>Terran</ShipType>
     </UnlockedHull>
-
     <UnlockedHull>
       <Name>Remnant/Xeno Cruiser</Name>
       <ShipType>Remnant</ShipType>
@@ -131,7 +126,6 @@
       <Name>Vulfen/Type X1</Name>
       <ShipType>Vulfen</ShipType>
     </UnlockedHull>
-
     <UnlockedHull>
       <Name>Cordrazine/Storving</Name>
       <ShipType>Cordrazine</ShipType>
@@ -142,10 +136,6 @@
     </UnlockedHull>
     <UnlockedHull>
       <Name>Species8472/S8472_Cruiser2</Name>
-      <ShipType>Species8472</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Species8472/S8472_HeavyCruiser</Name>
       <ShipType>Species8472</ShipType>
     </UnlockedHull>
   </HullsUnlocked>

@@ -3,7 +3,7 @@ HullName=Species8472/S8472_Battlecruiser
 VisibleName=Sunderer
 Role=battleship
 Style=Species8472
-Size=14,46
+Size=15,46
 MeshOffset=0,0
 IconPath=ShipIcons/S8472_Battlecruiser
 ModelPath=mod Model/Species8472/Species8472_Battlecruiser
@@ -12,49 +12,49 @@ IsShipyard=false
 IsOrbitalDefense=false
 #Thruster PosX,PosY,PosZ,Scale
 Slots
-___|O  |___|___|___|___|___|___|___|___|___|___|O  |___
-___|O  |___|___|___|___|IO |IO |___|___|___|___|O  |___
-___|O  |___|___|___|___|IO |IO |___|___|___|___|O  |___
-___|O  |O  |___|___|___|IO |IO |___|___|___|O  |O  |___
-___|O  |O  |___|___|___|IO |IO |___|___|___|O  |O  |___
-___|O  |O  |___|___|___|IO |IO |___|___|___|O  |O  |___
-___|O  |O  |___|___|___|IO |IO |___|___|___|O  |O  |___
-___|___|O  |O  |___|___|IO |IO |___|___|O  |O  |___|___
-___|___|O  |O  |___|___|IO |IO |___|___|O  |O  |___|___
-___|___|___|O  |O  |___|IO |IO |___|O  |O  |___|___|___
-___|___|___|O  |O  |___|IO |IO |___|O  |O  |___|___|___
-___|___|___|___|O  |O  |IO |IC |O  |O  |___|___|___|___
-___|___|___|___|O  |O  |IO |IO |O  |O  |___|___|___|___
-___|___|___|___|___|O  |IO |IO |O  |___|___|___|___|___
-___|___|___|___|___|O  |IO |IO |O  |___|___|___|___|___
-___|___|___|___|___|O  |IO |IO |O  |___|___|___|___|___
-___|___|___|___|___|O  |IO |IO |O  |___|___|___|___|___
-___|___|___|___|___|O  |IO |IO |O  |___|___|___|___|___
-___|___|___|___|O  |O  |IO |IO |O  |O  |___|___|___|___
-___|___|___|___|O  |IO |IO |IO |IO |O  |___|___|___|___
-___|___|___|O  |O  |IO |I  |I  |IO |O  |O  |___|___|___
-___|___|___|O  |O  |IO |I  |I  |IO |O  |O  |___|___|___
-___|___|___|___|O  |IO |I  |I  |IO |O  |___|___|___|___
-___|___|___|O  |O  |IO |I  |I  |IO |O  |O  |___|___|___
-___|___|___|O  |IO |IO |I  |I  |IO |IO |O  |___|___|___
-___|___|___|O  |IO |I  |I  |I  |I  |IO |O  |___|___|___
-___|___|___|O  |IO |I  |I  |I  |I  |IO |O  |___|___|___
-___|___|___|O  |IO |I  |I  |I  |I  |IO |O  |___|___|___
-___|___|O  |O  |IO |I  |I  |I  |I  |IO |O  |O  |___|___
-___|O  |O  |IO |IO |I  |I  |I  |I  |IO |IO |O  |O  |___
-___|O  |IO |IO |I  |I  |I  |I  |I  |I  |IO |IO |O  |___
-O  |O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  |O  
-O  |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |O  
-O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  
-O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  
-O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  
-O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  
-O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  
-O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  
-O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  
-O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  
-O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  
-E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  
-E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  
-___|E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |___
-___|___|___|___|E  |E  |E  |E  |E  |E  |___|___|___|___
+___|O  |O  |O  |___|___|O  |O  |O  |___|___|O  |O  |O  |___
+___|O  |O  |O  |___|___|O  |O  |O  |___|___|O  |O  |O  |___
+___|O  |O  |O  |O  |___|O  |O  |O  |___|O  |O  |O  |O  |___
+___|O  |O  |O  |___|___|IO |IO |IO |___|___|O  |O  |O  |___
+___|O  |O  |O  |O  |___|IO |IO |IO |___|O  |O  |O  |O  |___
+___|O  |O  |O  |O  |___|IO |IO |IO |___|O  |O  |O  |O  |___
+___|O  |O  |O  |O  |O  |IO |IO |IO |O  |O  |O  |O  |O  |___
+___|___|O  |O  |O  |O  |IO |IO |IO |O  |O  |O  |O  |___|___
+___|___|O  |O  |O  |O  |IO |IO |IO |O  |O  |O  |O  |___|___
+___|___|___|O  |O  |O  |IO |IO |IO |O  |O  |O  |___|___|___
+___|___|___|O  |O  |O  |IO |IO |IO |O  |O  |O  |___|___|___
+___|___|___|___|O  |O  |IO |IC |IO |O  |O  |___|___|___|___
+___|___|___|___|O  |O  |IO |IO |IO |O  |O  |___|___|___|___
+___|___|___|___|___|O  |IO |IO |IO |O  |___|___|___|___|___
+___|___|___|___|___|O  |IO |IO |IO |O  |___|___|___|___|___
+___|___|___|___|___|O  |IO |IO |IO |O  |___|___|___|___|___
+O  |___|O  |O  |___|O  |IO |IO |IO |O  |___|O  |O  |___|O  
+O  |___|O  |O  |___|O  |IO |IO |IO |O  |___|O  |O  |___|O  
+O  |___|O  |O  |O  |O  |IO |IO |IO |O  |O  |O  |O  |___|O  
+O  |___|___|___|O  |IO |IO |IO |IO |IO |O  |___|___|___|O  
+O  |___|___|O  |O  |IO |I  |I  |I  |IO |O  |O  |___|___|O  
+O  |___|O  |O  |O  |IO |I  |I  |I  |IO |O  |O  |O  |___|O  
+O  |___|___|O  |O  |IO |I  |I  |I  |IO |O  |O  |___|___|O  
+O  |___|___|O  |O  |IO |I  |I  |I  |IO |O  |O  |___|___|O  
+O  |O  |___|O  |IO |IO |I  |I  |I  |IO |IO |O  |___|O  |O  
+O  |O  |___|O  |IO |I  |I  |I  |I  |I  |IO |O  |___|O  |O  
+O  |O  |___|O  |IO |I  |I  |I  |I  |I  |IO |O  |___|O  |O  
+O  |O  |O  |O  |IO |I  |I  |I  |I  |I  |IO |O  |O  |O  |O  
+___|O  |O  |O  |IO |I  |I  |I  |I  |I  |IO |O  |O  |O  |___
+___|O  |O  |E  |E  |E  |E  |E  |E  |E  |E  |E  |O  |O  |___
+___|O  |IO |E  |E  |E  |E  |E  |E  |E  |E  |E  |IO |O  |___
+O  |O  |IO |E  |E  |E  |E  |E  |E  |E  |E  |E  |IO |O  |O  
+O  |IO |IO |E  |E  |E  |E  |E  |E  |E  |E  |E  |IO |IO |O  
+O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  
+O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  
+O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  
+O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  
+O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  
+O  |IO |IE |IE |IE |I  |I  |I  |I  |I  |IE |IE |IE |IO |O  
+O  |IO |IE |IE |IE |I  |I  |I  |I  |I  |IE |IE |IE |IO |O  
+O  |IO |IE |IE |IE |I  |I  |I  |I  |I  |IE |IE |IE |IO |O  
+O  |E  |E  |E  |E  |I  |I  |I  |I  |I  |E  |E  |E  |E  |O  
+E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  
+E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  
+___|E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |E  |___
+___|___|___|___|E  |E  |E  |E  |E  |E  |E  |___|___|___|___

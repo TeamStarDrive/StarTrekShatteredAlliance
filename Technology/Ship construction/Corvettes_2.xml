@@ -18,12 +18,12 @@
   <TroopsUnlocked />
   <HullsUnlocked>
     <UnlockedHull>
-      <ShipType>Draugar</ShipType>
       <Name>Draugar/Draug Fighter Advanced</Name>
-    </UnlockedHull> 
+      <ShipType>Draugar</ShipType>
+    </UnlockedHull>
     <UnlockedHull>
-      <ShipType>Remnant</ShipType>
       <Name>Remnant/XenoGunship</Name>
+      <ShipType>Remnant</ShipType>
     </UnlockedHull>
     <UnlockedHull>
       <Name>vulcan/Vul_TPlanna</Name>
@@ -33,7 +33,7 @@
       <Name>vulcan/Vul_Srol</Name>
       <ShipType>vulcan</ShipType>
     </UnlockedHull>
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>vulcan/Vul_Sovar</Name>
       <ShipType>vulcan</ShipType>
     </UnlockedHull>
@@ -41,7 +41,7 @@
       <Name>dominion/Dom_Pillager</Name>
       <ShipType>dominion</ShipType>
     </UnlockedHull>
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>dominion/Dom_Insidious</Name>
       <ShipType>dominion</ShipType>
     </UnlockedHull>
@@ -49,31 +49,31 @@
       <Name>Vulfen/Type V</Name>
       <ShipType>Vulfen</ShipType>
     </UnlockedHull>
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>Terran/Fed_Defiant</Name>
       <ShipType>fed</ShipType>
     </UnlockedHull>
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>Romulan/V1 Starglider</Name>
       <ShipType>Romulan</ShipType>
     </UnlockedHull>
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>Romulan/Rom_V8Warbird</Name>
       <ShipType>Romulan</ShipType>
     </UnlockedHull>
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>Klingon/Kling_L24KomoVal</Name>
       <ShipType>Klingon</ShipType>
     </UnlockedHull>
-	  <UnlockedHull>
+    <UnlockedHull>
       <Name>Klingon/Kling_D11OneWing</Name>
       <ShipType>Klingon</ShipType>
     </UnlockedHull>
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>FreeBorg/Borg_Interceptor</Name>
       <ShipType>FreeBorg</ShipType>
     </UnlockedHull>
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>Cardassia/Car_Kimal</Name>
       <ShipType>Cardassia</ShipType>
     </UnlockedHull>
@@ -81,13 +81,17 @@
       <Name>Cardassia/Car_Norin</Name>
       <ShipType>Cardassia</ShipType>
     </UnlockedHull>
-      <UnlockedHull>
+    <UnlockedHull>
       <Name>Terran/Seeker</Name>
       <ShipType>Terran</ShipType>
     </UnlockedHull>
     <UnlockedHull>
       <Name>Cordrazine/Sitving</Name>
       <ShipType>Cordrazine</ShipType>
+    </UnlockedHull>
+    <UnlockedHull>
+      <Name>Species8472/S8472_Patrol</Name>
+      <ShipType>Species8472</ShipType>
     </UnlockedHull>
   </HullsUnlocked>
 </Technology>

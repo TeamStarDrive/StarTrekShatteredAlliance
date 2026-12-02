@@ -54,18 +54,18 @@
   <TroopsUnlocked />
   <HullsUnlocked>
     <UnlockedHull>
-      <ShipType>Remnant</ShipType>
       <Name>Remnant/Xeno Fighter</Name>
+      <ShipType>Remnant</ShipType>
     </UnlockedHull>
     <UnlockedHull>
-      <ShipType>Draugar</ShipType>
       <Name>Draugar/Draug Fighter Improved</Name>
+      <ShipType>Draugar</ShipType>
     </UnlockedHull>
     <UnlockedHull>
       <Name>vulcan/Vul_Hellis</Name>
       <ShipType>vulcan</ShipType>
     </UnlockedHull>
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>vulcan/Vul_Varel</Name>
       <ShipType>vulcan</ShipType>
     </UnlockedHull>
@@ -73,7 +73,7 @@
       <Name>vulcan/Vul_Vanik</Name>
       <ShipType>vulcan</ShipType>
     </UnlockedHull>
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>vulcan/Vul_Minta</Name>
       <ShipType>vulcan</ShipType>
     </UnlockedHull>
@@ -81,60 +81,59 @@
       <Name>dominion/Dom_Dominator</Name>
       <ShipType>dominion</ShipType>
     </UnlockedHull>
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>FreeBorg/Borg_Scout</Name>
       <ShipType>FreeBorg</ShipType>
     </UnlockedHull>
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>FreeBorg/Borg_Triangle</Name>
       <ShipType>FreeBorg</ShipType>
     </UnlockedHull>
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>Cardassia/Car_Sartan</Name>
       <ShipType>Cardassia</ShipType>
     </UnlockedHull>
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>Cardassia/Car_Rasilak</Name>
       <ShipType>Cardassia</ShipType>
     </UnlockedHull>
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>Cardassia/Car_Janissary</Name>
       <ShipType>Cardassia</ShipType>
     </UnlockedHull>
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>Cardassia/Car_Hideki</Name>
       <ShipType>Cardassia</ShipType>
     </UnlockedHull>
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>Klingon/Kling_KTar</Name>
       <ShipType>Klingon</ShipType>
     </UnlockedHull>
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>Klingon/Kling_D12Brel</Name>
       <ShipType>Klingon</ShipType>
     </UnlockedHull>
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>Romulan/Rom_Shuttle</Name>
       <ShipType>Romulan</ShipType>
     </UnlockedHull>
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>Romulan/Rom_Talon</Name>
       <ShipType>Romulan</ShipType>
     </UnlockedHull>
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>Romulan/Rom_V6GallantWing</Name>
       <ShipType>Romulan</ShipType>
     </UnlockedHull>
-
     <UnlockedHull>
       <Name>Terran/Hunter</Name>
       <ShipType>Terran</ShipType>
     </UnlockedHull>
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>Terran/Fed_Oberth</Name>
       <ShipType>fed</ShipType>
     </UnlockedHull>
-	  <UnlockedHull>
+    <UnlockedHull>
       <Name>Terran/Fed_Danube</Name>
       <ShipType>fed</ShipType>
     </UnlockedHull>
@@ -149,10 +148,6 @@
     <UnlockedHull>
       <Name>Vulfen/Type III</Name>
       <ShipType>Vulfen</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Species8472/S8472_Patrol</Name>
-      <ShipType>Species8472</ShipType>
     </UnlockedHull>
     <UnlockedHull>
       <Name>Species8472/S8472_Raider</Name>

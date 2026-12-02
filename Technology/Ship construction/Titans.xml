@@ -55,33 +55,31 @@
       <Name>Draugar/Draug Flagship Hull</Name>
       <ShipType>Draugar</ShipType>
     </UnlockedHull>
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>vulcan/Vul_Trankis</Name>
       <ShipType>vulcan</ShipType>
     </UnlockedHull>
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>dominion/Dom_Devastator</Name>
       <ShipType>dominion</ShipType>
     </UnlockedHull>
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>Terran/Fed_Sovereign</Name>
       <ShipType>fed</ShipType>
     </UnlockedHull>
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>FreeBorg/Pyramid</Name>
       <ShipType>FreeBorg</ShipType>
     </UnlockedHull>
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>Cardassia/Car_Hutet</Name>
       <ShipType>Cardassia</ShipType>
     </UnlockedHull>
-
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>Klingon/Kling_C9Warblood</Name>
       <ShipType>Klingon</ShipType>
     </UnlockedHull>
-
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>Romulan/Rom_Venator</Name>
       <ShipType>Romulan</ShipType>
     </UnlockedHull>
@@ -89,21 +87,16 @@
       <Name>Terran/Dreadnought</Name>
       <ShipType>Terran</ShipType>
     </UnlockedHull>
-
-
-
     <UnlockedHull>
       <Name>Vulfen/Type XIX1</Name>
       <ShipType>Vulfen</ShipType>
     </UnlockedHull>
-
-
     <UnlockedHull>
       <Name>Cordrazine/Mordaving</Name>
       <ShipType>Cordrazine</ShipType>
     </UnlockedHull>
     <UnlockedHull>
-      <Name>Species8472/S8472_Titan</Name>
+      <Name>Species8472/S8472_Battlecruiser</Name>
       <ShipType>Species8472</ShipType>
     </UnlockedHull>
   </HullsUnlocked>

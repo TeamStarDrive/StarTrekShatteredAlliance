@@ -55,7 +55,7 @@
   </BonusUnlocked>
   <TroopsUnlocked />
   <HullsUnlocked>
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>FreeBorg/Borg_Sphere</Name>
       <ShipType>FreeBorg</ShipType>
     </UnlockedHull>
@@ -63,7 +63,7 @@
       <Name>vulcan/Vul_Torrol</Name>
       <ShipType>vulcan</ShipType>
     </UnlockedHull>
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>vulcan/Vul_Tran</Name>
       <ShipType>vulcan</ShipType>
     </UnlockedHull>
@@ -71,43 +71,39 @@
       <Name>dominion/Dom_Enslaver</Name>
       <ShipType>dominion</ShipType>
     </UnlockedHull>
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>Cardassia/Car_Keldon</Name>
       <ShipType>Cardassia</ShipType>
     </UnlockedHull>
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>Cardassia/Car_Loknar</Name>
       <ShipType>Cardassia</ShipType>
     </UnlockedHull>
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>Klingon/Kling_Kron</Name>
       <ShipType>Klingon</ShipType>
     </UnlockedHull>
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>Klingon/Kling_D7Ktinga</Name>
       <ShipType>Klingon</ShipType>
     </UnlockedHull>
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>Klingon/Kling_BirdOfDeath</Name>
       <ShipType>Klingon</ShipType>
     </UnlockedHull>
-
-  <UnlockedHull>
+    <UnlockedHull>
       <Name>Romulan/Rom_BlackWind</Name>
       <ShipType>Romulan</ShipType>
     </UnlockedHull>
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>Romulan/Rom_Noraxan</Name>
       <ShipType>Romulan</ShipType>
     </UnlockedHull>
-
-
-
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>Terran/Battleship</Name>
       <ShipType>Terran</ShipType>
     </UnlockedHull>
-	<UnlockedHull>
+    <UnlockedHull>
       <Name>Terran/Fed_Akira</Name>
       <ShipType>fed</ShipType>
     </UnlockedHull>
@@ -121,10 +117,6 @@
     </UnlockedHull>
     <UnlockedHull>
       <Name>Species8472/S8472_Battleship</Name>
-      <ShipType>Species8472</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Species8472/S8472_Battlecruiser</Name>
       <ShipType>Species8472</ShipType>
     </UnlockedHull>
   </HullsUnlocked>
