@@ -27,31 +27,7 @@
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>PlaSteelArmorSmall</ModuleUID>
-      <Type>Draylok</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>PlaSteelArmorSmall</ModuleUID>
-      <Type>Kulrathi</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>PlaSteelArmorSmall</ModuleUID>
-      <Type>Opteris</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>PlaSteelArmorSmall</ModuleUID>
-      <Type>Pollops</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>PlaSteelArmorSmall</ModuleUID>
-      <Type>Ralyeh</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>PlaSteelArmorSmall</ModuleUID>
       <Type>Remnant</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>PlaSteelArmorSmall</ModuleUID>
-      <Type>Revoran</Type>
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>PlaSteelArmorSmall</ModuleUID>
@@ -107,31 +83,7 @@
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>PlaSteelArmorMed</ModuleUID>
-      <Type>Draylok</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>PlaSteelArmorMed</ModuleUID>
-      <Type>Kulrathi</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>PlaSteelArmorMed</ModuleUID>
-      <Type>Opteris</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>PlaSteelArmorMed</ModuleUID>
-      <Type>Pollops</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>PlaSteelArmorMed</ModuleUID>
-      <Type>Ralyeh</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>PlaSteelArmorMed</ModuleUID>
       <Type>Remnant</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>PlaSteelArmorMed</ModuleUID>
-      <Type>Revoran</Type>
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>PlaSteelArmorMed</ModuleUID>
@@ -187,31 +139,7 @@
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>PlaSteelArmorLarge</ModuleUID>
-      <Type>Draylok</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>PlaSteelArmorLarge</ModuleUID>
-      <Type>Kulrathi</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>PlaSteelArmorLarge</ModuleUID>
-      <Type>Opteris</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>PlaSteelArmorLarge</ModuleUID>
-      <Type>Pollops</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>PlaSteelArmorLarge</ModuleUID>
-      <Type>Ralyeh</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>PlaSteelArmorLarge</ModuleUID>
       <Type>Remnant</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>PlaSteelArmorLarge</ModuleUID>
-      <Type>Revoran</Type>
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>PlaSteelArmorLarge</ModuleUID>

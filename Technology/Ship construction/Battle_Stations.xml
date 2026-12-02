@@ -6,7 +6,11 @@
   <Cost>2000</Cost>
   <NameIndex>18992</NameIndex>
   <DescriptionIndex>18993</DescriptionIndex>
-  <LeadsTo />
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>Borg_Matrix_Station</UID>
+    </LeadsToTech>
+  </LeadsTo>
   <ModulesUnlocked>
     <UnlockedMod>
       <ModuleUID>Aegis</ModuleUID>
