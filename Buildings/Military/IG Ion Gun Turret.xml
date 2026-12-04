@@ -1,0 +1,20 @@
+﻿<Building>
+  <Name>IG Ion Gun Turret</Name>
+  <Icon>ig_iongun_turret</Icon>
+
+  <Cost>250</Cost>
+  <Maintenance>0.4</Maintenance>
+
+  <Strength>22</Strength>
+  <CombatStrength>22</CombatStrength>
+  <Defense>20</Defense>
+  <SoftAttack>90</SoftAttack>
+  <HardAttack>45</HardAttack>
+  <InvadeInjurePoints>1</InvadeInjurePoints>
+  <Weapon>IG_IonGun_Ground</Weapon>
+
+  <!-- For localization in GameText.yaml -->
+  <NameTranslationIndex>64309</NameTranslationIndex>
+  <DescriptionIndex>64310</DescriptionIndex>
+  <ShortDescriptionIndex>64311</ShortDescriptionIndex>
+</Building>

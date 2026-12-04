@@ -1,0 +1,20 @@
+﻿<Building>
+  <Name>IG Neutron Gun Turret</Name>
+  <Icon>ig_neutrongun_turret</Icon>
+
+  <Cost>300</Cost>
+  <Maintenance>0.45</Maintenance>
+
+  <Strength>24</Strength>
+  <CombatStrength>24</CombatStrength>
+  <Defense>20</Defense>
+  <SoftAttack>100</SoftAttack>
+  <HardAttack>50</HardAttack>
+  <InvadeInjurePoints>1</InvadeInjurePoints>
+  <Weapon>IG_NeutronGun_Ground</Weapon>
+
+  <!-- For localization in GameText.yaml -->
+  <NameTranslationIndex>64312</NameTranslationIndex>
+  <DescriptionIndex>64313</DescriptionIndex>
+  <ShortDescriptionIndex>64314</ShortDescriptionIndex>
+</Building>

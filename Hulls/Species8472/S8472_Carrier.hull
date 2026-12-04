@@ -1,4 +1,4 @@
-﻿Version=1
+Version=1
 HullName=Species8472/S8472_Carrier
 VisibleName=Hive
 Role=cruiser
@@ -22,7 +22,7 @@ ___|___|___|O  |O  |___|O  |IO |IO |IO |O  |___|O  |O  |___|___|___
 ___|___|___|O  |___|___|___|IO |IO |IO |___|___|___|O  |___|___|___
 ___|___|O  |O  |O  |O  |___|IO |IO |IO |___|O  |O  |O  |O  |___|___
 O  |O  |O  |O  |IO |O  |___|IO |IO |IO |___|O  |IO |O  |O  |O  |O  
-O  |O  |O  |IO |IO |IO |___|IO |IC |IO |___|IO |IO |IO |O  |O  |O  
+O  |O  |O  |IO |IO |IO |___|IO |I  |IO |___|IO |IO |IO |O  |O  |O  
 O  |O  |IO |IO |IO |IO |___|IO |IO |IO |___|IO |IO |IO |IO |O  |O  
 ___|O  |IO |I  |IO |IO |___|IO |IO |IO |___|IO |IO |I  |IO |O  |___
 ___|O  |IO |I  |IO |IO |___|IO |IO |IO |___|IO |IO |I  |IO |O  |___
@@ -32,7 +32,7 @@ O  |O  |O  |IO |IO |IO |___|IO |IO |IO |___|IO |IO |IO |O  |O  |O
 O  |O  |O  |IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |O  |O  |O  
 O  |O  |O  |IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |O  |O  |O  
 O  |O  |IE |IE |IE |IE |I  |I  |I  |I  |I  |IE |IE |IE |IE |O  |O  
-O  |O  |IE |IE |IE |IE |I  |I  |I  |I  |I  |IE |IE |IE |IE |O  |O  
+O  |O  |IE |IE |IE |IE |I  |I  |IC |I  |I  |IE |IE |IE |IE |O  |O  
 O  |O  |IE |IE |IE |IE |I  |I  |I  |I  |I  |IE |IE |IE |IE |O  |O  
 O  |O  |IE |IE |IE |IE |I  |I  |I  |I  |I  |IE |IE |IE |IE |O  |O  
 ___|O  |O  |IO |IE |IE |I  |I  |I  |I  |I  |IE |IE |IO |O  |O  |___

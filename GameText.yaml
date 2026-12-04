@@ -8254,3 +8254,66 @@ DisintegratorArray_Name:
 DisintegratorArray_Desc:
  Id: 64179
  ENG: "A heavy mount for the Imperium Meson Gun. It sprays short-lived micro-singularities that cripple fighter craft and chew through small ships."
+IG_PulseLaser_Turret_Name:
+ Id: 64300
+ ENG: "IG Pulse Laser Turret"
+IG_PulseLaser_Turret_Desc:
+ Id: 64301
+ ENG: "A Pulse Laser turret on a ground mount. It fires the same bolt as the ship weapon, with three times the punch."
+IG_PulseLaser_Turret_Short:
+ Id: 64302
+ ENG: "Ground Pulse Laser turret. Triple the ship weapon damage."
+IG_UVLaser_Turret_Name:
+ Id: 64303
+ ENG: "IG UV Laser Turret"
+IG_UVLaser_Turret_Desc:
+ Id: 64304
+ ENG: "A UV Laser turret bolted to the ground. Longer reach than the Pulse Laser, and three times the ship version's damage."
+IG_UVLaser_Turret_Short:
+ Id: 64305
+ ENG: "Ground UV Laser turret. Triple the ship weapon damage."
+IG_UVPulseLaser_Turret_Name:
+ Id: 64306
+ ENG: "IG UV Pulse Laser Turret"
+IG_UVPulseLaser_Turret_Desc:
+ Id: 64307
+ ENG: "The ground version of the biggest laser mount the Imperium builds. Rapid UV bolts at three times the ship weapon's damage."
+IG_UVPulseLaser_Turret_Short:
+ Id: 64308
+ ENG: "Ground UV Pulse Laser turret. Triple the ship weapon damage."
+IG_IonGun_Turret_Name:
+ Id: 64309
+ ENG: "IG Ion Gun Turret"
+IG_IonGun_Turret_Desc:
+ Id: 64310
+ ENG: "A fixed Ion Gun battery. Its beam burns through armour at three times the damage of the ship mount."
+IG_IonGun_Turret_Short:
+ Id: 64311
+ ENG: "Ground Ion Gun turret. Triple the ship weapon damage."
+IG_NeutronGun_Turret_Name:
+ Id: 64312
+ ENG: "IG Neutron Gun Turret"
+IG_NeutronGun_Turret_Desc:
+ Id: 64313
+ ENG: "A ground Neutron Gun. A long, heavy beam with three times the damage of the ship version."
+IG_NeutronGun_Turret_Short:
+ Id: 64314
+ ENG: "Ground Neutron Gun turret. Triple the ship weapon damage."
+IG_PlasmaGun_Turret_Name:
+ Id: 64315
+ ENG: "IG Plasma Gun Turret"
+IG_PlasmaGun_Turret_Desc:
+ Id: 64316
+ ENG: "A Plasma Gun emplacement. Its green beam strips ships down at three times the ship weapon's damage."
+IG_PlasmaGun_Turret_Short:
+ Id: 64317
+ ENG: "Ground Plasma Gun turret. Triple the ship weapon damage."
+IG_MesonGun_Turret_Name:
+ Id: 64318
+ ENG: "IG Meson Gun Turret"
+IG_MesonGun_Turret_Desc:
+ Id: 64319
+ ENG: "The Meson Gun on a planetary mount. It throws bursts of micro-singularities with three times the damage of the ship weapon."
+IG_MesonGun_Turret_Short:
+ Id: 64320
+ ENG: "Ground Meson Gun turret. Triple the ship weapon damage."

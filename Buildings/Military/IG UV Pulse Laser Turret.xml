@@ -1,0 +1,20 @@
+﻿<Building>
+  <Name>IG UV Pulse Laser Turret</Name>
+  <Icon>ig_uvpulselaser_turret</Icon>
+
+  <Cost>200</Cost>
+  <Maintenance>0.35</Maintenance>
+
+  <Strength>20</Strength>
+  <CombatStrength>20</CombatStrength>
+  <Defense>20</Defense>
+  <SoftAttack>80</SoftAttack>
+  <HardAttack>40</HardAttack>
+  <InvadeInjurePoints>1</InvadeInjurePoints>
+  <Weapon>IG_UVPulseLaser_Ground</Weapon>
+
+  <!-- For localization in GameText.yaml -->
+  <NameTranslationIndex>64306</NameTranslationIndex>
+  <DescriptionIndex>64307</DescriptionIndex>
+  <ShortDescriptionIndex>64308</ShortDescriptionIndex>
+</Building>

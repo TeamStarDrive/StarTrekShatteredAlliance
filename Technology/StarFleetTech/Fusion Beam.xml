@@ -23,7 +23,11 @@
       <ModuleUID>IG_PulseLaser</ModuleUID>
     </UnlockedMod>
   </ModulesUnlocked>
-  <BuildingsUnlocked />
+  <BuildingsUnlocked>
+    <UnlockedBuilding>
+      <Name>IG Pulse Laser Turret</Name>
+    </UnlockedBuilding>
+  </BuildingsUnlocked>
   <BonusUnlocked />
   <TroopsUnlocked />
   <HullsUnlocked />

@@ -1,0 +1,20 @@
+﻿<Building>
+  <Name>IG Plasma Gun Turret</Name>
+  <Icon>ig_plasmagun_turret</Icon>
+
+  <Cost>350</Cost>
+  <Maintenance>0.5</Maintenance>
+
+  <Strength>26</Strength>
+  <CombatStrength>26</CombatStrength>
+  <Defense>20</Defense>
+  <SoftAttack>110</SoftAttack>
+  <HardAttack>55</HardAttack>
+  <InvadeInjurePoints>1</InvadeInjurePoints>
+  <Weapon>IG_PlasmaGun_Ground</Weapon>
+
+  <!-- For localization in GameText.yaml -->
+  <NameTranslationIndex>64315</NameTranslationIndex>
+  <DescriptionIndex>64316</DescriptionIndex>
+  <ShortDescriptionIndex>64317</ShortDescriptionIndex>
+</Building>

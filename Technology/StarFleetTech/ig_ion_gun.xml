@@ -16,7 +16,11 @@
       <ModuleUID>IG_IonGun</ModuleUID>
     </UnlockedMod>
   </ModulesUnlocked>
-  <BuildingsUnlocked />
+  <BuildingsUnlocked>
+    <UnlockedBuilding>
+      <Name>IG Ion Gun Turret</Name>
+    </UnlockedBuilding>
+  </BuildingsUnlocked>
   <BonusUnlocked />
   <TroopsUnlocked />
   <HullsUnlocked />

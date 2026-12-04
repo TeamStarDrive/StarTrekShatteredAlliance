@@ -1,4 +1,4 @@
-﻿Version=1
+Version=1
 HullName=Species8472/S8472_Scout
 VisibleName=Wisp
 Role=scout
@@ -14,8 +14,8 @@ IsOrbitalDefense=false
 Slots
 ___|___
 IO |IO 
-IO |IC 
-IO |IO 
+IO |I  
+IO |IOC
 IO |IO 
 IO |IO 
 E  |E  

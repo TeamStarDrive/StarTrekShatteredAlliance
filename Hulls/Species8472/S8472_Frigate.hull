@@ -1,4 +1,4 @@
-﻿Version=1
+Version=1
 HullName=Species8472/S8472_Frigate
 VisibleName=Tendril
 Role=frigate
@@ -25,11 +25,11 @@ O  |O  |IO |I  |IO |O  |O
 O  |IO |IO |I  |IO |IO |O  
 O  |IE |IE |I  |IE |IE |O  
 O  |IE |IE |IO |IE |IE |O  
-___|O  |IO |IO |IO |O  |___
+___|O  |IO |IOC|IO |O  |___
 ___|___|IO |IO |IO |___|___
 ___|O  |IO |IO |IO |O  |___
 ___|O  |IO |IO |IO |O  |___
-___|O  |IO |IC |IO |O  |___
+___|O  |IO |I  |IO |O  |___
 ___|O  |IO |I  |IO |O  |___
 ___|O  |IO |I  |IO |O  |___
 ___|O  |IO |I  |IO |O  |___

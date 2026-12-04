@@ -1,0 +1,20 @@
+﻿<Building>
+  <Name>IG UV Laser Turret</Name>
+  <Icon>ig_uvlaser_turret</Icon>
+
+  <Cost>150</Cost>
+  <Maintenance>0.3</Maintenance>
+
+  <Strength>18</Strength>
+  <CombatStrength>18</CombatStrength>
+  <Defense>20</Defense>
+  <SoftAttack>70</SoftAttack>
+  <HardAttack>35</HardAttack>
+  <InvadeInjurePoints>1</InvadeInjurePoints>
+  <Weapon>IG_UVLaser_Ground</Weapon>
+
+  <!-- For localization in GameText.yaml -->
+  <NameTranslationIndex>64303</NameTranslationIndex>
+  <DescriptionIndex>64304</DescriptionIndex>
+  <ShortDescriptionIndex>64305</ShortDescriptionIndex>
+</Building>

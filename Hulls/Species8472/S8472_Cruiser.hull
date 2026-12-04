@@ -1,10 +1,10 @@
-﻿Version=1
+Version=1
 HullName=Species8472/S8472_Cruiser
 VisibleName=Harvester
 Role=cruiser
 Style=Species8472
 Size=9,28
-MeshOffset=0,0
+MeshOffset=0,88
 IconPath=ShipIcons/S8472_Cruiser
 ModelPath=mod Model/Species8472/Species8472_Cruiser
 Animated=false
@@ -20,13 +20,13 @@ ___|___|___|IO |IO |IO |___|___|___
 ___|___|O  |IO |IO |IO |O  |___|___
 ___|___|O  |IO |IO |IO |O  |___|___
 ___|___|O  |IO |IO |IO |O  |___|___
-___|___|O  |IO |IC |IO |O  |___|___
+___|___|O  |IO |IO |IO |O  |___|___
 ___|O  |IO |IO |IO |IO |IO |O  |___
 O  |O  |IO |IO |IO |IO |IO |O  |O  
 O  |O  |IO |IO |IO |IO |IO |O  |O  
 O  |O  |IE |IE |IO |IE |IE |O  |O  
 O  |O  |IE |IE |IO |IE |IE |O  |O  
-___|O  |IE |IE |I  |IE |IE |O  |___
+___|O  |IE |IE |IC |IE |IE |O  |___
 ___|O  |IE |IE |I  |IE |IE |O  |___
 ___|___|O  |IO |I  |IO |O  |___|___
 ___|___|O  |IO |I  |IO |O  |___|___

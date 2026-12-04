@@ -1,4 +1,4 @@
-﻿Version=1
+Version=1
 HullName=Species8472/S8472_Dreadnought
 VisibleName=Annihilator
 Role=capital
@@ -48,14 +48,14 @@ ___|O  |O  |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |O  |O  |___
 ___|O  |O  |IO |IO |IE |IE |IE |IE |IE |IE |IE |IE |IE |IO |IO |O  |O  |___
 ___|O  |O  |IO |IO |IE |IE |IE |IE |IE |IE |IE |IE |IE |IO |IO |O  |O  |___
 ___|O  |O  |IO |IO |IE |IE |IE |IE |IE |IE |IE |IE |IE |IO |IO |O  |O  |___
-___|O  |O  |IO |IO |IE |IE |IE |IE |IE |IE |IE |IE |IE |IO |IO |O  |O  |___
+___|O  |O  |IO |IO |IE |IE |IE |IE |IEC|IE |IE |IE |IE |IO |IO |O  |O  |___
 ___|O  |O  |IO |IO |IE |IE |IE |IE |IE |IE |IE |IE |IE |IO |IO |O  |O  |___
 ___|O  |O  |IO |IO |IE |IE |IE |IE |IE |IE |IE |IE |IE |IO |IO |O  |O  |___
 ___|O  |O  |IE |IE |IE |IE |I  |I  |I  |I  |I  |IE |IE |IE |IE |O  |O  |___
 ___|O  |O  |IE |IE |IE |IE |I  |I  |I  |I  |I  |IE |IE |IE |IE |O  |O  |___
 ___|O  |O  |IE |IE |IE |IE |I  |I  |I  |I  |I  |IE |IE |IE |IE |O  |O  |___
 ___|___|O  |IE |IE |IE |IE |I  |I  |I  |I  |I  |IE |IE |IE |IE |O  |___|___
-___|___|O  |O  |IO |I  |I  |I  |I  |IC |I  |I  |I  |I  |IO |O  |O  |___|___
+___|___|O  |O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  |O  |___|___
 ___|___|O  |O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  |O  |___|___
 ___|___|O  |O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  |O  |___|___
 ___|___|O  |O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  |O  |___|___

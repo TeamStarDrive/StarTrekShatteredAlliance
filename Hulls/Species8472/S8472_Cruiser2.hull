@@ -1,4 +1,4 @@
-﻿Version=1
+Version=1
 HullName=Species8472/S8472_Cruiser2
 VisibleName=Ravager
 Role=cruiser
@@ -20,7 +20,7 @@ O  |O  |O  |___|IO |IO |IO |___|O  |O  |O
 ___|O  |O  |___|IO |IO |IO |___|O  |O  |___
 ___|O  |O  |O  |IO |IO |IO |O  |O  |O  |___
 ___|O  |O  |O  |IO |IO |IO |O  |O  |O  |___
-___|O  |O  |E  |E  |IC |E  |E  |O  |O  |___
+___|O  |O  |E  |E  |I  |E  |E  |O  |O  |___
 ___|___|O  |E  |E  |IO |E  |E  |O  |___|___
 ___|___|O  |O  |IO |IO |IO |O  |O  |___|___
 ___|___|___|___|IO |IO |IO |___|___|___|___
@@ -29,12 +29,12 @@ ___|___|___|O  |IO |IO |IO |O  |___|___|___
 ___|___|___|O  |IO |IO |IO |O  |___|___|___
 ___|___|___|O  |IO |I  |IO |O  |___|___|___
 ___|___|___|O  |IO |I  |IO |O  |___|___|___
-___|___|O  |O  |IO |I  |IO |O  |O  |___|___
+___|___|O  |O  |IO |IC |IO |O  |O  |___|___
 ___|___|O  |O  |IO |I  |IO |O  |O  |___|___
 O  |O  |O  |O  |IO |I  |IO |O  |O  |O  |O  
 O  |O  |O  |O  |IO |I  |IO |O  |O  |O  |O  
 ___|___|O  |IE |IE |IE |IE |IE |O  |___|___
-___|O  |IE |IE |IE |IC |IE |IE |IE |O  |___
+___|O  |IE |IE |IE |I  |IE |IE |IE |O  |___
 ___|O  |IE |IE |IE |I  |IE |IE |IE |O  |___
 ___|O  |IE |IE |IE |I  |IE |IE |IE |O  |___
 ___|O  |IO |I  |I  |I  |I  |I  |IO |O  |___

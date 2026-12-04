@@ -1,4 +1,4 @@
-﻿Version=1
+Version=1
 HullName=Species8472/S8472_MediumPlatform
 VisibleName=Brood Platform
 Role=platform
@@ -19,13 +19,13 @@ ___|___|___|___|___|___|___|___|___|___|___|O  |IO |IO |O  |___|___|___|___|___|
 ___|___|___|___|O  |___|___|___|___|IO |___|IO |IO |IO |IO |___|IO |___|___|___|___|O  |___|___|___|___
 ___|___|___|___|___|O  |O  |O  |O  |IO |IO |IO |IO |IO |IO |IO |IO |O  |O  |O  |O  |___|___|___|___|___
 ___|___|___|___|___|O  |IO |IO |O  |IO |IO |IO |IO |IO |IO |IO |IO |O  |IO |IO |O  |___|___|___|___|___
-___|___|___|___|___|O  |IO |IO |O  |___|IO |IO |I  |IC |IO |IO |___|O  |IO |IO |O  |___|___|___|___|___
+___|___|___|___|___|O  |IO |IO |O  |___|IO |IO |I  |I  |IO |IO |___|O  |IO |IO |O  |___|___|___|___|___
 ___|___|___|___|___|O  |IO |IO |O  |IO |IO |IO |I  |I  |IO |IO |IO |O  |IO |IO |O  |___|___|___|___|___
 ___|___|___|___|O  |O  |IO |IO |IO |IO |IO |IO |I  |I  |IO |IO |IO |IO |IO |IO |O  |O  |___|___|___|___
 ___|___|___|___|___|O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  |___|___|___|___|___
 ___|___|___|O  |O  |O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  |O  |O  |___|___|___
 ___|O  |O  |O  |IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO |O  |O  |O  |___
-___|O  |O  |O  |IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO |O  |O  |O  |___
+___|O  |O  |O  |IO |IO |IO |I  |I  |I  |I  |I  |I  |IC |I  |I  |I  |I  |I  |IO |IO |IO |O  |O  |O  |___
 ___|___|___|O  |O  |O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  |O  |O  |___|___|___
 ___|___|___|___|___|O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  |___|___|___|___|___
 ___|___|___|___|O  |O  |IO |IO |IO |IO |IO |IO |I  |I  |IO |IO |IO |IO |IO |IO |O  |O  |___|___|___|___

@@ -1,4 +1,4 @@
-﻿Version=1
+Version=1
 HullName=Species8472/S8472_Fighter
 VisibleName=Dart
 Role=fighter
@@ -15,7 +15,7 @@ Slots
 ___|___|___|___
 ___|O  |O  |___
 ___|O  |O  |___
-___|IO |IO |___
-O  |I  |IC |O  
+___|IOC|IO |___
+O  |I  |I  |O  
 ___|IE |IE |___
 ___|E  |IE |___

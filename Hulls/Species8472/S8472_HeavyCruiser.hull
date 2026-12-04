@@ -1,4 +1,4 @@
-﻿Version=1
+Version=1
 HullName=Species8472/S8472_HeavyCruiser
 VisibleName=Scourge
 Role=frigate
@@ -30,9 +30,9 @@ O  |___|IO |IO |IO |___|O
 ___|O  |IO |IO |IO |O  |___
 O  |O  |IO |IO |IO |O  |O  
 ___|O  |IO |IO |IO |O  |___
-___|O  |IO |IO |IO |O  |___
+___|O  |IO |IOC|IO |O  |___
 O  |O  |IO |I  |IO |O  |O  
-O  |IO |IO |IC |IO |IO |O  
+O  |IO |IO |I  |IO |IO |O  
 O  |IO |I  |I  |I  |IO |O  
 O  |IO |I  |I  |I  |IO |O  
 O  |IO |I  |I  |I  |IO |O  

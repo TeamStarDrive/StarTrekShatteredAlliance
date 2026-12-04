@@ -1,4 +1,4 @@
-﻿Version=1
+Version=1
 HullName=Species8472/S8472_Battleship
 VisibleName=Devourer
 Role=battleship
@@ -41,12 +41,12 @@ ___|___|O  |O  |O  |IO |IO |I  |I  |I  |I  |I  |IO |IO |O  |O  |O  |___|___
 ___|O  |O  |O  |O  |IO |I  |I  |I  |I  |I  |I  |I  |IO |O  |O  |O  |O  |___
 O  |O  |O  |O  |O  |IO |I  |I  |I  |I  |I  |I  |I  |IO |O  |O  |O  |O  |O  
 O  |O  |O  |O  |IO |IO |I  |I  |I  |I  |I  |I  |I  |IO |IO |O  |O  |O  |O  
-___|O  |O  |O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  |O  |O  |___
+___|O  |O  |O  |IO |I  |I  |I  |I  |IC |I  |I  |I  |I  |IO |O  |O  |O  |___
 O  |O  |O  |O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  |O  |O  |O  
 ___|O  |O  |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |O  |O  |___
 ___|O  |O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  |O  |___
 ___|O  |O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  |O  |___
-O  |O  |O  |IO |I  |I  |I  |I  |I  |IC |I  |I  |I  |I  |I  |IO |O  |O  |O  
+O  |O  |O  |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |O  |O  |O  
 O  |O  |O  |IO |E  |E  |E  |E  |I  |I  |I  |E  |E  |E  |E  |IO |O  |O  |O  
 O  |O  |O  |IO |E  |E  |E  |E  |I  |I  |I  |E  |E  |E  |E  |IO |O  |O  |O  
 O  |O  |IO |IO |E  |E  |E  |E  |I  |I  |I  |E  |E  |E  |E  |IO |IO |O  |O  

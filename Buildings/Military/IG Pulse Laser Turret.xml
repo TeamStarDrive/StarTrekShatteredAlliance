@@ -1,0 +1,20 @@
+﻿<Building>
+  <Name>IG Pulse Laser Turret</Name>
+  <Icon>ig_pulselaser_turret</Icon>
+
+  <Cost>100</Cost>
+  <Maintenance>0.25</Maintenance>
+
+  <Strength>16</Strength>
+  <CombatStrength>16</CombatStrength>
+  <Defense>20</Defense>
+  <SoftAttack>60</SoftAttack>
+  <HardAttack>30</HardAttack>
+  <InvadeInjurePoints>1</InvadeInjurePoints>
+  <Weapon>IG_PulseLaser_Ground</Weapon>
+
+  <!-- For localization in GameText.yaml -->
+  <NameTranslationIndex>64300</NameTranslationIndex>
+  <DescriptionIndex>64301</DescriptionIndex>
+  <ShortDescriptionIndex>64302</ShortDescriptionIndex>
+</Building>

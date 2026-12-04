@@ -1,0 +1,50 @@
+Version=1
+Name=Lancer mk1
+Hull=Species8472/S8472_Raider
+Role=corvette
+ModName=Star Trek
+Style=Species8472
+Size=5,14
+GridCenter=2,7
+DefaultCombatState=Artillery
+ShipCategory=Unclassified
+HangarDesignation=General
+IsShipyard=false
+IsOrbitalDefense=false
+IsCarrierOnly=false
+# Maps module UIDs to Index, first UID has index 0
+ModuleUIDs=S8472_SteelArmorSmall;LaserBeam1x3;PowerSolar;BasicFuelCell;Cockpit;NuclearReactorSmall;S8472_Fighter_Shield;Engine
+Modules=32
+# gridX,gridY;moduleUIDIndex;sizeX,sizeY;turretAngle;moduleRot;hangarShipUID
+2,0;0
+2,1;0
+2,2;1;1,3
+1,3;0
+3,3;0
+1,4;2
+3,4;2
+1,5;3
+2,5;4
+3,5;3
+2,6;3
+0,7;2
+2,7;3
+4,7;2
+0,8;2
+1,8;0
+2,8;5
+3,8;0
+4,8;2
+1,9;6
+2,9;5
+3,9;6
+1,10;7
+2,10;5
+3,10;7
+1,11;7
+2,11;7
+3,11;7
+1,12;7
+2,12;7
+3,12;7
+2,13;7

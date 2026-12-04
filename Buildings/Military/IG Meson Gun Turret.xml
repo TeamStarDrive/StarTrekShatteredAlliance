@@ -1,0 +1,20 @@
+﻿<Building>
+  <Name>IG Meson Gun Turret</Name>
+  <Icon>ig_mesongun_turret</Icon>
+
+  <Cost>450</Cost>
+  <Maintenance>0.6</Maintenance>
+
+  <Strength>30</Strength>
+  <CombatStrength>30</CombatStrength>
+  <Defense>20</Defense>
+  <SoftAttack>130</SoftAttack>
+  <HardAttack>70</HardAttack>
+  <InvadeInjurePoints>1</InvadeInjurePoints>
+  <Weapon>IG_MesonGun_Ground</Weapon>
+
+  <!-- For localization in GameText.yaml -->
+  <NameTranslationIndex>64318</NameTranslationIndex>
+  <DescriptionIndex>64319</DescriptionIndex>
+  <ShortDescriptionIndex>64320</ShortDescriptionIndex>
+</Building>
