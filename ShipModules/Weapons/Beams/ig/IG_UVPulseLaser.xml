@@ -17,6 +17,6 @@
   <HealthMax>17120</HealthMax>
   <PowerDraw>10</PowerDraw>
   <WeaponType>IG_UVPulseLaser</WeaponType>
-  <FieldOfFire>45</FieldOfFire>
+  <FieldOfFire>180</FieldOfFire>
   <Description>This is the most powerful laser available. It is the Pulse Laser upgraded with the UV focusing system.</Description>
 </ShipModule>

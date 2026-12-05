@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema">
+  <Version>2</Version>
+  <UID>NeuralInterface</UID>
+  <TechnologyType>Research</TechnologyType>
+  <Cost>2100</Cost>
+  <NameIndex>64939</NameIndex>
+  <DescriptionIndex>64940</DescriptionIndex>
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>XenoComputingUpgrade</UID>
+    </LeadsToTech>
+  </LeadsTo>
+  <ModulesUnlocked />
+  <BuildingsUnlocked />
+  <BonusUnlocked>
+    <UnlockedBonus>
+      <Name>Neural Interface</Name>
+      <BonusType>Research Bonus</BonusType>
+      <Bonus>0.1</Bonus>
+      <BonusIndex>64941</BonusIndex>
+    </UnlockedBonus>
+    <UnlockedBonus>
+      <Name>Neural Production</Name>
+      <BonusType>Production Bonus</BonusType>
+      <Bonus>0.05</Bonus>
+      <BonusIndex>64942</BonusIndex>
+    </UnlockedBonus>
+  </BonusUnlocked>
+  <TroopsUnlocked />
+  <HullsUnlocked />
+</Technology>

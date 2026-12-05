@@ -6,7 +6,11 @@
   <Cost>2200</Cost>
   <NameIndex>8177</NameIndex>
   <DescriptionIndex>17584</DescriptionIndex>
-  <LeadsTo />
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>PlanetaryDefenseIV</UID>
+    </LeadsToTech>
+  </LeadsTo>
   <ModulesUnlocked />
   <BuildingsUnlocked>
     <UnlockedBuilding>

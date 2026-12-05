@@ -16,7 +16,7 @@
 
 
   <!-- Projectile Information -->
-  <DamageAmount>14700</DamageAmount>
+  <DamageAmount>7317</DamageAmount>
   <EffectVsArmor>0.4</EffectVsArmor>
   <Scale>0.8</Scale>
   <MuzzleFlash>Yes</MuzzleFlash>

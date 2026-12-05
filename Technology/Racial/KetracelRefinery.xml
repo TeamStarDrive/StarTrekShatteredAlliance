@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema">
+  <Version>2</Version>
+  <UID>KetracelRefinery</UID>
+  <TechnologyType>Industry</TechnologyType>
+  <Cost>3200</Cost>
+  <NameIndex>64808</NameIndex>
+  <DescriptionIndex>64809</DescriptionIndex>
+  <LeadsTo />
+  <ModulesUnlocked />
+  <BuildingsUnlocked>
+    <UnlockedBuilding>
+      <Name>Ketracel-White Refinery</Name>
+    </UnlockedBuilding>
+  </BuildingsUnlocked>
+  <BonusUnlocked />
+  <TroopsUnlocked />
+  <HullsUnlocked />
+  <HiddenFromAllExcept>
+    <RaceRequirements>
+      <ShipType>dominion</ShipType>
+    </RaceRequirements>
+  </HiddenFromAllExcept>
+</Technology>

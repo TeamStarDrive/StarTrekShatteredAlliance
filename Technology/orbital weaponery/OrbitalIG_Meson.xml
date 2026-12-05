@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema">
+  <Version>2</Version>
+  <UID>OrbitalIG_Meson</UID>
+  <TechnologyType>ShipWeapons</TechnologyType>
+  <Cost>4200</Cost>
+  <NameIndex>64914</NameIndex>
+  <DescriptionIndex>64915</DescriptionIndex>
+  <LeadsTo />
+  <ModulesUnlocked>
+    <UnlockedMod>
+      <ModuleUID>orbital_IG_MesonGun</ModuleUID>
+      <Type>Cordrazine</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>orbital_IG_MesonGun</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>orbital_IG_MesonGun</ModuleUID>
+      <Type>Draug</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>orbital_IG_MesonGun</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>orbital_IG_MesonGun</ModuleUID>
+      <Type>Terran</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>orbital_IG_MesonGun</ModuleUID>
+      <Type>Vulfen</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>orbital_IG_MesonGun</ModuleUID>
+      <Type>Unknown</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>orbital_IG_MesonGun</ModuleUID>
+      <Type>fed</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>orbital_IG_MesonGun</ModuleUID>
+      <Type>Klingon</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>orbital_IG_MesonGun</ModuleUID>
+      <Type>Romulan</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>orbital_IG_MesonGun</ModuleUID>
+      <Type>Cardassia</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>orbital_IG_MesonGun</ModuleUID>
+      <Type>dominion</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>orbital_IG_MesonGun</ModuleUID>
+      <Type>vulcan</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>orbital_IG_MesonGun</ModuleUID>
+      <Type>FreeBorg</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>orbital_IG_MesonGun</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
+  </ModulesUnlocked>
+  <BuildingsUnlocked />
+  <BonusUnlocked />
+  <TroopsUnlocked />
+  <HullsUnlocked />
+</Technology>

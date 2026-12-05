@@ -14,7 +14,7 @@
   <FireCueName>sd_weapon_Turretgun_001</FireCueName>
   <DieCue>sd_impact_bullet_small_01</DieCue>
   <!-- Projectile Information -->
-  <DamageAmount>6600</DamageAmount>
+  <DamageAmount>6470</DamageAmount>
   <Scale>0.8</Scale>
   <MuzzleFlash>Yes</MuzzleFlash>
   <ProjectileSpeed>1950</ProjectileSpeed>

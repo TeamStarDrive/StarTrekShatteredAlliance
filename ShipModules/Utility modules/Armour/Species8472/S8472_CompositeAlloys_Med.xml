@@ -34,4 +34,5 @@
     <APResist>1</APResist>    
   <Regenerate>45.1</Regenerate>
   <EMPProtection>200</EMPProtection>
+  <TurnThrust>6000</TurnThrust>
 </ShipModule>

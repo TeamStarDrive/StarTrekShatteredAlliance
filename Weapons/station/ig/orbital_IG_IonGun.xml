@@ -1,0 +1,30 @@
+﻿<?xml version="1.0"?>
+<Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Tag_Energy>true</Tag_Energy>
+  <Tag_Cannon>true</Tag_Cannon>
+  <UID>orbital_IG_IonGun</UID>
+  <Range>8000</Range>
+  <PowerRequiredToFire>70</PowerRequiredToFire>
+  <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
+  <SalvoCount>3</SalvoCount>
+  <SalvoTimer>0.14</SalvoTimer>
+  <FireCueName>sd_weapon_pulse_alt2_01</FireCueName>
+  <DieCue>sd_weapon_flakcannon_explode_01</DieCue>
+  <InFlightCue>sd_weapon_photon_flight_01</InFlightCue>
+  <PlaySoundOncePerSalvo>false</PlaySoundOncePerSalvo>
+  <Animated>1</Animated>
+  <Frames>4</Frames>
+  <AnimationPath>ig_blaster_cyan/ig_blaster_cyan_cc_</AnimationPath>
+  <LoopAnimation>1</LoopAnimation>
+  <DamageAmount>2694</DamageAmount>
+  <ProjectileSpeed>6500</ProjectileSpeed>
+  <Light>Blue</Light>
+  <Scale>1.0</Scale>
+  <DamageRadius>10</DamageRadius>
+  <explodes>false</explodes>
+  <ProjectileTexturePath>projTear_01_orange</ProjectileTexturePath>
+  <ModelPath>projTear</ModelPath>
+  <WeaponEffectType>DisruptorCannon</WeaponEffectType>
+  <WeaponType>Phaser Cannons</WeaponType>
+  <FireDelay>6</FireDelay>
+</Weapon>

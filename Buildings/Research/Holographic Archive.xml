@@ -1,0 +1,16 @@
+﻿<?xml version="1.0"?>
+<Building xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>Holographic Archive</Name>
+  <Icon>HolographicArchive</Icon>
+
+  <Cost>600</Cost>
+  <Maintenance>2.5</Maintenance>
+  <PlusResearchPerColonist>0.15</PlusResearchPerColonist>
+  <PlusFlatResearchAmount>0.5</PlusFlatResearchAmount>
+  <Scrappable>true</Scrappable>
+
+  <!-- For localization in GameText.yaml -->
+  <NameTranslationIndex>64959</NameTranslationIndex>
+  <DescriptionIndex>64960</DescriptionIndex>
+  <ShortDescriptionIndex>64961</ShortDescriptionIndex>
+</Building>

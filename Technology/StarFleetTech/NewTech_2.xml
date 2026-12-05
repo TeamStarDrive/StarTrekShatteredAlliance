@@ -14,9 +14,67 @@
   <ModulesUnlocked>
     <UnlockedMod>
       <ModuleUID>PhasorTurret2x2</ModuleUID>
+      <Type>fed</Type>
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>PhasorTurret3x3</ModuleUID>
+      <Type>fed</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Bor_PhasorTurret2x2</ModuleUID>
+      <Type>FreeBorg</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Bor_PhasorTurret3x3</ModuleUID>
+      <Type>FreeBorg</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Car_PhasorTurret2x2</ModuleUID>
+      <Type>Cardassia</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Car_PhasorTurret3x3</ModuleUID>
+      <Type>Cardassia</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Dom_PhasorTurret2x2</ModuleUID>
+      <Type>dominion</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Dom_PhasorTurret3x3</ModuleUID>
+      <Type>dominion</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Kli_PhasorTurret2x2</ModuleUID>
+      <Type>Klingon</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Kli_PhasorTurret3x3</ModuleUID>
+      <Type>Klingon</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Rom_PhasorTurret2x2</ModuleUID>
+      <Type>Romulan</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Rom_PhasorTurret3x3</ModuleUID>
+      <Type>Romulan</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S84_PhasorTurret2x2</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>S84_PhasorTurret3x3</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Vul_PhasorTurret2x2</ModuleUID>
+      <Type>vulcan</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Vul_PhasorTurret3x3</ModuleUID>
+      <Type>vulcan</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

@@ -1,0 +1,19 @@
+﻿<?xml version="1.0"?>
+<Building xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>Klingon Warrior Academy</Name>
+  <Icon>WarriorAcademy</Icon>
+
+  <Cost>600</Cost>
+  <Maintenance>1.5</Maintenance>
+  <Strength>60</Strength>
+  <CombatStrength>80</CombatStrength>
+  <Defense>60</Defense>
+  <InvadeInjurePoints>3</InvadeInjurePoints>
+  <PlusFlatProductionAmount>3</PlusFlatProductionAmount>
+  <Scrappable>true</Scrappable>
+
+  <!-- For localization in GameText.yaml -->
+  <NameTranslationIndex>64790</NameTranslationIndex>
+  <DescriptionIndex>64791</DescriptionIndex>
+  <ShortDescriptionIndex>64792</ShortDescriptionIndex>
+</Building>

@@ -1,24 +1,30 @@
-﻿<?xml version="1.0"?>
-<!-- Ground turret copy of IG_NeutronGun: damage x3 (42 -> 126), range 20000, no power needed -->
+<?xml version="1.0"?>
 <Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-  <Tag_Beam>true</Tag_Beam>
+  <Tag_Energy>true</Tag_Energy>
+  <Tag_Cannon>true</Tag_Cannon>
   <UID>IG_NeutronGun_Ground</UID>
-  <IsBeam>true</IsBeam>
-  <FireDelay>4</FireDelay>
-  <Range>20000</Range>
+  <Range>80000</Range>
   <PowerRequiredToFire>0</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <BeamDuration>4.2</BeamDuration>
-  <ToggleSoundName>sd_weapon_beam_fusion_med</ToggleSoundName>
-  <BeamTexture>ig_neutron</BeamTexture>
-  <EffectVsArmor>1.2</EffectVsArmor>
-  <ShieldPenChance>15</ShieldPenChance>
-  <DamageAmount>126</DamageAmount>
-  <BeamThickness>28</BeamThickness>
-  <BeamPowerCostPerSecond>0</BeamPowerCostPerSecond>
-  <WeaponRotation>1</WeaponRotation>
-  <WeaponType>Energy Beam</WeaponType>
-  <WeaponHitEffect>Beam_Hit_Armor</WeaponHitEffect>
-  <WeaponShieldHitEffect>Beam_Hit_Shield</WeaponShieldHitEffect>
-  <WeaponDeathEffect></WeaponDeathEffect>
+  <SalvoCount>3</SalvoCount>
+  <SalvoTimer>0.14</SalvoTimer>
+  <FireCueName>sd_weapon_pulse_alt2_01</FireCueName>
+  <DieCue>sd_weapon_flakcannon_explode_01</DieCue>
+  <InFlightCue>sd_weapon_photon_flight_01</InFlightCue>
+  <PlaySoundOncePerSalvo>false</PlaySoundOncePerSalvo>
+  <Animated>1</Animated>
+  <Frames>4</Frames>
+  <AnimationPath>ig_blaster_orange/ig_blaster_orange_cc_</AnimationPath>
+  <LoopAnimation>1</LoopAnimation>
+  <DamageAmount>27375</DamageAmount>
+  <ProjectileSpeed>6500</ProjectileSpeed>
+  <Light>Red</Light>
+  <Scale>6.0</Scale>
+  <DamageRadius>10</DamageRadius>
+  <explodes>false</explodes>
+  <ProjectileTexturePath>projTear_01_orange</ProjectileTexturePath>
+  <ModelPath>projTear</ModelPath>
+  <WeaponEffectType>DisruptorCannon</WeaponEffectType>
+  <WeaponType>Phaser Cannons</WeaponType>
+  <FireDelay>4</FireDelay>
 </Weapon>

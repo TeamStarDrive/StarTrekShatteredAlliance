@@ -17,6 +17,6 @@
   <HealthMax>25120</HealthMax>
   <PowerDraw>15</PowerDraw>
   <WeaponType>IG_MesonGun</WeaponType>
-  <FieldOfFire>90</FieldOfFire>
+  <FieldOfFire>180</FieldOfFire>
   <Description>The ultimate weapon, the Meson Gun sprays short lived micro-singularities, easily crippling fleets of fighter craft.</Description>
 </ShipModule>

@@ -1,0 +1,18 @@
+﻿<?xml version="1.0"?>
+<Building xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>Obsidian Order Bureau</Name>
+  <Icon>ObsidianOrder</Icon>
+
+  <Cost>650</Cost>
+  <Maintenance>2.5</Maintenance>
+  <SensorRange>200000</SensorRange>
+  <Income>3</Income>
+  <PlusTaxPercentage>0.3</PlusTaxPercentage>
+  <CreditsPerColonist>0.1</CreditsPerColonist>
+  <Scrappable>true</Scrappable>
+
+  <!-- For localization in GameText.yaml -->
+  <NameTranslationIndex>64800</NameTranslationIndex>
+  <DescriptionIndex>64801</DescriptionIndex>
+  <ShortDescriptionIndex>64802</ShortDescriptionIndex>
+</Building>

@@ -4,14 +4,11 @@
   <UID>orbital_shielding</UID>
   <TechnologyType>ShipDefense</TechnologyType>
   <Cost>750</Cost>
-  <NameIndex>18552</NameIndex>
+  <NameIndex>64873</NameIndex>
   <DescriptionIndex>18553</DescriptionIndex>
   <LeadsTo>
      <LeadsToTech>
       <UID>space_station_sheailds</UID>
-    </LeadsToTech>
-     <LeadsToTech>
-      <UID>hevey_orbital_sheailds</UID>
     </LeadsToTech>
   </LeadsTo>
   <ModulesUnlocked>

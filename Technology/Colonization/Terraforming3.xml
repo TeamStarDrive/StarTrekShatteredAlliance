@@ -6,7 +6,11 @@
   <Cost>8000</Cost>
   <NameIndex>18283</NameIndex>
   <DescriptionIndex>18284</DescriptionIndex>
-  <LeadsTo />
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>GenesisDevice</UID>
+    </LeadsToTech>
+  </LeadsTo>
   <ModulesUnlocked />
   <BuildingsUnlocked />
   <BonusUnlocked>

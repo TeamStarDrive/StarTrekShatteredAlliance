@@ -1,0 +1,16 @@
+﻿<?xml version="1.0"?>
+<Building xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>Intelligence Agency</Name>
+  <Icon>IntelligenceAgency</Icon>
+
+  <Cost>550</Cost>
+  <Maintenance>2.5</Maintenance>
+  <SensorRange>120000</SensorRange>
+  <Income>2</Income>
+  <Scrappable>true</Scrappable>
+
+  <!-- For localization in GameText.yaml -->
+  <NameTranslationIndex>64962</NameTranslationIndex>
+  <DescriptionIndex>64963</DescriptionIndex>
+  <ShortDescriptionIndex>64964</ShortDescriptionIndex>
+</Building>

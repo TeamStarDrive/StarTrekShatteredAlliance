@@ -1,0 +1,48 @@
+﻿<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <DroneModule>false</DroneModule>
+  <FighterModule>false</FighterModule>
+  <CorvetteModule>false</CorvetteModule>
+  <FreighterModule>false</FreighterModule>
+  <PlatformModule>false</PlatformModule>
+  
+  <UID>Bor_PhasorTurret4x4</UID> 
+  <Version>2</Version>
+
+  <Cost>116</Cost>
+  <!-- Tech Level Used by AI for Upgrading Ships -->
+  <TechLevel>4</TechLevel>
+
+  
+  <!-- common traits shared by all ship modules -->
+  <XSize>4</XSize>
+  <YSize>4</YSize>
+  <ModuleType>Turret</ModuleType>
+  <Name>Borg Cutting Beam Turret (4x4)</Name>
+  <Restrictions>O</Restrictions>
+
+  <IconTexturePath>Modules/bor_Phasor4x4</IconTexturePath>
+
+
+  <NameIndex>64434</NameIndex>
+  <DescriptionIndex>64435</DescriptionIndex>
+  <RepairDifficulty>4</RepairDifficulty>
+
+
+  <!-- Mass and Health -->
+  <Mass>48</Mass>
+  <HealthMax>13920</HealthMax>
+
+  <!-- Power Drawn -->
+  <PowerDraw>15</PowerDraw>
+
+  <!-- for Weapons -->
+  <WeaponType>Bor_PhasorTurret4x4</WeaponType>
+  <FieldOfFire>180</FieldOfFire>
+
+  <!-- Description -->
+  <Description>A Borg cutting beam on a turret. It tracks its target without needing the ship to turn.</Description>
+  <AccuracyPercent>1</AccuracyPercent>
+
+</ShipModule>

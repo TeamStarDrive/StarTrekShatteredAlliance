@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema">
+  <Version>2</Version>
+  <UID>XenoIntelligenceUpgrade</UID>
+  <TechnologyType>General</TechnologyType>
+  <Cost>2200</Cost>
+  <MaxLevel>15</MaxLevel>
+  <MultiLevelCostMultiplier>1.15</MultiLevelCostMultiplier>
+  <NameIndex>64707</NameIndex>
+  <DescriptionIndex>64708</DescriptionIndex>
+  <LeadsTo />
+  <ModulesUnlocked />
+  <BuildingsUnlocked />
+  <BonusUnlocked>
+      <UnlockedBonus>
+        <Name>Xeno Spy Offence Upgrade</Name>
+        <BonusType>Spy Offense Roll Bonus</BonusType>
+        <Bonus>1</Bonus>
+        <BonusIndex>64709</BonusIndex>
+      </UnlockedBonus>
+      <UnlockedBonus>
+        <Name>Xeno Spy Defence Upgrade</Name>
+        <BonusType>Spy Defense Roll Bonus</BonusType>
+        <Bonus>1</Bonus>
+        <BonusIndex>64710</BonusIndex>
+      </UnlockedBonus>
+  </BonusUnlocked>
+  <TroopsUnlocked />
+  <HullsUnlocked />
+</Technology>

@@ -1,0 +1,15 @@
+﻿<?xml version="1.0"?>
+<Building xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>Domestic Replicator</Name>
+  <Icon>domestic_replicator</Icon>
+
+  <Cost>380</Cost>
+  <Maintenance>1.25</Maintenance>
+
+  <PlusFoodPerColonist>0.75</PlusFoodPerColonist>
+
+  <!-- For localization in GameText.yaml -->
+  <NameTranslationIndex>64749</NameTranslationIndex>
+  <DescriptionIndex>64750</DescriptionIndex>
+  <ShortDescriptionIndex>64751</ShortDescriptionIndex>
+</Building>

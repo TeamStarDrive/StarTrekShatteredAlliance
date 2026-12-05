@@ -34,7 +34,7 @@
  <!-- <ToggleSoundName>sd_weapon_vulcan_spinloop_01</ToggleSoundName> -->
 
   <!-- Projectile Information -->
-  <DamageAmount>63450</DamageAmount>
+  <DamageAmount>210133</DamageAmount>
   <EffectVsShields>0.4</EffectVsShields>  
   <Scale>1.2</Scale>
   <MuzzleFlash>BallisticMuzzle</MuzzleFlash>

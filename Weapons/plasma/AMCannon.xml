@@ -32,7 +32,7 @@
   <InFlightCue>sd_weapon_photon_flight_01</InFlightCue>
 
   <!-- Projectile Information -->
-  <DamageAmount>43650</DamageAmount>
+  <DamageAmount>13802</DamageAmount>
   
   <ExplosionRadius>50</ExplosionRadius> <!-- This projectile explodes -->
   <EffectVsShields>2.5</EffectVsShields>

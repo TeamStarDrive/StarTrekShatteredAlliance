@@ -4,7 +4,7 @@
   <TechnologyType>ShipWeapons</TechnologyType>
   <Cost>190</Cost>
   <Name>orbital defence</Name>
-  <NameIndex>18488</NameIndex>
+  <NameIndex>64858</NameIndex>
   <DescriptionIndex>18489</DescriptionIndex>
   <IconPath>icons_techroot_energy</IconPath>
   <LongDescription>Our most massive ships can deploy frigate-sized vessels from these gargantuan berths.  When these "battle raiders" are destroyed, however, there is no respawn until the mothership returns to a shipyard for resupply. </LongDescription>
@@ -13,10 +13,7 @@
       <UID>orbital_defence_mk2</UID>
     </LeadsToTech>
     <LeadsToTech>
-      <UID>orbital_shield_emitters</UID>
-    </LeadsToTech>
-    <LeadsToTech>
-      <UID>platform_armour</UID>
+      <UID>OrbitalIG_Pulse</UID>
     </LeadsToTech>
   </LeadsTo>
   <ModulesUnlocked>

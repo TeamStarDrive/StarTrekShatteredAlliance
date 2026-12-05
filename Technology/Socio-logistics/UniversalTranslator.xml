@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema">
+  <Version>2</Version>
+  <UID>UniversalTranslator</UID>
+  <TechnologyType>Research</TechnologyType>
+  <Cost>250</Cost>
+  <NameIndex>64920</NameIndex>
+  <DescriptionIndex>64921</DescriptionIndex>
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>XenoLinguisticsUpgrade</UID>
+    </LeadsToTech>
+  </LeadsTo>
+  <ModulesUnlocked />
+  <BuildingsUnlocked />
+  <BonusUnlocked>
+    <UnlockedBonus>
+      <Name>Universal Translator</Name>
+      <BonusType>Diplomacy Bonus</BonusType>
+      <Bonus>0.06</Bonus>
+      <BonusIndex>64922</BonusIndex>
+    </UnlockedBonus>
+    <UnlockedBonus>
+      <Name>Shared Language Research</Name>
+      <BonusType>Research Bonus</BonusType>
+      <Bonus>0.03</Bonus>
+      <BonusIndex>64923</BonusIndex>
+    </UnlockedBonus>
+  </BonusUnlocked>
+  <TroopsUnlocked />
+  <HullsUnlocked />
+</Technology>

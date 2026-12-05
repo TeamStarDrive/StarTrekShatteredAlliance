@@ -10,6 +10,9 @@
     <LeadsToTech>
       <UID>ParticleAcceleration</UID>
     </LeadsToTech>
+    <LeadsToTech>
+      <UID>VulcanScienceAcademy</UID>
+    </LeadsToTech>
   </LeadsTo>
   <ModulesUnlocked />
   <BuildingsUnlocked>

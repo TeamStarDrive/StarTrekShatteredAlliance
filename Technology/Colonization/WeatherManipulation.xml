@@ -6,7 +6,11 @@
   <Cost>3500</Cost>
   <NameIndex>10045</NameIndex>
   <DescriptionIndex>10046</DescriptionIndex>
-  <LeadsTo />
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>AgriculturalReplicators</UID>
+    </LeadsToTech>
+  </LeadsTo>
   <HiddenFrom>
     <RaceRequirements>
       <RacialTrait>Cybernetic</RacialTrait>

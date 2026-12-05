@@ -10,6 +10,12 @@
     <LeadsToTech>
       <UID>CoreExtractor</UID>
     </LeadsToTech>
+    <LeadsToTech>
+      <UID>IndustrialReplicators</UID>
+    </LeadsToTech>
+    <LeadsToTech>
+      <UID>KetracelRefinery</UID>
+    </LeadsToTech>
   </LeadsTo>
   <ModulesUnlocked />
   <BuildingsUnlocked>

@@ -17,6 +17,6 @@
   <HealthMax>13000</HealthMax>
   <PowerDraw>7</PowerDraw>
   <WeaponType>IG_UVLaser</WeaponType>
-  <FieldOfFire>30</FieldOfFire>
+  <FieldOfFire>180</FieldOfFire>
   <Description>Advances in high wavelength focusing techniques allow the UV Laser to deliver significantly higher energy output.</Description>
 </ShipModule>

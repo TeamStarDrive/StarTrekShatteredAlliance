@@ -6,7 +6,11 @@
   <Cost>2600</Cost>
   <NameIndex>17778</NameIndex>
   <DescriptionIndex>17779</DescriptionIndex>
-  <LeadsTo />
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>OrbitalHabitats</UID>
+    </LeadsToTech>
+  </LeadsTo>
   <ModulesUnlocked />
   <BuildingsUnlocked>
     <UnlockedBuilding>

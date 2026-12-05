@@ -17,6 +17,6 @@
   <HealthMax>25120</HealthMax>
   <PowerDraw>15</PowerDraw>
   <WeaponType>IG_PlasmaGun</WeaponType>
-  <FieldOfFire>90</FieldOfFire>
+  <FieldOfFire>180</FieldOfFire>
   <Description>The Plasma Gun fires a burst of superheated matter. A direct hit shatters hull plates with heat, and it also disables electrical systems.</Description>
 </ShipModule>

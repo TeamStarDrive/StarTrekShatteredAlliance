@@ -1,0 +1,16 @@
+﻿<?xml version="1.0"?>
+<Building xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>Starfleet Academy</Name>
+  <Icon>StarfleetAcademy</Icon>
+
+  <Cost>700</Cost>
+  <Maintenance>2</Maintenance>
+  <ShipRepair>100</ShipRepair>
+  <PlusFlatResearchAmount>0.5</PlusFlatResearchAmount>
+  <Scrappable>true</Scrappable>
+
+  <!-- For localization in GameText.yaml -->
+  <NameTranslationIndex>64785</NameTranslationIndex>
+  <DescriptionIndex>64786</DescriptionIndex>
+  <ShortDescriptionIndex>64787</ShortDescriptionIndex>
+</Building>

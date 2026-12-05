@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema">
+  <Version>2</Version>
+  <UID>VulcanScienceAcademy</UID>
+  <TechnologyType>Colonization</TechnologyType>
+  <Cost>3600</Cost>
+  <NameIndex>64813</NameIndex>
+  <DescriptionIndex>64814</DescriptionIndex>
+  <LeadsTo />
+  <ModulesUnlocked />
+  <BuildingsUnlocked>
+    <UnlockedBuilding>
+      <Name>Vulcan Science Academy</Name>
+    </UnlockedBuilding>
+  </BuildingsUnlocked>
+  <BonusUnlocked />
+  <TroopsUnlocked />
+  <HullsUnlocked />
+  <HiddenFromAllExcept>
+    <RaceRequirements>
+      <ShipType>vulcan</ShipType>
+    </RaceRequirements>
+  </HiddenFromAllExcept>
+</Technology>

@@ -16,7 +16,7 @@
   <DieCue>sd_impact_bullet_small_01</DieCue>
 
   <!-- Projectile Information -->
-  <DamageAmount>15660</DamageAmount>
+  <DamageAmount>3917</DamageAmount>
   <EffectVsArmor>0.4</EffectVsArmor>
   <ExplosionRadius>44</ExplosionRadius> <!-- This projectile explodes -->
   <Scale>0.8</Scale>

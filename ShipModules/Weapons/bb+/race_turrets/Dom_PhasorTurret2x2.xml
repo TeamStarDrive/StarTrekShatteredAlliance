@@ -1,0 +1,41 @@
+﻿<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <UID>Dom_PhasorTurret2x2</UID> 
+  <Version>2</Version>
+  <OffPowerMod>0.35</OffPowerMod>
+  <Cost>21</Cost>
+  <!-- Tech Level Used by AI for Upgrading Ships -->
+  <TechLevel>3</TechLevel>
+
+  
+  <!-- common traits shared by all ship modules -->
+  <XSize>2</XSize>
+  <YSize>2</YSize>
+  <ModuleType>Turret</ModuleType>
+  <Name>Dominion Polaron Turret (2x2)</Name>
+  <Restrictions>O</Restrictions>
+
+  <IconTexturePath>Modules/dom_phasorbeam_2x2</IconTexturePath>
+
+
+  <NameIndex>64418</NameIndex>
+  <DescriptionIndex>64419</DescriptionIndex>
+
+
+  <!-- Mass and Health -->
+  <Mass>8</Mass>
+  <HealthMax>3120</HealthMax>
+
+  <!-- Power Drawn -->
+  <PowerDraw>5</PowerDraw>
+
+  <!-- for Weapons -->
+  <WeaponType>Dom_PhasorTurret2x2</WeaponType>
+  <FieldOfFire>90</FieldOfFire>
+
+  <!-- Description -->
+  <Description>A Dominion polaron beam on a turret mount, built to track fast ships.</Description>
+  
+
+</ShipModule>

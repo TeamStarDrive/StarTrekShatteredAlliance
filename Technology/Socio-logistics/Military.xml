@@ -13,6 +13,9 @@
     <LeadsToTech>
       <UID>Armor</UID>
     </LeadsToTech>
+    <LeadsToTech>
+      <UID>IGTurret_Pulse</UID>
+    </LeadsToTech>
   </LeadsTo>
   <ModulesUnlocked />
   <BuildingsUnlocked>

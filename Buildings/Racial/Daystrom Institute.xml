@@ -1,0 +1,16 @@
+﻿<?xml version="1.0"?>
+<Building xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>Daystrom Institute</Name>
+  <Icon>DaystromInstitute</Icon>
+
+  <Cost>1800</Cost>
+  <Maintenance>4</Maintenance>
+  <PlusResearchPerColonist>0.4</PlusResearchPerColonist>
+  <PlusFlatResearchAmount>0.8</PlusFlatResearchAmount>
+  <Scrappable>true</Scrappable>
+
+  <!-- For localization in GameText.yaml -->
+  <NameTranslationIndex>64780</NameTranslationIndex>
+  <DescriptionIndex>64781</DescriptionIndex>
+  <ShortDescriptionIndex>64782</ShortDescriptionIndex>
+</Building>

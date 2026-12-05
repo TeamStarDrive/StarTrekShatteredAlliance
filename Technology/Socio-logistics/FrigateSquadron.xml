@@ -6,7 +6,11 @@
   <Cost>800</Cost>
   <NameIndex>10095</NameIndex>
   <DescriptionIndex>10096</DescriptionIndex>
-  <LeadsTo />
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>CruiserSquadron</UID>
+    </LeadsToTech>
+  </LeadsTo>
   <ModulesUnlocked />
   <BuildingsUnlocked>
     <UnlockedBuilding>

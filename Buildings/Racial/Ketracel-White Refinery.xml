@@ -1,0 +1,16 @@
+﻿<?xml version="1.0"?>
+<Building xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>Ketracel-White Refinery</Name>
+  <Icon>KetracelRefinery</Icon>
+
+  <Cost>800</Cost>
+  <Maintenance>4</Maintenance>
+  <PlusFlatProductionAmount>10</PlusFlatProductionAmount>
+  <PlusProdPerColonist>0.4</PlusProdPerColonist>
+  <Scrappable>true</Scrappable>
+
+  <!-- For localization in GameText.yaml -->
+  <NameTranslationIndex>64805</NameTranslationIndex>
+  <DescriptionIndex>64806</DescriptionIndex>
+  <ShortDescriptionIndex>64807</ShortDescriptionIndex>
+</Building>

@@ -10,6 +10,9 @@
     <LeadsToTech>
       <UID>PlanetaryDefenseIII</UID>
     </LeadsToTech>
+    <LeadsToTech>
+      <UID>WarriorAcademy</UID>
+    </LeadsToTech>
   </LeadsTo>
   <ModulesUnlocked />
   <BuildingsUnlocked>

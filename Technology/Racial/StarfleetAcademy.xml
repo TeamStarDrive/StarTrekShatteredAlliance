@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema">
+  <Version>2</Version>
+  <UID>StarfleetAcademy</UID>
+  <TechnologyType>Economic</TechnologyType>
+  <Cost>2400</Cost>
+  <NameIndex>64788</NameIndex>
+  <DescriptionIndex>64789</DescriptionIndex>
+  <LeadsTo />
+  <ModulesUnlocked />
+  <BuildingsUnlocked>
+    <UnlockedBuilding>
+      <Name>Starfleet Academy</Name>
+    </UnlockedBuilding>
+  </BuildingsUnlocked>
+  <BonusUnlocked />
+  <TroopsUnlocked />
+  <HullsUnlocked />
+  <HiddenFromAllExcept>
+    <RaceRequirements>
+      <ShipType>fed</ShipType>
+    </RaceRequirements>
+  </HiddenFromAllExcept>
+</Technology>

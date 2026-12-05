@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema">
+  <Version>2</Version>
+  <UID>Section31</UID>
+  <TechnologyType>Research</TechnologyType>
+  <Cost>2000</Cost>
+  <NameIndex>64955</NameIndex>
+  <DescriptionIndex>64956</DescriptionIndex>
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>XenoIntelligenceUpgrade</UID>
+    </LeadsToTech>
+  </LeadsTo>
+  <ModulesUnlocked />
+  <BuildingsUnlocked>
+    <UnlockedBuilding>
+      <Name>Intelligence Agency</Name>
+    </UnlockedBuilding>
+  </BuildingsUnlocked>
+  <BonusUnlocked>
+    <UnlockedBonus>
+      <Name>Section 31 Offense</Name>
+      <BonusType>Spy Offense Roll Bonus</BonusType>
+      <Bonus>10</Bonus>
+      <BonusIndex>64957</BonusIndex>
+    </UnlockedBonus>
+    <UnlockedBonus>
+      <Name>Section 31 Defense</Name>
+      <BonusType>Spy Defense Roll Bonus</BonusType>
+      <Bonus>15</Bonus>
+      <BonusIndex>64958</BonusIndex>
+    </UnlockedBonus>
+  </BonusUnlocked>
+  <TroopsUnlocked />
+  <HullsUnlocked />
+</Technology>

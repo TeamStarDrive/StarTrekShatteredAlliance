@@ -1,0 +1,19 @@
+﻿<?xml version="1.0"?>
+<Building xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>Genesis Device</Name>
+  <Icon>genesis_device</Icon>
+
+  <Cost>3000</Cost>
+  <Maintenance>8</Maintenance>
+
+  <PlusTerraformPoints>20</PlusTerraformPoints>
+  <IsCommodity>true</IsCommodity>
+  <CanBuildAnywhere>true</CanBuildAnywhere>
+  <MaxPopIncrease>-1500</MaxPopIncrease>
+  <Scrappable>true</Scrappable>
+
+  <!-- For localization in GameText.yaml -->
+  <NameTranslationIndex>64760</NameTranslationIndex>
+  <DescriptionIndex>64761</DescriptionIndex>
+  <ShortDescriptionIndex>64762</ShortDescriptionIndex>
+</Building>

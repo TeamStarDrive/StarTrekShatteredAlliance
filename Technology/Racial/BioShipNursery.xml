@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema">
+  <Version>2</Version>
+  <UID>BioShipNursery</UID>
+  <TechnologyType>Colonization</TechnologyType>
+  <Cost>2800</Cost>
+  <NameIndex>64823</NameIndex>
+  <DescriptionIndex>64824</DescriptionIndex>
+  <LeadsTo />
+  <ModulesUnlocked />
+  <BuildingsUnlocked>
+    <UnlockedBuilding>
+      <Name>Bio-Ship Nursery</Name>
+    </UnlockedBuilding>
+  </BuildingsUnlocked>
+  <BonusUnlocked />
+  <TroopsUnlocked />
+  <HullsUnlocked />
+  <HiddenFromAllExcept>
+    <RaceRequirements>
+      <ShipType>Species8472</ShipType>
+    </RaceRequirements>
+  </HiddenFromAllExcept>
+</Technology>

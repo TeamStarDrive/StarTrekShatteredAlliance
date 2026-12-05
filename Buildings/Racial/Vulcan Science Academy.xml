@@ -1,0 +1,16 @@
+﻿<?xml version="1.0"?>
+<Building xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>Vulcan Science Academy</Name>
+  <Icon>VulcanScienceAcademy</Icon>
+
+  <Cost>1500</Cost>
+  <Maintenance>3</Maintenance>
+  <PlusResearchPerColonist>0.55</PlusResearchPerColonist>
+  <PlusFlatResearchAmount>0.2</PlusFlatResearchAmount>
+  <Scrappable>true</Scrappable>
+
+  <!-- For localization in GameText.yaml -->
+  <NameTranslationIndex>64810</NameTranslationIndex>
+  <DescriptionIndex>64811</DescriptionIndex>
+  <ShortDescriptionIndex>64812</ShortDescriptionIndex>
+</Building>

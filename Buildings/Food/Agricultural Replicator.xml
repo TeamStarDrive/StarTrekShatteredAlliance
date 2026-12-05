@@ -1,0 +1,16 @@
+﻿<?xml version="1.0"?>
+<Building xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>Agricultural Replicator</Name>
+  <Icon>agricultural_replicator</Icon>
+
+  <Cost>450</Cost>
+  <Maintenance>2.3</Maintenance>
+
+  <MaxFertilityOnBuild>0.7</MaxFertilityOnBuild>
+  <Scrappable>true</Scrappable>
+
+  <!-- For localization in GameText.yaml -->
+  <NameTranslationIndex>64746</NameTranslationIndex>
+  <DescriptionIndex>64747</DescriptionIndex>
+  <ShortDescriptionIndex>64748</ShortDescriptionIndex>
+</Building>

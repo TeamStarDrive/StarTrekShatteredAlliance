@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema">
+  <Version>2</Version>
+  <UID>SubspaceEavesdropping</UID>
+  <TechnologyType>Research</TechnologyType>
+  <Cost>1400</Cost>
+  <NameIndex>64952</NameIndex>
+  <DescriptionIndex>64953</DescriptionIndex>
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>Section31</UID>
+    </LeadsToTech>
+  </LeadsTo>
+  <ModulesUnlocked />
+  <BuildingsUnlocked />
+  <BonusUnlocked>
+    <UnlockedBonus>
+      <Name>Subspace Eavesdropping</Name>
+      <BonusType>Sensor Range Bonus</BonusType>
+      <Bonus>0.25</Bonus>
+      <BonusIndex>64954</BonusIndex>
+    </UnlockedBonus>
+  </BonusUnlocked>
+  <TroopsUnlocked />
+  <HullsUnlocked />
+</Technology>

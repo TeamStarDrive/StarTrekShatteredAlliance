@@ -1,0 +1,22 @@
+﻿<?xml version="1.0"?>
+<Building xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>CruiserLaunchPad</Name>
+  <Icon>FrigateLaunchPad</Icon>
+
+  <Cost>900</Cost>
+  <Maintenance>1.6</Maintenance>
+
+  <Strength>15</Strength>
+  <CombatStrength>15</CombatStrength>
+  <Defense>20</Defense>
+  <SoftAttack>25</SoftAttack>
+  <HardAttack>25</HardAttack>
+  <StorageAdded>20</StorageAdded>
+  <DefenseShipsCapacity>3</DefenseShipsCapacity>
+  <DefenseShipsRole>cruiser</DefenseShipsRole>
+
+  <!-- For localization in GameText.yaml -->
+  <NameTranslationIndex>64603</NameTranslationIndex>
+  <ShortDescriptionIndex>64604</ShortDescriptionIndex>
+  <DescriptionIndex>64605</DescriptionIndex>
+</Building>

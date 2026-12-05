@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema">
+  <Version>2</Version>
+  <UID>HolographicArchives</UID>
+  <TechnologyType>Research</TechnologyType>
+  <Cost>1800</Cost>
+  <NameIndex>64936</NameIndex>
+  <DescriptionIndex>64937</DescriptionIndex>
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>NeuralInterface</UID>
+    </LeadsToTech>
+  </LeadsTo>
+  <ModulesUnlocked />
+  <BuildingsUnlocked>
+    <UnlockedBuilding>
+      <Name>Holographic Archive</Name>
+    </UnlockedBuilding>
+  </BuildingsUnlocked>
+  <BonusUnlocked>
+    <UnlockedBonus>
+      <Name>Holographic Archives</Name>
+      <BonusType>Research Bonus</BonusType>
+      <Bonus>0.15</Bonus>
+      <BonusIndex>64938</BonusIndex>
+    </UnlockedBonus>
+  </BonusUnlocked>
+  <TroopsUnlocked />
+  <HullsUnlocked />
+</Technology>

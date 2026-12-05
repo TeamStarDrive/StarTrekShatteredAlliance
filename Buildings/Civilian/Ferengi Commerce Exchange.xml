@@ -1,0 +1,17 @@
+﻿<?xml version="1.0"?>
+<Building xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>Ferengi Commerce Exchange</Name>
+  <Icon>banking_center</Icon>
+
+  <Cost>500</Cost>
+  <Maintenance>0</Maintenance>
+
+  <PlusTaxPercentage>0.5</PlusTaxPercentage>
+  <Income>6</Income>
+  <CreditsPerColonist>0.25</CreditsPerColonist>
+
+  <!-- For localization in GameText.yaml -->
+  <NameTranslationIndex>64716</NameTranslationIndex>
+  <DescriptionIndex>64717</DescriptionIndex>
+  <ShortDescriptionIndex>64718</ShortDescriptionIndex>
+</Building>

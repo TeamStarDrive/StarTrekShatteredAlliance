@@ -4,7 +4,7 @@
   <TechnologyType>ShipWeapons</TechnologyType>
   <Cost>5000</Cost>
   <Name>orbital_torpedos_mk3</Name>
-  <NameIndex>18508</NameIndex>
+  <NameIndex>64867</NameIndex>
   <DescriptionIndex>18509</DescriptionIndex>
   <IconPath>icons_techroot_energy</IconPath>
   <LongDescription>Our most massive ships can deploy frigate-sized vessels from these gargantuan berths.  When these "battle raiders" are destroyed, however, there is no respawn until the mothership returns to a shipyard for resupply. </LongDescription>

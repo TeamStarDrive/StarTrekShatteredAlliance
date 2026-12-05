@@ -1,0 +1,50 @@
+﻿<?xml version="1.0"?>
+<!-- Borg 2x2 turret: phasor turret numbers, this race's beam effects, range 80% of its spinal beam (6000) -->
+<Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- DamageAmount x0.75 applied -->
+
+  <Tag_Kinetic>false</Tag_Kinetic>
+  <Tag_Energy>false</Tag_Energy>
+  <Tag_Guided>false</Tag_Guided>
+  <Tag_Missile>false</Tag_Missile>
+  <Tag_Plasma>false</Tag_Plasma>
+  <Tag_Beam>true</Tag_Beam>
+  <Tag_Intercept>false</Tag_Intercept>
+  
+  <Tag_Bomb>false</Tag_Bomb>
+  
+  <Tag_BioWeapon>false</Tag_BioWeapon>
+  
+  
+  <Tag_Drone>false</Tag_Drone>
+  <Tag_Torpedo>false</Tag_Torpedo>
+  <Tag_Cannon>false</Tag_Cannon>
+
+  <UID>Bor_PhasorTurret2x2</UID>
+  <IsBeam>true</IsBeam>
+  <FireDelay>2.25</FireDelay>
+  <Range>4800</Range>
+  <PowerRequiredToFire>0</PowerRequiredToFire>
+  <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
+  <BeamDuration>0.25</BeamDuration>
+  <!-- name of XACT audio cue to play on firing this weapon -->
+
+ 
+  <ToggleSoundName>st_borg_beam_cutting</ToggleSoundName>
+  <BeamTexture>beam_greenA</BeamTexture>
+  
+  <!-- Projectile Information -->
+  <DamageAmount>39</DamageAmount>
+  <EffectVsShields>1.1</EffectVsShields> 
+  <BeamThickness>15</BeamThickness>
+  <BeamPowerCostPerSecond>2320</BeamPowerCostPerSecond>
+  <WeaponRotation>2</WeaponRotation>
+
+  <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
+  <WeaponType>Energy Beam</WeaponType>
+  <WeaponHitEffect>Beam_Hit_Armor</WeaponHitEffect>
+  <WeaponShieldHitEffect>Beam_Hit_Shield</WeaponShieldHitEffect>
+  <WeaponDeathEffect></WeaponDeathEffect>
+
+
+</Weapon>

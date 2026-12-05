@@ -6,7 +6,11 @@
   <Cost>4500</Cost>
   <NameIndex>10059</NameIndex>
   <DescriptionIndex>10060</DescriptionIndex>
-  <LeadsTo />
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>DaystromInstitute</UID>
+    </LeadsToTech>
+  </LeadsTo>
   <ModulesUnlocked />
   <BuildingsUnlocked>
     <UnlockedBuilding>

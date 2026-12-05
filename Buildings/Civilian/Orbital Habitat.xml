@@ -1,0 +1,18 @@
+﻿<?xml version="1.0"?>
+<Building xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>Orbital Habitat</Name>
+  <Icon>megacity2</Icon>
+
+  <Cost>900</Cost>
+  <Maintenance>1</Maintenance>
+
+  <MaxPopIncrease>4000</MaxPopIncrease>
+  <Infrastructure>2</Infrastructure>
+  <Strength>20</Strength>
+  <CombatStrength>20</CombatStrength>
+
+  <!-- For localization in GameText.yaml -->
+  <NameTranslationIndex>64721</NameTranslationIndex>
+  <DescriptionIndex>64722</DescriptionIndex>
+  <ShortDescriptionIndex>64723</ShortDescriptionIndex>
+</Building>

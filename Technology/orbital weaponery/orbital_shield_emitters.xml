@@ -4,7 +4,7 @@
   <UID>orbital_shield_emitters</UID>
   <TechnologyType>ShipDefense</TechnologyType>
   <Cost>300</Cost>
-  <NameIndex>64110</NameIndex>
+  <NameIndex>64872</NameIndex>
   <DescriptionIndex>64111</DescriptionIndex>
   <LeadsTo>
     <LeadsToTech>

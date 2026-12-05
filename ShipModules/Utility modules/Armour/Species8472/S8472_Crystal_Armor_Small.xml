@@ -53,4 +53,5 @@
 
   <Regenerate>13.2</Regenerate>
   <EMPProtection>50</EMPProtection>
+  <TurnThrust>1500</TurnThrust>
 </ShipModule>

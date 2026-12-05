@@ -6,7 +6,11 @@
   <Cost>1200</Cost>
   <NameIndex>647</NameIndex>
   <DescriptionIndex>648</DescriptionIndex>
-  <LeadsTo />
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>BioShipNursery</UID>
+    </LeadsToTech>
+  </LeadsTo>
   <ModulesUnlocked />
   <BuildingsUnlocked>
     <UnlockedBuilding>

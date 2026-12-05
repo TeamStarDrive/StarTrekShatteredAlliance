@@ -17,6 +17,6 @@
   <HealthMax>17120</HealthMax>
   <PowerDraw>10</PowerDraw>
   <WeaponType>IG_IonGun</WeaponType>
-  <FieldOfFire>45</FieldOfFire>
+  <FieldOfFire>180</FieldOfFire>
   <Description>The Ion Gun fires streams of positive and negatively charged ions. The streams collapse in a large blast on impact.</Description>
 </ShipModule>

@@ -1,0 +1,16 @@
+﻿<?xml version="1.0"?>
+<Building xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>Borg Maintenance Alcove</Name>
+  <Icon>MaintenanceAlcove</Icon>
+
+  <Cost>900</Cost>
+  <Maintenance>3</Maintenance>
+  <ShipRepair>120</ShipRepair>
+  <PlusFlatProductionAmount>5</PlusFlatProductionAmount>
+  <Scrappable>true</Scrappable>
+
+  <!-- For localization in GameText.yaml -->
+  <NameTranslationIndex>64815</NameTranslationIndex>
+  <DescriptionIndex>64816</DescriptionIndex>
+  <ShortDescriptionIndex>64817</ShortDescriptionIndex>
+</Building>

@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema">
+  <Version>2</Version>
+  <UID>PlanetaryDefence</UID>
+  <TechnologyType>GroundCombat</TechnologyType>
+  <Cost>50</Cost>
+  <RootNode>10</RootNode>
+  <NameIndex>64830</NameIndex>
+  <IconPath>icons_techroot_infantry</IconPath>
+  <DescriptionIndex>64831</DescriptionIndex>
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>Military</UID>
+    </LeadsToTech>
+    <LeadsToTech>
+      <UID>orbital_weaponery</UID>
+    </LeadsToTech>
+    <LeadsToTech>
+      <UID>platform_armour</UID>
+    </LeadsToTech>
+    <LeadsToTech>
+      <UID>orbital_shield_emitters</UID>
+    </LeadsToTech>
+  </LeadsTo>
+  <ModulesUnlocked />
+  <BuildingsUnlocked />
+  <BonusUnlocked />
+  <TroopsUnlocked />
+  <HullsUnlocked />
+</Technology>

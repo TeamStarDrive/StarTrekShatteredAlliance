@@ -17,6 +17,6 @@
   <HealthMax>21000</HealthMax>
   <PowerDraw>12</PowerDraw>
   <WeaponType>IG_NeutronGun</WeaponType>
-  <FieldOfFire>60</FieldOfFire>
+  <FieldOfFire>180</FieldOfFire>
   <Description>The Neutron Gun is an improvement on the Ion Gun. It fires neutral particles instead of charged ions, which improves beam cohesion and fire rate.</Description>
 </ShipModule>

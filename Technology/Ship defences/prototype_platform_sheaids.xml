@@ -4,9 +4,12 @@
   <UID>prototype_platform_sheaids</UID>
   <TechnologyType>ShipDefense</TechnologyType>
   <Cost>3350</Cost>
-  <NameIndex>18578</NameIndex>
+  <NameIndex>64878</NameIndex>
   <DescriptionIndex>18579</DescriptionIndex>
   <LeadsTo>
+    <LeadsToTech>
+      <UID>prototype_starbase_sheailds</UID>
+    </LeadsToTech>
   </LeadsTo>
   <ModulesUnlocked>
     <UnlockedMod>

@@ -16,10 +16,7 @@
       <UID>PlanetStockpile</UID>
     </LeadsToTech>
     <LeadsToTech>
-      <UID>Xeno Linguistics</UID>
-    </LeadsToTech>
-    <LeadsToTech>
-      <UID>Military</UID>
+      <UID>QuantumComputing</UID>
     </LeadsToTech>
   </LeadsTo>
   <ModulesUnlocked>

@@ -4,11 +4,11 @@
   <UID>orbital_weaponery</UID>
   <TechnologyType>General</TechnologyType>
   <Cost>50</Cost>
-  <RootNode>10</RootNode>
+  <RootNode>0</RootNode>
   <Name>orbital_weaponery</Name>
-  <NameIndex>5089</NameIndex>
+  <NameIndex>64857</NameIndex>
   <DescriptionIndex>5090</DescriptionIndex>
-  <IconPath>icons_techroot_colonization</IconPath>
+  <IconPath>TechIcons/orbital_weaponery</IconPath>
   <LeadsTo>
     <LeadsToTech>
       <UID>orbital_defence</UID>

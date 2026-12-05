@@ -4,7 +4,7 @@
   <TechnologyType>ShipWeapons</TechnologyType>
   <Cost>350</Cost>
   <Name>orbital_cannons</Name>
-  <NameIndex>18524</NameIndex>
+  <NameIndex>64868</NameIndex>
   <DescriptionIndex>18525</DescriptionIndex>
   <IconPath>icons_techroot_energy</IconPath>
   <LongDescription>Our most massive ships can deploy frigate-sized vessels from these gargantuan berths.  When these "battle raiders" are destroyed, however, there is no respawn until the mothership returns to a shipyard for resupply. </LongDescription>

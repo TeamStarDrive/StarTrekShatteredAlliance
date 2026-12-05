@@ -29,7 +29,7 @@
 
   <!-- for Weapons -->
   
-  <WeaponType>FocusLaserBeam</WeaponType>
+  <WeaponType>FocusLaserBeam_2x6</WeaponType>
   <FieldOfFire>15</FieldOfFire>
  <AccuracyPercent>0.28</AccuracyPercent>
   <!-- Description -->

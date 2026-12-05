@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema">
+  <Version>2</Version>
+  <UID>QuantumComputing</UID>
+  <TechnologyType>Research</TechnologyType>
+  <Cost>200</Cost>
+  <NameIndex>64700</NameIndex>
+  <DescriptionIndex>64701</DescriptionIndex>
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>Xeno Linguistics</UID>
+    </LeadsToTech>
+    <LeadsToTech>
+      <UID>Xeno Intelligence</UID>
+    </LeadsToTech>
+    <LeadsToTech>
+      <UID>Xeno Computing</UID>
+    </LeadsToTech>
+  </LeadsTo>
+  <ModulesUnlocked />
+  <BuildingsUnlocked />
+  <BonusUnlocked>
+      <UnlockedBonus>
+        <Name>Quantum Diplomacy</Name>
+        <BonusType>Diplomacy Bonus</BonusType>
+        <Bonus>0.05</Bonus>
+        <BonusIndex>64702</BonusIndex>
+      </UnlockedBonus>
+      <UnlockedBonus>
+        <Name>Quantum Processing</Name>
+        <BonusType>Research Bonus</BonusType>
+        <Bonus>0.05</Bonus>
+        <BonusIndex>64703</BonusIndex>
+      </UnlockedBonus>
+  </BonusUnlocked>
+  <TroopsUnlocked />
+  <HullsUnlocked />
+</Technology>

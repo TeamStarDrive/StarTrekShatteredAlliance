@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema">
+  <Version>2</Version>
+  <UID>TalShiarPost</UID>
+  <TechnologyType>General</TechnologyType>
+  <Cost>1800</Cost>
+  <NameIndex>64798</NameIndex>
+  <DescriptionIndex>64799</DescriptionIndex>
+  <LeadsTo />
+  <ModulesUnlocked />
+  <BuildingsUnlocked>
+    <UnlockedBuilding>
+      <Name>Tal Shiar Listening Post</Name>
+    </UnlockedBuilding>
+  </BuildingsUnlocked>
+  <BonusUnlocked />
+  <TroopsUnlocked />
+  <HullsUnlocked />
+  <HiddenFromAllExcept>
+    <RaceRequirements>
+      <ShipType>Romulan</ShipType>
+    </RaceRequirements>
+  </HiddenFromAllExcept>
+</Technology>

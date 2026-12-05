@@ -6,20 +6,20 @@
   <Range>8000</Range>
   <PowerRequiredToFire>70</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <SalvoCount>1</SalvoCount>
-  <SalvoTimer>0</SalvoTimer>
+  <SalvoCount>5</SalvoCount>
+  <SalvoTimer>0.12</SalvoTimer>
   <FireCueName>sd_weapon_pulse_alt2_01</FireCueName>
   <DieCue>sd_weapon_flakcannon_explode_01</DieCue>
   <InFlightCue>sd_weapon_photon_flight_01</InFlightCue>
   <PlaySoundOncePerSalvo>false</PlaySoundOncePerSalvo>
   <Animated>1</Animated>
   <Frames>4</Frames>
-  <AnimationPath>ig_magenta_bolt/ig_magenta_bolt_cc_</AnimationPath>
+  <AnimationPath>ig_blaster_magenta/ig_blaster_magenta_cc_</AnimationPath>
   <LoopAnimation>1</LoopAnimation>
-  <DamageAmount>624</DamageAmount>
-  <ProjectileSpeed>4200</ProjectileSpeed>
+  <DamageAmount>205</DamageAmount>
+  <ProjectileSpeed>6500</ProjectileSpeed>
   <Light>Red</Light>
-  <Scale>0.6</Scale>
+  <Scale>1.0</Scale>
   <DamageRadius>10</DamageRadius>
   <explodes>false</explodes>
   <ProjectileTexturePath>projTear_01_orange</ProjectileTexturePath>

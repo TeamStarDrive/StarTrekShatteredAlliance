@@ -6,7 +6,11 @@
   <Cost>1200</Cost>
   <NameIndex>640</NameIndex>
   <DescriptionIndex>641</DescriptionIndex>
-  <LeadsTo />
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>RulesOfAcquisition</UID>
+    </LeadsToTech>
+  </LeadsTo>
   <ModulesUnlocked />
   <BuildingsUnlocked />
   <BonusUnlocked>

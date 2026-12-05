@@ -4,13 +4,14 @@
   <UID>hevey_orbital_sheailds</UID>
   <TechnologyType>ShipDefense</TechnologyType>
   <Cost>1950</Cost>
-  <NameIndex>18554</NameIndex>
+  <NameIndex>64877</NameIndex>
   <DescriptionIndex>18555</DescriptionIndex>
-  <LeadsTo/>
   <LeadsTo>
     <LeadsToTech>
-      <UID>prototype_platform_sheaids</UID>
+      <UID>starbase_sheailds</UID>
     </LeadsToTech>
+  </LeadsTo>
+  <LeadsTo>
   </LeadsTo>
   <ModulesUnlocked>
   	<UnlockedMod>

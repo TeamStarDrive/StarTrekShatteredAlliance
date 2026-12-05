@@ -1,0 +1,18 @@
+﻿<?xml version="1.0"?>
+<Building xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>Planetary Deflector Grid</Name>
+  <Icon>shield</Icon>
+
+  <Cost>600</Cost>
+  <Maintenance>6</Maintenance>
+
+  <PlanetaryShieldStrengthAdded>1500</PlanetaryShieldStrengthAdded>
+  <Strength>40</Strength>
+  <CombatStrength>40</CombatStrength>
+  <InvadeInjurePoints>4</InvadeInjurePoints>
+
+  <!-- For localization in GameText.yaml -->
+  <NameTranslationIndex>64600</NameTranslationIndex>
+  <DescriptionIndex>64601</DescriptionIndex>
+  <ShortDescriptionIndex>64602</ShortDescriptionIndex>
+</Building>

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0"?>
+<!-- Romulan 3x3 turret: phasor turret numbers, this race's beam effects, range 80% of its spinal beam (9000) -->
+<Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- DamageAmount x0.75 applied -->
+
+  <Tag_Beam>true</Tag_Beam>
+
+  
+  <UID>Rom_PhasorTurret3x3</UID>
+  <IsBeam>true</IsBeam>
+  <FireDelay>2.6</FireDelay>
+  <Range>7200</Range>
+  <PowerRequiredToFire>0</PowerRequiredToFire>
+  <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
+  <BeamDuration>0.4</BeamDuration>
+  <!-- name of XACT audio cue to play on firing this weapon -->
+
+  <FireCueName>sd_weapon_flame_start_01</FireCueName>
+  <ToggleSoundName>sd_weapon_phasor_01</ToggleSoundName>
+  <BeamTexture>rom_disruptorbeam</BeamTexture>
+  
+  <!-- Projectile Information -->
+  <DamageAmount>67.5</DamageAmount>
+  <BeamThickness>15</BeamThickness>
+  <BeamPowerCostPerSecond>5060</BeamPowerCostPerSecond>
+
+  <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
+  <WeaponType>Energy Beam</WeaponType>
+  <WeaponHitEffect>Beam_Hit_Armor</WeaponHitEffect>
+  <WeaponShieldHitEffect>Beam_Hit_Shield</WeaponShieldHitEffect>
+  <WeaponDeathEffect></WeaponDeathEffect>
+
+  <EffectVsShields>1.3</EffectVsShields>
+</Weapon>

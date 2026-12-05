@@ -7,6 +7,9 @@
  <NameIndex>693</NameIndex>
   <DescriptionIndex>694</DescriptionIndex>
   <LeadsTo>
+    <LeadsToTech>
+      <UID>IsolinearProcessors</UID>
+    </LeadsToTech>
   </LeadsTo>
   <ModulesUnlocked />
   <BuildingsUnlocked />

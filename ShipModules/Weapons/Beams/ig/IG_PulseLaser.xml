@@ -17,6 +17,6 @@
   <HealthMax>10120</HealthMax>
   <PowerDraw>5</PowerDraw>
   <WeaponType>IG_PulseLaser</WeaponType>
-  <FieldOfFire>15</FieldOfFire>
+  <FieldOfFire>180</FieldOfFire>
   <Description>The Pulse Laser is a simple upgrade, increasing the rate of fire. It delivers more energy to the target.</Description>
 </ShipModule>

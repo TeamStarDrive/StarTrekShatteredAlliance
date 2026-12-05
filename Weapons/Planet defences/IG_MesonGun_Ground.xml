@@ -1,26 +1,25 @@
-﻿<?xml version="1.0"?>
-<!-- Ground turret copy of IG_MesonGun: damage x3 (2170 -> 6510), range 24000, no power needed -->
+<?xml version="1.0"?>
 <Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <Tag_Energy>true</Tag_Energy>
   <Tag_Cannon>true</Tag_Cannon>
   <UID>IG_MesonGun_Ground</UID>
-  <Range>24000</Range>
+  <Range>96000</Range>
   <PowerRequiredToFire>0</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
   <SalvoCount>3</SalvoCount>
-  <SalvoTimer>0.3</SalvoTimer>
+  <SalvoTimer>0.14</SalvoTimer>
   <FireCueName>sd_weapon_pulse_alt2_01</FireCueName>
   <DieCue>sd_weapon_flakcannon_explode_01</DieCue>
   <InFlightCue>sd_weapon_photon_flight_01</InFlightCue>
   <PlaySoundOncePerSalvo>false</PlaySoundOncePerSalvo>
   <Animated>1</Animated>
-  <Frames>8</Frames>
-  <AnimationPath>ig_meson_bolt/ig_meson_bolt_cc_</AnimationPath>
+  <Frames>4</Frames>
+  <AnimationPath>ig_blaster_green/ig_blaster_green_cc_</AnimationPath>
   <LoopAnimation>1</LoopAnimation>
-  <DamageAmount>6510</DamageAmount>
-  <ProjectileSpeed>3600</ProjectileSpeed>
+  <DamageAmount>20715</DamageAmount>
+  <ProjectileSpeed>6500</ProjectileSpeed>
   <Light>Green</Light>
-  <Scale>0.9</Scale>
+  <Scale>6.0</Scale>
   <DamageRadius>10</DamageRadius>
   <explodes>false</explodes>
   <ProjectileTexturePath>projTear_01_orange</ProjectileTexturePath>

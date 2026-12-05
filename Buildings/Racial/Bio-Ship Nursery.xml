@@ -1,0 +1,16 @@
+﻿<?xml version="1.0"?>
+<Building xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>Bio-Ship Nursery</Name>
+  <Icon>BioShipNursery</Icon>
+
+  <Cost>700</Cost>
+  <Maintenance>2</Maintenance>
+  <ShipRepair>100</ShipRepair>
+  <PlusFlatFoodAmount>4</PlusFlatFoodAmount>
+  <Scrappable>true</Scrappable>
+
+  <!-- For localization in GameText.yaml -->
+  <NameTranslationIndex>64820</NameTranslationIndex>
+  <DescriptionIndex>64821</DescriptionIndex>
+  <ShortDescriptionIndex>64822</ShortDescriptionIndex>
+</Building>

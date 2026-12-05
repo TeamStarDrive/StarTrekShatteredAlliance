@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema">
+  <Version>2</Version>
+  <UID>GenesisDevice</UID>
+  <TechnologyType>Colonization</TechnologyType>
+  <Cost>12000</Cost>
+  <NameIndex>64766</NameIndex>
+  <DescriptionIndex>64767</DescriptionIndex>
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>ImprovedGenesisDevice</UID>
+    </LeadsToTech>
+  </LeadsTo>
+  <ModulesUnlocked />
+  <BuildingsUnlocked>
+    <UnlockedBuilding>
+      <Name>Genesis Device</Name>
+    </UnlockedBuilding>
+  </BuildingsUnlocked>
+  <BonusUnlocked />
+  <TroopsUnlocked />
+  <HullsUnlocked />
+</Technology>

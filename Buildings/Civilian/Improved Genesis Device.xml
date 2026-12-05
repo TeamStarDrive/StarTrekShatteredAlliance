@@ -1,0 +1,18 @@
+﻿<?xml version="1.0"?>
+<Building xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>Improved Genesis Device</Name>
+  <Icon>improved_genesis_device</Icon>
+
+  <Cost>4500</Cost>
+  <Maintenance>3</Maintenance>
+
+  <PlusTerraformPoints>20</PlusTerraformPoints>
+  <IsCommodity>true</IsCommodity>
+  <CanBuildAnywhere>true</CanBuildAnywhere>
+  <Scrappable>true</Scrappable>
+
+  <!-- For localization in GameText.yaml -->
+  <NameTranslationIndex>64763</NameTranslationIndex>
+  <DescriptionIndex>64764</DescriptionIndex>
+  <ShortDescriptionIndex>64765</ShortDescriptionIndex>
+</Building>

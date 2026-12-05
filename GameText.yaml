@@ -8317,3 +8317,786 @@ IG_MesonGun_Turret_Desc:
 IG_MesonGun_Turret_Short:
  Id: 64320
  ENG: "Ground Meson Gun turret. Triple the ship weapon damage."
+Kli_PhasorTurret2x2_Name:
+ Id: 64400
+ ENG: "Klingon Disruptor Turret (2x2)"
+Kli_PhasorTurret2x2_Desc:
+ Id: 64401
+ ENG: "A turret mount for the Klingon disruptor. It sweeps a wide arc and can be aimed by the captain."
+Kli_PhasorTurret3x3_Name:
+ Id: 64402
+ ENG: "Klingon Disruptor Turret (3x3)"
+Kli_PhasorTurret3x3_Desc:
+ Id: 64403
+ ENG: "A turret mount for the Klingon disruptor. It sweeps a wide arc and can be aimed by the captain."
+Kli_PhasorTurret4x4_Name:
+ Id: 64404
+ ENG: "Klingon Disruptor Turret (4x4)"
+Kli_PhasorTurret4x4_Desc:
+ Id: 64405
+ ENG: "A turret mount for the Klingon disruptor. It sweeps a wide arc and can be aimed by the captain."
+Rom_PhasorTurret2x2_Name:
+ Id: 64406
+ ENG: "Romulan Disruptor Turret (2x2)"
+Rom_PhasorTurret2x2_Desc:
+ Id: 64407
+ ENG: "A Romulan disruptor on a rotating mount, so one gun covers a wide arc."
+Rom_PhasorTurret3x3_Name:
+ Id: 64408
+ ENG: "Romulan Disruptor Turret (3x3)"
+Rom_PhasorTurret3x3_Desc:
+ Id: 64409
+ ENG: "A Romulan disruptor on a rotating mount, so one gun covers a wide arc."
+Rom_PhasorTurret4x4_Name:
+ Id: 64410
+ ENG: "Romulan Disruptor Turret (4x4)"
+Rom_PhasorTurret4x4_Desc:
+ Id: 64411
+ ENG: "A Romulan disruptor on a rotating mount, so one gun covers a wide arc."
+Car_PhasorTurret2x2_Name:
+ Id: 64412
+ ENG: "Cardassian Disruptor Turret (2x2)"
+Car_PhasorTurret2x2_Desc:
+ Id: 64413
+ ENG: "A Cardassian disruptor turret. Standard Obsidian Order practice: cover every angle."
+Car_PhasorTurret3x3_Name:
+ Id: 64414
+ ENG: "Cardassian Disruptor Turret (3x3)"
+Car_PhasorTurret3x3_Desc:
+ Id: 64415
+ ENG: "A Cardassian disruptor turret. Standard Obsidian Order practice: cover every angle."
+Car_PhasorTurret4x4_Name:
+ Id: 64416
+ ENG: "Cardassian Disruptor Turret (4x4)"
+Car_PhasorTurret4x4_Desc:
+ Id: 64417
+ ENG: "A Cardassian disruptor turret. Standard Obsidian Order practice: cover every angle."
+Dom_PhasorTurret2x2_Name:
+ Id: 64418
+ ENG: "Dominion Polaron Turret (2x2)"
+Dom_PhasorTurret2x2_Desc:
+ Id: 64419
+ ENG: "A Dominion polaron beam on a turret mount, built to track fast ships."
+Dom_PhasorTurret3x3_Name:
+ Id: 64420
+ ENG: "Dominion Polaron Turret (3x3)"
+Dom_PhasorTurret3x3_Desc:
+ Id: 64421
+ ENG: "A Dominion polaron beam on a turret mount, built to track fast ships."
+Dom_PhasorTurret4x4_Name:
+ Id: 64422
+ ENG: "Dominion Polaron Turret (4x4)"
+Dom_PhasorTurret4x4_Desc:
+ Id: 64423
+ ENG: "A Dominion polaron beam on a turret mount, built to track fast ships."
+Vul_PhasorTurret2x2_Name:
+ Id: 64424
+ ENG: "Vulcan Particle Phasor Turret (2x2)"
+Vul_PhasorTurret2x2_Desc:
+ Id: 64425
+ ENG: "The Vulcan particle phasor on a precise, wide-arc turret."
+Vul_PhasorTurret3x3_Name:
+ Id: 64426
+ ENG: "Vulcan Particle Phasor Turret (3x3)"
+Vul_PhasorTurret3x3_Desc:
+ Id: 64427
+ ENG: "The Vulcan particle phasor on a precise, wide-arc turret."
+Vul_PhasorTurret4x4_Name:
+ Id: 64428
+ ENG: "Vulcan Particle Phasor Turret (4x4)"
+Vul_PhasorTurret4x4_Desc:
+ Id: 64429
+ ENG: "The Vulcan particle phasor on a precise, wide-arc turret."
+Bor_PhasorTurret2x2_Name:
+ Id: 64430
+ ENG: "Borg Cutting Beam Turret (2x2)"
+Bor_PhasorTurret2x2_Desc:
+ Id: 64431
+ ENG: "A Borg cutting beam on a turret. It tracks its target without needing the ship to turn."
+Bor_PhasorTurret3x3_Name:
+ Id: 64432
+ ENG: "Borg Cutting Beam Turret (3x3)"
+Bor_PhasorTurret3x3_Desc:
+ Id: 64433
+ ENG: "A Borg cutting beam on a turret. It tracks its target without needing the ship to turn."
+Bor_PhasorTurret4x4_Name:
+ Id: 64434
+ ENG: "Borg Cutting Beam Turret (4x4)"
+Bor_PhasorTurret4x4_Desc:
+ Id: 64435
+ ENG: "A Borg cutting beam on a turret. It tracks its target without needing the ship to turn."
+S84_PhasorTurret2x2_Name:
+ Id: 64436
+ ENG: "Species 8472 Acid Beam Turret (2x2)"
+S84_PhasorTurret2x2_Desc:
+ Id: 64437
+ ENG: "A living turret that spits a beam of acid across a wide arc."
+S84_PhasorTurret3x3_Name:
+ Id: 64438
+ ENG: "Species 8472 Acid Beam Turret (3x3)"
+S84_PhasorTurret3x3_Desc:
+ Id: 64439
+ ENG: "A living turret that spits a beam of acid across a wide arc."
+S84_PhasorTurret4x4_Name:
+ Id: 64440
+ ENG: "Species 8472 Acid Beam Turret (4x4)"
+S84_PhasorTurret4x4_Desc:
+ Id: 64441
+ ENG: "A living turret that spits a beam of acid across a wide arc."
+PD_DeflectorGrid_Name:
+ Id: 64600
+ ENG: "Planetary Deflector Grid"
+PD_DeflectorGrid_Desc:
+ Id: 64601
+ ENG: "A ring of deflector emitters wrapped around the whole planet. It adds far more shield strength than the Planetary Shield, and takes a stronger hand to build and run."
+PD_DeflectorGrid_Short:
+ Id: 64602
+ ENG: "Top-tier planetary shield. Adds 1500 shield strength."
+PD_CruiserLaunchPad_Name:
+ Id: 64603
+ ENG: "Cruiser Launch Pad"
+PD_CruiserLaunchPad_Short:
+ Id: 64604
+ ENG: "Garrisons cruisers on the planet. They defend it in combat."
+PD_CruiserLaunchPad_Desc:
+ Id: 64605
+ ENG: "A heavy landing and servicing pad for cruisers. Up to three cruisers stay on station and join the planet's defence when it is attacked."
+PD_TechIV_Name:
+ Id: 64606
+ ENG: "Planetary Defense IV"
+PD_TechIV_Desc:
+ Id: 64607
+ ENG: "The top of the planetary defence line: a planet-wide deflector grid and the Meson Gun ground turret."
+PD_TechCruiser_Name:
+ Id: 64608
+ ENG: "Cruiser Defence"
+PD_TechCruiser_Desc:
+ Id: 64609
+ ENG: "Cruiser launch pads, to garrison cruisers on a planet as part of its defence."
+IGTurret_Pulse_Name:
+ Id: 64610
+ ENG: "Ground Pulse Lasers"
+IGTurret_Pulse_Desc:
+ Id: 64611
+ ENG: "Ground-mounted Pulse Laser turrets for the planetary defence line. Fires the IG bolt volley with far more punch than a ship mount."
+IGTurret_UV_Name:
+ Id: 64612
+ ENG: "Ground UV Lasers"
+IGTurret_UV_Desc:
+ Id: 64613
+ ENG: "Ground-mounted UV Laser turrets for the planetary defence line. Fires the IG bolt volley with far more punch than a ship mount."
+IGTurret_UVPulse_Name:
+ Id: 64614
+ ENG: "Ground UV Pulse Lasers"
+IGTurret_UVPulse_Desc:
+ Id: 64615
+ ENG: "Ground-mounted UV Pulse Laser turrets for the planetary defence line. Fires the IG bolt volley with far more punch than a ship mount."
+IGTurret_Ion_Name:
+ Id: 64616
+ ENG: "Ground Ion Guns"
+IGTurret_Ion_Desc:
+ Id: 64617
+ ENG: "Ground-mounted Ion Gun turrets for the planetary defence line. Fires the IG bolt volley with far more punch than a ship mount."
+IGTurret_Neutron_Name:
+ Id: 64618
+ ENG: "Ground Neutron Guns"
+IGTurret_Neutron_Desc:
+ Id: 64619
+ ENG: "Ground-mounted Neutron Gun turrets for the planetary defence line. Fires the IG bolt volley with far more punch than a ship mount."
+IGTurret_Plasma_Name:
+ Id: 64620
+ ENG: "Ground Plasma Guns"
+IGTurret_Plasma_Desc:
+ Id: 64621
+ ENG: "Ground-mounted Plasma Gun turrets for the planetary defence line. Fires the IG bolt volley with far more punch than a ship mount."
+IGTurret_Meson_Name:
+ Id: 64622
+ ENG: "Ground Meson Guns"
+IGTurret_Meson_Desc:
+ Id: 64623
+ ENG: "Ground-mounted Meson Gun turrets for the planetary defence line. Fires the IG bolt volley with far more punch than a ship mount."
+BLD_DaystromInstitute_Name:
+ Id: 64780
+ ENG: "Daystrom Institute"
+BLD_DaystromInstitute_Desc:
+ Id: 64781
+ ENG: "Federation minds from every field work side by side. A very large boost to research, stronger than any ordinary research building."
+BLD_DaystromInstitute_Short:
+ Id: 64782
+ ENG: "Federation: very large research boost"
+TECH_DaystromInstitute_Name:
+ Id: 64783
+ ENG: "Daystrom Institute"
+TECH_DaystromInstitute_Desc:
+ Id: 64784
+ ENG: "The Federation's home of advanced research. Unlocks the Daystrom Institute, a research centre far stronger than a Particle Accelerator."
+BLD_StarfleetAcademy_Name:
+ Id: 64785
+ ENG: "Starfleet Academy"
+BLD_StarfleetAcademy_Desc:
+ Id: 64786
+ ENG: "Cadets and instructors keep a drydock busy. Repairs ships in orbit far faster than a Space Port, and adds a little research."
+BLD_StarfleetAcademy_Short:
+ Id: 64787
+ ENG: "Federation: fast ship repair, some research"
+TECH_StarfleetAcademy_Name:
+ Id: 64788
+ ENG: "Starfleet Academy"
+TECH_StarfleetAcademy_Desc:
+ Id: 64789
+ ENG: "Starfleet trains its officers and engineers on the home world. Unlocks the Starfleet Academy."
+BLD_WarriorAcademy_Name:
+ Id: 64790
+ ENG: "Klingon Warrior Academy"
+BLD_WarriorAcademy_Desc:
+ Id: 64791
+ ENG: "Hardened warriors defend the planet to the last. A strong ground garrison that injures invading troops badly, and a small production boost."
+BLD_WarriorAcademy_Short:
+ Id: 64792
+ ENG: "Klingon: strong garrison, hurts invaders"
+TECH_WarriorAcademy_Name:
+ Id: 64793
+ ENG: "Klingon Warrior Academy"
+TECH_WarriorAcademy_Desc:
+ Id: 64794
+ ENG: "Every Klingon child learns the blade. Unlocks the Klingon Warrior Academy, a fortress that bleeds any invader."
+BLD_TalShiarPost_Name:
+ Id: 64795
+ ENG: "Tal Shiar Listening Post"
+BLD_TalShiarPost_Desc:
+ Id: 64796
+ ENG: "Hidden receivers see far beyond the border, and stolen data feeds the labs. A huge sensor range and some research."
+BLD_TalShiarPost_Short:
+ Id: 64797
+ ENG: "Romulan: huge sensor range, some research"
+TECH_TalShiarPost_Name:
+ Id: 64798
+ ENG: "Tal Shiar Listening Post"
+TECH_TalShiarPost_Desc:
+ Id: 64799
+ ENG: "The Tal Shiar hears everything. Unlocks the Tal Shiar Listening Post."
+BLD_ObsidianOrder_Name:
+ Id: 64800
+ ENG: "Obsidian Order Bureau"
+BLD_ObsidianOrder_Desc:
+ Id: 64801
+ ENG: "Informants in every street. A large sensor range, and informants make the planet pay more taxes and credits."
+BLD_ObsidianOrder_Short:
+ Id: 64802
+ ENG: "Cardassian: big sensor range, more credits"
+TECH_ObsidianOrder_Name:
+ Id: 64803
+ ENG: "Obsidian Order Bureau"
+TECH_ObsidianOrder_Desc:
+ Id: 64804
+ ENG: "The Obsidian Order knows every secret on Cardassia. Unlocks the Obsidian Order Bureau."
+BLD_KetracelRefinery_Name:
+ Id: 64805
+ ENG: "Ketracel-White Refinery"
+BLD_KetracelRefinery_Desc:
+ Id: 64806
+ ENG: "A tireless refinery fed by every worker on the planet. A big flat boost to production, plus more from each colonist, better than a Robotic Factory."
+BLD_KetracelRefinery_Short:
+ Id: 64807
+ ENG: "Dominion: big production boost"
+TECH_KetracelRefinery_Name:
+ Id: 64808
+ ENG: "Ketracel-White Refinery"
+TECH_KetracelRefinery_Desc:
+ Id: 64809
+ ENG: "The Dominion's soldiers depend on it, so its factories never stop. Unlocks the Ketracel-White Refinery."
+BLD_VulcanScienceAcademy_Name:
+ Id: 64810
+ ENG: "Vulcan Science Academy"
+BLD_VulcanScienceAcademy_Desc:
+ Id: 64811
+ ENG: "Every colonist is schooled in logic. A very large research boost from each colonist, better than an Imperial University."
+BLD_VulcanScienceAcademy_Short:
+ Id: 64812
+ ENG: "Vulcan: very large research per colonist"
+TECH_VulcanScienceAcademy_Name:
+ Id: 64813
+ ENG: "Vulcan Science Academy"
+TECH_VulcanScienceAcademy_Desc:
+ Id: 64814
+ ENG: "Logic and discipline, taught for thousands of years. Unlocks the Vulcan Science Academy."
+BLD_MaintenanceAlcove_Name:
+ Id: 64815
+ ENG: "Borg Maintenance Alcove"
+BLD_MaintenanceAlcove_Desc:
+ Id: 64816
+ ENG: "Drones plug in and regenerate. Repairs ships in orbit extremely fast, and adds a flat boost to production."
+BLD_MaintenanceAlcove_Short:
+ Id: 64817
+ ENG: "Borg: very fast ship repair, some production"
+TECH_MaintenanceAlcove_Name:
+ Id: 64818
+ ENG: "Borg Maintenance Alcove"
+TECH_MaintenanceAlcove_Desc:
+ Id: 64819
+ ENG: "Regeneration is built into every Borg structure. Unlocks the Borg Maintenance Alcove."
+BLD_BioShipNursery_Name:
+ Id: 64820
+ ENG: "Bio-Ship Nursery"
+BLD_BioShipNursery_Desc:
+ Id: 64821
+ ENG: "Living ships heal in the nursery. Repairs ships in orbit fast, and the growth vats give the planet some food."
+BLD_BioShipNursery_Short:
+ Id: 64822
+ ENG: "Species 8472: fast ship repair, some food"
+TECH_BioShipNursery_Name:
+ Id: 64823
+ ENG: "Bio-Ship Nursery"
+TECH_BioShipNursery_Desc:
+ Id: 64824
+ ENG: "Their ships are grown, never built. Unlocks the Bio-Ship Nursery."
+TECH_QC_Name:
+ Id: 64700
+ ENG: "Quantum Computing"
+TECH_QC_Desc:
+ Id: 64701
+ ENG: "Quantum computing for the whole civilisation. Opens the three Xeno research lines and gives a small boost to diplomacy and research."
+TECH_XLU_Name:
+ Id: 64704
+ ENG: "Alien Language Upgrades"
+TECH_XLU_Desc:
+ Id: 64705
+ ENG: "Repeating upgrades to xenolinguistics. Each level adds to the diplomacy bonus."
+TECH_XIU_Name:
+ Id: 64707
+ ENG: "Xeno Intelligence Upgrades"
+TECH_XIU_Desc:
+ Id: 64708
+ ENG: "Repeating upgrades to xeno intelligence. Each level adds to spy offence and spy defence."
+TECH_XCU_Name:
+ Id: 64711
+ ENG: "Xeno Computing Upgrades"
+TECH_XCU_Desc:
+ Id: 64712
+ ENG: "Repeating upgrades to xeno computing. Each level adds to the research bonus."
+TECH_ROA_Name:
+ Id: 64714
+ ENG: "Rules of Acquisition"
+TECH_ROA_Desc:
+ Id: 64715
+ ENG: "The Ferengi Rules of Acquisition, written into law. Unlocks the Ferengi Commerce Exchange, which raises tax intake and trade income."
+TECH_OH_Name:
+ Id: 64719
+ ENG: "Orbital Habitats"
+TECH_OH_Desc:
+ Id: 64720
+ ENG: "Habitats built in orbit. Unlocks the Orbital Habitat, which houses four billion more people on a planet."
+BONUS_64702:
+ Id: 64702
+ ENG: "Small boost to diplomacy."
+BONUS_64703:
+ Id: 64703
+ ENG: "Small boost to research."
+BONUS_64706:
+ Id: 64706
+ ENG: "Diplomacy bonus, once per level."
+BONUS_64709:
+ Id: 64709
+ ENG: "Spy offence roll bonus, once per level."
+BONUS_64710:
+ Id: 64710
+ ENG: "Spy defence roll bonus, once per level."
+BONUS_64713:
+ Id: 64713
+ ENG: "Research bonus, once per level."
+BLD_Commerce_Name:
+ Id: 64716
+ ENG: "Ferengi Commerce Exchange"
+BLD_Commerce_Desc:
+ Id: 64717
+ ENG: "A trading floor run by the best profit-makers in the quadrant. It lifts tax intake and brings in trade income, and every colonist adds a little more."
+BLD_Commerce_Short:
+ Id: 64718
+ ENG: "More tax and trade income."
+BLD_Habitat_Name:
+ Id: 64721
+ ENG: "Orbital Habitat"
+BLD_Habitat_Desc:
+ Id: 64722
+ ENG: "A ring of habitats in orbit. Adds room for four billion more people on the planet."
+BLD_Habitat_Short:
+ Id: 64723
+ ENG: "+4 billion population."
+TECH_AgriculturalReplicators_Name:
+ Id: 64740
+ ENG: "Agricultural Replicators"
+TECH_AgriculturalReplicators_Desc:
+ Id: 64741
+ ENG: "Replicator technology turned to the soil. Unlocks the Agricultural Replicator, which makes a planet's land more fertile."
+TECH_DomesticReplicators_Name:
+ Id: 64742
+ ENG: "Domestic Replicators"
+TECH_DomesticReplicators_Desc:
+ Id: 64743
+ ENG: "Replicators in every kitchen. Unlocks the Domestic Replicator, which makes more food from every colonist."
+TECH_IndustrialReplicators_Name:
+ Id: 64744
+ ENG: "Industrial Replicators"
+TECH_IndustrialReplicators_Desc:
+ Id: 64745
+ ENG: "Replicators that build parts on demand. Unlocks the Industrial Replicator, which adds production from every colonist."
+BLD_AgriRep_Name:
+ Id: 64746
+ ENG: "Agricultural Replicator"
+BLD_AgriRep_Desc:
+ Id: 64747
+ ENG: "Industrial-scale replicators break down waste and rebuild it as rich soil. The planet's fertility rises by a large margin."
+BLD_AgriRep_Short:
+ Id: 64748
+ ENG: "Raises planet fertility."
+BLD_DomRep_Name:
+ Id: 64749
+ ENG: "Domestic Replicator"
+BLD_DomRep_Desc:
+ Id: 64750
+ ENG: "Household replicators turn raw matter into meals. Every colonist adds more food than from a Vertical Farm."
+BLD_DomRep_Short:
+ Id: 64751
+ ENG: "More food per colonist."
+BLD_IndRep_Name:
+ Id: 64752
+ ENG: "Industrial Replicator"
+BLD_IndRep_Desc:
+ Id: 64753
+ ENG: "Large replicator banks produce parts and materials on demand. Every colonist adds more production than from the Upgraded Xeno mines."
+BLD_IndRep_Short:
+ Id: 64754
+ ENG: "More production per colonist."
+BLD_GenesisDevice_Name:
+ Id: 64760
+ ENG: "Genesis Device"
+BLD_GenesisDevice_Desc:
+ Id: 64761
+ ENG: "A Genesis wave reshapes the whole world in moments, one step every turn, to suit its owners. The raw power scars the planet, so its population limit is lowered while the device stands. Scrap it once the work is done."
+BLD_GenesisDevice_Short:
+ Id: 64762
+ ENG: "Fast terraform, lowers max population"
+BLD_ImprovedGenesisDevice_Name:
+ Id: 64763
+ ENG: "Improved Genesis Device"
+BLD_ImprovedGenesisDevice_Desc:
+ Id: 64764
+ ENG: "The refined Genesis wave, tamed after the first tests. Remakes a world just as fast, without harming its population, and costs far less to keep."
+BLD_ImprovedGenesisDevice_Short:
+ Id: 64765
+ ENG: "Fast terraform, no population loss"
+TECH_GenesisDevice_Name:
+ Id: 64766
+ ENG: "Genesis Device"
+TECH_GenesisDevice_Desc:
+ Id: 64767
+ ENG: "Project Genesis. Unlocks the Genesis Device, which terraforms a planet very fast at the cost of its population limit."
+TECH_ImprovedGenesisDevice_Name:
+ Id: 64768
+ ENG: "Improved Genesis Device"
+TECH_ImprovedGenesisDevice_Desc:
+ Id: 64769
+ ENG: "The safe version of Genesis. Unlocks the Improved Genesis Device, which terraforms just as fast with no population loss."
+TECH_PlanetaryDefence_Name:
+ Id: 64830
+ ENG: "Planetary Defence"
+TECH_PlanetaryDefence_Desc:
+ Id: 64831
+ ENG: "Everything that guards a world: garrisons, shields, defence ships and ground turrets, plus the orbital weapons that cover it."
+TECH_IGTurret_Pulse_ShortName:
+ Id: 64850
+ ENG: "Pulse Lasers"
+TECH_IGTurret_UV_ShortName:
+ Id: 64851
+ ENG: "UV Lasers"
+TECH_IGTurret_UVPulse_ShortName:
+ Id: 64852
+ ENG: "UV Pulse Lasers"
+TECH_IGTurret_Ion_ShortName:
+ Id: 64853
+ ENG: "Ion Guns"
+TECH_IGTurret_Neutron_ShortName:
+ Id: 64854
+ ENG: "Neutron Guns"
+TECH_IGTurret_Plasma_ShortName:
+ Id: 64855
+ ENG: "Plasma Guns"
+TECH_IGTurret_Meson_ShortName:
+ Id: 64856
+ ENG: "Meson Guns"
+TECH_orbital_weaponery_ShortName:
+ Id: 64857
+ ENG: "Orbital Arms"
+TECH_orbital_defence_ShortName:
+ Id: 64858
+ ENG: "Orbital Platforms"
+TECH_orbital_defence_mk2_ShortName:
+ Id: 64859
+ ENG: "Orbital Support"
+TECH_orbital_beam_wepons_ShortName:
+ Id: 64860
+ ENG: "Orbital Beams Mk1"
+TECH_orbital_beam_wepons_mk1_ShortName:
+ Id: 64861
+ ENG: "Orbital Beams Mk2"
+TECH_orbital_beam_wepons_mk2_ShortName:
+ Id: 64862
+ ENG: "Orbital Beams Mk3"
+TECH_orbital_beam_wepons_mk3_ShortName:
+ Id: 64863
+ ENG: "Orbital Beams Mk4"
+TECH_orbital_torpedos_ShortName:
+ Id: 64864
+ ENG: "Orbital Torpedo Mk1"
+TECH_orbital_torpedos_mk1_ShortName:
+ Id: 64865
+ ENG: "Orbital Torpedo Mk2"
+TECH_orbital_torpedos_mk2_ShortName:
+ Id: 64866
+ ENG: "Orbital Torpedo Mk3"
+TECH_orbital_torpedos_mk3_ShortName:
+ Id: 64867
+ ENG: "Orbital Torpedo Mk4"
+TECH_orbital_cannons_ShortName:
+ Id: 64868
+ ENG: "Orbital Cannons"
+TECH_orbital_cannons_mk1_ShortName:
+ Id: 64869
+ ENG: "Orbital Cannons Mk1"
+TECH_orbital_cannons_mk2_ShortName:
+ Id: 64870
+ ENG: "Orbital Cannons Mk2"
+TECH_orbital_cannons_mk3_ShortName:
+ Id: 64871
+ ENG: "Orbital Cannons Mk3"
+TECH_orbital_shield_emitters_ShortName:
+ Id: 64872
+ ENG: "Shield Emitters"
+TECH_orbital_shielding_ShortName:
+ Id: 64873
+ ENG: "Orbital Shields"
+TECH_space_station_sheailds_ShortName:
+ Id: 64874
+ ENG: "Station Shields"
+TECH_starbase_sheailds_ShortName:
+ Id: 64875
+ ENG: "Starbase Shields"
+TECH_prototype_starbase_sheailds_ShortName:
+ Id: 64876
+ ENG: "Starbase Shields II"
+TECH_hevey_orbital_sheailds_ShortName:
+ Id: 64877
+ ENG: "Heavy Shields"
+TECH_prototype_platform_sheaids_ShortName:
+ Id: 64878
+ ENG: "Platform Shields"
+TECH_advanced_platform_armour_ShortName:
+ Id: 64879
+ ENG: "Platform Armour II"
+TECH_prototype_platform_armour_ShortName:
+ Id: 64880
+ ENG: "Platform Armour III"
+TECH_platform_biomechinal_armour_ShortName:
+ Id: 64881
+ ENG: "Biomech Armour"
+TECH_OrbitalIG_Pulse_Name:
+ Id: 64890
+ ENG: "Orbit Pulse Laser"
+TECH_OrbitalIG_Pulse_Desc:
+ Id: 64891
+ ENG: "A rapid five-shot burst of long thin laser bolts from an omni-directional orbital mount. The first of the IG line on platforms and stations. Unlocks the Orbital Pulse Laser for platforms and stations."
+MOD_OrbitalIG_Pulse_Name:
+ Id: 64892
+ ENG: "Orbital Pulse Laser"
+MOD_OrbitalIG_Pulse_Desc:
+ Id: 64893
+ ENG: "A rapid five-shot burst of long thin laser bolts from an omni-directional orbital mount. The first of the IG line on platforms and stations."
+TECH_OrbitalIG_UV_Name:
+ Id: 64894
+ ENG: "Orbit UV Laser"
+TECH_OrbitalIG_UV_Desc:
+ Id: 64895
+ ENG: "Ultraviolet laser bolts in three-shot bursts, with more punch than the pulse laser. IG line orbital mount. Unlocks the Orbital UV Laser for platforms and stations."
+MOD_OrbitalIG_UV_Name:
+ Id: 64896
+ ENG: "Orbital UV Laser"
+MOD_OrbitalIG_UV_Desc:
+ Id: 64897
+ ENG: "Ultraviolet laser bolts in three-shot bursts, with more punch than the pulse laser. IG line orbital mount."
+TECH_OrbitalIG_UVPulse_Name:
+ Id: 64898
+ ENG: "Orbit UV Pulse"
+TECH_OrbitalIG_UVPulse_Desc:
+ Id: 64899
+ ENG: "A five-shot burst of ultraviolet pulses. High output for its size. IG line orbital mount. Unlocks the Orbital UV Pulse Laser for platforms and stations."
+MOD_OrbitalIG_UVPulse_Name:
+ Id: 64900
+ ENG: "Orbital UV Pulse Laser"
+MOD_OrbitalIG_UVPulse_Desc:
+ Id: 64901
+ ENG: "A five-shot burst of ultraviolet pulses. High output for its size. IG line orbital mount."
+TECH_OrbitalIG_Ion_Name:
+ Id: 64902
+ ENG: "Orbit Ion Gun"
+TECH_OrbitalIG_Ion_Desc:
+ Id: 64903
+ ENG: "Heavy ion bolts that hammer shields and hulls alike. IG line orbital mount. Unlocks the Orbital Ion Gun for platforms and stations."
+MOD_OrbitalIG_Ion_Name:
+ Id: 64904
+ ENG: "Orbital Ion Gun"
+MOD_OrbitalIG_Ion_Desc:
+ Id: 64905
+ ENG: "Heavy ion bolts that hammer shields and hulls alike. IG line orbital mount."
+TECH_OrbitalIG_Neutron_Name:
+ Id: 64906
+ ENG: "Orbit Neutron Gun"
+TECH_OrbitalIG_Neutron_Desc:
+ Id: 64907
+ ENG: "Neutron bolts fired in bursts that punch through most defences. IG line orbital mount. Unlocks the Orbital Neutron Gun for platforms and stations."
+MOD_OrbitalIG_Neutron_Name:
+ Id: 64908
+ ENG: "Orbital Neutron Gun"
+MOD_OrbitalIG_Neutron_Desc:
+ Id: 64909
+ ENG: "Neutron bolts fired in bursts that punch through most defences. IG line orbital mount."
+TECH_OrbitalIG_Plasma_Name:
+ Id: 64910
+ ENG: "Orbit Plasma Gun"
+TECH_OrbitalIG_Plasma_Desc:
+ Id: 64911
+ ENG: "A burst of superheated plasma bolts. Devastating against capital ships. IG line orbital mount. Unlocks the Orbital Plasma Gun for platforms and stations."
+MOD_OrbitalIG_Plasma_Name:
+ Id: 64912
+ ENG: "Orbital Plasma Gun"
+MOD_OrbitalIG_Plasma_Desc:
+ Id: 64913
+ ENG: "A burst of superheated plasma bolts. Devastating against capital ships. IG line orbital mount."
+TECH_OrbitalIG_Meson_Name:
+ Id: 64914
+ ENG: "Orbit Meson Gun"
+TECH_OrbitalIG_Meson_Desc:
+ Id: 64915
+ ENG: "The ultimate IG weapon on an orbital mount. Sprays short-lived micro-singularities that cripple whole fleets. Unlocks the Orbital Meson Gun for platforms and stations."
+MOD_OrbitalIG_Meson_Name:
+ Id: 64916
+ ENG: "Orbital Meson Gun"
+MOD_OrbitalIG_Meson_Desc:
+ Id: 64917
+ ENG: "The ultimate IG weapon on an orbital mount. Sprays short-lived micro-singularities that cripple whole fleets."
+TECH_UniversalTranslator_Name:
+ Id: 64920
+ ENG: "Universal Translator"
+TECH_UniversalTranslator_Desc:
+ Id: 64921
+ ENG: "A pocket device that turns any alien tongue into your own as it is spoken. A boost to diplomacy, and shared language speeds up research a little. Leads to the Alien Language Upgrades."
+BONUS_UniversalTranslator_Diplomacy:
+ Id: 64922
+ ENG: "Universal Translator: better diplomacy"
+BONUS_UniversalTranslator_Research:
+ Id: 64923
+ ENG: "Shared language: research bonus"
+BONUS_IsolinearProcessors_64932:
+ Id: 64932
+ ENG: "Isolinear processors: research bonus"
+TECH_IsolinearProcessors_Name:
+ Id: 64930
+ ENG: "Isolinear Processors"
+TECH_IsolinearProcessors_Desc:
+ Id: 64931
+ ENG: "Fast optical chips that run the ship's computer and the colony's labs alike. A research bonus."
+BONUS_PositronicNetwork_64935:
+ Id: 64935
+ ENG: "Positronic network: research bonus"
+TECH_PositronicNetwork_Name:
+ Id: 64933
+ ENG: "Positronic Network"
+TECH_PositronicNetwork_Desc:
+ Id: 64934
+ ENG: "Linked positronic brains share every calculation across the colony. A bigger research bonus."
+BONUS_HolographicArchives_64938:
+ Id: 64938
+ ENG: "Holographic archives: research bonus"
+TECH_HolographicArchives_Name:
+ Id: 64936
+ ENG: "Holographic Archives"
+TECH_HolographicArchives_Desc:
+ Id: 64937
+ ENG: "All knowledge stored as light and searchable in an instant. A research bonus, and unlocks the Holographic Archive building."
+BONUS_NeuralInterface_64941:
+ Id: 64941
+ ENG: "Neural interface: research bonus"
+BONUS_NeuralInterface_64942:
+ Id: 64942
+ ENG: "Neural interface: production bonus"
+TECH_NeuralInterface_Name:
+ Id: 64939
+ ENG: "Neural Interface Computing"
+TECH_NeuralInterface_Desc:
+ Id: 64940
+ ENG: "Minds wired straight into the machines. A research bonus and a small production bonus."
+BONUS_CovertOperations_64945:
+ Id: 64945
+ ENG: "Covert operations: spy offense"
+TECH_CovertOperations_Name:
+ Id: 64943
+ ENG: "Covert Operations"
+TECH_CovertOperations_Desc:
+ Id: 64944
+ ENG: "Agents trained to work unseen behind enemy lines. Better spy offense."
+BONUS_CounterIntelligence_64948:
+ Id: 64948
+ ENG: "Counter-intelligence: spy defense"
+TECH_CounterIntelligence_Name:
+ Id: 64946
+ ENG: "Counter-Intelligence"
+TECH_CounterIntelligence_Desc:
+ Id: 64947
+ ENG: "Hunts moles and double agents before they strike. Better spy defense."
+BONUS_DeepCoverAgents_64951:
+ Id: 64951
+ ENG: "Deep cover agents: spy offense"
+TECH_DeepCoverAgents_Name:
+ Id: 64949
+ ENG: "Deep Cover Agents"
+TECH_DeepCoverAgents_Desc:
+ Id: 64950
+ ENG: "Sleepers who live whole lives in enemy territory before they act. A bigger spy offense bonus."
+BONUS_SubspaceEavesdropping_64954:
+ Id: 64954
+ ENG: "Subspace eavesdropping: sensor range"
+TECH_SubspaceEavesdropping_Name:
+ Id: 64952
+ ENG: "Subspace Eavesdropping"
+TECH_SubspaceEavesdropping_Desc:
+ Id: 64953
+ ENG: "Listens in on subspace channels across a whole sector. A sensor range bonus."
+BONUS_Section31_64957:
+ Id: 64957
+ ENG: "Section 31: spy offense"
+BONUS_Section31_64958:
+ Id: 64958
+ ENG: "Section 31: spy defense"
+TECH_Section31_Name:
+ Id: 64955
+ ENG: "Section 31"
+TECH_Section31_Desc:
+ Id: 64956
+ ENG: "A shadow organisation with no oversight and no limits. Big spy offense and defense bonuses, and unlocks the Intelligence Agency building."
+BLD_HolographicArchive_Name:
+ Id: 64959
+ ENG: "Holographic Archive"
+BLD_HolographicArchive_Desc:
+ Id: 64960
+ ENG: "A vast library of light that every researcher can walk through. A boost to research from each colonist, and some flat research."
+BLD_HolographicArchive_Short:
+ Id: 64961
+ ENG: "More research"
+BLD_IntelligenceAgency_Name:
+ Id: 64962
+ ENG: "Intelligence Agency"
+BLD_IntelligenceAgency_Desc:
+ Id: 64963
+ ENG: "A hidden office that watches the whole region. A large sensor range, and informants bring in a little income."
+BLD_IntelligenceAgency_Short:
+ Id: 64964
+ ENG: "Sensor range, some income"

@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema">
+  <Version>2</Version>
+  <UID>IGTurret_Neutron</UID>
+  <TechnologyType>GroundCombat</TechnologyType>
+  <Cost>3000</Cost>
+  <NameIndex>64854</NameIndex>
+  <DescriptionIndex>64619</DescriptionIndex>
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>IGTurret_Plasma</UID>
+    </LeadsToTech>
+  </LeadsTo>
+  <ModulesUnlocked />
+  <BuildingsUnlocked>
+    <UnlockedBuilding>
+      <Name>IG Neutron Gun Turret</Name>
+    </UnlockedBuilding>
+  </BuildingsUnlocked>
+  <BonusUnlocked />
+  <TroopsUnlocked />
+  <HullsUnlocked />
+</Technology>

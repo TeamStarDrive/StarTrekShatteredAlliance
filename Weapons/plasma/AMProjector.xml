@@ -29,7 +29,7 @@
   <FireCueName>sd_weapon_flame_start_01</FireCueName>
   <Name>Plasma Projector</Name>
   <!-- Projectile Information -->
-  <DamageAmount>7665</DamageAmount>
+  <DamageAmount>17139</DamageAmount>
   <ProjectileSpeed>2100</ProjectileSpeed>
   <EffectVsArmor>1.5</EffectVsArmor>
   <ShieldPenChance>15</ShieldPenChance>  

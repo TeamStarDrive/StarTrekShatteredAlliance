@@ -1,0 +1,16 @@
+﻿<?xml version="1.0"?>
+<Building xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>Industrial Replicator</Name>
+  <Icon>industrial_replicator</Icon>
+
+  <Cost>300</Cost>
+  <Maintenance>2.4</Maintenance>
+
+  <PlusProdPerColonist>1.15</PlusProdPerColonist>
+  <Infrastructure>1</Infrastructure>
+
+  <!-- For localization in GameText.yaml -->
+  <NameTranslationIndex>64752</NameTranslationIndex>
+  <DescriptionIndex>64753</DescriptionIndex>
+  <ShortDescriptionIndex>64754</ShortDescriptionIndex>
+</Building>

@@ -4,7 +4,7 @@
   <UID>prototype_platform_armour</UID>
   <TechnologyType>ShipDefense</TechnologyType>
   <Cost>5100</Cost>
-  <NameIndex>18566</NameIndex>
+  <NameIndex>64880</NameIndex>
   <DescriptionIndex>18567</DescriptionIndex>
   <LeadsTo>
     <LeadsToTech>
