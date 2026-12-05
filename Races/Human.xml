@@ -54,16 +54,16 @@
   </EconomicTraitsWeights>  
   
   <!-- Rebel Faction data.-->
-  <RebelName>Confederate Rebels</RebelName>
-  <RebelSing>Confederate</RebelSing>
-  <RebelPlur>Confederates</RebelPlur>
+  <RebelName>Free Coyoteans</RebelName>
+  <RebelSing>Free Coyotean</RebelSing>
+  <RebelPlur>Free Coyoteans</RebelPlur>
   <TroopNameIndex>2083</TroopNameIndex>
   <TroopDescriptionIndex>2092</TroopDescriptionIndex>
 
   <Traits>
-    <Name>The United Federation</Name>
-    <Singular>Human</Singular>
-    <Plural>Humans</Plural>
+    <Name>The Coyote Federation</Name>
+    <Singular>Coyotean</Singular>
+    <Plural>Coyoteans</Plural>
     <VideoPath>Human</VideoPath>
     <ShipType>Terran</ShipType>
     <Adj1>smooth-skinned</Adj1>

@@ -1,4 +1,4 @@
-Home system swap v89
-Install: Mod updates > Mod update > Open update.
-The United Federation (Terran, Human.xml) now starts in 47 Ursae Majoris; StarFleet (StarFleet.xml) now starts in Sol.
-Only the HomeSystemName and HomeworldName lines changed (Earth and Coyote swap too) in each file, but both files are replaced whole, so any edits you made to them since 29 November would be overwritten.
+Coyote Federation v91
+Install: Mod updates > Mod update > Open update. Install after v90. This file already includes the v89 home system swap (Coyote in 47 Ursae Majoris).
+The Terran race (Human.xml) is now "The Coyote Federation": people are Coyoteans, and its rebels are the Free Coyoteans.
+The whole Human.xml file is replaced, so any edits you made to it since 29 November would be overwritten.
