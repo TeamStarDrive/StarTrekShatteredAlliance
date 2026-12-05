@@ -4,7 +4,7 @@ VisibleName=Vulcan Habitat Ring
 Description=A Vulcan orbital habitat: a lit ring joined by struts to a tall park dome. Calm and orderly, it houses a large population in orbit.
 Role=station
 Style=vulcan
-Size=17,17
+Size=18,18
 MeshOffset=0,0
 IconPath=ShipIcons/Vul_OrbitalHabitat.png
 ModelPath=mod Model/vulcan/Vul_OrbitalHabitat
@@ -14,20 +14,21 @@ IsOrbitalDefense=false
 IsOrbitalHabitat=true
 #Thruster PosX,PosY,PosZ,Scale
 Slots
-___|___|___|___|___|___|___|IO |IO |IO |___|___|___|___|___|___|___
-___|___|___|___|IO |IO |IO |IO |IO |IO |IO |IO |IO |___|___|___|___
-___|___|___|IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |___|___|___
-___|___|IO |IO |IO |IO |IO |I  |I  |I  |IO |IO |IO |IO |IO |___|___
-___|IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO |___
-___|IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO |___
-___|IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO |___
-IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO 
-IO |IO |IO |I  |I  |I  |I  |I  |IOC|I  |I  |I  |I  |I  |IO |IO |IO 
-IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO 
-___|IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO |___
-___|IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO |___
-___|IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO |___
-___|___|IO |IO |IO |IO |IO |I  |I  |I  |IO |IO |IO |IO |IO |___|___
-___|___|___|IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |___|___|___
-___|___|___|___|IO |IO |IO |IO |IO |IO |IO |IO |IO |___|___|___|___
-___|___|___|___|___|___|___|IO |IO |IO |___|___|___|___|___|___|___
+___|___|___|___|___|___|___|IO |IO |IO |IO |___|___|___|___|___|___|___
+___|___|___|___|IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |___|___|___|___
+___|___|___|IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |___|___|___
+___|___|IO |IO |IO |IO |IO |I  |I  |I  |I  |IO |IO |IO |IO |IO |___|___
+___|IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO |___
+___|IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO |___
+___|IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO |___
+IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO 
+IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO 
+IO |IO |IO |I  |I  |I  |I  |I  |I  |IOC|I  |I  |I  |I  |I  |IO |IO |IO 
+IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO 
+___|IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO |___
+___|IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO |___
+___|IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO |___
+___|___|IO |IO |IO |IO |IO |I  |I  |I  |I  |IO |IO |IO |IO |IO |___|___
+___|___|___|IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |___|___|___
+___|___|___|___|IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |___|___|___|___
+___|___|___|___|___|___|___|IO |IO |IO |IO |___|___|___|___|___|___|___

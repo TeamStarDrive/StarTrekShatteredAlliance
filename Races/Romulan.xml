@@ -70,55 +70,59 @@
     <HomeSystemName>Romulan</HomeSystemName>
     <HomeworldName>Romulus</HomeworldName>
     <FlagIndex>4</FlagIndex>
-    <R>35</R>
-    <G>150</G>
-    <B>105</B>
+    <R>400</R>
+    <G>740</G>
+    <B>303</B>
   <PersonalityTraitsWeights>
-    <string>Cunning</string>
-    <string>Cunning</string>
-    <string>Cunning</string>
-    <string>Cunning</string>
-    <string>Cunning</string>
-    <string>Xenophobic</string>
-    <string>Xenophobic</string>
-    <string>Xenophobic</string>
-    <string>Xenophobic</string>
+	<string>Aggressive</string>
     <string>Ruthless</string>
-    <string>Ruthless</string>
-    <string>Aggressive</string>
-    <string>Honorable</string>
+	<string>Ruthless</string>
+	<string>Ruthless</string>
+	<string>Xenophobic</string>
+	<string>Xenophobic</string>
+	<string>Xenophobic</string>
+    <string>Cunning</string>
+	<string>Cunning</string>
+	<string>Cunning</string>
+	<string>Cunning</string>	
+	<string>Honorable</string>	
+	<string>Honorable</string>	
+    <string>Pacifist</string>
   </PersonalityTraitsWeights>
 
   <EconomicTraitsWeights>
     <string>Technologists</string>
-    <string>Technologists</string>
-    <string>Technologists</string>
-    <string>Technologists</string>
-    <string>Militarists</string>
-    <string>Militarists</string>
-    <string>Militarists</string>
-    <string>Generalists</string>
-    <string>Generalists</string>
-    <string>Generalists</string>
-    <string>Expansionists</string>
-    <string>Expansionists</string>
-    <string>Industrialists</string>
+	<string>Technologists</string>
+	<string>Technologists</string>
+	<string>Technologists</string>
+	<string>Industrialists</string>
+	<string>Industrialists</string>
+	<string>Generalists</string>
+	<string>Generalists</string>
+	<string>Militarists</string>
+	<string>Militarists</string>
+	<string>Expansionists</string>
+	<string>Expansionists</string>
+	<string>Expansionists</string>
   </EconomicTraitsWeights>
 	<TraitSets> <!-- The first trait set is what the player sees. Other sets are extra sets randomized for the AI -->
 		<TraitSet>
 			<TraitOptions>
-				<string>Secret Police</string>
-				<string>Duplicitous</string>
 				<string>Smart</string>
-				<string>Reflexes</string>
-				<string>Prototype Flagship</string>
-				<string>Skilled Engineers</string>
+				<string>Alluring</string>
 				<string>Militaristic</string>
-				<string>Watchful State</string>
-				<string>Eagle Eyed</string>
-				<string>Isolationist Doctrine</string>
+				<string>Alluring</string>
+				<string>Duplicitous</string>
+				<string>Huge Homeworld</string>
+				<string>Tundra Homeworld</string>
+				<string>Skilled Engineers</string>
+				<string>Meticulous</string>
+				<string>Prototype Flagship</string>
+				<string>Salvagers</string>
+				<string>Research Adversaries</string>
+				<string>Small Homeworld</string>
+				<string>Less Fertile</string>
 				<string>Corrupt</string>
-				<string>Orbital Aversion</string>
 			</TraitOptions>
 		</TraitSet>
 	</TraitSets>	

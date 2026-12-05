@@ -9100,3 +9100,6 @@ BLD_IntelligenceAgency_Desc:
 BLD_IntelligenceAgency_Short:
  Id: 64964
  ENG: "Sensor range, some income"
+TECH_BorgLiberation_Desc2:
+ Id: 65104
+ ENG: "Voyager's answer to the Collective. A neurolytic pathogen, in the spirit of the Unimatrix Zero plot, severs a drone from the hive mind and lets it think for itself again. Unlocks the Borg Liberator bomb: when it lands on a Borg planet the freed drones join our empire.\n\nDoesn't work yet."

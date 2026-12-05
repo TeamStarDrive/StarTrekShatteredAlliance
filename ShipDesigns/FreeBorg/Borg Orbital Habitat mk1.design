@@ -14,7 +14,7 @@ IsOrbitalDefense=false
 IsCarrierOnly=false
 # Maps module UIDs to Index, first UID has index 0
 ModuleUIDs=Bor_PlaSteelArmorSmall;NuclearReactorSmall;Cockpit
-Modules=228
+Modules=229
 # gridX,gridY;moduleUIDIndex;sizeX,sizeY;turretAngle;moduleRot;hangarShipUID
 9,9;0
 10,9;0
@@ -27,7 +27,7 @@ Modules=228
 17,9;0
 18,9;0
 19,9;0
-20,9;2
+20,9;1
 21,9;0
 22,9;0
 23,9;0
@@ -133,6 +133,7 @@ Modules=228
 9,20;0
 10,20;0
 11,20;0
+20,20;2
 28,20;0
 29,20;0
 30,20;0

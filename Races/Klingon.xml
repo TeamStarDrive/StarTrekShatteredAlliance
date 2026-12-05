@@ -46,35 +46,35 @@
   <PreferredEnv>Terran</PreferredEnv> <!-- Terraformers will terraform a planet to this environment -->
   
   <PersonalityTraitsWeights>
-    <string>Honorable</string>
-    <string>Honorable</string>
-    <string>Honorable</string>
-    <string>Honorable</string>
-    <string>Honorable</string>
-    <string>Aggressive</string>
-    <string>Aggressive</string>
-    <string>Aggressive</string>
-    <string>Aggressive</string>
-    <string>Aggressive</string>
+	<string>Aggressive</string>
+	<string>Aggressive</string>
+	<string>Aggressive</string>
+	<string>Aggressive</string>
     <string>Ruthless</string>
-    <string>Ruthless</string>
-    <string>Xenophobic</string>
+	<string>Ruthless</string>
+	<string>Ruthless</string>
+	<string>Xenophobic</string>
+    <string>Cunning</string>
+    <string>Honorable</string>
+    <string>Honorable</string>
+    <string>Honorable</string>
+    <string>Honorable</string>
+    <string>Honorable</string>
+    <string>Pacifist</string>
   </PersonalityTraitsWeights>
   
   <EconomicTraitsWeights>
-    <string>Militarists</string>
-    <string>Militarists</string>
-    <string>Militarists</string>
-    <string>Militarists</string>
-    <string>Militarists</string>
-    <string>Militarists</string>
-    <string>Expansionists</string>
-    <string>Expansionists</string>
-    <string>Expansionists</string>
-    <string>Expansionists</string>
-    <string>Industrialists</string>
-    <string>Industrialists</string>
-    <string>Generalists</string>
+    <string>Technologists</string>
+	<string>Industrialists</string>
+	<string>Industrialists</string>
+	<string>Generalists</string>
+	<string>Generalists</string>
+	<string>Militarists</string>
+	<string>Militarists</string>
+	<string>Militarists</string>
+	<string>Expansionists</string>
+	<string>Expansionists</string>
+	<string>Expansionists</string>
   </EconomicTraitsWeights>  
   
   <Traits>
@@ -88,27 +88,27 @@
     <HomeSystemName>Klinzhai</HomeSystemName>
     <HomeworldName>Qo'noS</HomeworldName>
     <FlagIndex>3</FlagIndex>
-    <R>205</R>
-    <G>35</G>
-    <B>35</B>
+    <R>606</R>
+    <G>304</G>
+    <B>503</B>
 	<TraitSets> <!-- The first trait set is what the player sees. Other sets are extra sets randomized for the AI -->
 		<TraitSet>
 			<TraitOptions>
-				<string>Warrior Culture</string>
-				<string>Militaristic</string>
-				<string>Eagle Eyed</string>
 				<string>Pack</string>
-				<string>Naval Tradition</string>
-				<string>Huge Homeworld</string>
 				<string>Prototype Flagship</string>
-				<string>Salvagers</string>
-				<string>Reflexes</string>
-				<string>Skilled Engineers</string>
+				<string>Militaristic</string>
+				<string>Huge Homeworld</string>
+				<string>Naval Tradition</string>
 				<string>Efficient Metabolism</string>
-				<string>Honest</string>
-				<string>Repulsive</string>
-				<string>Research Adversaries</string>
 				<string>Dumb</string>
+				<string>Research Adversaries</string>
+				<string>Repulsive</string>
+				<string>Honest</string>
+				<string>Savage</string>
+				<string>Polluted Homeworld</string>
+				<string>Eagle Eyed</string>
+				<string>Reflexes</string>		
+				<string>Terran Homeworld</string>		
 			</TraitOptions>	
 		</TraitSet>
 	</TraitSets>	

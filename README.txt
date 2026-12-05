@@ -1,4 +1,2 @@
-Coyote Federation v91
-Install: Mod updates > Mod update > Open update. Install after v90. This file already includes the v89 home system swap (Coyote in 47 Ursae Majoris).
-The Terran race (Human.xml) is now "The Coyote Federation": people are Coyoteans, and its rebels are the Free Coyoteans.
-The whole Human.xml file is replaced, so any edits you made to it since 29 November would be overwritten.
+Borg Liberation note v106. Install after v105 (needs editor v.554+).
+The Borg Liberation tech text now ends with the line "Doesn't work yet." Remove it when the code change is done.
