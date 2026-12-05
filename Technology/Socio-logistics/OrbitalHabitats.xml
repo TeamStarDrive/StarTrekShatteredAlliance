@@ -15,5 +15,38 @@
   </BuildingsUnlocked>
   <BonusUnlocked />
   <TroopsUnlocked />
-  <HullsUnlocked />
+  <HullsUnlocked>
+    <UnlockedHull>
+      <ShipType>fed</ShipType>
+      <Name>Terran/Fed_OrbitalHabitat</Name>
+    </UnlockedHull>
+    <UnlockedHull>
+      <ShipType>Klingon</ShipType>
+      <Name>Klingon/Kling_OrbitalHabitat</Name>
+    </UnlockedHull>
+    <UnlockedHull>
+      <ShipType>Romulan</ShipType>
+      <Name>Romulan/Rom_OrbitalHabitat</Name>
+    </UnlockedHull>
+    <UnlockedHull>
+      <ShipType>Cardassia</ShipType>
+      <Name>Cardassia/Car_OrbitalHabitat</Name>
+    </UnlockedHull>
+    <UnlockedHull>
+      <ShipType>dominion</ShipType>
+      <Name>dominion/Dom_OrbitalHabitat</Name>
+    </UnlockedHull>
+    <UnlockedHull>
+      <ShipType>vulcan</ShipType>
+      <Name>vulcan/Vul_OrbitalHabitat</Name>
+    </UnlockedHull>
+    <UnlockedHull>
+      <ShipType>FreeBorg</ShipType>
+      <Name>FreeBorg/Bor_OrbitalHabitat</Name>
+    </UnlockedHull>
+    <UnlockedHull>
+      <ShipType>Species8472</ShipType>
+      <Name>Species8472/S8472_OrbitalHabitat</Name>
+    </UnlockedHull>
+  </HullsUnlocked>
 </Technology>

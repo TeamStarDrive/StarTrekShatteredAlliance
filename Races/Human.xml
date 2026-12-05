@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <EmpireData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <PortraitName>Human</PortraitName>
   <MusicCue>sd_races_Terran</MusicCue>
@@ -68,8 +68,8 @@
     <ShipType>Terran</ShipType>
     <Adj1>smooth-skinned</Adj1>
     <Adj2>simian</Adj2>
-    <HomeSystemName>Sol</HomeSystemName>
-    <HomeworldName>Earth</HomeworldName>
+    <HomeSystemName>47 Ursae Majoris</HomeSystemName>
+    <HomeworldName>Coyote</HomeworldName>
     <FlagIndex>3</FlagIndex>
     <R>68</R>
     <G>140</G>
@@ -85,9 +85,7 @@
 				<string>Corrupt</string>
 				<string>Industrious</string>
 				<string>Terran Homeworld</string>
-				<string>Warrior Culture</string>
-				<string>Skilled Engineers</string>
-</TraitOptions>		
+			</TraitOptions>		
 		</TraitSet>
 	</TraitSets>	
   </Traits>

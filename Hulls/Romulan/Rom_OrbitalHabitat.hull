@@ -1,0 +1,31 @@
+Version=1
+HullName=Romulan/Rom_OrbitalHabitat
+VisibleName=Romulan Twin-Ring Habitat
+Description=A Romulan orbital habitat of two stacked rings around a park dome, held up by curved arms. It houses a large population in orbit and keeps its people close to the Empire.
+Role=station
+Style=Romulan
+Size=15,15
+MeshOffset=0,0
+IconPath=ShipIcons/Rom_OrbitalHabitat.png
+ModelPath=mod Model/Romulan/Rom_OrbitalHabitat
+Animated=false
+IsShipyard=false
+IsOrbitalDefense=false
+IsOrbitalHabitat=true
+#Thruster PosX,PosY,PosZ,Scale
+Slots
+___|___|___|___|___|IO |IO |IO |IO |IO |___|___|___|___|___
+___|___|___|IO |IO |IO |IO |IO |IO |IO |IO |IO |___|___|___
+___|___|IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |___|___
+___|IO |IO |IO |IO |I  |I  |I  |I  |I  |IO |IO |IO |IO |___
+___|IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO |___
+IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO 
+IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO 
+IO |IO |IO |I  |I  |I  |I  |IOC|I  |I  |I  |I  |IO |IO |IO 
+IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO 
+IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO 
+___|IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO |___
+___|IO |IO |IO |IO |I  |I  |I  |I  |I  |IO |IO |IO |IO |___
+___|___|IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |___|___
+___|___|___|IO |IO |IO |IO |IO |IO |IO |IO |IO |___|___|___
+___|___|___|___|___|IO |IO |IO |IO |IO |___|___|___|___|___

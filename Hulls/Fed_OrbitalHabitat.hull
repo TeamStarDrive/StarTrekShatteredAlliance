@@ -1,0 +1,31 @@
+Version=1
+HullName=Terran/Fed_OrbitalHabitat
+VisibleName=Federation Habitat Ring
+Description=A ring-shaped Federation orbital habitat, built to house a large population above a world. A park dome in the centre gives residents a piece of home.
+Role=station
+Style=fed
+Size=15,15
+MeshOffset=0,0
+IconPath=ShipIcons/Fed_OrbitalHabitat.png
+ModelPath=mod Model/Terran/Stations/Fed_OrbitalHabitat
+Animated=false
+IsShipyard=false
+IsOrbitalDefense=false
+IsOrbitalHabitat=true
+#Thruster PosX,PosY,PosZ,Scale
+Slots
+___|___|___|___|___|IO |IO |IO |IO |IO |___|___|___|___|___
+___|___|___|IO |IO |IO |IO |IO |IO |IO |IO |IO |___|___|___
+___|___|IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |___|___
+___|IO |IO |IO |IO |I  |I  |I  |I  |I  |IO |IO |IO |IO |___
+___|IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO |___
+IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO 
+IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO 
+IO |IO |IO |I  |I  |I  |I  |IOC|I  |I  |I  |I  |IO |IO |IO 
+IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO 
+IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO 
+___|IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO |___
+___|IO |IO |IO |IO |I  |I  |I  |I  |I  |IO |IO |IO |IO |___
+___|___|IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |___|___
+___|___|___|IO |IO |IO |IO |IO |IO |IO |IO |IO |___|___|___
+___|___|___|___|___|IO |IO |IO |IO |IO |___|___|___|___|___
