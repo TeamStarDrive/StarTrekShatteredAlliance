@@ -75,11 +75,11 @@ Globals:
   # mod information
   Mod:
     Name: "Star Trek"
-    Version: "v1.60.0015"
+    Version: "v1.60.0016"
     FormatVersion: 1
     SupportedBlackBoxVersions: "main,jupiter-1.60"
     IconPath: mod_icon.png
-    Description: "7 STARTREK RACES THEIR SHIPS AND WEAPONS."
+    Description: 8 startrek races as a total conversion
     Author: "Threepwood and tbh mostly The StarDrive+ Team"
     UseVanillaShips: false
     UseVanillaTechs: false
