@@ -3,7 +3,7 @@
   <Version>2</Version>
   <UID>Smuggling Interdiction</UID>
   <TechnologyType>General</TechnologyType>
-  <Cost>900</Cost>
+  <Cost>360</Cost>
   <Secret>true</Secret>
   <NameIndex>40186</NameIndex>
   <DescriptionIndex>40187</DescriptionIndex>
