@@ -1,0 +1,81 @@
+# This file defines a 3D Scene with objects, lighting, movement and effects
+SunPos: [100000, 100000, -100000]
+SunColor: [255,224,144]
+SunIntensity: 3.45
+AmbientColor: [40,0,110] # dark violet
+AmbientIntensity: 1
+CameraPos: [4000, -20000, -8000] # Z:-1000 means out of the screen
+LookAt: [-12000, 4000, 8000] # we're looking far into the screen
+
+# You can control group behaviours by adding AI list commands:
+#  - [SetSpawnPos] #! Resets the ship to its original spawn position
+#  - [IdlingInDeepSpace, Range[delay] ]
+#  - [WarpingIn,         Range[delay] ]
+#  - [WarpingOut,        Range[delay] ]
+#  - [ForwardCoast,      Range[delay] ] #! object simply moves forward with spawn speed
+#  - [CoastWithRotate,   Range[delay], Vec3[rot_per_sec] ] # object rotates around its local axis and moves Forward with spawn speed, the Forward direction changes constantly with rotation
+#  - [Orbit,             Range[delay], Vec3[orbit_center], left|right, RandVec3[rot_per_sec] ]
+#     ! moves around orbit center, optionally rotate around obj axis
+#     ! if Orbit order exists, then ObjectGroup can use Orbit: [radius, min_angle, max_angle]
+#     !                                             and Offset: RandVec3[x,y,z]
+#  - [GoToState,         delay,  state_idx]  #! goto state_idx after delay seconds
+
+# Supported object types:
+# All RoleName's such as "fighter", "corvette", "frigate", "cruiser", "capital", "station", etc..
+# Asteroids: "asteroid"
+# SpaceJunk: "spacejunk"
+
+# Thruster plumes: a group's ThrusterFlashes: true|false turns them on or off.
+# Unset, ships listed under Objects show them and ships spawned from ObjectGroups do not.
+Groups:
+  - Group:
+    Name: Asteroids
+    DustTrails: true
+    AI:
+      - [Orbit, [800], [10500, 1000, 40000], right, [5]] # center, direction, rot
+      - [SetSpawnPos]
+      - [GoToState, 0, 0]
+    ObjectGroups:
+      - { Type: asteroid, Count: 0, Scale: [1.1,1.5], Speed: [25,35], Orbit: [42000,-75,-25], Offset: [500,250,100], RandRot: [180] }
+      - { Type: asteroid, Count: 0, Scale: [0.4,0.5], Speed: [30,40], Orbit: [42000,-75,-25], Offset: [1000,300,100], RandRot: [180] }
+      - { Type: asteroid, Count: 0, Scale: [0.08,0.12], Speed: [24,32], Orbit: [42000,-75,-25], Offset: [1500,400,150], RandRot: [180] }
+      - { Type: corvette, Count: 0, Speed: [109,112], MinPos: [-401,800,3210], MaxPos: [4539,800,4811], Rotation: [0,45,-90] } 
+  - Group:
+    Name: AsteroidsClose
+    DustTrails: true
+    #DebugTrail: true
+    AI:
+      - [Orbit, [800], [10500, 300, 40000], right, [5]] # center, direction, rot
+      - [SetSpawnPos]
+      - [GoToState, 0, 0]
+    ObjectGroups:
+      - { Type: asteroid, Count: 0, Scale: [0.2,0.3], Speed: [300], Orbit: [45500,-75,-25], Offset: [200,100,150], RandRot: [180] }
+
+  - Group:
+    Name: Station_LeftToRight
+    Empire: "StarFleet"
+    DisableJumpSfx: true
+    AI:
+      - [ForwardCoast, [110, 130]]
+      - [SetSpawnPos]
+      - [GoToState, 0, 0]
+    ObjectGroups:
+      # ONE station, drifting slowly from the left to the right of the screen
+      - { Type: station, Count: 1, Scale: 3.95, Speed: [10,11], MinPos: [80,-5790,-685], MaxPos: [220,-5790,-685], Rotation: [0,45,90] }
+  - Group:
+    Name: Ships_LeftToRight
+    DiverseShipEmpires: true
+    DisableJumpSfx: true
+    EngineTrails: true
+    AI:
+      - [ForwardCoast, [1, 130]]
+      - [WarpingOut, [1]]
+      - [IdlingInDeepSpace, [10, 15]]
+      - [WarpingIn, [1]]
+      - [GoToState, 0, 0]
+    ObjectGroups:
+      # 5 ships in view at any time
+      - { Type: cruiser,    Count: 2, Scale: 2.6, Speed: [42,48],  MinPos: [1967,-10178,-2336],        MaxPos: [11771,-9830,1274],    Rotation: [0,45,90] }
+      - { Type: battleship, Count: 1, Scale: 2.4, Speed: [44,64], MinPos: [-6987,-11772,1898],   MaxPos: [6724,-5902,-14412],   Rotation: [0,45,90] }
+      - { Type: frigate,    Count: 1, Scale: 3.2, Speed: [50,52], MinPos: [-11482,-10024,2684],     MaxPos: [16100,-9961,320],      Rotation: [0,45,90] }
+      - { Type: capital,    Count: 1, Scale: 2.2, Speed: [36,42],  MinPos: [-4762,-11759,2652],   MaxPos: [16016,-22182,-10686], Rotation: [0,45,90] }

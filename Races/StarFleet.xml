@@ -77,16 +77,20 @@
 	<TraitSets> <!-- The first trait set is what the player sees. Other sets are extra sets randomized for the AI -->
 		<TraitSet>
 			<TraitOptions>
-				<string>Prototype Flagship</string>
-				<string>Industrious</string>
 				<string>Smart</string>
-				<string>Efficient</string>
-				<string>Skilled Engineers</string>
-				<string>Terran Homeworld</string>
-				<string>Honest</string>
-				<string>Compensation Plan</string>
+				<string>Federation Charter</string>
+				<string>Alluring</string>
 				<string>Explorers</string>
-				<string>Small Homeworld</string>
+				<string>Skilled Engineers</string>
+				<string>Starfleet Standards</string>
+				<string>Field Repairs</string>
+				<string>Terran Homeworld</string>
+				<string>Efficient</string>
+				<string>Meticulous</string>
+				<string>Orbital Constructors</string>
+				<string>Honest</string>
+				<string>Timid</string>
+				<string>Compensation Plan</string>
 			</TraitOptions>		
 		</TraitSet>
 	</TraitSets>	
