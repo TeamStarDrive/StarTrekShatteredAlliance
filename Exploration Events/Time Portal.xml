@@ -29,11 +29,10 @@
     <Outcome>
       <Chance>20</Chance>
       <TitleText>Do Not Touch</TitleText>
-      <DescriptionText>A technician reached for the ring. When the light cleared, the planet scans no longer matched our records. History has been edited and nobody can say by how much. The ring is still there.</DescriptionText>
+      <DescriptionText>A technician reached for the ring. When the light cleared, the planet scans no longer matched our records. History has been edited and nobody can say by how much. The ring has gone dark and will not wake again.</DescriptionText>
       <NumTilesToMakeUnhabitable>2</NumTilesToMakeUnhabitable>
       <ChangeRichness>-0.3</ChangeRichness>
       <RemoveTrigger>true</RemoveTrigger>
-      <ReplaceWith>Time Portal</ReplaceWith>
       <Image>Encounters/st_04_Time_Portal.png</Image>
       <ConfirmText>Step away</ConfirmText>
     </Outcome>

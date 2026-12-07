@@ -10,6 +10,7 @@
       <MoneyGranted>500</MoneyGranted>
       <ScienceBonus>0.05</ScienceBonus>
       <GrantArtifact>true</GrantArtifact>
+      <RemoveTrigger>true</RemoveTrigger>
       <FriendlyShipsToSpawn>
         <string>omega 1</string>
       </FriendlyShipsToSpawn>

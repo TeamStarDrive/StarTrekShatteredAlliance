@@ -6,7 +6,7 @@ Style=Meteors
 ModName=Star Trek
 Size=6,6
 GridCenter=3,3
-DefaultCombatState=AttackRuns
+DefaultCombatState=HoldPosition
 # Maps module UIDs to Index, first UID has index 0
 ModuleUIDs=MeteorPart
 Modules=22
