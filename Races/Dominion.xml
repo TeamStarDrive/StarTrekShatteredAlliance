@@ -7,6 +7,7 @@
   <StartingScout>dominion scout mk1</StartingScout>
   <PrototypeShip>dominion prototype mk1</PrototypeShip>
   <DefaultSmallTransport>Small Transport</DefaultSmallTransport>
+  <HullColors>Paint</HullColors>
   <DefaultTroopShip>Human Troop</DefaultTroopShip>
   <DefaultColonyShip>Colony Ship</DefaultColonyShip>
   <DefaultConstructor>Terran Constructor</DefaultConstructor>

@@ -43,6 +43,7 @@ Globals:
   MiningStationFoodPerOneRefining: 1 # How much Food is consumed per 1 refining point
   ExoticRatioStorage: 0.1 #  How much exotic resource storage an empire has per resource based on all planet normal storage    
   EnableHullEditor: true # Allows modders to edit hulls. it is disabled by default since it will weaken the AI if not done correctly.
+  EnableHullPlates: true # ships can lose hull sections in battle (needs a cut model)
 
   # feature flags
   DisableShipPicker: true
