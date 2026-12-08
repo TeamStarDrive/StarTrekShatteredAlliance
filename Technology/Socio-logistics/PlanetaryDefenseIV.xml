@@ -6,7 +6,11 @@
   <Cost>4000</Cost>
   <NameIndex>64606</NameIndex>
   <DescriptionIndex>64607</DescriptionIndex>
-  <LeadsTo />
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>WarriorAcademy</UID>
+    </LeadsToTech>
+  </LeadsTo>
   <ModulesUnlocked />
   <BuildingsUnlocked>
     <UnlockedBuilding>

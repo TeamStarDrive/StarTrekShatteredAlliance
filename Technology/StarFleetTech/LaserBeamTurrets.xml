@@ -16,6 +16,12 @@
     <LeadsToTech>
       <UID>focused_beem_mk1</UID>
     </LeadsToTech>
+    <LeadsToTech>
+      <UID>TalShiarPost</UID>
+    </LeadsToTech>
+    <LeadsToTech>
+      <UID>StarfleetAcademy</UID>
+    </LeadsToTech>
   </LeadsTo>
   <ModulesUnlocked>
     <UnlockedMod>

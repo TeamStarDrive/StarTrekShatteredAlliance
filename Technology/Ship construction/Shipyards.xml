@@ -10,12 +10,6 @@
     <LeadsToTech>
       <UID>SmallStations</UID>
     </LeadsToTech>
-    <LeadsToTech>
-      <UID>StarfleetAcademy</UID>
-    </LeadsToTech>
-    <LeadsToTech>
-      <UID>MaintenanceAlcove</UID>
-    </LeadsToTech>
   </LeadsTo>
   <ModulesUnlocked>
   </ModulesUnlocked>

@@ -7,6 +7,9 @@
   <NameIndex>601</NameIndex>
   <DescriptionIndex>602</DescriptionIndex>
   <LeadsTo>
+    <LeadsToTech>
+      <UID>MaintenanceAlcove</UID>
+    </LeadsToTech>
   </LeadsTo>
   <ModulesUnlocked>
     <UnlockedMod>
