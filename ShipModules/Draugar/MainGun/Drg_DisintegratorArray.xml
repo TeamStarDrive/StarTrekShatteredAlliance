@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <UID>Drg_DisintegratorArray</UID> 
+  <Version>2</Version>
+
+  <Cost>227</Cost>
+
+  <!-- common traits shared by all ship modules -->
+  <XSize>3</XSize>
+  <YSize>8</YSize>
+  <ModuleType>MainGun</ModuleType>
+  <Name>Draug Meson Array</Name>
+  <Restrictions>O</Restrictions>
+
+  <IconTexturePath>Modules/beamcannon_3x8</IconTexturePath>3
+  <TechLevel>4</TechLevel>
+
+  <NameIndex>64640</NameIndex>
+  <DescriptionIndex>64641</DescriptionIndex>
+
+  <!-- Mass and Health -->
+  <Mass>205</Mass>
+  <HealthMax>20880</HealthMax>
+
+  <!-- Power Drawn -->
+  <PowerDraw>25</PowerDraw>
+
+  <!-- for Weapons -->
+  <WeaponType>Drg_Disintegrator</WeaponType>
+  <FieldOfFire>20</FieldOfFire>
+  <AccuracyPercent>0.28</AccuracyPercent>
+  <!-- Description -->
+  <Description>A heavy mount for the Imperium Meson Gun. It sprays short-lived micro-singularities that cripple fighter craft and chew through small ships.</Description>
+
+
+</ShipModule>

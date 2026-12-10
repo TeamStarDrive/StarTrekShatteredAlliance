@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <Cost>120</Cost>
+  <!-- common traits shared by all ship modules -->
+  <XSize>4</XSize>
+  <YSize>4</YSize>
+  <ModuleType>Storage</ModuleType>
+  <Name>Draug Large Fabricators</Name>
+  <Restrictions>I</Restrictions>
+  <UID>Drg_LargeFabricator</UID> 
+  <Version>2</Version>
+  <OffPowerMod>3</OffPowerMod>
+
+  <IconTexturePath>Modules/LargeFabricator</IconTexturePath>
+  <Mass>55</Mass>
+  <HealthMax>11000</HealthMax>
+  <Description>Industrial fabricators that build ships and components faster.</Description>
+  
+  
+  <PowerDraw>400</PowerDraw>
+  <PowerDrawAtWarp>-100</PowerDrawAtWarp>
+
+  <NameIndex>64668</NameIndex>
+  <DescriptionIndex>64669</DescriptionIndex>
+
+
+  <OrdnanceAddedPerSecond>28</OrdnanceAddedPerSecond>
+
+  <!-- for shield items -->
+  
+  <ShieldPowerMax>0</ShieldPowerMax>
+  <ShieldRechargeDelay>0</ShieldRechargeDelay>
+  <ShieldRechargeRate>0</ShieldRechargeRate>
+  <ShieldRadius>0</ShieldRadius>
+  <radius>0</radius>
+
+  <!-- for PowerPlant Items -->
+  
+  <PowerFlowMax>0</PowerFlowMax>
+  <PowerStoreMax>0</PowerStoreMax>
+
+  <!-- for Weapons -->
+  <OrdinanceCapacity>3250</OrdinanceCapacity>
+
+  <!-- for Engines -->
+  <Thrust>0</Thrust>
+
+
+
+</ShipModule>

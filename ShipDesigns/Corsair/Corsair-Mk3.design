@@ -14,7 +14,7 @@ IsShipyard=false
 IsOrbitalDefense=false
 IsCarrierOnly=false
 # Maps module UIDs to Index, first UID has index 0
-ModuleUIDs=Ceramic Armor Small;Light Torpedo;LaserCannon;Extreme Fusion Reactor;Shield_1KW;IonCannon1x3;Fabricator;Bridge;AdvancedCellMed;PhotonTurret3x3;Main Engineering;Amplifier;Phalanx PD;RemnantSmallReactor;AdvancedCellSmall;RemnantEngine3;Maneuvering_Thruster_1x1
+ModuleUIDs=Cors_Ceramic_Armor_Small;Cors_Light_Torpedo;Cors_LaserCannon;Cors_Extreme_Fusion_Reactor;Cors_Shield_1KW;Cors_IonCannon1x3;Cors_Fabricator;Cors_Bridge;Cors_AdvancedCellMed;Cors_PhotonTurret3x3;Cors_Main_Engineering;Cors_Amplifier;Cors_Phalanx_PD;Cors_RemnantSmallReactor;Cors_AdvancedCellSmall;Cors_RemnantEngine3;Cors_Maneuvering_Thruster_1x1
 Modules=92
 # gridX,gridY;moduleUIDIndex;sizeX,sizeY;turretAngle;moduleRot;hangarShipUID
 6,0;0

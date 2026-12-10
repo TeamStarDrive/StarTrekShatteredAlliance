@@ -6,14 +6,14 @@ Style=Remnant
 ModName=Star Trek
 Size=8,8
 GridCenter=4,4
-DefaultCombatState=AttackRuns
+DefaultCombatState=Artillery
 ShipCategory=Unclassified
 HangarDesignation=General
 IsShipyard=false
 IsOrbitalDefense=false
 IsCarrierOnly=false
 # Maps module UIDs to Index, first UID has index 0
-ModuleUIDs=PlaSteelArmorSmall;Amplifier;Cockpit;RemnantHV2x3;AncientShield2kw;AncientReactorMed;RemnantEngine1;RemnantEngine2
+ModuleUIDs=Rem_PlaSteelArmorSmall;Rem_Amplifier;Rem_Cockpit;Rem_RemnantHV2x3;Rem_AncientShield2kw;Rem_AncientReactorMed;Rem_RemnantEngine1;Rem_RemnantEngine2
 Modules=25
 # gridX,gridY;moduleUIDIndex;sizeX,sizeY;turretAngle;moduleRot;hangarShipUID
 3,0;0

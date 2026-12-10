@@ -14,7 +14,7 @@ IsShipyard=false
 IsOrbitalDefense=false
 IsCarrierOnly=false
 # Maps module UIDs to Index, first UID has index 0
-ModuleUIDs=Fighter Shield;OrdnanceLockerSmall;Cockpit;BlueLaser1x2;NuclearReactorSmall;PowerConduit;RocketLauncher;RemnantEngine1
+ModuleUIDs=Cors_Fighter_Shield;Cors_OrdnanceLockerSmall;Cors_Cockpit;Cors_BlueLaser1x2;Cors_NuclearReactorSmall;Cors_PowerConduit;Cors_RocketLauncher;Cors_RemnantEngine1
 Modules=11
 # gridX,gridY;moduleUIDIndex;sizeX,sizeY;turretAngle;moduleRot;hangarShipUID
 1,0;0

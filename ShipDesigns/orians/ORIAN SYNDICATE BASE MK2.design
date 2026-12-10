@@ -6,14 +6,14 @@ ModName=Star Trek
 Style=Orion Syndicate
 Size=52,45
 GridCenter=26,17
-DefaultCombatState=Artillery
+DefaultCombatState=HoldPosition
 ShipCategory=Unclassified
 HangarDesignation=General
 IsShipyard=false
 IsOrbitalDefense=false
 IsCarrierOnly=false
 # Maps module UIDs to Index, first UID has index 0
-ModuleUIDs=CompositeAlloys Small;CompositeAlloys Large;PolaronTurret3x3;EMPTurret2x2;BosonTransmiter;EMPTurret3x3;PolaronTurret4x4;PowerSolar;station_deflector_mk1;TorpedoBay_2x1;MarineBarracks6x3;CompositeAlloys Med;EnergyPDRapid;OrdnanceLockerSmall;crusier_dock;FighterBay;warpcore_3x3;AdvancedCellSmall;SubspaceSensors;Internal Bulkhead;Bridge;TroopAssaultBay;PowerConduit;MarineBarracks2x2
+ModuleUIDs=Ori_CompositeAlloys_Small;Ori_CompositeAlloys_Large;Ori_PolaronTurret3x3;Ori_EMPTurret2x2;Ori_BosonTransmiter;Ori_EMPTurret3x3;Ori_PolaronTurret4x4;Ori_PowerSolar;Ori_station_deflector_mk1;Ori_TorpedoBay_2x1;Ori_MarineBarracks6x3;Ori_CompositeAlloys_Med;Ori_EnergyPDRapid;Ori_OrdnanceLockerSmall;Ori_crusier_dock;Ori_FighterBay;Ori_warpcore_3x3;Ori_AdvancedCellSmall;Ori_SubspaceSensors;Ori_Internal_Bulkhead;Ori_Bridge;Ori_TroopAssaultBay;Ori_PowerConduit;Ori_MarineBarracks2x2
 Modules=243
 # gridX,gridY;moduleUIDIndex;sizeX,sizeY;turretAngle;moduleRot;hangarShipUID
 3,0;0

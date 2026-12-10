@@ -71,9 +71,9 @@
     <HomeSystemName>Vulcan</HomeSystemName>
     <HomeworldName>Vulcan</HomeworldName>
     <FlagIndex>5</FlagIndex>
-    <R>235</R>
-    <G>125</G>
-    <B>40</B>
+    <R>255</R>
+    <G>120</G>
+    <B>0</B>
 	<TraitSets> <!-- The first trait set is what the player sees. Other sets are extra sets randomized for the AI -->
 		<TraitSet>
 			<TraitOptions>

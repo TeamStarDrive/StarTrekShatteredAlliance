@@ -71,9 +71,9 @@
     <HomeSystemName>Romulan</HomeSystemName>
     <HomeworldName>Romulus</HomeworldName>
     <FlagIndex>4</FlagIndex>
-    <R>400</R>
-    <G>740</G>
-    <B>303</B>
+    <R>0</R>
+    <G>100</G>
+    <B>50</B>
   <PersonalityTraitsWeights>
 	<string>Aggressive</string>
     <string>Ruthless</string>

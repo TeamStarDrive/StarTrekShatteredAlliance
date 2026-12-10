@@ -13,7 +13,7 @@ IsShipyard=false
 IsOrbitalDefense=false
 IsCarrierOnly=false
 # Maps module UIDs to Index, first UID has index 0
-ModuleUIDs=AncientArmor_1x1;AncientArmor_2x2;TroopAssaultBay;FighterBay;PowerConduit;PowerSolar;EnergyPDHeavy;frigate_shealds;DarkMatterCannon_2x2;particalPhasor_beam_mk3;MarineBarracks2x2;TorpedoBay_2x1;Bridge;warpcore_2x2;WarpEngine_1x1;CombatEngine_2x1
+ModuleUIDs=Ori_AncientArmor_1x1;Ori_AncientArmor_2x2;Ori_TroopAssaultBay;Ori_FighterBay;Ori_PowerConduit;Ori_PowerSolar;Ori_EnergyPDHeavy;Ori_frigate_shealds;Ori_DarkMatterCannon_2x2;Ori_particalPhasor_beam_mk3;Ori_MarineBarracks2x2;Ori_TorpedoBay_2x1;Ori_Bridge;Ori_warpcore_2x2;Ori_WarpEngine_1x1;Ori_CombatEngine_2x1
 Modules=85
 # gridX,gridY;moduleUIDIndex;sizeX,sizeY;turretAngle;moduleRot;hangarShipUID
 4,0;0

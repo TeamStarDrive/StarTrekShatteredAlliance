@@ -6,14 +6,14 @@ ModName=Star Trek
 Style=Orion Syndicate
 Size=6,10
 GridCenter=3,4
-DefaultCombatState=Artillery
+DefaultCombatState=AttackRuns
 ShipCategory=Unclassified
 HangarDesignation=General
 IsShipyard=false
 IsOrbitalDefense=false
 IsCarrierOnly=false
 # Maps module UIDs to Index, first UID has index 0
-ModuleUIDs=Crystal_Armor_Small;EmpDischarger;prototype_fighter_shealds;Cockpit;small_antimatter_reactor;ThalaronBeam2x3;CombatEngine_2x1
+ModuleUIDs=Ori_Crystal_Armor_Mk2_Small;Ori_EmpDischarger;Ori_prototype_fighter_shealds;Ori_Cockpit;Ori_small_antimatter_reactor;Ori_ThalaronBeam2x3;Ori_CombatEngine_2x1
 Modules=22
 # gridX,gridY;moduleUIDIndex;sizeX,sizeY;turretAngle;moduleRot;hangarShipUID
 0,0;0

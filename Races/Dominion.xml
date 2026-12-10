@@ -73,9 +73,9 @@
     <HomeSystemName>Omarion</HomeSystemName>
     <HomeworldName>The Great Link</HomeworldName>
     <FlagIndex>6</FlagIndex>
-    <R>140</R>
-    <G>90</G>
-    <B>215</B>
+    <R>135</R>
+    <G>40</G>
+    <B>220</B>
 	<TraitSets> <!-- The first trait set is what the player sees. Other sets are extra sets randomized for the AI -->
 		<TraitSet>
 			<TraitOptions>

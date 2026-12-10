@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <Cost>32</Cost>
+  <!-- common traits shared by all ship modules -->
+  <XSize>4</XSize>
+  <YSize>4</YSize>
+  <ModuleType>Storage</ModuleType>
+  <Name>Remnant Large Ordnance Storage</Name>
+  <Restrictions>IO</Restrictions>
+  <UID>Rem_LargeOrdStorage</UID> 
+  <Version>2</Version>
+
+  <IconTexturePath>Modules/LargeOrdStorage</IconTexturePath>
+  <Mass>46</Mass>
+  <HealthMax>9500</HealthMax>
+  <Description>Bigger magazines for torpedoes and missiles, so ships can fire for longer.</Description>
+  
+  
+  <PowerDraw>0</PowerDraw>
+
+
+  <NameIndex>64894</NameIndex>
+  <DescriptionIndex>64895</DescriptionIndex>
+
+
+
+  <!-- for shield items -->
+  
+  <ShieldPowerMax>0</ShieldPowerMax>
+  <ShieldRechargeDelay>0</ShieldRechargeDelay>
+  <ShieldRechargeRate>0</ShieldRechargeRate>
+  <ShieldRadius>0</ShieldRadius>
+  <radius>0</radius>
+
+  <!-- for PowerPlant Items -->
+  
+  <PowerFlowMax>0</PowerFlowMax>
+  <PowerStoreMax>0</PowerStoreMax>
+
+  <!-- for Weapons -->
+  <OrdinanceCapacity>1700</OrdinanceCapacity>
+
+  <!-- for Engines -->
+  <Thrust>0</Thrust>
+
+
+
+</ShipModule>

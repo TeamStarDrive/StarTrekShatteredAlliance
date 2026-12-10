@@ -6,14 +6,14 @@ ModName=Star Trek
 Style=Orion Syndicate
 Size=52,45
 GridCenter=26,17
-DefaultCombatState=Artillery
+DefaultCombatState=HoldPosition
 ShipCategory=Unclassified
 HangarDesignation=General
 IsShipyard=false
 IsOrbitalDefense=false
 IsCarrierOnly=false
 # Maps module UIDs to Index, first UID has index 0
-ModuleUIDs=ablative_armor_Small;ablative_armor_Large;PolaronTurret3x3;EMPTurret2x2;BosonTransmiter;EMPTurret3x3;PolaronTurret4x4;PowerSolar;torpedo_BARAGE;RepairDrone;EnergyPDRapid;FighterBay;station_deflector_mk2;Organic_Bioplates_Med;MarineBarracks6x3;TorpedoBay_3x2;warpcore_6x6;TorpedoBay_2x1;OrdnanceLockerSmall;AdvancedCellSmall;crusier_dock;SubspaceSensors;CIC;TroopAssaultBay;PowerConduit;MarineBarracks2x2
+ModuleUIDs=Ori_ablative_armor_Small;Ori_ablative_armor_Large;Ori_PolaronTurret3x3;Ori_EMPTurret2x2;Ori_BosonTransmiter;Ori_EMPTurret3x3;Ori_PolaronTurret4x4;Ori_PowerSolar;Ori_torpedo_BARAGE;Ori_RepairDrone;Ori_EnergyPDRapid;Ori_FighterBay;Ori_station_deflector_mk2;Ori_Organic_Bioplates_Med;Ori_MarineBarracks6x3;Ori_TorpedoBay_3x2;Ori_warpcore_6x6;Ori_TorpedoBay_2x1;Ori_OrdnanceLockerSmall;Ori_AdvancedCellSmall;Ori_crusier_dock;Ori_SubspaceSensors;Ori_CIC;Ori_TroopAssaultBay;Ori_PowerConduit;Ori_MarineBarracks2x2
 Modules=221
 # gridX,gridY;moduleUIDIndex;sizeX,sizeY;turretAngle;moduleRot;hangarShipUID
 3,0;0

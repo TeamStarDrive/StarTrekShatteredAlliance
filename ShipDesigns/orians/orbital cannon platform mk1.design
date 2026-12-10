@@ -13,7 +13,7 @@ IsShipyard=false
 IsOrbitalDefense=false
 IsCarrierOnly=false
 # Maps module UIDs to Index, first UID has index 0
-ModuleUIDs=SteelArmorSmall;orbital_weapons_platform;Fusion Reactor;NuclearReactorSmall;BasicFuelCell;ORBITAL_SHEAILD_2X2;Cockpit
+ModuleUIDs=Ori_SteelArmorSmall;Ori_orbital_weapons_platform;Ori_Fusion_Reactor;Ori_NuclearReactorSmall;Ori_BasicFuelCell;Ori_ORBITAL_SHEAILD_2X2;Ori_Cockpit
 Modules=23
 # gridX,gridY;moduleUIDIndex;sizeX,sizeY;turretAngle;moduleRot;hangarShipUID
 3,0;0

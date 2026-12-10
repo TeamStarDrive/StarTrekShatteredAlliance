@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- DamageAmount x0.75 applied -->
+
+  <Tag_Beam>true</Tag_Beam>
+
+  <UID>Cors_FusionBeam</UID>
+  <IsBeam>true</IsBeam>
+  <FireDelay>2.25</FireDelay>
+  <Range>5600</Range>
+  <PowerRequiredToFire>0</PowerRequiredToFire>
+  <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
+  <BeamDuration>0.25</BeamDuration>
+  <!-- name of XACT audio cue to play on firing this weapon -->
+
+
+  <ToggleSoundName>sd_weapon_beam_fusion_med</ToggleSoundName>
+  
+  
+  <!-- Projectile Information -->
+  <BeamTexture>beam_purple</BeamTexture>
+  <EffectVsShields>0.90</EffectVsShields> 
+  
+  <DamageAmount>25.5</DamageAmount>
+  <BeamThickness>24</BeamThickness>
+  <BeamPowerCostPerSecond>1504</BeamPowerCostPerSecond>
+  <WeaponRotation>2</WeaponRotation>
+
+  <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
+  <WeaponType>Energy Beam</WeaponType>
+  <WeaponHitEffect>Beam_Hit_Armor</WeaponHitEffect>
+  <WeaponShieldHitEffect>Beam_Hit_Shield</WeaponShieldHitEffect>
+  <WeaponDeathEffect></WeaponDeathEffect>
+
+  
+</Weapon>

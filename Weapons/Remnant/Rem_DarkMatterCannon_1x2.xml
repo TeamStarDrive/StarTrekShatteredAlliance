@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- Dark Matter 1x2 turned into a small beam. Damage values are placeholders. -->
+  <Tag_Kinetic>false</Tag_Kinetic>
+  <Tag_Energy>true</Tag_Energy>
+  <Tag_Guided>false</Tag_Guided>
+  <Tag_Missile>false</Tag_Missile>
+  <Tag_Plasma>false</Tag_Plasma>
+  <Tag_Beam>true</Tag_Beam>
+  <Tag_Intercept>false</Tag_Intercept>
+  <UID>Rem_DarkMatterCannon_1x2</UID>
+  <IsBeam>true</IsBeam>
+  <FireDelay>2.67</FireDelay>
+  <Range>6500</Range>
+  <PowerRequiredToFire>0</PowerRequiredToFire>
+  <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
+  <BeamDuration>0.7</BeamDuration>
+  <!-- name of XACT audio cue to play on firing this weapon -->
+  <ToggleSoundName>sd_weapon_beam_fusion_med</ToggleSoundName>
+  <!-- Projectile Information -->
+  <BeamTexture>Rem_lightning_beam_simple_purple</BeamTexture>
+  <BeamThickness>50</BeamThickness>
+  <DamageAmount>45</DamageAmount>
+  <PowerDamage>20</PowerDamage>
+  <SiphonDamage>150</SiphonDamage>
+  <EMPDamage>35</EMPDamage>
+  <ShieldPenChance>10</ShieldPenChance>
+  <TroopDamageChance>7</TroopDamageChance>
+  <BeamPowerCostPerSecond>1800</BeamPowerCostPerSecond>
+  <WeaponRotation>2</WeaponRotation>
+  <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
+  <WeaponType>Energy Beam</WeaponType>
+  <WeaponHitEffect>Beam_Hit_Armor</WeaponHitEffect>
+  <WeaponShieldHitEffect>Beam_Hit_Shield</WeaponShieldHitEffect>
+  <WeaponDeathEffect></WeaponDeathEffect>
+</Weapon>

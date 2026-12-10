@@ -1,0 +1,52 @@
+<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+
+<!-- The Doctor, StarDrive Turbo: these are boolean values that configure precisely which ship hull classes are able to mount your module. Like the old 'FightersOnly' tag, except comprehensive in the control provided -->
+
+  <DroneModule>false</DroneModule>
+  <FighterModule>true</FighterModule>
+  <CorvetteModule>true</CorvetteModule>
+  <FrigateModule>true</FrigateModule>
+  <DestroyerModule>true</DestroyerModule>
+  <CruiserModule>true</CruiserModule>
+  <BattleshipModule>true</BattleshipModule>
+  <CapitalModule>true</CapitalModule>
+  
+  <FreighterModule>true</FreighterModule>
+  <PlatformModule>true</PlatformModule>
+  <StationModule>true</StationModule>
+  
+  
+  <Cost>12</Cost>
+  <!-- Tech Level -->
+  <TechLevel>5</TechLevel>
+  <TechBranch>Armor</TechBranch>
+
+  <!-- common traits shared by all ship modules -->
+  <XSize>2</XSize>
+  <YSize>2</YSize>
+  <ModuleType>Armor</ModuleType>
+  <Name>Orion Ancient Armour (2x2)</Name>
+  <Restrictions>IO</Restrictions>
+  <UID>Ori_AncientArmor_2x2</UID> 
+  <Version>2</Version>
+
+  <TexturePath>Textures/transparent</TexturePath>
+  <IconTexturePath>Modules/AncientArmor_2x2</IconTexturePath>
+
+
+  <NameIndex>64208</NameIndex>
+  <DescriptionIndex>64209</DescriptionIndex>
+
+
+  <!-- Mass and Health -->
+  <Mass>14</Mass>
+  <HealthMax>63681</HealthMax>
+  <RepairDifficulty>6</RepairDifficulty> 
+  <Deflection>50</Deflection>
+  <PlasmaResist>0.5</PlasmaResist>
+  <ExplosiveResist>0.77</ExplosiveResist>
+  <BeamResist>0.85</BeamResist>
+  <EnergyResist>0.85</EnergyResist>
+</ShipModule>

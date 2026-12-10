@@ -7,14 +7,14 @@ ModName=Star Trek
 Size=20,36
 GridCenter=10,17
 DefaultAIState=DoNothing
-DefaultCombatState=ShortRange
+DefaultCombatState=Artillery
 ShipCategory=Unclassified
 HangarDesignation=General
 IsShipyard=false
 IsOrbitalDefense=false
 IsCarrierOnly=false
 # Maps module UIDs to Index, first UID has index 0
-ModuleUIDs=Ceramic Armor Small;Ceramic Armor Large;OrdnanceLocker;OrdnanceLockerSmall;Shield_10KW;Amplifier;BosonTransmiter;LargeFabricator;ConventionalTorpedo;MicroTorpedo;CIC;MagneticTurret_2x2;Phalanx PD;Fabricator;PhasorTurret2x2;Internal Bulkhead;BigCannon;ArmoredShield4x4;FuelCellSmallArmored;AntiMatterReactor;PowerConduit;AdvAmplifier;AdvancedCellMed;Maneuvering_Thruster_1x2;WarpEngine_2x2;Titan Engine;Engine
+ModuleUIDs=Cors_Ceramic_Armor_Small;Cors_Ceramic_Armor_Large;Cors_OrdnanceLocker;Cors_OrdnanceLockerSmall;Cors_Shield_10KW;Cors_Amplifier;Cors_BosonTransmiter;Cors_LargeFabricator;Cors_ConventionalTorpedo;Cors_MicroTorpedo;Cors_CIC;Cors_MagneticTurret_2x2;Cors_Phalanx_PD;Cors_Fabricator;Cors_PhasorTurret2x2;Cors_Internal_Bulkhead;Cors_BigCannon;Cors_ArmoredShield4x4;Cors_FuelCellSmallArmored;Cors_AntiMatterReactor;Cors_PowerConduit;Cors_AdvAmplifier;Cors_AdvancedCellMed;Cors_Maneuvering_Thruster_1x2;Cors_WarpEngine_2x2;Cors_Titan_Engine;Cors_Engine
 Modules=182
 # gridX,gridY;moduleUIDIndex;sizeX,sizeY;turretAngle;moduleRot;hangarShipUID
 8,0;0

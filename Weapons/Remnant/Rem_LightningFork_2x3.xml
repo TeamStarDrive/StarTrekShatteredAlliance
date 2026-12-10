@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Tag_Kinetic>false</Tag_Kinetic>
+  <Tag_Energy>true</Tag_Energy>
+  <Tag_Guided>false</Tag_Guided>
+  <Tag_Missile>false</Tag_Missile>
+  <Tag_Plasma>false</Tag_Plasma>
+  <Tag_Beam>false</Tag_Beam>
+  <Tag_Intercept>false</Tag_Intercept>
+  <Tag_Bomb>false</Tag_Bomb>
+  <Tag_BioWeapon>false</Tag_BioWeapon>
+  <Tag_Drone>false</Tag_Drone>
+  <Tag_Torpedo>false</Tag_Torpedo>
+  <Tag_Cannon>true</Tag_Cannon>
+  <UID>Rem_LightningFork_2x3</UID>
+  <!-- Lightning fork: released by the main bolt, sprays short bolts in a cone -->
+  <FireDelay>6</FireDelay>
+  <Range>6500</Range>
+  <PowerRequiredToFire>0</PowerRequiredToFire>
+  <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
+  <FireCueName></FireCueName>
+  <DieCue>sd_weapon_impact_explode_01</DieCue>
+  <DamageAmount>750</DamageAmount>
+  <EffectVsShields>1.90</EffectVsShields>
+  <ProjectileSpeed>2000</ProjectileSpeed>
+  <ProjectileCount>4</ProjectileCount>
+  <FireCone>50</FireCone>
+  <Scale>2.0</Scale>
+  <Light>Green</Light>
+  <ProjectileTexturePath>Rem_lightning_green</ProjectileTexturePath>
+  <ModelPath>projLong</ModelPath>
+  <WeaponType>Energy Cannon</WeaponType>
+  <WeaponHitEffect>Energy_Hit_Armor</WeaponHitEffect>
+  <WeaponShieldHitEffect>Energy_Hit_Shield</WeaponShieldHitEffect>
+  <WeaponDeathEffect></WeaponDeathEffect>
+  <WeaponTrailEffect></WeaponTrailEffect>
+</Weapon>

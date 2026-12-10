@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- DamageAmount x0.75 applied -->
+
+  <Tag_Plasma>true</Tag_Plasma>
+  <Tag_Cannon>true</Tag_Cannon>
+
+  <UID>Rem_PlasmaThrower</UID>
+  <FireDelay>0.27</FireDelay>
+  <Range>800</Range>
+  <PowerRequiredToFire>0</PowerRequiredToFire>
+  <OrdinanceRequiredToFire>1.6</OrdinanceRequiredToFire>
+  <!-- name of XACT audio cue to play on firing this weapon -->
+  <FireCueName>sd_weapon_flame_start_01</FireCueName>
+  <ToggleSoundName>sd_weapon_flame_loop_01</ToggleSoundName>
+  <Name>PlasmaThrower</Name>
+  <!-- Projectile Information -->
+  <DamageAmount>168</DamageAmount>
+  
+  <ProjectileSpeed>1500</ProjectileSpeed>
+ 
+  <ProjectileTexturePath>blank</ProjectileTexturePath>
+  <ModelPath>projTear</ModelPath>
+  <WeaponType>Plasma</WeaponType>
+  <FireCone>5</FireCone>
+  <WeaponTrailEffect>PlasmaGreen</WeaponTrailEffect>
+  <WeaponHitEffect></WeaponHitEffect>
+  <WeaponDeathEffect></WeaponDeathEffect>  
+  <ProjectileRadius>5</ProjectileRadius>
+  <OffPowerMod>1.1</OffPowerMod> 
+</Weapon>

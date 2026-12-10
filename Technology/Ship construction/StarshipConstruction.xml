@@ -1,12 +1,12 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema"> 
   <Version>2</Version>
   <UID>StarshipConstruction</UID>
   <TechnologyType>General</TechnologyType>
   <Cost>50</Cost>
   <RootNode>3</RootNode>
-  <NameIndex>19016</NameIndex>
-  <DescriptionIndex>19017</DescriptionIndex>
+  <NameIndex>663</NameIndex>
+  <DescriptionIndex>664</DescriptionIndex>
   <IconPath>icons_techroot_starships</IconPath>
   <LeadsTo>
     <LeadsToTech>
@@ -128,13 +128,49 @@
       <Name>Terran/Shuttle</Name>
       <ShipType>fed</ShipType>
     </UnlockedHull>
+  <UnlockedHull>
+      <ShipType>Species8472</ShipType>
+      <Name>Misc/HaulerSmall</Name>
+    </UnlockedHull>
+  <UnlockedHull>
+      <ShipType>Species8472</ShipType>
+      <Name>Terran/Shuttle</Name>
+    </UnlockedHull>
+    <UnlockedHull>
+      <ShipType>Kulrathi</ShipType>
+      <Name>Kulrathi/Kuma Sukoshi</Name>
+    </UnlockedHull>
     <UnlockedHull>
       <ShipType>Vulfen</ShipType>
       <Name>Vulfen/Type WI</Name>
     </UnlockedHull>
     <UnlockedHull>
+      <Name>Opteris/Creeper</Name>
+      <ShipType>Opteris</ShipType>
+    </UnlockedHull>
+    <UnlockedHull>
+      <Name>Opteris/Drone</Name>
+      <ShipType>Opteris</ShipType>
+    </UnlockedHull>
+    <UnlockedHull>
       <Name>Terran/Shuttle</Name>
       <ShipType>Terran</ShipType>
+    </UnlockedHull>
+    <UnlockedHull>
+      <Name>Ralyeh/Inquisitor</Name>
+      <ShipType>Ralyeh</ShipType>
+    </UnlockedHull>
+    <UnlockedHull>
+      <Name>Ralyeh/Vessel S</Name>
+      <ShipType>Ralyeh</ShipType>
+    </UnlockedHull>
+    <UnlockedHull>
+      <Name>Pollops/Thorn</Name>
+      <ShipType>Pollops</ShipType>
+    </UnlockedHull>
+    <UnlockedHull>
+      <Name>Pollops/Seeder</Name>
+      <ShipType>Pollops</ShipType>
     </UnlockedHull>
     <UnlockedHull>
       <Name>Cordrazine/Ving</Name>
@@ -145,8 +181,20 @@
       <ShipType>Cordrazine</ShipType>
     </UnlockedHull>
     <UnlockedHull>
+      <Name>Kulrathi/Fang</Name>
+      <ShipType>Kulrathi</ShipType>
+    </UnlockedHull>
+    <UnlockedHull>
       <Name>Vulfen/Type I</Name>
       <ShipType>Vulfen</ShipType>
+    </UnlockedHull>
+    <UnlockedHull>
+      <Name>Draylok/Wisp</Name>
+      <ShipType>Draylok</ShipType>
+    </UnlockedHull>
+    <UnlockedHull>
+      <Name>Draylok/Draylok Tx Small</Name>
+      <ShipType>Draylok</ShipType>
     </UnlockedHull>
     <UnlockedHull>
       <Name>Platforms/Platform Base</Name>
@@ -174,14 +222,6 @@
   <UnlockedHull>
       <ShipType>dominion</ShipType>
       <Name>Misc/HaulerSmall</Name>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Species8472/S8472_Fighter</Name>
-      <ShipType>Species8472</ShipType>
-    </UnlockedHull>
-    <UnlockedHull>
-      <Name>Species8472/S8472_Scout</Name>
-      <ShipType>Species8472</ShipType>
     </UnlockedHull>
   </HullsUnlocked>
 </Technology>

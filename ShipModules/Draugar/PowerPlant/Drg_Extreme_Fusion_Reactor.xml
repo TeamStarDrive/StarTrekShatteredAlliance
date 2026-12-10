@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <Cost>78</Cost>
+  <!-- Tech Level Used by AI for Upgrading Ships -->
+  <TechLevel>3</TechLevel>
+
+  <!-- common traits shared by all ship modules -->
+  <XSize>2</XSize>
+  <YSize>2</YSize>
+  <ModuleType>PowerPlant</ModuleType>
+  <Name>Draug Extreme Fusion Reactor</Name>
+  <Restrictions>I</Restrictions>
+  <UID>Drg_Extreme_Fusion_Reactor</UID> 
+  <Version>2</Version>
+
+  <TechBranch>Power</TechBranch>
+  <IconTexturePath>Modules/Overload Fusion Reactor</IconTexturePath>
+  
+  <Mass>56</Mass>
+  <HealthMax>1550</HealthMax>
+  
+  <Description>Overload AntiMatter, will provide more power(1.5 times) than normal ones. But very unstateable and have a small power supply range.</Description>
+  <CrewRequired>10</CrewRequired>
+  
+  <PowerDraw>0</PowerDraw>
+
+  <NameIndex>64652</NameIndex>
+  <DescriptionIndex>64653</DescriptionIndex>
+  <RepairDifficulty>4</RepairDifficulty>
+
+  <!-- for PowerPlant Items -->
+  <ExplosionDamage>6000</ExplosionDamage>
+  <ExplosionRadius>48</ExplosionRadius>  
+  <PowerFlowMax>490</PowerFlowMax>
+  <PowerStoreMax>200</PowerStoreMax>
+  <PowerRadius>1</PowerRadius>
+
+</ShipModule>

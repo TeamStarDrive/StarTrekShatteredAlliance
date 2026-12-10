@@ -14,7 +14,7 @@ IsShipyard=false
 IsOrbitalDefense=false
 IsCarrierOnly=false
 # Maps module UIDs to Index, first UID has index 0
-ModuleUIDs=PlaSteelArmorMed;TractorBeam2x3;PlaSteelArmorSmall;PowerSolar;PirateAssaultBay;NuclearReactorMed;Fighter Shield;MarineBarracks2x2;Pirate Inhibitor;Bridge;LaserCannon;NuclearReactorSmall;Shield_1KW;SiphonBeamTurret2x2;TractorBeamTurret2x2;OrdnanceLockerSmall;RemnantEngine2;RemnantEngine1;WarpEngine_2x2
+ModuleUIDs=Drg_PlaSteelArmorMed;Drg_TractorBeam2x3;Drg_PlaSteelArmorSmall;Drg_PowerSolar;Drg_PirateAssaultBay;Drg_NuclearReactorMed;Drg_Fighter_Shield;Drg_MarineBarracks2x2;Drg_Pirate_Inhibitor;Drg_Bridge;Drg_LaserCannon;Drg_NuclearReactorSmall;Drg_Shield_1KW;Drg_SiphonBeamTurret2x2;Drg_TractorBeamTurret2x2;Drg_OrdnanceLockerSmall;Drg_RemnantEngine2;Drg_RemnantEngine1;Drg_WarpEngine_2x2
 Modules=61
 # gridX,gridY;moduleUIDIndex;sizeX,sizeY;turretAngle;moduleRot;hangarShipUID
 4,0;0;2,2

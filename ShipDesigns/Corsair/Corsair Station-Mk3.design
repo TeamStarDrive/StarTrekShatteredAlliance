@@ -7,14 +7,14 @@ ModName=Star Trek
 Size=50,48
 GridCenter=25,22
 DefaultAIState=DoNothing
-DefaultCombatState=Artillery
+DefaultCombatState=HoldPosition
 ShipCategory=Unclassified
 HangarDesignation=General
 IsShipyard=false
 IsOrbitalDefense=false
 IsCarrierOnly=false
 # Maps module UIDs to Index, first UID has index 0
-ModuleUIDs=Ceramic Armor Small;Ceramic Armor Med;PhotonTurret4x4;ArmoredTurret;PowerConduit;NuclearReactorSmall;Cockpit;OrdnanceLocker;BasicFuelCell;ArmoredMissile;BosonTransmiter;RepairDrone;AncientShield2kw;MediumFuelCell;VulcanCannon;Extreme Fusion Reactor;Main Engineering;Fabricator;Internal Bulkhead
+ModuleUIDs=Cors_Ceramic_Armor_Small;Cors_Ceramic_Armor_Med;Cors_PhotonTurret4x4;Cors_ArmoredTurret;Cors_PowerConduit;Cors_NuclearReactorSmall;Cors_Cockpit;Cors_OrdnanceLocker;Cors_BasicFuelCell;Cors_ArmoredMissile;Cors_BosonTransmiter;Cors_RepairDrone;Cors_AncientShield2kw;Cors_MediumFuelCell;Cors_VulcanCannon;Cors_Extreme_Fusion_Reactor;Cors_Main_Engineering;Cors_Fabricator;Cors_Internal_Bulkhead
 Modules=347
 # gridX,gridY;moduleUIDIndex;sizeX,sizeY;turretAngle;moduleRot;hangarShipUID
 10,0;0

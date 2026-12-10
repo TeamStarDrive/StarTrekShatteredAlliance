@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <UID>Cors_SiphonBeamTurret2x2</UID> 
+  <Version>2</Version>
+
+  <Cost>14</Cost>
+
+  
+  <!-- common traits shared by all ship modules -->
+  <XSize>2</XSize>
+  <YSize>2</YSize>
+  <ModuleType>Turret</ModuleType>
+  <Name>Corsair Siphon Beam Turret</Name>
+  <Restrictions>O</Restrictions>
+
+  <IconTexturePath>Modules/SiphonBeam2x2</IconTexturePath>3
+
+
+  <NameIndex>64568</NameIndex>
+  <DescriptionIndex>64569</DescriptionIndex>
+
+
+  <!-- Mass and Health -->
+  <Mass>16</Mass>
+  <HealthMax>3120</HealthMax>
+
+  <!-- Power Drawn -->
+  <PowerDraw>5</PowerDraw>
+
+  <!-- for Weapons -->
+  <WeaponType>Cors_SiphonBeam</WeaponType>
+  <FieldOfFire>90</FieldOfFire>
+
+  <!-- Description -->
+  <Description>This turret-mounted siphon beam is useful for depleting enemy energy shields to increase our own power stores.</Description>
+  
+
+</ShipModule>

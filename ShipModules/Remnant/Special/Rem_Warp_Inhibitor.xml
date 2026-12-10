@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  
+  <FreighterModule>false</FreighterModule>
+  <PlatformModule>false</PlatformModule>
+  <StationModule>false</StationModule>
+
+  <UID>Rem_Warp_Inhibitor</UID> 
+  <Version>2</Version>
+
+  <Cost>250</Cost>
+  <!-- Tech Level Used by AI for Upgrading Ships -->
+  <TechLevel>2</TechLevel>
+  
+  <!-- common traits shared by all ship modules -->
+  <XSize>4</XSize>
+  <YSize>4</YSize>
+  <ModuleType>Special</ModuleType>
+  <Name>Remnant Warp Inhibitor</Name>
+  <Restrictions>I</Restrictions>
+
+  <IconTexturePath>Modules/Inhibitor_5x5</IconTexturePath>3
+
+
+  <NameIndex>64982</NameIndex>
+  <DescriptionIndex>64983</DescriptionIndex>
+
+
+  <!-- Mass and Health -->
+  <Mass>200</Mass>
+  <HealthMax>3840</HealthMax>
+
+  <InhibitionRadius>40000</InhibitionRadius>
+  <!-- Power Drawn -->
+  <PowerDraw>750</PowerDraw>
+  <PowerDrawAtWarp>-750</PowerDrawAtWarp>
+
+
+</ShipModule>

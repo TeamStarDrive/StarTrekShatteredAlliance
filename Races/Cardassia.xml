@@ -75,9 +75,9 @@
     <HomeSystemName>Cardassia</HomeSystemName>
     <HomeworldName>Cardassia Prime</HomeworldName>
     <FlagIndex>2</FlagIndex>
-    <R>681</R>
-    <G>114</G>
-    <B>306</B>
+    <R>95</R>
+    <G>70</G>
+    <B>10</B>
 	<TraitSets> <!-- The first trait set is what the player sees. Other sets are extra sets randomized for the AI -->
 		<TraitSet>
 			<TraitOptions>

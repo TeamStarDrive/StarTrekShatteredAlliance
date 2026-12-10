@@ -73,9 +73,9 @@
     <HomeSystemName>Vater</HomeSystemName>
     <HomeworldName>Vulfar</HomeworldName>
     <FlagIndex>26</FlagIndex>
-    <R>255</R>
+    <R>230</R>
     <G>0</G>
-    <B>0</B>
+    <B>150</B>
   <PersonalityTraitsWeights>
 	<string>Aggressive</string>
 	<string>Aggressive</string>

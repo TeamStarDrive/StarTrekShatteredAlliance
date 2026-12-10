@@ -14,7 +14,7 @@ IsShipyard=false
 IsOrbitalDefense=false
 IsCarrierOnly=false
 # Maps module UIDs to Index, first UID has index 0
-ModuleUIDs=Crystal Armor Large;Crystal Armor Med;RemnantNuker;Ceramic Armor Med;Crystal Armor Small;RemnantSmallFuelCell;PhasorTurret3x3;AncientShield_3x3;Ceramic Armor Small;PhasorTurret2x2;PhotonTurret4x4;Warp Inhibitor;AdvancedCellMed;Bridge;Main Engineering;RemnantSmallReactor;OrdnanceLockerSmall;EnergyPDHeavy;AncientReactorMed;Fabricator;EnergyPDRapid;RemnantEngine4
+ModuleUIDs=Rem_Crystal_Armor_Large;Rem_Crystal_Armor_Med;Rem_RemnantNuker;Rem_Ceramic_Armor_Med;Rem_Crystal_Armor_Small;Rem_RemnantSmallFuelCell;Rem_PhasorTurret3x3;Rem_AncientShield_3x3;Rem_Ceramic_Armor_Small;Rem_PhasorTurret2x2;Rem_PhotonTurret4x4;Rem_Warp_Inhibitor;Rem_AdvancedCellMed;Rem_Bridge;Rem_Main_Engineering;Rem_RemnantSmallReactor;Rem_OrdnanceLockerSmall;Rem_EnergyPDHeavy;Rem_AncientReactorMed;Rem_Fabricator;Rem_EnergyPDRapid;Rem_RemnantEngine4
 Modules=113
 # gridX,gridY;moduleUIDIndex;sizeX,sizeY;turretAngle;moduleRot;hangarShipUID
 7,0;0;3,3

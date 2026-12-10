@@ -7,14 +7,14 @@ ModName=Star Trek
 Size=8,8
 GridCenter=4,4
 DefaultAIState=DoNothing
-DefaultCombatState=AttackRuns
+DefaultCombatState=Artillery
 ShipCategory=Unclassified
 HangarDesignation=General
 IsShipyard=false
 IsOrbitalDefense=false
 IsCarrierOnly=false
 # Maps module UIDs to Index, first UID has index 0
-ModuleUIDs=AncientArmor_1x1;Amplifier;RemnantDrisruptor_2x2;AncientShield2kw;AncientReactorMed;Cockpit;RemnantEngine2
+ModuleUIDs=Rem_AncientArmor_1x1;Rem_Amplifier;Rem_RemnantDrisruptor_2x2;Rem_AncientShield2kw;Rem_AncientReactorMed;Rem_Cockpit;Rem_RemnantEngine2
 Modules=26
 # gridX,gridY;moduleUIDIndex;sizeX,sizeY;turretAngle;moduleRot;hangarShipUID
 3,0;0

@@ -14,7 +14,7 @@ IsShipyard=false
 IsOrbitalDefense=false
 IsCarrierOnly=false
 # Maps module UIDs to Index, first UID has index 0
-ModuleUIDs=Amplifier;Fighter Shield;RocketLauncher;Cockpit;EmpDischarger;DarkMatterCannon_1x2;RemnantSmallReactor;RemnantEngine1
+ModuleUIDs=Drg_Amplifier;Drg_Fighter_Shield;Drg_RocketLauncher;Drg_Cockpit;Drg_EmpDischarger;Drg_DarkMatterCannon_1x2;Drg_RemnantSmallReactor;Drg_RemnantEngine1
 Modules=11
 # gridX,gridY;moduleUIDIndex;sizeX,sizeY;turretAngle;moduleRot;hangarShipUID
 1,0;0

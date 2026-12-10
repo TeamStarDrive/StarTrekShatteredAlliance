@@ -68,9 +68,9 @@
     <HomeSystemName>Undine Prime </HomeSystemName>
     <HomeworldName>The Apex</HomeworldName>
     <FlagIndex>8</FlagIndex>
-    <R>176</R>
-    <G>122</G>
-    <B>46</B>
+    <R>130</R>
+    <G>130</G>
+    <B>0</B>
     <TraitSets> <!-- Savage 2, Reflexes 2, Eagle Eyed 2, Skilled Engineers 2, Smart 3, Naval Tradition 2, Militaristic 2, Efficient Metabolism 2, Oceanic Homeworld 1, Prototype Flagship 2, Repulsive -2, Less Fertile -3 = 15 -->
       <TraitSet>
         <TraitOptions>

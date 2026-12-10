@@ -89,9 +89,9 @@
     <HomeSystemName>Klinzhai</HomeSystemName>
     <HomeworldName>Qo'noS</HomeworldName>
     <FlagIndex>3</FlagIndex>
-    <R>606</R>
-    <G>304</G>
-    <B>503</B>
+    <R>225</R>
+    <G>0</G>
+    <B>30</B>
 	<TraitSets> <!-- The first trait set is what the player sees. Other sets are extra sets randomized for the AI -->
 		<TraitSet>
 			<TraitOptions>

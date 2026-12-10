@@ -72,9 +72,9 @@
     <HomeSystemName>Sol</HomeSystemName>
     <HomeworldName>Earth</HomeworldName>
     <FlagIndex>0</FlagIndex>
-    <R>406</R>
-    <G>306</G>
-    <B>506</B>
+    <R>0</R>
+    <G>90</G>
+    <B>255</B>
 	<TraitSets> <!-- The first trait set is what the player sees. Other sets are extra sets randomized for the AI -->
 		<TraitSet>
 			<TraitOptions>

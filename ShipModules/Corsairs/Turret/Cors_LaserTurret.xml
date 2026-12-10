@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+
+  <Cost>8</Cost>
+  <!-- Tech Level -->
+  <TechLevel>1</TechLevel>
+  <TechBranch>Cannons</TechBranch>
+  
+  <!-- common traits shared by all ship modules -->
+  <XSize>2</XSize>
+  <YSize>2</YSize>
+  <ModuleType>Turret</ModuleType>
+  <Name>Corsair Laser Turret</Name>
+  <Restrictions>O</Restrictions>
+  <UID>Cors_LaserTurret</UID> 
+  <Version>2</Version>
+
+  <IconTexturePath>Modules/LaserTurret</IconTexturePath>3
+
+
+  <NameIndex>64494</NameIndex>
+  <DescriptionIndex>64495</DescriptionIndex>
+
+
+  <!-- Mass and Health -->
+  <Mass>20</Mass>
+  <HealthMax>2400</HealthMax>
+
+  <!-- Power Drawn -->
+  <PowerDraw>5</PowerDraw>
+
+
+  <!-- Crew Reqs -->
+  <CrewRequired>12</CrewRequired>
+  
+
+ 
+  <!-- for Weapons -->
+  <WeaponType>Cors_2x2LaserTurret</WeaponType>
+  <FieldOfFire>90</FieldOfFire>
+   
+  <!-- Description -->
+  <Description>This weapon is a laser cannon mounted on a swivel turret to provide a 90 degree field of fire.</Description>
+  
+
+</ShipModule>

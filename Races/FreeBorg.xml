@@ -88,9 +88,9 @@
     <HomeSystemName>Unimatrix 01</HomeSystemName>
     <HomeworldName>One of Seven</HomeworldName>
     <FlagIndex>1</FlagIndex>
-    <R>110</R>
-    <G>230</G>
-    <B>60</B>
+    <R>0</R>
+    <G>255</G>
+    <B>30</B>
 	<TraitSets> <!-- The first trait set is what the player sees. Other sets are extra sets randomized for the AI -->
 		<TraitSet>
 			<TraitOptions>

@@ -71,9 +71,9 @@
     <HomeSystemName>47 Ursae Majoris</HomeSystemName>
     <HomeworldName>Coyote</HomeworldName>
     <FlagIndex>70</FlagIndex>
-    <R>68</R>
-    <G>140</G>
-    <B>203</B>
+    <R>0</R>
+    <G>205</G>
+    <B>230</B>
 	<TraitSets> <!-- The first trait set is what the player sees. Other sets are extra sets randomized for the AI -->
 		<TraitSet>
 			<TraitOptions>
