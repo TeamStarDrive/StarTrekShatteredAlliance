@@ -21,11 +21,23 @@
       <Type>Corsair</Type>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Cors_AdvAmplifier</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_AdvAmplifier</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>AdvAmplifier</ModuleUID>
       <Type>Draug</Type>
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>AdvAmplifier</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Rem_AdvAmplifier</ModuleUID>
       <Type>Remnant</Type>
     </UnlockedMod>
     <UnlockedMod>

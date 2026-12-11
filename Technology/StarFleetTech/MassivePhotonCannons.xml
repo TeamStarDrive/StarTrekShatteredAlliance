@@ -11,6 +11,22 @@
     <UnlockedMod>
       <ModuleUID>PhotonTurret4x4</ModuleUID>
     </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Rem_PhotonTurret4x4</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Drg_PhotonTurret4x4</ModuleUID>
+      <Type>Draug</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_PhotonTurret4x4</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_PhotonTurret4x4</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />
   <BonusUnlocked />

@@ -15,6 +15,10 @@
     <UnlockedMod>
       <ModuleUID>Shuttlebay_5x9</ModuleUID>
     </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_Shuttlebay_5x9</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />
   <BonusUnlocked />

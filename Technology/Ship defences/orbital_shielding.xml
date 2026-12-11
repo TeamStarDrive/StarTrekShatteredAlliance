@@ -21,6 +21,10 @@
   	  <Type>Corsair</Type>
   	</UnlockedMod>
   	<UnlockedMod>
+  	  <ModuleUID>Ori_small_station_sheaild_mk1</ModuleUID>
+  	  <Type>Corsair</Type>
+  	</UnlockedMod>
+  	<UnlockedMod>
   	  <ModuleUID>small_station_sheaild_mk1</ModuleUID>
   	  <Type>Draug</Type>
   	</UnlockedMod>

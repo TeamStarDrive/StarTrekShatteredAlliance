@@ -16,13 +16,41 @@
       <ModuleUID>FrigateEngine</ModuleUID>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Cors_FrigateEngine</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>WarpEngine_2x2</ModuleUID>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Drg_WarpEngine_2x2</ModuleUID>
+      <Type>Draug</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_WarpEngine_2x2</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_WarpEngine_2x2</ModuleUID>
+      <Type>Corsair</Type>
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>Maneuvering_Thruster_1x2</ModuleUID>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Ori_Maneuvering_Thruster_1x2</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_Maneuvering_Thruster_1x2</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>NuclearBombBay2x2</ModuleUID>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Rem_NuclearBombBay2x2</ModuleUID>
+      <Type>Remnant</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

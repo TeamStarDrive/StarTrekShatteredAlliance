@@ -29,6 +29,10 @@
       <Type>Remnant</Type>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Rem_CanopyShield</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>CanopyShield</ModuleUID>
       <Type>Terran</Type>
     </UnlockedMod>

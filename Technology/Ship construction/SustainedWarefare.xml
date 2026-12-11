@@ -17,7 +17,23 @@
       <ModuleUID>MarineBarracks6x3</ModuleUID>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Rem_MarineBarracks6x3</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_MarineBarracks6x3</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>Sickbay</ModuleUID>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Rem_Sickbay</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_Sickbay</ModuleUID>
+      <Type>Corsair</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

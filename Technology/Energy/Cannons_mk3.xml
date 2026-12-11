@@ -38,6 +38,10 @@
       <Type>Vulfen</Type>
     </UnlockedMod>
 	<UnlockedMod>
+	  <ModuleUID>Ori_phased_cannon_mk3</ModuleUID>
+	  <Type>Corsair</Type>
+	</UnlockedMod>
+	<UnlockedMod>
       <ModuleUID>phased_cannon_mk3</ModuleUID>
       <Type>Cordrazine</Type>
     </UnlockedMod>

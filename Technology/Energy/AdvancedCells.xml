@@ -17,7 +17,35 @@
       <ModuleUID>AdvancedCellSmall</ModuleUID>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Rem_AdvancedCellSmall</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Drg_AdvancedCellSmall</ModuleUID>
+      <Type>Draug</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_AdvancedCellSmall</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_AdvancedCellSmall</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>AdvancedCellMed</ModuleUID>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Rem_AdvancedCellMed</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Drg_AdvancedCellMed</ModuleUID>
+      <Type>Draug</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_AdvancedCellMed</ModuleUID>
+      <Type>Corsair</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

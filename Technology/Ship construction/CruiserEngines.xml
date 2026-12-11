@@ -16,7 +16,15 @@
       <ModuleUID>CapEngines</ModuleUID>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Ori_CapEngines</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>WarpEngine_3x3</ModuleUID>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Rem_WarpEngine_3x3</ModuleUID>
+      <Type>Remnant</Type>
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>Maneuvering_Thruster_1x3</ModuleUID>

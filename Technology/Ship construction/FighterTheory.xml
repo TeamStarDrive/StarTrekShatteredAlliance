@@ -16,7 +16,31 @@
       <ModuleUID>FighterBay</ModuleUID>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Rem_FighterBay</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Drg_FighterBay</ModuleUID>
+      <Type>Draug</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_FighterBay</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_FighterBay</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>IonCannon1x2</ModuleUID>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Rem_IonCannon1x2</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_IonCannon1x2</ModuleUID>
+      <Type>Corsair</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

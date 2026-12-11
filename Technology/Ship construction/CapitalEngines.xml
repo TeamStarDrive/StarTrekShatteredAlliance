@@ -17,6 +17,14 @@
     <UnlockedMod>
       <ModuleUID>Maneuvering_Thruster_1x4</ModuleUID>
     </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Rem_Maneuvering_Thruster_1x4</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_Maneuvering_Thruster_1x4</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />
   <BonusUnlocked />

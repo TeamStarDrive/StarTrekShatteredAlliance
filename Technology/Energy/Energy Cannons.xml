@@ -19,7 +19,19 @@
       <ModuleUID>LaserTurret</ModuleUID>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Cors_LaserTurret</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>LaserTurretHeavy</ModuleUID>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Drg_LaserTurretHeavy</ModuleUID>
+      <Type>Draug</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_LaserTurretHeavy</ModuleUID>
+      <Type>Corsair</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

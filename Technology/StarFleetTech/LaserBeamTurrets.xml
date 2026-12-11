@@ -28,6 +28,10 @@
       <ModuleUID>LaserBeamTurret2x2</ModuleUID>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Cors_LaserBeamTurret2x2</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>LaserBeam2x3</ModuleUID>
     </UnlockedMod>
     <UnlockedMod>

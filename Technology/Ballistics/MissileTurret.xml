@@ -18,6 +18,10 @@
     <UnlockedMod>
       <ModuleUID>LRMmk1</ModuleUID>
     </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_LRMmk1</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />
   <BonusUnlocked />

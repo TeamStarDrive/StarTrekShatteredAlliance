@@ -23,5 +23,13 @@
     <UnlockedMod>
       <ModuleUID>CombatEngine_2x1</ModuleUID>
     </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Drg_CombatEngine_2x1</ModuleUID>
+      <Type>Draug</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_CombatEngine_2x1</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
   </ModulesUnlocked>
 </Technology>

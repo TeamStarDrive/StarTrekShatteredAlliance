@@ -15,6 +15,10 @@
     <UnlockedMod>
       <ModuleUID>BigCannon</ModuleUID>
     </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_BigCannon</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />
   <BonusUnlocked />

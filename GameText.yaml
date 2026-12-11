@@ -17245,3 +17245,1440 @@ BLD_IntelligenceAgency_Short:
 TECH_BorgLiberation_Desc2:
  Id: 65104
  ENG: "Voyager's answer to the Collective. A neurolytic pathogen, in the spirit of the Unimatrix Zero plot, severs a drone from the hive mind and lets it think for itself again. Unlocks the Borg Liberator bomb: when it lands on a Borg planet the freed drones join our empire.\n\nDoesn't work yet."
+Cors_Internal_Bulkhead_Name:
+ Id: 64478
+ ENG: "Corsair Internal Bulkhead"
+Cors_Internal_Bulkhead_Desc:
+ Id: 64479
+ ENG: "Structural framing inside the hull that adds a little strength and nothing else."
+Cors_PlaSteelArmorLarge_Name:
+ Id: 64536
+ ENG: "Corsair Plasteel Armour (Large)"
+Cors_PlaSteelArmorLarge_Desc:
+ Id: 64537
+ ENG: "A plastic and steel laminate: light, strong and cheap to build."
+Cors_PlaSteelArmorMed_Name:
+ Id: 64538
+ ENG: "Corsair Plasteel Armour (Medium)"
+Cors_PlaSteelArmorMed_Desc:
+ Id: 64539
+ ENG: "A plastic and steel laminate: light, strong and cheap to build."
+Cors_PlaSteelArmorSmall_Name:
+ Id: 64540
+ ENG: "Corsair Plasteel Armour (Small)"
+Cors_PlaSteelArmorSmall_Desc:
+ Id: 64541
+ ENG: "A plastic and steel laminate: light, strong and cheap to build."
+Cors_Reinforced_Bulkhead_Name:
+ Id: 64546
+ ENG: "Corsair Reinforced Bulkhead"
+Cors_Reinforced_Bulkhead_Desc:
+ Id: 64547
+ ENG: "A thicker internal bulkhead that strengthens the hull from the inside."
+Cors_SteelArmorSmall_Name:
+ Id: 64570
+ ENG: "Corsair Steel Armour (Small)"
+Cors_SteelArmorSmall_Desc:
+ Id: 64571
+ ENG: "Thick plates of forged steel: heavy and basic, but dependable."
+Cors_Cockpit_Name:
+ Id: 64442
+ ENG: "Corsair Cockpit"
+Cors_Cockpit_Desc:
+ Id: 64443
+ ENG: "This cockpit has enough room for a small flight crew and their workstations.   From here, the crew can receive basic sensor data, coordinate ship repairs, and pilot the ship."
+Cors_RepairDrone_Name:
+ Id: 64556
+ ENG: "Corsair Repair Drone Launcher"
+Cors_RepairDrone_Desc:
+ Id: 64557
+ ENG: "This module launches repair drones equipped with nano-repair modules. These drones will automatically target and heal nearby vessels, but they WONT heal ship that launched them. When their nanite supply is exhausted, the drones will deactivate. It is recommended to pair these modules with ordnance fabricators."
+Cors_CombatEngine_2x2_Name:
+ Id: 64444
+ ENG: "Corsair Combat Thruster"
+Cors_CombatEngine_2x2_Desc:
+ Id: 64445
+ ENG: "Combat Thrusters excel at providing sublight thrust but are incapable of achieving warp speeds"
+Cors_Engine_Name:
+ Id: 64458
+ ENG: "Corsair Small Engine"
+Cors_Engine_Desc:
+ Id: 64459
+ ENG: "This basic engine provides ample thrust for a moderate energy cost.  The maximum speed and maneuverability of a ship is directly related to a ship's thrust to mass ratio.   "
+Cors_FrigateEngine_Name:
+ Id: 64468
+ ENG: "Corsair Medium Engine"
+Cors_FrigateEngine_Desc:
+ Id: 64469
+ ENG: "This is a medium-sized engine.  It is more efficient than using four smaller engines in every way. "
+Cors_Maneuvering_Thruster_1x1_Name:
+ Id: 64504
+ ENG: "Corsair Maneuvering Thruster"
+Cors_Maneuvering_Thruster_1x1_Desc:
+ Id: 64505
+ ENG: "A balanced engine that provides hugh maneuvering capabilities"
+Cors_Maneuvering_Thruster_1x2_Name:
+ Id: 64506
+ ENG: "Corsair Frigate Maneuvering Thruster"
+Cors_Maneuvering_Thruster_1x2_Desc:
+ Id: 64507
+ ENG: "A balanced and efficient frigate engine"
+Cors_RemnantEngine1_Name:
+ Id: 64548
+ ENG: "Corsair Remnant Small Engine"
+Cors_RemnantEngine1_Desc:
+ Id: 64549
+ ENG: "This basic engine provides ample thrust for a moderate energy cost.  The maximum speed and maneuverability of a ship is directly related to a ship's thrust to mass ratio.   "
+Cors_RemnantEngine3_Name:
+ Id: 64550
+ ENG: "Corsair Remnant Capital Engine"
+Cors_RemnantEngine3_Desc:
+ Id: 64551
+ ENG: "This massive engine will provide awesome thrust at an awesome power cost.  "
+Cors_Titan_Engine_Name:
+ Id: 64572
+ ENG: "Corsair Titan Engine"
+Cors_Titan_Engine_Desc:
+ Id: 64573
+ ENG: "A Corsair titan engine module."
+Cors_WarpEngine_2x2_Name:
+ Id: 64578
+ ENG: "Corsair Medium Warp Engine"
+Cors_WarpEngine_2x2_Desc:
+ Id: 64579
+ ENG: "This medium-sized warp engine provides greater warp performance at the expense of sublight performance."
+Cors_FuelCellMediumArmored_Name:
+ Id: 64470
+ ENG: "Corsair Medium Armored Fuel Cell"
+Cors_FuelCellMediumArmored_Desc:
+ Id: 64471
+ ENG: "This medium-sized fuel cell is heavily armored, with triple hitpoints but an increased cost and reduced fuel capacity."
+Cors_FuelCellSmallArmored_Name:
+ Id: 64472
+ ENG: "Corsair Small Armored Fuel Cell"
+Cors_FuelCellSmallArmored_Desc:
+ Id: 64473
+ ENG: "This armored fuel cell is reinforced with triple hitpoints at the expense of increased mass and cost and slightly reduced fuel capacity."
+Cors_MediumFuelCell_Name:
+ Id: 64510
+ ENG: "Corsair Medium Fuel Cell"
+Cors_MediumFuelCell_Desc:
+ Id: 64511
+ ENG: "Fuel cells capture and store power from a ship's powerplant, increasing the ship's effective operational range as well as its stamina in combat."
+Cors_RemnantSmallFuelCell_Name:
+ Id: 64552
+ ENG: "Corsair Remnant Small Power Cell"
+Cors_RemnantSmallFuelCell_Desc:
+ Id: 64553
+ ENG: "The mysterious aliens known as the Remnant have advanced power technologies such as this capacitor."
+Cors_FighterBay_Name:
+ Id: 64466
+ ENG: "Corsair Fighter Bay"
+Cors_FighterBay_Desc:
+ Id: 64467
+ ENG: "This hangar bay supports a single fighter-class ship at a time.  If the fighter is destroyed in combat, it will respawn from this bay after a cooldown. You may designate which of your fighter designs launches from this bay in the ship design screen"
+Cors_PirateAssaultBay_Name:
+ Id: 64534
+ ENG: "Corsair Assault Shuttle Bay"
+Cors_PirateAssaultBay_Desc:
+ Id: 64535
+ ENG: "This hangar bay will launch an assault shuttle capable of performing a ship-to-ship boarding action. A ship that launches an assault shuttle will have its Boarding Defense lowered by the power of the troops leaving the ship for the assault. Only one shuttle per bay may be launched at a time.  "
+Cors_IonCannon1x2_Name:
+ Id: 64480
+ ENG: "Corsair Light Ionized Beam"
+Cors_IonCannon1x2_Desc:
+ Id: 64481
+ ENG: "Light and small weapon mount that produces a special beam that siphons targets shield, after shield colapses it lowers enemy ship energy reserves."
+Cors_IonCannon1x3_Name:
+ Id: 64482
+ ENG: "Corsair Ion Cannon"
+Cors_IonCannon1x3_Desc:
+ Id: 64483
+ ENG: "This piece of ancient hardware mimics modern designs for planet-based Ion Cannons, except that it is incredibly minitaturized. These specifications were obviously copied from an advanced race."
+Cors_SiphonBeam2x3_Name:
+ Id: 64566
+ ENG: "Corsair Heavy Siphon Beam"
+Cors_SiphonBeam2x3_Desc:
+ Id: 64567
+ ENG: "This siphon beam rapidly draws power from enemy shields to replenish our own power stores."
+Cors_VulcanCannon_Name:
+ Id: 64576
+ ENG: "Corsair PD Vulcan Cannon"
+Cors_VulcanCannon_Desc:
+ Id: 64577
+ ENG: "The Vulcan cannon is a small, rapid fire machine gun capable of shredding small missiles in a storm of uranium-tipped rounds. Point Defense weapons automatically engage incoming missiles and have bonus damage versus missile weapons. "
+Cors_ConventionalTorpedo_Name:
+ Id: 64446
+ ENG: "Corsair Conventional Torpedo Tube"
+Cors_ConventionalTorpedo_Desc:
+ Id: 64447
+ ENG: "This torpedo tube launches slow-moving but devastating torpedos packed to the hilt with explosives.  They require substantial ordnance to fire and can be intercepted by point defense weapons."
+Cors_Light_Torpedo_Name:
+ Id: 64498
+ ENG: "Corsair Light Torpedo"
+Cors_Light_Torpedo_Desc:
+ Id: 64499
+ ENG: "A Corsair light torpedo module."
+Cors_MicroTorpedo_Name:
+ Id: 64512
+ ENG: "Corsair Micro Torpedo"
+Cors_MicroTorpedo_Desc:
+ Id: 64513
+ ENG: "Micro torpedoes are the smallest of its kind. Torpedo in mounted on a slightly redesigned a fixed spinal facing missile rack. More mobile targets can evade it. "
+Cors_MissileLauncher1x3_Name:
+ Id: 64514
+ ENG: "Corsair Missile Launcher"
+Cors_MissileLauncher1x3_Desc:
+ Id: 64515
+ ENG: "This long range anti-ship missile is as agile as it is strong, and can make short work of ships with poor point defense systems. "
+Cors_RocketLauncher_Name:
+ Id: 64558
+ ENG: "Corsair Rocket Launcher"
+Cors_RocketLauncher_Desc:
+ Id: 64559
+ ENG: "This rocket launchers stores and fires light guided rockets."
+Cors_PowerConduit_Name:
+ Id: 64542
+ ENG: "Corsair Power Conduit"
+Cors_PowerConduit_Desc:
+ Id: 64543
+ ENG: "Carries power across a ship over a large area.\n      "
+Cors_Extreme_Fusion_Reactor_Name:
+ Id: 64460
+ ENG: "Corsair Extreme Fusion Reactor"
+Cors_Extreme_Fusion_Reactor_Desc:
+ Id: 64461
+ ENG: "A Corsair extreme fusion reactor module."
+Cors_Fusion_Reactor_Name:
+ Id: 64474
+ ENG: "Corsair Fusion Reactor"
+Cors_Fusion_Reactor_Desc:
+ Id: 64475
+ ENG: "A Corsair fusion reactor module."
+Cors_Main_Engineering_Name:
+ Id: 64502
+ ENG: "Corsair Main Engineering"
+Cors_Main_Engineering_Desc:
+ Id: 64503
+ ENG: "A starship is a complicated web of interdependent systems, and the bigger they are the harder they are to control. This technology brings command and engineering functions in to the next generation.  "
+Cors_NuclearReactorMed_Name:
+ Id: 64516
+ ENG: "Corsair Med. Nuclear Reactor"
+Cors_NuclearReactorMed_Desc:
+ Id: 64517
+ ENG: "Reactors are the beating hearts of spaceships.  This basic fission model provides a moderate level of power output and power storage. Explodes when destroyed. "
+Cors_NuclearReactorSmall_Name:
+ Id: 64518
+ ENG: "Corsair Nuclear Reactor"
+Cors_NuclearReactorSmall_Desc:
+ Id: 64519
+ ENG: "Power Plants are the beating hearts of spaceships.  This basic fission model provides a moderate level of power output and power storage. Explodes when destroyed.\n      "
+Cors_PowerSolar_Name:
+ Id: 64544
+ ENG: "Corsair Solar Array"
+Cors_PowerSolar_Desc:
+ Id: 64545
+ ENG: "Solar Panels harvest energy from stars to supplement a ships main power core."
+Cors_RemnantSmallReactor_Name:
+ Id: 64554
+ ENG: "Corsair Remnant Small Reactor"
+Cors_RemnantSmallReactor_Desc:
+ Id: 64555
+ ENG: "The mysterious Remnant race have advanced power generation capabilities, including this spectacular small power plant."
+Cors_Sensor1x2_Name:
+ Id: 64560
+ ENG: "Corsair Small Sensor"
+Cors_Sensor1x2_Desc:
+ Id: 64561
+ ENG: "Information in war is most crucial, with that mindset long range sensors were developed. Equiping a ship with a sensor module increases its detection range significantly."
+Cors_Fighter_Shield_Name:
+ Id: 64464
+ ENG: "Corsair Fighter Shield"
+Cors_Fighter_Shield_Desc:
+ Id: 64465
+ ENG: "A fighter shield with a decent radius that can only take a few hits, but recharges quickly."
+Cors_Shield_10KW_Name:
+ Id: 64562
+ ENG: "Corsair Heavy Shield (10 KW)"
+Cors_Shield_10KW_Desc:
+ Id: 64563
+ ENG: "A large shield that gives heavy protection at a heavy power cost."
+Cors_Shield_1KW_Name:
+ Id: 64564
+ ENG: "Corsair Basic Shield (1 KW)"
+Cors_Shield_1KW_Desc:
+ Id: 64565
+ ENG: "A very basic shield generator with a short protective radius and a slow recharge."
+Cors_Pirate_Inhibitor_Name:
+ Id: 64532
+ ENG: "Corsair Pirate Inhibitor"
+Cors_Pirate_Inhibitor_Desc:
+ Id: 64533
+ ENG: "A Corsair pirate inhibitor module."
+Cors_Fabricator_Name:
+ Id: 64462
+ ENG: "Corsair Ordnance Fabricator"
+Cors_Fabricator_Desc:
+ Id: 64463
+ ENG: "This device performs a very expensive energy-to-matter conversion, creating 2 ordnance per second for the equipped ship."
+Cors_LargeFabricator_Name:
+ Id: 64486
+ ENG: "Corsair Large Fabricators"
+Cors_LargeFabricator_Desc:
+ Id: 64487
+ ENG: "Industrial fabricators that build ships and components faster."
+Cors_LargeOrdStorage_Name:
+ Id: 64488
+ ENG: "Corsair Large Ordnance Storage"
+Cors_LargeOrdStorage_Desc:
+ Id: 64489
+ ENG: "Bigger magazines for torpedoes and missiles, so ships can fire for longer."
+Cors_OrdnanceLocker_Name:
+ Id: 64520
+ ENG: "Corsair Ordnance Storage"
+Cors_OrdnanceLocker_Desc:
+ Id: 64521
+ ENG: "Ordnance represents a ship's stores of munitions and explosives such as bullets, missiles, torpedoes, mines, and other special weapons.  A basic ordnance locker such as this one provides a captain with a safe and convenient place to store his munitions.\n      "
+Cors_OrdnanceLockerSmall_Name:
+ Id: 64522
+ ENG: "Corsair Small Ordnance"
+Cors_OrdnanceLockerSmall_Desc:
+ Id: 64523
+ ENG: "This small ordnance pod for equipping fighters and other small craft with the ordnance needed to engage in a sustained battle"
+Cors_MarineBarracks2x2_Name:
+ Id: 64508
+ ENG: "Corsair Small Marine Barracks"
+Cors_MarineBarracks2x2_Desc:
+ Id: 64509
+ ENG: "These cramped quarters provide enough living space for a single platoon of marines. Marines increase a ship's boarding defense and can also be used offensively if their ship has an assault shuttle. Marines receive any racial ground combat bonuses or penalties. "
+Cors_DisruptorTurret2x2_Name:
+ Id: 64448
+ ENG: "Corsair Disruptor Cannon Turret"
+Cors_DisruptorTurret2x2_Desc:
+ Id: 64449
+ ENG: "A crude but effective high-energy cannon weapon "
+Cors_DisruptorTurret3x3_Name:
+ Id: 64450
+ ENG: "Corsair Dual Disruptor Cannons"
+Cors_DisruptorTurret3x3_Desc:
+ Id: 64451
+ ENG: "A crude but effective high-energy cannon weapon "
+Cors_DisruptorTurret4x4_Name:
+ Id: 64452
+ ENG: "Corsair Massive Disruptor Turret"
+Cors_DisruptorTurret4x4_Desc:
+ Id: 64453
+ ENG: "This massive twin barreled Diruptor turret can deliver extreme levels of destruction but it has also quite extreme power demands."
+Cors_EMPTurret2x2_Name:
+ Id: 64454
+ ENG: "Corsair EMP Turret"
+Cors_EMPTurret2x2_Desc:
+ Id: 64455
+ ENG: "A turret mounted EMP cannon weapon, useful for disabling enemy ships, provided their shields are down.\n      "
+Cors_EnergyPDRapid_Name:
+ Id: 64456
+ ENG: "Corsair Rapid-Fire Energy Point Defense"
+Cors_EnergyPDRapid_Desc:
+ Id: 64457
+ ENG: "Twin barrel Energy PD Turret designed to intercept missile swarms in hail of bullets."
+Cors_FusionTurret2x2_Name:
+ Id: 64476
+ ENG: "Corsair Pulse Laser Turret (2x2)"
+Cors_FusionTurret2x2_Desc:
+ Id: 64477
+ ENG: "A compact turret version of the Imperium Pulse Laser. It fires the same rapid pulses, and its small size lets it cover the flanks of light ships."
+Cors_LaserBeamTurret2x2_Name:
+ Id: 64490
+ ENG: "Corsair Laser Beam Turret"
+Cors_LaserBeamTurret2x2_Desc:
+ Id: 64491
+ ENG: "This turret-mounted laser beam has a limited range."
+Cors_LaserCannon_Name:
+ Id: 64492
+ ENG: "Corsair PD Laser Cannon"
+Cors_LaserCannon_Desc:
+ Id: 64493
+ ENG: "This is a point defense laser cannon with a swivel mount, making it ideal for fighter-class vessels or for capital ship defense. Point Defense weapons automatically engage incoming missiles and have bonus damage versus missile weapons."
+Cors_LaserTurret_Name:
+ Id: 64494
+ ENG: "Corsair Laser Turret"
+Cors_LaserTurret_Desc:
+ Id: 64495
+ ENG: "This weapon is a laser cannon mounted on a swivel turret to provide a wide field of fire."
+Cors_LaserTurretHeavy_Name:
+ Id: 64496
+ ENG: "Corsair Heavy Laser Turret"
+Cors_LaserTurretHeavy_Desc:
+ Id: 64497
+ ENG: "This weapon is a heavy laser cannon mounted on a swivel turret for wide angle coverage"
+Cors_LRMmk1_Name:
+ Id: 64484
+ ENG: "Corsair Missile Turret"
+Cors_LRMmk1_Desc:
+ Id: 64485
+ ENG: "This turret shoots out a highly maneuverable missile at high speeds that can evade pd fire."
+Cors_MagneticTurret_2x2_Name:
+ Id: 64500
+ ENG: "Corsair Maglev Turret"
+Cors_MagneticTurret_2x2_Desc:
+ Id: 64501
+ ENG: "Electro-magnetic rail that proppel explosive shells in high velocities mounted on swivel."
+Cors_Phalanx_PD_Name:
+ Id: 64524
+ ENG: "Corsair Phalanx PD"
+Cors_Phalanx_PD_Desc:
+ Id: 64525
+ ENG: "A Corsair phalanx pd module."
+Cors_PhasorTurret2x2_Name:
+ Id: 64526
+ ENG: "Corsair Light Phasor Array"
+Cors_PhasorTurret2x2_Desc:
+ Id: 64527
+ ENG: "Phasors are powerful and efficient directed energy weapons."
+Cors_PhotonTurret3x3_Name:
+ Id: 64528
+ ENG: "Corsair Twin Photon Cannons"
+Cors_PhotonTurret3x3_Desc:
+ Id: 64529
+ ENG: "Twin photon cannons mounted on a turret platform with advance cooling systems for rapid and sustained fire."
+Cors_PhotonTurret4x4_Name:
+ Id: 64530
+ ENG: "Corsair Massive Photon Turret"
+Cors_PhotonTurret4x4_Desc:
+ Id: 64531
+ ENG: "This massive twin barreled Photon turret can deliver extreme levels of destruction but it has also quite extreme power demands. "
+Cors_SiphonBeamTurret2x2_Name:
+ Id: 64568
+ ENG: "Corsair Siphon Beam Turret"
+Cors_SiphonBeamTurret2x2_Desc:
+ Id: 64569
+ ENG: "This turret-mounted siphon beam is useful for depleting enemy energy shields to increase our own power stores."
+Cors_TractorBeamTurret2x2_Name:
+ Id: 64574
+ ENG: "Corsair Tractor Beam Turret"
+Cors_TractorBeamTurret2x2_Desc:
+ Id: 64575
+ ENG: "This turret-mounted tractor beam is useful for slowing fast moving ships to make them easier targets."
+Drg_Ceramic_Armor_Med_Name:
+ Id: 64624
+ ENG: "Draugar Ceramic Armour (Medium)"
+Drg_Ceramic_Armor_Med_Desc:
+ Id: 64625
+ ENG: "A new generation of ceramic plating: light, hard and able to take a lot of heat."
+Drg_Ceramic_Armor_Small_Name:
+ Id: 64626
+ ENG: "Draugar Ceramic Armour (Small)"
+Drg_Ceramic_Armor_Small_Desc:
+ Id: 64627
+ ENG: "A new generation of ceramic plating: light, hard and able to take a lot of heat."
+Drg_CompositeAlloys_Large_Name:
+ Id: 64632
+ ENG: "Draugar Composite Alloy Armour (Large)"
+Drg_CompositeAlloys_Large_Desc:
+ Id: 64633
+ ENG: "Layered alloys bonded into one plate: much stronger than steel for the same weight."
+Drg_CompositeAlloys_Med_Name:
+ Id: 64634
+ ENG: "Draugar Composite Alloy Armour (Medium)"
+Drg_CompositeAlloys_Med_Desc:
+ Id: 64635
+ ENG: "Layered alloys bonded into one plate: much stronger than steel for the same weight."
+Drg_CompositeAlloys_Small_Name:
+ Id: 64636
+ ENG: "Draugar Composite Alloy Armour (Small)"
+Drg_CompositeAlloys_Small_Desc:
+ Id: 64637
+ ENG: "Layered alloys bonded into one plate: much stronger than steel for the same weight."
+Drg_Internal_Bulkhead_Name:
+ Id: 64666
+ ENG: "Draugar Internal Bulkhead"
+Drg_Internal_Bulkhead_Desc:
+ Id: 64667
+ ENG: "Structural framing inside the hull that adds a little strength and nothing else."
+Drg_Cockpit_Name:
+ Id: 64628
+ ENG: "Draugar Cockpit"
+Drg_Cockpit_Desc:
+ Id: 64629
+ ENG: "This cockpit has enough room for a small flight crew and their workstations.   From here, the crew can receive basic sensor data, coordinate ship repairs, and pilot the ship."
+Drg_RepairDrone_Name:
+ Id: 64728
+ ENG: "Draugar Repair Drone Launcher"
+Drg_RepairDrone_Desc:
+ Id: 64729
+ ENG: "This module launches repair drones equipped with nano-repair modules. These drones will automatically target and heal nearby vessels, but they WONT heal ship that launched them. When their nanite supply is exhausted, the drones will deactivate. It is recommended to pair these modules with ordnance fabricators."
+Drg_CombatEngine_2x1_Name:
+ Id: 64630
+ ENG: "Draugar Combat Thrusters"
+Drg_CombatEngine_2x1_Desc:
+ Id: 64631
+ ENG: "Combat Thrusters excel at providing excellent sub light thrust and turn thrust thanks to 3D vectoring which is able to direct its engine thrust in another direction to give it better maneuverability and two off-center aligned engines. Output of this engine is best suited for ships with lower mass and small footprint. Integraded in the engines are also military grade power cells, and small power generator. "
+Drg_Maneuvering_Thruster_1x1_Name:
+ Id: 64676
+ ENG: "Draugar Maneuvering Thruster"
+Drg_Maneuvering_Thruster_1x1_Desc:
+ Id: 64677
+ ENG: "A balanced engine that provides hugh maneuvering capabilities"
+Drg_FuelCellMediumArmored_Name:
+ Id: 64660
+ ENG: "Draugar Medium Armored Fuel Cell"
+Drg_FuelCellMediumArmored_Desc:
+ Id: 64661
+ ENG: "This medium-sized fuel cell is heavily armored, with triple hitpoints but an increased cost and reduced fuel capacity."
+Drg_FuelCellSmallArmored_Name:
+ Id: 64662
+ ENG: "Draugar Small Armored Fuel Cell"
+Drg_FuelCellSmallArmored_Desc:
+ Id: 64663
+ ENG: "This armored fuel cell is reinforced with triple hitpoints at the expense of increased mass and cost and slightly reduced fuel capacity."
+Drg_MediumFuelCell_Name:
+ Id: 64680
+ ENG: "Draugar Medium Fuel Cell"
+Drg_MediumFuelCell_Desc:
+ Id: 64681
+ ENG: "Fuel cells capture and store power from a ship's powerplant, increasing the ship's effective operational range as well as its stamina in combat."
+Drg_FighterBay_Name:
+ Id: 64658
+ ENG: "Draugar Fighter Bay"
+Drg_FighterBay_Desc:
+ Id: 64659
+ ENG: "This hangar bay supports a single fighter-class ship at a time.  If the fighter is destroyed in combat, it will respawn from this bay after a cooldown. You may designate which of your fighter designs launches from this bay in the ship design screen"
+Drg_OrdnanceSupplyBay_Name:
+ Id: 64690
+ ENG: "Draugar Ordnance Supply Bay"
+Drg_OrdnanceSupplyBay_Desc:
+ Id: 64691
+ ENG: "An ordnance supply bay allows a ship to launch supply shuttles filled with ammunition to resupply friendly ships. Only one shuttle may be active per bay at a time. Supply shuttles can ferry 100 ordnance at a time.\n      "
+Drg_DarkMatterCannon_1x2_Name:
+ Id: 64638
+ ENG: "Draugar Light Dark Matter Cannon"
+Drg_DarkMatterCannon_1x2_Desc:
+ Id: 64639
+ ENG: "The most compact Dark Matter cannon. A fixed position cannon that fires small bursts of stabilized Dark Matter. Doesn't require ordnance or power to fire. Produces small yield explosion when destroyed."
+Drg_DisintegratorArray_Name:
+ Id: 64640
+ ENG: "Draugar Meson Array"
+Drg_DisintegratorArray_Desc:
+ Id: 64641
+ ENG: "A heavy mount for the Imperium Meson Gun. It sprays short-lived micro-singularities that cripple fighter craft and chew through small ships."
+Drg_EmpDischarger_Name:
+ Id: 64648
+ ENG: "Draugar EMP Discharger"
+Drg_EmpDischarger_Desc:
+ Id: 64649
+ ENG: "EMP weapon specially designed for smaller crafts to disable their targets, this particular weapon has a small chance that EMP projectile can pass the shield."
+Drg_SiphonBeam2x3_Name:
+ Id: 64736
+ ENG: "Draugar Heavy Siphon Beam"
+Drg_SiphonBeam2x3_Desc:
+ Id: 64737
+ ENG: "This siphon beam rapidly draws power from enemy shields to replenish our own power stores."
+Drg_RemnantNuker_Name:
+ Id: 64724
+ ENG: "Draugar Remnant Nuker."
+Drg_RemnantNuker_Desc:
+ Id: 64725
+ ENG: "For a missile of this size, it's a strikingly devastating weapon. Not only does it melt armor, but it also emits a deadly EMP blast."
+Drg_RocketLauncher_Name:
+ Id: 64730
+ ENG: "Draugar Rocket Launcher"
+Drg_RocketLauncher_Desc:
+ Id: 64731
+ ENG: "This rocket launchers stores and fires light guided rockets."
+Drg_Extreme_Fusion_Reactor_Name:
+ Id: 64652
+ ENG: "Draugar Extreme Fusion Reactor"
+Drg_Extreme_Fusion_Reactor_Desc:
+ Id: 64653
+ ENG: "A Draugar extreme fusion reactor module."
+Drg_Fusion_Reactor_Name:
+ Id: 64664
+ ENG: "Draugar Fusion Reactor"
+Drg_Fusion_Reactor_Desc:
+ Id: 64665
+ ENG: "A Draugar fusion reactor module."
+Drg_Main_Engineering_Name:
+ Id: 64674
+ ENG: "Draugar Main Engineering"
+Drg_Main_Engineering_Desc:
+ Id: 64675
+ ENG: "A starship is a complicated web of interdependent systems, and the bigger they are the harder they are to control. This technology brings command and engineering functions in to the next generation.  "
+Drg_NuclearReactorMed_Name:
+ Id: 64682
+ ENG: "Draugar Med. Nuclear Reactor"
+Drg_NuclearReactorMed_Desc:
+ Id: 64683
+ ENG: "Reactors are the beating hearts of spaceships.  This basic fission model provides a moderate level of power output and power storage. Explodes when destroyed. "
+Drg_NuclearReactorSmall_Name:
+ Id: 64684
+ ENG: "Draugar Nuclear Reactor"
+Drg_NuclearReactorSmall_Desc:
+ Id: 64685
+ ENG: "Power Plants are the beating hearts of spaceships.  This basic fission model provides a moderate level of power output and power storage. Explodes when destroyed.\n      "
+Drg_RemnantSmallReactor_Name:
+ Id: 64726
+ ENG: "Draugar Remnant Small Reactor"
+Drg_RemnantSmallReactor_Desc:
+ Id: 64727
+ ENG: "The mysterious Remnant race have advanced power generation capabilities, including this spectacular small power plant."
+Drg_Fighter_Shield_Name:
+ Id: 64656
+ ENG: "Draugar Fighter Shield"
+Drg_Fighter_Shield_Desc:
+ Id: 64657
+ ENG: "A fighter shield with a decent radius that can only take a few hits, but recharges quickly."
+Drg_Shield_10KW_Name:
+ Id: 64732
+ ENG: "Draugar Heavy Shield (10 KW)"
+Drg_Shield_10KW_Desc:
+ Id: 64733
+ ENG: "A large shield that gives heavy protection at a heavy power cost."
+Drg_Shield_1KW_Name:
+ Id: 64734
+ ENG: "Draugar Basic Shield (1 KW)"
+Drg_Shield_1KW_Desc:
+ Id: 64735
+ ENG: "A very basic shield generator with a short protective radius and a slow recharge."
+Drg_Pirate_Inhibitor_Name:
+ Id: 64698
+ ENG: "Draugar Pirate Inhibitor"
+Drg_Pirate_Inhibitor_Desc:
+ Id: 64699
+ ENG: "A Draugar pirate inhibitor module."
+Drg_Fabricator_Name:
+ Id: 64654
+ ENG: "Draugar Ordnance Fabricator"
+Drg_Fabricator_Desc:
+ Id: 64655
+ ENG: "This device performs a very expensive energy-to-matter conversion, creating 2 ordnance per second for the equipped ship."
+Drg_LargeFabricator_Name:
+ Id: 64668
+ ENG: "Draugar Large Fabricators"
+Drg_LargeFabricator_Desc:
+ Id: 64669
+ ENG: "Industrial fabricators that build ships and components faster."
+Drg_OrdnanceLocker_Name:
+ Id: 64686
+ ENG: "Draugar Ordnance Storage"
+Drg_OrdnanceLocker_Desc:
+ Id: 64687
+ ENG: "Ordnance represents a ship's stores of munitions and explosives such as bullets, missiles, torpedoes, mines, and other special weapons.  A basic ordnance locker such as this one provides a captain with a safe and convenient place to store his munitions.\n      "
+Drg_OrdnanceLockerSmall_Name:
+ Id: 64688
+ ENG: "Draugar Small Ordnance"
+Drg_OrdnanceLockerSmall_Desc:
+ Id: 64689
+ ENG: "This small ordnance pod for equipping fighters and other small craft with the ordnance needed to engage in a sustained battle"
+Drg_MarineBarracks2x2_Name:
+ Id: 64678
+ ENG: "Draugar Small Marine Barracks"
+Drg_MarineBarracks2x2_Desc:
+ Id: 64679
+ ENG: "These cramped quarters provide enough living space for a single platoon of marines. Marines increase a ship's boarding defense and can also be used offensively if their ship has an assault shuttle. Marines receive any racial ground combat bonuses or penalties. "
+Drg_DisruptorTurret4x4_Name:
+ Id: 64642
+ ENG: "Draugar Massive Disruptor Turret"
+Drg_DisruptorTurret4x4_Desc:
+ Id: 64643
+ ENG: "This massive twin barreled Diruptor turret can deliver extreme levels of destruction but it has also quite extreme power demands."
+Drg_EMPTurret2x2_Name:
+ Id: 64644
+ ENG: "Draugar EMP Turret"
+Drg_EMPTurret2x2_Desc:
+ Id: 64645
+ ENG: "A turret mounted EMP cannon weapon, useful for disabling enemy ships, provided their shields are down.\n      "
+Drg_EMPTurret3x3_Name:
+ Id: 64646
+ ENG: "Draugar Twin EMP Cannons"
+Drg_EMPTurret3x3_Desc:
+ Id: 64647
+ ENG: "Twin EMP cannons mounted on a turret platform with advance cooling systems for rapid and sustained fire. Not effective against targets who's shields are still active."
+Drg_EnergyPDRapid_Name:
+ Id: 64650
+ ENG: "Draugar Rapid-Fire Energy Point Defense"
+Drg_EnergyPDRapid_Desc:
+ Id: 64651
+ ENG: "Twin barrel Energy PD Turret designed to intercept missile swarms in hail of bullets."
+Drg_LaserCannon_Name:
+ Id: 64670
+ ENG: "Draugar PD Laser Cannon"
+Drg_LaserCannon_Desc:
+ Id: 64671
+ ENG: "This is a point defense laser cannon with a swivel mount, making it ideal for fighter-class vessels or for capital ship defense. Point Defense weapons automatically engage incoming missiles and have bonus damage versus missile weapons."
+Drg_LaserTurretHeavy_Name:
+ Id: 64672
+ ENG: "Draugar Heavy Laser Turret"
+Drg_LaserTurretHeavy_Desc:
+ Id: 64673
+ ENG: "This weapon is a heavy laser cannon mounted on a swivel turret for wide angle coverage"
+Drg_Phalanx_PD_Name:
+ Id: 64692
+ ENG: "Draugar Phalanx PD"
+Drg_Phalanx_PD_Desc:
+ Id: 64693
+ ENG: "A Draugar phalanx pd module."
+Drg_PhasorTurret2x2_Name:
+ Id: 64694
+ ENG: "Draugar Light Phasor Array"
+Drg_PhasorTurret2x2_Desc:
+ Id: 64695
+ ENG: "Phasors are powerful and efficient directed energy weapons."
+Drg_PhotonTurret4x4_Name:
+ Id: 64696
+ ENG: "Draugar Massive Photon Turret"
+Drg_PhotonTurret4x4_Desc:
+ Id: 64697
+ ENG: "This massive twin barreled Photon turret can deliver extreme levels of destruction but it has also quite extreme power demands. "
+Drg_SiphonBeamTurret2x2_Name:
+ Id: 64738
+ ENG: "Draugar Siphon Beam Turret"
+Drg_SiphonBeamTurret2x2_Desc:
+ Id: 64739
+ ENG: "This turret-mounted siphon beam is useful for depleting enemy energy shields to increase our own power stores."
+Ori_ablative_armor_Large_Name:
+ Id: 64342
+ ENG: "Orion Ablative Armour (Large)"
+Ori_ablative_armor_Large_Desc:
+ Id: 64343
+ ENG: "Plating that burns away in layers, soaking up the damage meant for the hull beneath."
+Ori_ablative_armor_Small_Name:
+ Id: 64344
+ ENG: "Orion Ablative Armour (Small)"
+Ori_ablative_armor_Small_Desc:
+ Id: 64345
+ ENG: "Plating that burns away in layers, soaking up the damage meant for the hull beneath."
+Ori_AncientArmor_1x1_Name:
+ Id: 64206
+ ENG: "Orion Ancient Armour 1x1"
+Ori_AncientArmor_1x1_Desc:
+ Id: 64207
+ ENG: "Plating of unknown origin, far tougher than anything we can build."
+Ori_AncientArmor_2x2_Name:
+ Id: 64208
+ ENG: "Orion Ancient Armour 2x2"
+Ori_AncientArmor_2x2_Desc:
+ Id: 64209
+ ENG: "Plating of unknown origin, far tougher than anything we can build."
+Ori_Ceramic_Armor_Large_Name:
+ Id: 64226
+ ENG: "Orion Ceramic Armour (Large)"
+Ori_Ceramic_Armor_Large_Desc:
+ Id: 64227
+ ENG: "A new generation of ceramic plating: light, hard and able to take a lot of heat."
+Ori_Ceramic_Armor_Med_Name:
+ Id: 64228
+ ENG: "Orion Ceramic Armour (Medium)"
+Ori_Ceramic_Armor_Med_Desc:
+ Id: 64229
+ ENG: "A new generation of ceramic plating: light, hard and able to take a lot of heat."
+Ori_Ceramic_Armor_Small_Name:
+ Id: 64230
+ ENG: "Orion Ceramic Armour (Small)"
+Ori_Ceramic_Armor_Small_Desc:
+ Id: 64231
+ ENG: "A new generation of ceramic plating: light, hard and able to take a lot of heat."
+Ori_CompositeAlloys_Large_Name:
+ Id: 64236
+ ENG: "Orion Composite Alloy Armour (Large)"
+Ori_CompositeAlloys_Large_Desc:
+ Id: 64237
+ ENG: "Layered alloys bonded into one plate: much stronger than steel for the same weight."
+Ori_CompositeAlloys_Med_Name:
+ Id: 64238
+ ENG: "Orion Composite Alloy Armour (Medium)"
+Ori_CompositeAlloys_Med_Desc:
+ Id: 64239
+ ENG: "Layered alloys bonded into one plate: much stronger than steel for the same weight."
+Ori_CompositeAlloys_Small_Name:
+ Id: 64240
+ ENG: "Orion Composite Alloy Armour (Small)"
+Ori_CompositeAlloys_Small_Desc:
+ Id: 64241
+ ENG: "Layered alloys bonded into one plate: much stronger than steel for the same weight."
+Ori_Crystal_Armor_Large_Name:
+ Id: 64242
+ ENG: "Orion Crystal Armour (Large)"
+Ori_Crystal_Armor_Large_Desc:
+ Id: 64243
+ ENG: "Plating built from crystalline material, which spreads and turns aside the force of a hit."
+Ori_Crystal_Armor_Med_Name:
+ Id: 64244
+ ENG: "Orion Crystal Armour (Medium)"
+Ori_Crystal_Armor_Med_Desc:
+ Id: 64245
+ ENG: "Plating built from crystalline material, which spreads and turns aside the force of a hit."
+Ori_Crystal_Armor_Mk2_Large_Name:
+ Id: 64248
+ ENG: "Orion Crystal Armor Mk2 Large"
+Ori_Crystal_Armor_Mk2_Large_Desc:
+ Id: 64249
+ ENG: "A Orion crystal armor mk2 large module."
+Ori_Crystal_Armor_Mk2_Small_Name:
+ Id: 64250
+ ENG: "Orion Crystal Armor Mk2 Small"
+Ori_Crystal_Armor_Mk2_Small_Desc:
+ Id: 64251
+ ENG: "A Orion crystal armor mk2 small module."
+Ori_Crystal_Armor_Small_Name:
+ Id: 64246
+ ENG: "Orion Crystal Armour (Small)"
+Ori_Crystal_Armor_Small_Desc:
+ Id: 64247
+ ENG: "Plating built from crystalline material, which spreads and turns aside the force of a hit."
+Ori_Internal_Bulkhead_Name:
+ Id: 64276
+ ENG: "Orion Internal Bulkhead"
+Ori_Internal_Bulkhead_Desc:
+ Id: 64277
+ ENG: "Structural framing inside the hull that adds a little strength and nothing else."
+Ori_Organic_Bioplates_Med_Name:
+ Id: 64294
+ ENG: "Orion Organic Bioplates (Medium)"
+Ori_Organic_Bioplates_Med_Desc:
+ Id: 64295
+ ENG: "Living armour plates grown from organic tissue, which slowly knit back together after damage."
+Ori_SteelArmorSmall_Name:
+ Id: 64322
+ ENG: "Orion Steel Armour (Small)"
+Ori_SteelArmorSmall_Desc:
+ Id: 64323
+ ENG: "Thick plates of forged steel: heavy and basic, but dependable."
+Ori_Bridge_Name:
+ Id: 64220
+ ENG: "Orion Bridge"
+Ori_Bridge_Desc:
+ Id: 64221
+ ENG: "The bridge is the nerve center of a starship, providing basic sensor functionality, damage control, and life support for a moderate sized crew."
+Ori_CIC_Name:
+ Id: 64222
+ ENG: "Orion Combat Information Center"
+Ori_CIC_Desc:
+ Id: 64223
+ ENG: "The combat information center consolidates all command and control functions into a single module. From here the crew can coordinate sensor data, manage damage control teams, organize shipboard defensive actions, and more. "
+Ori_Cockpit_Name:
+ Id: 64232
+ ENG: "Orion Cockpit"
+Ori_Cockpit_Desc:
+ Id: 64233
+ ENG: "This cockpit has enough room for a small flight crew and their workstations.   From here, the crew can receive basic sensor data, coordinate ship repairs, and pilot the ship."
+Ori_Sickbay_Desc:
+ Id: 64321
+ ENG: "Troops are an investment and we should protect that investment by providing medical facilities. These sickbay facilities can be placed on stations or larger ships and will slowly heal any troops stationed there. Multiple sickbays will have cumulative results. "
+Ori_CapEngines_Name:
+ Id: 64224
+ ENG: "Orion Capital Engine"
+Ori_CapEngines_Desc:
+ Id: 64225
+ ENG: "This massive engine will provide awesome thrust at an awesome power cost.  "
+Ori_CombatEngine_2x1_Name:
+ Id: 64234
+ ENG: "Orion Combat Thrusters"
+Ori_CombatEngine_2x1_Desc:
+ Id: 64235
+ ENG: "Combat Thrusters excel at providing excellent sub light thrust and turn thrust thanks to 3D vectoring which is able to direct its engine thrust in another direction to give it better maneuverability and two off-center aligned engines. Output of this engine is best suited for ships with lower mass and small footprint. Integraded in the engines are also military grade power cells, and small power generator. "
+Ori_Engine_Name:
+ Id: 64266
+ ENG: "Orion Small Engine"
+Ori_Engine_Desc:
+ Id: 64267
+ ENG: "This basic engine provides ample thrust for a moderate energy cost.  The maximum speed and maneuverability of a ship is directly related to a ship's thrust to mass ratio.   "
+Ori_Maneuvering_Thruster_1x2_Name:
+ Id: 64278
+ ENG: "Orion Frigate Maneuvering Thruster"
+Ori_Maneuvering_Thruster_1x2_Desc:
+ Id: 64279
+ ENG: "A balanced and efficient frigate engine"
+Ori_Maneuvering_Thruster_1x4_Name:
+ Id: 64280
+ ENG: "Orion Titan Maneuvering Thruster"
+Ori_Maneuvering_Thruster_1x4_Desc:
+ Id: 64281
+ ENG: "A massive maneuvering thrusters created to meet the demands of the largest ships."
+Ori_Titan_Engine_Name:
+ Id: 64328
+ ENG: "Orion Titan Engine"
+Ori_Titan_Engine_Desc:
+ Id: 64329
+ ENG: "A Orion titan engine module."
+Ori_WarpEngine_1x1_Name:
+ Id: 64338
+ ENG: "Orion Small Warp Engine"
+Ori_WarpEngine_1x1_Desc:
+ Id: 64339
+ ENG: "This warp engine provides twice the benefit of a normal engine for warp purposes, but only half the thrust of a normal engine at sublight speeds. "
+Ori_WarpEngine_2x2_Name:
+ Id: 64340
+ ENG: "Orion Medium Warp Engine"
+Ori_WarpEngine_2x2_Desc:
+ Id: 64341
+ ENG: "This medium-sized warp engine provides greater warp performance at the expense of sublight performance."
+Ori_AdvancedCellSmall_Name:
+ Id: 64202
+ ENG: "Orion Small Advanced Power Cell"
+Ori_AdvancedCellSmall_Desc:
+ Id: 64203
+ ENG: "This Small Power Cell can store 50% more power than the basic one and has better, lighter armor than the Small Power Cell."
+Ori_BasicFuelCell_Name:
+ Id: 64216
+ ENG: "Orion Small Fuel Cell"
+Ori_BasicFuelCell_Desc:
+ Id: 64217
+ ENG: "Fuel cells capture and store power from a ship's powerplant, increasing the ship's effective operational range as well as its stamina in combat."
+Ori_crusier_dock_Name:
+ Id: 64352
+ ENG: "Orion Cruiser Dock"
+Ori_crusier_dock_Desc:
+ Id: 64353
+ ENG: "A dock bay big enough to build and repair cruisers."
+Ori_FighterBay_Name:
+ Id: 64270
+ ENG: "Orion Fighter Bay"
+Ori_FighterBay_Desc:
+ Id: 64271
+ ENG: "This hangar bay supports a single fighter-class ship at a time.  If the fighter is destroyed in combat, it will respawn from this bay after a cooldown. You may designate which of your fighter designs launches from this bay in the ship design screen"
+Ori_TroopAssaultBay_Name:
+ Id: 64336
+ ENG: "Orion Assault Shuttle Bay"
+Ori_TroopAssaultBay_Desc:
+ Id: 64337
+ ENG: "This hangar bay will launch an assault shuttle capable of performing a ship-to-ship boarding action. A ship that launches an assault shuttle will have its Boarding Defense lowered by the power of the troops leaving the ship for the assault. Only one shuttle per bay may be launched at a time.  "
+Ori_DarkMatterCannon_1x2_Name:
+ Id: 64252
+ ENG: "Orion Light Dark Matter Cannon"
+Ori_DarkMatterCannon_1x2_Desc:
+ Id: 64253
+ ENG: "The most compact Dark Matter cannon. A fixed position cannon that fires small bursts of stabilized Dark Matter. Doesn't require ordnance or power to fire. Produces small yield explosion when destroyed."
+Ori_EmpDischarger_Name:
+ Id: 64260
+ ENG: "Orion EMP Discharger"
+Ori_EmpDischarger_Desc:
+ Id: 64261
+ ENG: "EMP weapon specially designed for smaller crafts to disable their targets, this particular weapon has a small chance that EMP projectile can pass the shield."
+Ori_particalPhasor_beam_mk2_Name:
+ Id: 64358
+ ENG: "Orion >particalPhasor beam mk2"
+Ori_particalPhasor_beam_mk2_Desc:
+ Id: 64359
+ ENG: "Phasors are powerful and efficient directed energy weapons."
+Ori_particalPhasor_beam_mk3_Name:
+ Id: 64360
+ ENG: "Orion >particalPhasor beam mk3"
+Ori_particalPhasor_beam_mk3_Desc:
+ Id: 64361
+ ENG: "Phasors are powerful and efficient directed energy weapons."
+Ori_particalPhasor_beam_mk4_Name:
+ Id: 64362
+ ENG: "Orion >particalPhasor beam mk4"
+Ori_particalPhasor_beam_mk4_Desc:
+ Id: 64363
+ ENG: "Phasors are powerful and efficient directed energy weapons."
+Ori_particalPhasor_beam_mk5_Name:
+ Id: 64364
+ ENG: "Orion >particalPhasor beam mk5"
+Ori_particalPhasor_beam_mk5_Desc:
+ Id: 64365
+ ENG: "Phasors are powerful and efficient directed energy weapons."
+Ori_ThalaronBeam2x3_Name:
+ Id: 64326
+ ENG: "Orion Thalaron Blaster"
+Ori_ThalaronBeam2x3_Desc:
+ Id: 64327
+ ENG: "Although almost useless against shielded targets, this weapon will strip a starship's boarding defenses by killing troops and crew, having an approximately 3 point of defense stripped per second. The effect on Mechanical Boarding Defense is only 10%"
+Ori_MissileLauncher1x3_Name:
+ Id: 64286
+ ENG: "Orion Missile Launcher"
+Ori_MissileLauncher1x3_Desc:
+ Id: 64287
+ ENG: "This long range anti-ship missile is as agile as it is strong, and can make short work of ships with poor point defense systems. "
+Ori_torpedo_BARAGE_Name:
+ Id: 64380
+ ENG: "Orion Torpedo Barrage Launcher"
+Ori_torpedo_BARAGE_Desc:
+ Id: 64381
+ ENG: "A launcher that fires a heavy salvo of torpedoes in one volley."
+Ori_BosonTransmiter_Name:
+ Id: 64218
+ ENG: "Orion Boson Transmiter."
+Ori_BosonTransmiter_Desc:
+ Id: 64219
+ ENG: "This small device will transmit power across limited area in wireless faction."
+Ori_Extreme_Fusion_Reactor_Name:
+ Id: 64268
+ ENG: "Orion Extreme Fusion Reactor"
+Ori_Extreme_Fusion_Reactor_Desc:
+ Id: 64269
+ ENG: "A Orion extreme fusion reactor module."
+Ori_Fusion_Reactor_Name:
+ Id: 64274
+ ENG: "Orion Fusion Reactor"
+Ori_Fusion_Reactor_Desc:
+ Id: 64275
+ ENG: "A Orion fusion reactor module."
+Ori_NuclearReactorSmall_Name:
+ Id: 64288
+ ENG: "Orion Nuclear Reactor"
+Ori_NuclearReactorSmall_Desc:
+ Id: 64289
+ ENG: "Power Plants are the beating hearts of spaceships.  This basic fission model provides a moderate level of power output and power storage. Explodes when destroyed.\n      "
+Ori_small_antimatter_reactor_Name:
+ Id: 64370
+ ENG: "Orion \"small antimatter reactor"
+Ori_small_antimatter_reactor_Desc:
+ Id: 64371
+ ENG: "Power Plants are the beating hearts of spaceships.  This basic fission model provides a moderate level of power output and power storage. Explodes when destroyed."
+Ori_warpcore_2x2_Name:
+ Id: 64384
+ ENG: "Orion Warp Core 2x2"
+Ori_warpcore_2x2_Desc:
+ Id: 64385
+ ENG: "A warp core reactor that mixes deuterium and antimatter for large amounts of power. This is the 2x2 size."
+Ori_warpcore_3x3_Name:
+ Id: 64386
+ ENG: "Orion Warp Core 3x3"
+Ori_warpcore_3x3_Desc:
+ Id: 64387
+ ENG: "A warp core reactor that mixes deuterium and antimatter for large amounts of power. This is the 3x3 size."
+Ori_warpcore_4x4_Name:
+ Id: 64388
+ ENG: "Orion Warp Core 4x4"
+Ori_warpcore_4x4_Desc:
+ Id: 64389
+ ENG: "A warp core reactor that mixes deuterium and antimatter for large amounts of power. This is the 4x4 size."
+Ori_warpcore_6x6_Name:
+ Id: 64390
+ ENG: "Orion Warp Core 6x6"
+Ori_warpcore_6x6_Desc:
+ Id: 64391
+ ENG: "A warp core reactor that mixes deuterium and antimatter for large amounts of power. This is the 6x6 size."
+Ori_Astrometrics_3x3_Name:
+ Id: 64212
+ ENG: "Orion Astrometrics"
+Ori_Astrometrics_3x3_Desc:
+ Id: 64213
+ ENG: "Stellar cartography and long-range scanning that reveal nearby systems and hidden hazards."
+Ori_SubspaceSensors_Name:
+ Id: 64324
+ ENG: "Orion Subspace Sensors"
+Ori_SubspaceSensors_Desc:
+ Id: 64325
+ ENG: "Ships equipped with a subspace scanning module have a substantially increased sensor range. Only a ship's best sensor bonus will apply."
+Ori_AdvAmplifier_Name:
+ Id: 64200
+ ENG: "Orion Advanced Shield Amplifier"
+Ori_AdvAmplifier_Desc:
+ Id: 64201
+ ENG: "An advanced armoured solar collector that supplies extra power within a small radius."
+Ori_advanced_CanopyShields_Name:
+ Id: 64346
+ ENG: "Orion Advanced Canopy Shield"
+Ori_advanced_CanopyShields_Desc:
+ Id: 64347
+ ENG: "An improved canopy shield with higher resistance and a wide radius, for capital ships. Its power costs are enormous."
+Ori_advanced_fighter_sheaild_Name:
+ Id: 64348
+ ENG: "Orion Advanced Fighter Shield"
+Ori_advanced_fighter_sheaild_Desc:
+ Id: 64349
+ ENG: "An improved fighter shield with a decent radius that recharges quickly."
+Ori_advanced_fighter_sheald_Amplifier_Name:
+ Id: 64350
+ ENG: "Orion Advanced Fighter Shield Amplifier"
+Ori_advanced_fighter_sheald_Amplifier_Desc:
+ Id: 64351
+ ENG: "A small armoured solar collector for fighters, supplying extra power within a short radius."
+Ori_Amplifier_Name:
+ Id: 64204
+ ENG: "Orion Shield Amplifier"
+Ori_Amplifier_Desc:
+ Id: 64205
+ ENG: "An armoured solar collector that supplies extra power within a small radius."
+Ori_ArmoredShield4x4_Name:
+ Id: 64210
+ ENG: "Orion Armoured Shield 4x4"
+Ori_ArmoredShield4x4_Desc:
+ Id: 64211
+ ENG: "A large shield that gives heavy protection at a heavy power cost."
+Ori_frigate_shealds_Name:
+ Id: 64354
+ ENG: "Orion Frigate Shield"
+Ori_frigate_shealds_Desc:
+ Id: 64355
+ ENG: "A basic shield for frigates: short radius and a slow recharge."
+Ori_ORBITAL_SHEAILD_2X2_Name:
+ Id: 64290
+ ENG: "Orion Orbital Shield 2x2"
+Ori_ORBITAL_SHEAILD_2X2_Desc:
+ Id: 64291
+ ENG: "A huge shield for orbital platforms, with high resistance and a wide protection radius."
+Ori_prototype_fighter_shealds_Name:
+ Id: 64368
+ ENG: "Orion Prototype Fighter Shield"
+Ori_prototype_fighter_shealds_Desc:
+ Id: 64369
+ ENG: "A prototype fighter shield: powerful, but experimental."
+Ori_small_station_sheaild_mk1_Name:
+ Id: 64372
+ ENG: "Orion Small Station Shield Mk1"
+Ori_small_station_sheaild_mk1_Desc:
+ Id: 64373
+ ENG: "A shield for small stations, with high resistance and a wide protection radius."
+Ori_station_deflector_mk1_Name:
+ Id: 64374
+ ENG: "Orion Station Deflector Mk1"
+Ori_station_deflector_mk1_Desc:
+ Id: 64375
+ ENG: "A deflector array for stations, with high resistance and a wide protection radius."
+Ori_station_deflector_mk2_Name:
+ Id: 64376
+ ENG: "Orion Station Deflector Mk2"
+Ori_station_deflector_mk2_Desc:
+ Id: 64377
+ ENG: "An improved station deflector with higher resistance and a wide protection radius."
+Ori_transphasic_fighter_shealds_Name:
+ Id: 64382
+ ENG: "Orion Transphasic Fighter Shield"
+Ori_transphasic_fighter_shealds_Desc:
+ Id: 64383
+ ENG: "A fighter shield using transphasic technology, with high resistance and a quick recharge."
+Ori_OrdnanceLockerSmall_Name:
+ Id: 64292
+ ENG: "Orion Small Ordnance"
+Ori_OrdnanceLockerSmall_Desc:
+ Id: 64293
+ ENG: "This small ordnance pod for equipping fighters and other small craft with the ordnance needed to engage in a sustained battle"
+Ori_TorpedoBay_2x1_Name:
+ Id: 64330
+ ENG: "Orion torpedo replicator"
+Ori_TorpedoBay_2x1_Desc:
+ Id: 64331
+ ENG: "."
+Ori_TorpedoBay_3x2_Name:
+ Id: 64332
+ ENG: "Orion torpedo replicator"
+Ori_TorpedoBay_3x2_Desc:
+ Id: 64333
+ ENG: "."
+Ori_MarineBarracks2x2_Name:
+ Id: 64282
+ ENG: "Orion Small Marine Barracks"
+Ori_MarineBarracks2x2_Desc:
+ Id: 64283
+ ENG: "These cramped quarters provide enough living space for a single platoon of marines. Marines increase a ship's boarding defense and can also be used offensively if their ship has an assault shuttle. Marines receive any racial ground combat bonuses or penalties. "
+Ori_MarineBarracks6x3_Name:
+ Id: 64284
+ ENG: "Orion Large Marine Barracks"
+Ori_MarineBarracks6x3_Desc:
+ Id: 64285
+ ENG: "This barracks houses 4 Marine platoons. Marines increase a ship's boarding defense and can also be used offensively if their ship has an assault shuttle. Marines receive any racial ground combat bonuses or penalties. "
+Ori_AutoCannonHEAP_Name:
+ Id: 64214
+ ENG: "Orion Heavy Auto Cannon HEAP"
+Ori_AutoCannonHEAP_Desc:
+ Id: 64215
+ ENG: "Heavy Auto Cannon HEAP"
+Ori_DarkMatterCannon_2x2_Name:
+ Id: 64254
+ ENG: "Orion Dark Matter turret"
+Ori_DarkMatterCannon_2x2_Desc:
+ Id: 64255
+ ENG: "A Dark Matter turret. Fires in semi-rapid succession. Doesn't require ordnance or power to fire. Produces small yield explosion when destroyed."
+Ori_EMPTurret2x2_Name:
+ Id: 64256
+ ENG: "Orion EMP Turret"
+Ori_EMPTurret2x2_Desc:
+ Id: 64257
+ ENG: "A turret mounted EMP cannon weapon, useful for disabling enemy ships, provided their shields are down.\n      "
+Ori_EMPTurret3x3_Name:
+ Id: 64258
+ ENG: "Orion Twin EMP Cannons"
+Ori_EMPTurret3x3_Desc:
+ Id: 64259
+ ENG: "Twin EMP cannons mounted on a turret platform with advance cooling systems for rapid and sustained fire. Not effective against targets who's shields are still active."
+Ori_EnergyPDHeavy_Name:
+ Id: 64262
+ ENG: "Orion Heavy Energy Point Defense"
+Ori_EnergyPDHeavy_Desc:
+ Id: 64263
+ ENG: "A Single barreled, energy point defense turret. Created in mind of the constantly growing danger of bigger Torpedoes. It shoots a powerful energy projectile to instantly melt torpedo warhead upon impact."
+Ori_EnergyPDRapid_Name:
+ Id: 64264
+ ENG: "Orion Rapid-Fire Energy Point Defense"
+Ori_EnergyPDRapid_Desc:
+ Id: 64265
+ ENG: "Twin barrel Energy PD Turret designed to intercept missile swarms in hail of bullets."
+Ori_FlakAA_Cannon_Name:
+ Id: 64272
+ ENG: "Orion Flak AA Cannon"
+Ori_FlakAA_Cannon_Desc:
+ Id: 64273
+ ENG: "A Orion flak aa cannon module."
+Ori_orbital_weapons_platform_Name:
+ Id: 64356
+ ENG: "Orion Orbital Weapons Platform"
+Ori_orbital_weapons_platform_Desc:
+ Id: 64357
+ ENG: "A heavy weapons platform for orbital defence, firing explosive flak shells in a wide arc."
+Ori_phased_cannon_mk3_Name:
+ Id: 64366
+ ENG: "Orion Phased Cannon Mk3"
+Ori_phased_cannon_mk3_Desc:
+ Id: 64367
+ ENG: "A rapid-fire phased energy cannon: shorter reach than a beam, but it hits hard. A refined, later model."
+Ori_PhasorTurret3x3_Name:
+ Id: 64296
+ ENG: "Orion Heavy Phasor Array"
+Ori_PhasorTurret3x3_Desc:
+ Id: 64297
+ ENG: "Enlarged phasor array mounted on a stury robust turret with increased field of fire."
+Ori_PhotonTurret3x3_Name:
+ Id: 64298
+ ENG: "Orion Twin Photon Cannons"
+Ori_PhotonTurret3x3_Desc:
+ Id: 64299
+ ENG: "Twin photon cannons mounted on a turret platform with advance cooling systems for rapid and sustained fire."
+Ori_station_phasor_beem_mk1_Name:
+ Id: 64378
+ ENG: "Orion Orbital Phaser Beam Mk1"
+Ori_station_phasor_beem_mk1_Desc:
+ Id: 64379
+ ENG: "A phaser beam array for orbital platforms and stations: a steady beam that tracks its target and recharges quickly."
+Ori_TractorBeamTurret2x2_Name:
+ Id: 64334
+ ENG: "Orion Tractor Beam Turret"
+Ori_TractorBeamTurret2x2_Desc:
+ Id: 64335
+ ENG: "This turret-mounted tractor beam is useful for slowing fast moving ships to make them easier targets."
+Rem_ablative_armor_Large_Name:
+ Id: 64988
+ ENG: "Remnant Ablative Armour (Large)"
+Rem_ablative_armor_Large_Desc:
+ Id: 64989
+ ENG: "Plating that burns away in layers, soaking up the damage meant for the hull beneath."
+Rem_ablative_armor_Med_Name:
+ Id: 64990
+ ENG: "Remnant Ablative Armour (Medium)"
+Rem_ablative_armor_Med_Desc:
+ Id: 64991
+ ENG: "Plating that burns away in layers, soaking up the damage meant for the hull beneath."
+Rem_ablative_armor_Small_Name:
+ Id: 64992
+ ENG: "Remnant Ablative Armour (Small)"
+Rem_ablative_armor_Small_Desc:
+ Id: 64993
+ ENG: "Plating that burns away in layers, soaking up the damage meant for the hull beneath."
+Rem_Ceramic_Armor_Med_Name:
+ Id: 64834
+ ENG: "Remnant Ceramic Armour (Medium)"
+Rem_Ceramic_Armor_Med_Desc:
+ Id: 64835
+ ENG: "A new generation of ceramic plating: light, hard and able to take a lot of heat."
+Rem_Ceramic_Armor_Small_Name:
+ Id: 64836
+ ENG: "Remnant Ceramic Armour (Small)"
+Rem_Ceramic_Armor_Small_Desc:
+ Id: 64837
+ ENG: "A new generation of ceramic plating: light, hard and able to take a lot of heat."
+Rem_CompositeAlloys_Large_Name:
+ Id: 64840
+ ENG: "Remnant Composite Alloy Armour (Large)"
+Rem_CompositeAlloys_Large_Desc:
+ Id: 64841
+ ENG: "Layered alloys bonded into one plate: much stronger than steel for the same weight."
+Rem_CompositeAlloys_Med_Name:
+ Id: 64842
+ ENG: "Remnant Composite Alloy Armour (Medium)"
+Rem_CompositeAlloys_Med_Desc:
+ Id: 64843
+ ENG: "Layered alloys bonded into one plate: much stronger than steel for the same weight."
+Rem_CompositeAlloys_Small_Name:
+ Id: 64844
+ ENG: "Remnant Composite Alloy Armour (Small)"
+Rem_CompositeAlloys_Small_Desc:
+ Id: 64845
+ ENG: "Layered alloys bonded into one plate: much stronger than steel for the same weight."
+Rem_Crystal_Armor_Large_Name:
+ Id: 64848
+ ENG: "Remnant Crystal Armour (Large)"
+Rem_Crystal_Armor_Large_Desc:
+ Id: 64849
+ ENG: "Plating built from crystalline material, which spreads and turns aside the force of a hit."
+Rem_Internal_Bulkhead_Name:
+ Id: 64882
+ ENG: "Remnant Internal Bulkhead"
+Rem_Internal_Bulkhead_Desc:
+ Id: 64883
+ ENG: "Structural framing inside the hull that adds a little strength and nothing else."
+Rem_PlaSteelArmorMed_Name:
+ Id: 64924
+ ENG: "Remnant Plasteel Armour (Medium)"
+Rem_PlaSteelArmorMed_Desc:
+ Id: 64925
+ ENG: "A plastic and steel laminate: light, strong and cheap to build."
+Rem_PlaSteelArmorSmall_Name:
+ Id: 64926
+ ENG: "Remnant Plasteel Armour (Small)"
+Rem_PlaSteelArmorSmall_Desc:
+ Id: 64927
+ ENG: "A plastic and steel laminate: light, strong and cheap to build."
+Rem_SteelArmorSmall_Name:
+ Id: 64972
+ ENG: "Remnant Steel Armour (Small)"
+Rem_SteelArmorSmall_Desc:
+ Id: 64973
+ ENG: "Thick plates of forged steel: heavy and basic, but dependable."
+Rem_Bridge_Name:
+ Id: 64828
+ ENG: "Remnant Bridge"
+Rem_Bridge_Desc:
+ Id: 64829
+ ENG: "The bridge is the nerve center of a starship, providing basic sensor functionality, damage control, and life support for a moderate sized crew."
+Rem_Cockpit_Name:
+ Id: 64838
+ ENG: "Remnant Cockpit"
+Rem_Cockpit_Desc:
+ Id: 64839
+ ENG: "This cockpit has enough room for a small flight crew and their workstations.   From here, the crew can receive basic sensor data, coordinate ship repairs, and pilot the ship."
+Rem_Sickbay_Name:
+ Id: 64968
+ ENG: "Remnant Sickbay"
+Rem_Sickbay_Desc:
+ Id: 64969
+ ENG: "Troops are an investment and we should protect that investment by providing medical facilities. These sickbay facilities can be placed on stations or larger ships and will slowly heal any troops stationed there. Multiple sickbays will have cumulative results. "
+Rem_RepairDrone_Desc:
+ Id: 64965
+ ENG: "This module launches repair drones equipped with nano-repair modules. These drones will automatically target and heal nearby vessels, but they WONT heal ship that launched them. When their nanite supply is exhausted, the drones will deactivate. It is recommended to pair these modules with ordnance fabricators."
+Rem_WarpEngine_1x1_Name:
+ Id: 64984
+ ENG: "Remnant Small Warp Engine"
+Rem_WarpEngine_1x1_Desc:
+ Id: 64985
+ ENG: "This warp engine provides twice the benefit of a normal engine for warp purposes, but only half the thrust of a normal engine at sublight speeds. "
+Rem_WarpEngine_3x3_Name:
+ Id: 64986
+ ENG: "Remnant Capital Warp Engine"
+Rem_WarpEngine_3x3_Desc:
+ Id: 64987
+ ENG: "A ship that requires more strategic mobility than tactical mobility would do well to install this massive warp engine. "
+Rem_TroopAssaultBay_Name:
+ Id: 64980
+ ENG: "Remnant Assault Shuttle Bay"
+Rem_TroopAssaultBay_Desc:
+ Id: 64981
+ ENG: "This hangar bay will launch an assault shuttle capable of performing a ship-to-ship boarding action. A ship that launches an assault shuttle will have its Boarding Defense lowered by the power of the troops leaving the ship for the assault. Only one shuttle per bay may be launched at a time.  "
+Rem_IonCannon1x2_Name:
+ Id: 64884
+ ENG: "Remnant Light Ionized Beam"
+Rem_IonCannon1x2_Desc:
+ Id: 64885
+ ENG: "Light and small weapon mount that produces a special beam that siphons targets shield, after shield colapses it lowers enemy ship energy reserves."
+Rem_IonCannon1x3_Name:
+ Id: 64886
+ ENG: "Remnant Ion Cannon"
+Rem_IonCannon1x3_Desc:
+ Id: 64887
+ ENG: "This piece of ancient hardware mimics modern designs for planet-based Ion Cannons, except that it is incredibly minitaturized. These specifications were obviously copied from an advanced race."
+Rem_SiphonBeam2x3_Name:
+ Id: 64970
+ ENG: "Remnant Heavy Siphon Beam"
+Rem_SiphonBeam2x3_Desc:
+ Id: 64971
+ ENG: "This siphon beam rapidly draws power from enemy shields to replenish our own power stores."
+Rem_ThalaronBeam2x3_Name:
+ Id: 64976
+ ENG: "Remnant Thalaron Blaster"
+Rem_ThalaronBeam2x3_Desc:
+ Id: 64977
+ ENG: "Although almost useless against shielded targets, this weapon will strip a starship's boarding defenses by killing troops and crew, having an approximately 3 point of defense stripped per second. The effect on Mechanical Boarding Defense is only 10%"
+Rem_ConventionalTorpedo_Name:
+ Id: 64846
+ ENG: "Remnant Conventional Torpedo Tube"
+Rem_ConventionalTorpedo_Desc:
+ Id: 64847
+ ENG: "This torpedo tube launches slow-moving but devastating torpedos packed to the hilt with explosives.  They require substantial ordnance to fire and can be intercepted by point defense weapons."
+Rem_torpedo_BARAGE_Name:
+ Id: 64998
+ ENG: "Remnant Torpedo Barrage Launcher"
+Rem_torpedo_BARAGE_Desc:
+ Id: 64999
+ ENG: "A launcher that fires a heavy salvo of torpedoes in one volley."
+Rem_BosonTransmiter_Name:
+ Id: 64826
+ ENG: "Remnant Boson Transmiter."
+Rem_BosonTransmiter_Desc:
+ Id: 64827
+ ENG: "This small device will transmit power across limited area in wireless faction."
+Rem_warpcore_3x3_Name:
+ Id: 65000
+ ENG: "Remnant Warp Core 3x3"
+Rem_warpcore_3x3_Desc:
+ Id: 65001
+ ENG: "A warp core reactor that mixes deuterium and antimatter for large amounts of power. This is the 3x3 size."
+Rem_warpcore_6x6_Name:
+ Id: 65002
+ ENG: "Remnant Warp Core 6x6"
+Rem_warpcore_6x6_Desc:
+ Id: 65003
+ ENG: "A warp core reactor that mixes deuterium and antimatter for large amounts of power. This is the 6x6 size."
+Rem_Sensor1x2_Name:
+ Id: 64966
+ ENG: "Remnant Small Sensor"
+Rem_Sensor1x2_Desc:
+ Id: 64967
+ ENG: "Information in war is most crucial, with that mindset long range sensors were developed. Equiping a ship with a sensor module increases its detection range significantly."
+Rem_SubspaceSensors_Name:
+ Id: 64974
+ ENG: "Remnant Subspace Sensors"
+Rem_SubspaceSensors_Desc:
+ Id: 64975
+ ENG: "Ships equipped with a subspace scanning module have a substantially increased sensor range. Only a ship's best sensor bonus will apply."
+Rem_advanced_CanopyShields_Name:
+ Id: 64994
+ ENG: "Remnant Advanced Canopy Shield"
+Rem_advanced_CanopyShields_Desc:
+ Id: 64995
+ ENG: "An improved canopy shield with higher resistance and a wide radius, for capital ships. Its power costs are enormous."
+Rem_CanopyShield_Name:
+ Id: 64832
+ ENG: "Remnant Canopy Shield"
+Rem_CanopyShield_Desc:
+ Id: 64833
+ ENG: "A huge shield with high resistance and a wide protection radius, ideal for capital ships. Its power costs are enormous."
+Rem_station_deflector_mk2_Name:
+ Id: 64996
+ ENG: "Remnant Station Deflector Mk2"
+Rem_station_deflector_mk2_Desc:
+ Id: 64997
+ ENG: "An improved station deflector with higher resistance and a wide protection radius."
+Rem_Warp_Inhibitor_Name:
+ Id: 64982
+ ENG: "Remnant Warp Inhibitor"
+Rem_Warp_Inhibitor_Desc:
+ Id: 64983
+ ENG: "A Remnant warp inhibitor module."
+Rem_ArmoredMissile_Desc:
+ Id: 64825
+ ENG: "Heavily armored missile silo with extreme range but with extreme weight, best suited for defensive orbital structures."
+Rem_LRMmk2_Name:
+ Id: 64888
+ ENG: "Remnant Dual Missile Turret"
+Rem_LRMmk2_Desc:
+ Id: 64889
+ ENG: "This turret can shoot two bigger highly maneuverable missiles at high speeds that can evade and overwhelm PD systems."
+Rem_PhasorTurret3x3_Name:
+ Id: 64918
+ ENG: "Remnant Heavy Phasor Array"
+Rem_PhasorTurret3x3_Desc:
+ Id: 64919
+ ENG: "Enlarged phasor array mounted on a stury robust turret with increased field of fire."
+Rem_PlasmaThrower_Name:
+ Id: 64928
+ ENG: "Remnant Plasma Thrower"
+Rem_PlasmaThrower_Desc:
+ Id: 64929
+ ENG: "This weapon is best used at low speeds and close ranges. Higher speeds cause the plasma to disperse ineffectively, and the weapon is simply useless at range. But up close, it is devastating.\n      "
+Rem_TractorBeamTurret2x2_Name:
+ Id: 64978
+ ENG: "Remnant Tractor Beam Turret"
+Rem_TractorBeamTurret2x2_Desc:
+ Id: 64979
+ ENG: "This turret-mounted tractor beam is useful for slowing fast moving ships to make them easier targets."

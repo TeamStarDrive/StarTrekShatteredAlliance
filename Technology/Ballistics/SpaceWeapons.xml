@@ -21,7 +21,35 @@
       <ModuleUID>OrdnanceLocker</ModuleUID>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Rem_OrdnanceLocker</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Drg_OrdnanceLocker</ModuleUID>
+      <Type>Draug</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_OrdnanceLocker</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>OrdnanceLockerSmall</ModuleUID>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Rem_OrdnanceLockerSmall</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Drg_OrdnanceLockerSmall</ModuleUID>
+      <Type>Draug</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_OrdnanceLockerSmall</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_OrdnanceLockerSmall</ModuleUID>
+      <Type>Corsair</Type>
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>HVVulcanCannon</ModuleUID>

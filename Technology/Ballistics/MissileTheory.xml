@@ -22,7 +22,23 @@
       <ModuleUID>RocketLauncher</ModuleUID>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Drg_RocketLauncher</ModuleUID>
+      <Type>Draug</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_RocketLauncher</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>MissileLauncher1x3</ModuleUID>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_MissileLauncher1x3</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_MissileLauncher1x3</ModuleUID>
+      <Type>Corsair</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

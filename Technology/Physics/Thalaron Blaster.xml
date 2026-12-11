@@ -11,6 +11,14 @@
     <UnlockedMod>
       <ModuleUID>ThalaronBeam2x3</ModuleUID>
     </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Rem_ThalaronBeam2x3</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_ThalaronBeam2x3</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />
   <BonusUnlocked />

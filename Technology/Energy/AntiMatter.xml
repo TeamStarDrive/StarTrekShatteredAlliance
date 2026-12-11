@@ -20,7 +20,23 @@
       <ModuleUID>AntiMatterReactor</ModuleUID>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Rem_AntiMatterReactor</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Drg_AntiMatterReactor</ModuleUID>
+      <Type>Draug</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_AntiMatterReactor</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>small_antimatter_reactor</ModuleUID>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_small_antimatter_reactor</ModuleUID>
+      <Type>Corsair</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

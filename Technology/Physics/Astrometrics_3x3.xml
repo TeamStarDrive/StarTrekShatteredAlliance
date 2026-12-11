@@ -11,6 +11,10 @@
     <UnlockedMod>
       <ModuleUID>Astrometrics_3x3</ModuleUID>
     </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_Astrometrics_3x3</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />
   <BonusUnlocked>

@@ -21,11 +21,23 @@
       <Type>Corsair</Type>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Cors_Fighter_Shield</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>Fighter_Shield</ModuleUID>
       <Type>Draug</Type>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Drg_Fighter_Shield</ModuleUID>
+      <Type>Draug</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>Fighter_Shield</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Rem_Fighter_Shield</ModuleUID>
       <Type>Remnant</Type>
     </UnlockedMod>
     <UnlockedMod>

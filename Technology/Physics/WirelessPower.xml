@@ -15,6 +15,22 @@
     <UnlockedMod>
       <ModuleUID>BosonTransmiter</ModuleUID>
     </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Rem_BosonTransmiter</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Drg_BosonTransmiter</ModuleUID>
+      <Type>Draug</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_BosonTransmiter</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_BosonTransmiter</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />
   <BonusUnlocked />

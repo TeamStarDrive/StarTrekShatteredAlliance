@@ -15,6 +15,10 @@
     <UnlockedMod>
       <ModuleUID>Aegis</ModuleUID>
     </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Rem_Aegis</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
 
   </ModulesUnlocked>
   <BuildingsUnlocked />

@@ -81,6 +81,10 @@
       <Type>Corsair</Type>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Ori_Organic_Bioplates_Med</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>Organic_Bioplates_Med</ModuleUID>
       <Type>Draug</Type>
     </UnlockedMod>

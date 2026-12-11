@@ -16,6 +16,14 @@
       <ModuleUID>EnergyPDHeavy</ModuleUID>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Rem_EnergyPDHeavy</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_EnergyPDHeavy</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>FlakAA Cannon</ModuleUID>
     </UnlockedMod>
   </ModulesUnlocked>

@@ -15,6 +15,10 @@
     <UnlockedMod>
       <ModuleUID>LRMmk3</ModuleUID>
     </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Rem_LRMmk3</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />
   <BonusUnlocked />

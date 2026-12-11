@@ -10,6 +10,10 @@
     <UnlockedMod>
       <ModuleUID>AutoCannonHEAP</ModuleUID>
     </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_AutoCannonHEAP</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />
   <BonusUnlocked />

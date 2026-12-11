@@ -19,7 +19,23 @@
       <ModuleUID>FuelCellSmallArmored</ModuleUID>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Drg_FuelCellSmallArmored</ModuleUID>
+      <Type>Draug</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_FuelCellSmallArmored</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>FuelCellMediumArmored</ModuleUID>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Drg_FuelCellMediumArmored</ModuleUID>
+      <Type>Draug</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_FuelCellMediumArmored</ModuleUID>
+      <Type>Corsair</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

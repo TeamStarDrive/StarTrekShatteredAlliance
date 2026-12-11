@@ -15,6 +15,14 @@
     <UnlockedMod>
       <ModuleUID>DisruptorTurret4x4</ModuleUID>
     </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Drg_DisruptorTurret4x4</ModuleUID>
+      <Type>Draug</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_DisruptorTurret4x4</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />
   <BonusUnlocked />

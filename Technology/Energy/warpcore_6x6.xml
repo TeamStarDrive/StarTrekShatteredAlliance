@@ -17,11 +17,19 @@
       <Type>Corsair</Type>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Ori_warpcore_6x6</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>warpcore_6x6</ModuleUID>
       <Type>Draug</Type>
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>warpcore_6x6</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Rem_warpcore_6x6</ModuleUID>
       <Type>Remnant</Type>
     </UnlockedMod>
     <UnlockedMod>

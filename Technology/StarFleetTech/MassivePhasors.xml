@@ -17,6 +17,18 @@
       <Type>fed</Type>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Rem_PhasorTurret2x2</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Drg_PhasorTurret2x2</ModuleUID>
+      <Type>Draug</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_PhasorTurret2x2</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>Bor_PhasorTurret2x2</ModuleUID>
       <Type>FreeBorg</Type>
     </UnlockedMod>

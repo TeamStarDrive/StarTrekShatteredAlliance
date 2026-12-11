@@ -18,6 +18,14 @@
     <UnlockedMod>
       <ModuleUID>PhotonTurret3x3</ModuleUID>
     </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_PhotonTurret3x3</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_PhotonTurret3x3</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />
   <BonusUnlocked />

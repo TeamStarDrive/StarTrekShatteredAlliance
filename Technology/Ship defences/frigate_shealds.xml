@@ -21,6 +21,10 @@
       <Type>Corsair</Type>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Ori_frigate_shealds</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>frigate_shealds</ModuleUID>
       <Type>Draug</Type>
     </UnlockedMod>

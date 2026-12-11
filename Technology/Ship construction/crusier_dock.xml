@@ -10,6 +10,10 @@
     <UnlockedMod>
       <ModuleUID>crusier_dock</ModuleUID>
     </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_crusier_dock</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />
   <BonusUnlocked />

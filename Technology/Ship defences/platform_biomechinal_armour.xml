@@ -18,11 +18,19 @@
       <Type>Corsair</Type>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Ori_ablative_armor_Large</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>ablative_armor_Large</ModuleUID>
       <Type>Draug</Type>
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>ablative_armor_Large</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Rem_ablative_armor_Large</ModuleUID>
       <Type>Remnant</Type>
     </UnlockedMod>
     <UnlockedMod>
@@ -86,6 +94,10 @@
 	  <Type>Remnant</Type>
 	</UnlockedMod>
 	<UnlockedMod>
+	  <ModuleUID>Rem_ablative_armor_Med</ModuleUID>
+	  <Type>Remnant</Type>
+	</UnlockedMod>
+	<UnlockedMod>
 	  <ModuleUID>ablative_armor_Med</ModuleUID>
 	  <Type>Terran</Type>
 	</UnlockedMod>
@@ -138,11 +150,19 @@
 	  <Type>Corsair</Type>
 	</UnlockedMod>
 	<UnlockedMod>
+	  <ModuleUID>Ori_ablative_armor_Small</ModuleUID>
+	  <Type>Corsair</Type>
+	</UnlockedMod>
+	<UnlockedMod>
 	  <ModuleUID>ablative_armor_Small</ModuleUID>
 	  <Type>Draug</Type>
 	</UnlockedMod>
 	<UnlockedMod>
 	  <ModuleUID>ablative_armor_Small</ModuleUID>
+	  <Type>Remnant</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>Rem_ablative_armor_Small</ModuleUID>
 	  <Type>Remnant</Type>
 	</UnlockedMod>
 	<UnlockedMod>

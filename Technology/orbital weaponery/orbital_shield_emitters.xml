@@ -21,6 +21,10 @@
       <Type>Corsair</Type>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Ori_ORBITAL_SHEAILD_2X2</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>ORBITAL_SHEAILD_2X2</ModuleUID>
       <Type>Draug</Type>
     </UnlockedMod>

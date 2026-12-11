@@ -64,6 +64,10 @@
       <Type>Vulfen</Type>
     </UnlockedMod>
 	<UnlockedMod>
+	  <ModuleUID>Ori_particalPhasor_beam_mk4</ModuleUID>
+	  <Type>Corsair</Type>
+	</UnlockedMod>
+	<UnlockedMod>
       <ModuleUID>particalPhasor_beam_mk3</ModuleUID>
       <Type>Cordrazine</Type>
     </UnlockedMod>

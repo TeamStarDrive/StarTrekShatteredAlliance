@@ -16,7 +16,27 @@
       <ModuleUID>TractorBeamTurret2x2</ModuleUID>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Rem_TractorBeamTurret2x2</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Drg_TractorBeamTurret2x2</ModuleUID>
+      <Type>Draug</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_TractorBeamTurret2x2</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_TractorBeamTurret2x2</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>TractorBeam2x3</ModuleUID>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Drg_TractorBeam2x3</ModuleUID>
+      <Type>Draug</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

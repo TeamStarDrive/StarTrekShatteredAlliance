@@ -6,16 +6,16 @@
   <StartingShip>S8472 Tendril mk1</StartingShip>
   <StartingScout>S8472 Scout mk1</StartingScout>
   <PrototypeShip>S8472 Harvester mk1</PrototypeShip>
-  <DefaultSmallTransport>Small Transport</DefaultSmallTransport>
-  <DefaultTroopShip>Human Troop</DefaultTroopShip>
-  <DefaultColonyShip>Colony Ship</DefaultColonyShip>
-  <DefaultConstructor>Terran Constructor</DefaultConstructor>
+  <DefaultSmallTransport>S8472 Small Transport mk1</DefaultSmallTransport>
+  <DefaultTroopShip>S8472 Troop Ship</DefaultTroopShip>
+  <DefaultColonyShip>S8472 Colony Ship</DefaultColonyShip>
+  <DefaultConstructor>S8472 Constructor</DefaultConstructor>
   <DefaultAssaultShuttle>Terran Assault Shuttle</DefaultAssaultShuttle>
-  <DefaultSupplyShuttle>Terran-Supply</DefaultSupplyShuttle>
+  <DefaultSupplyShuttle>S8472 Supply Shuttle</DefaultSupplyShuttle>
   <DefaultResearchStation>Basic Research Station</DefaultResearchStation>
-  <DefaultMiningShip>basic mining ship mk1</DefaultMiningShip>
-  <DefaultMiningStation>Basic Mining Station</DefaultMiningStation>
-  <DefaultSalvageShip>Terran salvage ship</DefaultSalvageShip>
+  <DefaultMiningShip>S8472 Mining Ship</DefaultMiningShip>
+  <DefaultMiningStation>S8472 Basic Mining Station</DefaultMiningStation>
+  <DefaultSalvageShip>S8472 Salvage Ship</DefaultSalvageShip>
   <ThrustColor0R>255</ThrustColor0R>
   <ThrustColor0G>170</ThrustColor0G>
   <ThrustColor0B>50</ThrustColor0B>
@@ -68,9 +68,9 @@
     <HomeSystemName>Undine Prime </HomeSystemName>
     <HomeworldName>The Apex</HomeworldName>
     <FlagIndex>8</FlagIndex>
-    <R>130</R>
-    <G>130</G>
-    <B>0</B>
+    <R>176</R>
+    <G>122</G>
+    <B>46</B>
     <TraitSets> <!-- Savage 2, Reflexes 2, Eagle Eyed 2, Skilled Engineers 2, Smart 3, Naval Tradition 2, Militaristic 2, Efficient Metabolism 2, Oceanic Homeworld 1, Prototype Flagship 2, Repulsive -2, Less Fertile -3 = 15 -->
       <TraitSet>
         <TraitOptions>

@@ -12,6 +12,10 @@
       <Type>fed</Type>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Rem_PhasorTurret4x4</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>Bor_PhasorTurret4x4</ModuleUID>
       <Type>FreeBorg</Type>
     </UnlockedMod>

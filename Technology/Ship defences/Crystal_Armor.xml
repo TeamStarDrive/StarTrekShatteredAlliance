@@ -21,11 +21,19 @@
       <Type>Corsair</Type>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Ori_Crystal_Armor_Small</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>Crystal_Armor_Small</ModuleUID>
       <Type>Draug</Type>
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>Crystal_Armor_Small</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Rem_Crystal_Armor_Small</ModuleUID>
       <Type>Remnant</Type>
     </UnlockedMod>
     <UnlockedMod>
@@ -77,11 +85,19 @@
       <Type>Corsair</Type>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Ori_Crystal_Armor_Med</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>Crystal_Armor_Med</ModuleUID>
       <Type>Draug</Type>
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>Crystal_Armor_Med</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Rem_Crystal_Armor_Med</ModuleUID>
       <Type>Remnant</Type>
     </UnlockedMod>
     <UnlockedMod>
@@ -133,11 +149,19 @@
       <Type>Corsair</Type>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Ori_Crystal_Armor_Large</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>Crystal_Armor_Large</ModuleUID>
       <Type>Draug</Type>
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>Crystal_Armor_Large</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Rem_Crystal_Armor_Large</ModuleUID>
       <Type>Remnant</Type>
     </UnlockedMod>
     <UnlockedMod>

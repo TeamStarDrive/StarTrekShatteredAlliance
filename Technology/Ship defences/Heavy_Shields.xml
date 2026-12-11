@@ -27,7 +27,15 @@
       <Type>Corsair</Type>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Cors_Shield_10KW</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>Shield_10KW</ModuleUID>
+      <Type>Draug</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Drg_Shield_10KW</ModuleUID>
       <Type>Draug</Type>
     </UnlockedMod>
     <UnlockedMod>

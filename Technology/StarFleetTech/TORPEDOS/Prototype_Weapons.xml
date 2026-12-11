@@ -32,6 +32,14 @@
       <Type>Vulfen</Type>
     </UnlockedMod>
 	<UnlockedMod>
+	  <ModuleUID>Rem_torpedo_BARAGE</ModuleUID>
+	  <Type>Remnant</Type>
+	</UnlockedMod>
+	<UnlockedMod>
+	  <ModuleUID>Ori_torpedo_BARAGE</ModuleUID>
+	  <Type>Corsair</Type>
+	</UnlockedMod>
+	<UnlockedMod>
       <ModuleUID>torpedo_BARAGE</ModuleUID>
       <Type>Cordrazine</Type>
     </UnlockedMod>

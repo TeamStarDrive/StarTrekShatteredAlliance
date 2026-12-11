@@ -24,19 +24,59 @@
       <ModuleUID>NuclearReactorSmall</ModuleUID>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Drg_NuclearReactorSmall</ModuleUID>
+      <Type>Draug</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_NuclearReactorSmall</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_NuclearReactorSmall</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>NuclearReactorMed</ModuleUID>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Drg_NuclearReactorMed</ModuleUID>
+      <Type>Draug</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_NuclearReactorMed</ModuleUID>
+      <Type>Corsair</Type>
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>BasicFuelCell</ModuleUID>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Ori_BasicFuelCell</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_BasicFuelCell</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>MediumFuelCell</ModuleUID>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Drg_MediumFuelCell</ModuleUID>
+      <Type>Draug</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_MediumFuelCell</ModuleUID>
+      <Type>Corsair</Type>
     </UnlockedMod>
       <UnlockedMod>
       <ModuleUID>Beam1x2</ModuleUID>
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>BlueLaser1x2</ModuleUID>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_BlueLaser1x2</ModuleUID>
+      <Type>Corsair</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

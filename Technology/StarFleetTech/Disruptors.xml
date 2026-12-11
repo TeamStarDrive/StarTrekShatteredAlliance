@@ -22,7 +22,15 @@
       <ModuleUID>DisruptorTurret2x2</ModuleUID>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Cors_DisruptorTurret2x2</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>DisruptorTurret3x3</ModuleUID>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_DisruptorTurret3x3</ModuleUID>
+      <Type>Corsair</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

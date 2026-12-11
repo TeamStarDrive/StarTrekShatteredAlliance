@@ -16,6 +16,10 @@
     <UnlockedMod>
       <ModuleUID>LRMmk2</ModuleUID>
     </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Rem_LRMmk2</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />
   <BonusUnlocked />

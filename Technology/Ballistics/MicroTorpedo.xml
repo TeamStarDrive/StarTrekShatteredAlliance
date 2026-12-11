@@ -15,6 +15,10 @@
     <UnlockedMod>
       <ModuleUID>MicroTorpedo</ModuleUID>
     </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_MicroTorpedo</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />
   <BonusUnlocked />

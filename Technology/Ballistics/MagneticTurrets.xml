@@ -17,6 +17,10 @@
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>MagneticTurret_2x2</ModuleUID>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_MagneticTurret_2x2</ModuleUID>
+      <Type>Corsair</Type>
     </UnlockedMod> 
   </ModulesUnlocked>
   <BuildingsUnlocked />

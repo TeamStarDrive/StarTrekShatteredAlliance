@@ -18,6 +18,14 @@
       <ModuleUID>PlasmaThrower</ModuleUID>
     </UnlockedMod>
     <UnlockedMod>
+      <ModuleUID>Rem_PlasmaThrower</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Drg_PlasmaThrower</ModuleUID>
+      <Type>Draug</Type>
+    </UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>PlasmaCannon</ModuleUID>
     </UnlockedMod>
 

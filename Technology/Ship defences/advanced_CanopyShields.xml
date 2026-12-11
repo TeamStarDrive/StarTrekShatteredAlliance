@@ -17,11 +17,19 @@
         <Type>Corsair</Type>
       </UnlockedMod>
       <UnlockedMod>
+        <ModuleUID>Ori_advanced_CanopyShields</ModuleUID>
+        <Type>Corsair</Type>
+      </UnlockedMod>
+      <UnlockedMod>
         <ModuleUID>advanced_CanopyShields</ModuleUID>
         <Type>Draug</Type>
       </UnlockedMod>
       <UnlockedMod>
         <ModuleUID>advanced_CanopyShields</ModuleUID>
+        <Type>Remnant</Type>
+      </UnlockedMod>
+      <UnlockedMod>
+        <ModuleUID>Rem_advanced_CanopyShields</ModuleUID>
         <Type>Remnant</Type>
       </UnlockedMod>
       <UnlockedMod>

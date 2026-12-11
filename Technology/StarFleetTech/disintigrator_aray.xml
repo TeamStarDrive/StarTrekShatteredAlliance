@@ -10,6 +10,14 @@
     <UnlockedMod>
       <ModuleUID>DisintegratorArray</ModuleUID>
     </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Rem_DisintegratorArray</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Drg_DisintegratorArray</ModuleUID>
+      <Type>Draug</Type>
+    </UnlockedMod>
   
     <UnlockedMod>
       <ModuleUID>IG_MesonGun</ModuleUID>

@@ -16,6 +16,10 @@
       <UnlockedMod>
       <ModuleUID>TorpedoBay_2x1</ModuleUID>
     </UnlockedMod>
+      <UnlockedMod>
+        <ModuleUID>Ori_TorpedoBay_2x1</ModuleUID>
+        <Type>Corsair</Type>
+      </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />
   <BonusUnlocked />

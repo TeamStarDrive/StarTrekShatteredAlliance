@@ -15,6 +15,14 @@
     <UnlockedMod>
       <ModuleUID>FusionTurret2x2</ModuleUID>
     </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Rem_FusionTurret2x2</ModuleUID>
+      <Type>Remnant</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Cors_FusionTurret2x2</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
         <UnlockedMod>
       <ModuleUID>FusionTurret3x3</ModuleUID>
     </UnlockedMod>
