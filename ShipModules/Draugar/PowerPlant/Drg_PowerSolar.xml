@@ -10,7 +10,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>PowerPlant</ModuleType>
-  <Name>Draug Solar Panel</Name>
+  <Name>Draugar Solar Panel</Name>
   <Restrictions>O</Restrictions>
   <UID>Drg_PowerSolar</UID> 
   <Version>2</Version>
@@ -20,14 +20,13 @@
   <Mass>5</Mass>
   <HealthMax>600</HealthMax>
   
-  <Description>Solar Panels can be placed on the outside of a ship to provide additional power. Whilst their output is minimal compared to a Nuclear Reactor, they do not explode.
-  </Description>
+  <Description>Solar Panels can be placed on the outside of a ship to provide additional power. Whilst their output is minimal compared to a Nuclear Reactor, they do not explode.</Description>
   
   
   <PowerDraw>0</PowerDraw>
 
-  <NameIndex>64714</NameIndex>
-  <DescriptionIndex>64715</DescriptionIndex>
+  <NameIndex>42076</NameIndex>
+  <DescriptionIndex>42077</DescriptionIndex>
 
   <!-- for PowerPlant Items -->
   

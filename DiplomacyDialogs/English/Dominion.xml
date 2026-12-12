@@ -2,100 +2,100 @@
   <Dialogs>
     <DialogLine>
       <DialogType>First Contact</DialogType>
-      <Friendly>We, the illuminated, the wise and powerful Cordrazine, do greet you.  No, I'm back here! With the eye. Yes. We do wisely and powerfully greet you! </Friendly>
-      <Neutral>Behold! We, the most wise and beautiful Cordrazine do greet you. No, I'm back here! With the eye! Yes. We do wisely and powerfully greet you! </Neutral>
-      <Hostile>Behold! We are the mighty and powerful and wise and so on Cordrazine! And we -- HEY! Owlwoks! Pay attention! Ahem. Watch yourselves, SING! We aren't to be trifled with. </Hostile>
+      <Friendly>Greetings, SING. We are the Dominion, and we speak for the Founders. It is a pleasure to meet you. We believe our two peoples can come to a very profitable understanding.</Friendly>
+      <Neutral>We are the Dominion, SING. The Founders have taken note of you. Be assured that order and cooperation are rewarded, and disorder is not.</Neutral>
+      <Hostile>We are the Dominion, SING. You stand in a place the Founders consider theirs. Choose your next words with great care.</Hostile>
     </DialogLine>
     <DialogLine>
       <DialogType>Colonized Warning</DialogType>
-      <Friendly>.....Master says to please not colonize in our systems or he will be very sad! You wouldn't like master when he is sad... </Friendly>
-      <Neutral>.....Master says to please not colonize in our systems or he will be very angry! You wouldn't like master when he is angry... </Neutral>
-      <Hostile>Behold! I am brilliant! And you have colonized in one of my systems. Are you such a fool as to think you can challenge MEEEEE? </Hostile>
+      <Friendly>SING, a minor matter. You have colonized a system the Founders have marked as ours. Please withdraw and we will say no more about it.</Friendly>
+      <Neutral>You have colonized a system within the domain of the Dominion. The Founders do not approve. We suggest you reconsider.</Neutral>
+      <Hostile>You have planted a colony in Dominion space. Do you truly believe the Founders will allow it? It is a mistake you will not make twice.</Hostile>
     </DialogLine>
     <DialogLine>
       <DialogType>Aggression Warning</DialogType>
-      <Friendly>...Master was confused when you fired on his ships! He thinks that maybe you had a problem with your weapons? You should check your weapons.... </Friendly>
-      <Neutral>....HOOOO!!! Master is angry!!! Why did you attack his ships? Oh we don't like it when Master is angry..... </Neutral>
-      <Hostile>Behold! Look at how beautiful I am! You attacked something as beautiful as me! I am hurt! And angry. Very, very Angry.</Hostile>
+      <Friendly>Your ships fired on ours, SING. The Founders were puzzled. We prefer to believe it was a mistake. Please assure us that it was.</Friendly>
+      <Neutral>You have attacked Dominion ships. The Founders take such matters very seriously. Do not repeat it.</Neutral>
+      <Hostile>You attack the Dominion? The Jem'Hadar do not forget, SING, and they do not forgive. This will cost you dearly.</Hostile>
     </DialogLine>
     <DialogLine>
       <DialogType>Warning Ships</DialogType>
-      <Friendly>...Hello, SING! Master says please to remove your ships from our space!.... </Friendly>
-      <Neutral>...Master says to tell the PLURAL to take their ships out of our space right now, OK?...</Neutral>
-      <Hostile>...Master says "tell the PLURAL to take those pieces of junk that they call spaceships and to remove them from our space right away or else", so you had better listen up! </Hostile>
+      <Friendly>Hello, SING. A small request: the Founders would prefer that your ships leave Dominion space. We would be most grateful.</Friendly>
+      <Neutral>SING, your ships are in Dominion space. The Founders ask that they be withdrawn at once.</Neutral>
+      <Hostile>Your ships are in Dominion space. The Founders do not tolerate intrusions. Withdraw them now, or the Jem'Hadar will withdraw them for you.</Hostile>
     </DialogLine>
     <DialogLine>
       <DialogType>Warning Ships then Colonized</DialogType>
-      <Friendly>...HOO! You didn't listen to Master! He SAID to stay out of our systems and now you colonized one? He is going to be ANGRY! </Friendly>
-      <Neutral>Behold! I smell wonderful, don't I? Wait, why did we contact you again? OWLWOKS!! Wake up!  Ah yes. We contacted you because we are angry that you have colonized TARSYS even after we warned you to stay out. We're just saying. </Neutral>
-      <Hostile>Behold! I smell wonderful, don't I? Wait, why did we contact you again? OWLWOKS!! Wake up!  Ah yes. You PLURAL are so disgusting, aren't you? And you colonized in TARSYS! We are very unhappy about this. </Hostile>
+      <Friendly>The Founders were clear, SING, and yet you have colonized in our systems. They are most displeased. I would not like to be in your place.</Friendly>
+      <Neutral>The Founders asked you to stay out of our systems, and yet you have colonized TARSYS. This cannot be tolerated. Withdraw, or face the consequences.</Neutral>
+      <Hostile>You ignored the Founders' warning and colonized TARSYS. Do you take the Dominion for fools? The Jem'Hadar are ready.</Hostile>
     </DialogLine>
     <DialogLine>
       <DialogType>Warning Colonized then Ships</DialogType>
-      <Friendly>...HOO! You didn't listen to Master! He SAID to stay out of our systems and now your ships are flying here and there! He is going to be ANGRY! </Friendly>
-      <Neutral>Behold! I smell wonderful, don't I? Wait, why did we contact you again? OWLWOKS!! Wake up!  Ah yes. We contacted you because we are angry that you are acting like you own the TARSYS system. Get out or things are going to go badly for you! </Neutral>
-      <Hostile>Behold! I smell wonderful, don't I? Wait, why did we contact you again? OWLWOKS!! Wake up!  Ah yes. You PLURAL are so disgusting, aren't you? And you colonized in the TARSYS system, which is ours! We are very unhappy about this. </Hostile>
+      <Friendly>The Founders were clear, SING, and yet you colonize in our systems and now send your ships among them. They are most displeased. I would not like to be in your place.</Friendly>
+      <Neutral>You have colonized TARSYS and now your ships linger there as if it were yours. It is not. Withdraw, or face the consequences.</Neutral>
+      <Hostile>You colonized TARSYS, which is Dominion space, and now you hold it with warships. The Jem'Hadar are ready, and eager.</Hostile>
     </DialogLine>
     <DialogLine>
       <DialogType>Declare War</DialogType>
-      <misc1>Greetings disgusting SING. We regret to inform you that your stench is overwhelming, and as a result we intend to remove your fetid race from the galaxy. Goodbye! </misc1>
-      <misc2>......HOOOOOO!! WAR WAR WAR WAR WAR War war war war.......</misc2>>
+      <misc1>SING, the Founders have decided that PLURAL are a threat to order, and a threat must be removed. The Jem'Hadar have been sent. Victory is life.</misc1>
+      <misc2>You were offered cooperation and you refused it. Now nothing will be offered. The Dominion is at war with you. Surrender would be wise, but we do not expect it.</misc2>>
     </DialogLine>
     <DialogLine>
       <DialogType>Dunno_Anybody</DialogType>
-      <Default>Ah! There are even more races out there who can admire our beauty and elegance? We are glad to hear it. Sadly, we do not know any of them. </Default>
+      <Default>Are there other peoples out there whom the Dominion might bring to order? How promising. Sadly, we have not yet met any.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Greeting</DialogType>
-      <Friendly>Behold! Isn't my shell beautiful? What can I do for you, friend?</Friendly>
-      <Neutral>....Master is busy right now. How can Owlwoks help the SING? </Neutral>
-      <Hostile>....Master said that he does not like the PLURAL. We don't like the PLURAL! What do you want!??.... </Hostile>
+      <Friendly>Welcome, SING! It is always a pleasure. What can the Dominion do for you?</Friendly>
+      <Neutral>The Founders are busy. What do PLURAL wish to discuss?</Neutral>
+      <Hostile>The Founders have no fondness for PLURAL. State your business and do not waste our time.</Hostile>
     </DialogLine>
     <DialogLine>
       <DialogType>Racial_Inquiry_1</DialogType>
-      <Default>You guys are so cute and fuzzy!</Default>
+      <Default>Your people seem to care nothing for basic courtesy. Why are you so loyal to your masters?</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Racial_Response_1</DialogType>
-      <Default>Wait, what? No! These Owlwoks are just our slaves! And they're so hideous! Not like me. I really am beautiful, aren't I?</Default>
+      <Default>Loyalty? It is not loyalty, it is understanding. The Founders created us and we exist to serve them. It is simply the natural order of things.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>AboutUS</DialogType>
-      <DL_Agg>Well I suppose you would want to know about your betters, wouldn't you? Very well. We are beautiful creatures, we Cordrazine. Irresistable, really. </DL_Agg>
-      <DL_Hon>Very well. Do PLURAL have the notion of Honor? We certainly do. It means to always respect that which is beautiful, like ourselves. </DL_Hon>
-      <DL_Pac>We Cordrazine are a pacifist people. Why fight your enemies when you can just mesmerize them with beauty anyway? </DL_Pac>
-      <DL_Ruth>Do you know what it is to be both beautiful and terrible? To have power and grace? This is what it means to be Cordrazine. </DL_Ruth>
-      <DL_Cunn>Oh, SING, you know. We're a little bit of this, a little bit of that, but really we're just beautiful, don't you think? </DL_Cunn>
-      <DL_Xeno>Well, in truth, we feel a little dirty around the lesser races. You're just so...ugly! We value beauty. </DL_Xeno>
-      <DL_Exp>As for what our future holds, we see our empire spread among the stars far and wide. </DL_Exp>
-      <DL_Tech>Also, we have research teams working day and night to help us gain and find beauty. </DL_Tech>
-      <DL_Mil>But what is beauty without a hard shell? We need to be strong too, and so we emphasize military growth. </DL_Mil>
-      <DL_Ind>And so, day and night, we labor to be more beautiful..</DL_Ind>
-      <DL_Gen>And yet, while beauty is our highest ideal, we know that a balanced approach to life is most likely to help us find it.</DL_Gen>
+      <DL_Agg>You wish to know about the Dominion? Very well. We are the Dominion and we do not wait to be given what we need,</DL_Agg>
+      <DL_Hon>You wish to know about the Dominion? Very well. We keep our word, SING, for the Founders require it of us,</DL_Hon>
+      <DL_Pac>You wish to know about the Dominion? Very well. We prefer peace, SING, whenever it is on our terms,</DL_Pac>
+      <DL_Ruth>You wish to know about the Dominion? Very well. We are the Dominion and we do what is necessary, without apology,</DL_Ruth>
+      <DL_Cunn>You wish to know about the Dominion? Very well. We see more than we say, SING, and we plan further ahead than you imagine,</DL_Cunn>
+      <DL_Xeno>You wish to know about the Dominion? Very well. The Founders have long distrusted the solids, but we are willing to make exceptions,</DL_Xeno>
+      <DL_Exp>and we will spread the order of the Dominion across the stars, to every system that needs it.</DL_Exp>
+      <DL_Tech>and our scientists work without rest, for knowledge is the surest tool of control.</DL_Tech>
+      <DL_Mil>and our Jem'Hadar fleets are the finest in the galaxy. They are bred for victory, and victory is life.</DL_Mil>
+      <DL_Ind>and our industries work without rest, for order requires a great many ships.</DL_Ind>
+      <DL_Gen>and the Founders teach that a well-ordered galaxy is a peaceful galaxy. We merely help to order it.</DL_Gen>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_InsufficientTrust</DialogType>
-      <Default>No, no, SING. We do not trust you enough for such a deal.</Default>
+      <Default>No, SING. We do not trust you enough for such an agreement. The Dominion expects trust to be earned.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_AcceptGreatOffer_LowTrust</DialogType>
-      <Default>My my! What a beautiful offer you have made! While this stretches the limits of our trust for one another, how can I say no? We accept. </Default>
+      <Default>A very generous offer. It tests the trust between us, but the Founders appreciate generosity. We accept.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_Reject_PoorOffer_LowTrust</DialogType>
-      <Default>No, SING, this won't do at all! Are you trying to cheat us? </Default>
+      <Default>No, SING, this will not do. Do you try to deceive the Dominion? That would be unwise.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_Reject_PoorOffer_EnoughTrust</DialogType>
-      <Default>SING, we are not opposed to making a trade of this magnitude, but you just are not giving us enough to make it worth our while right now. </Default>
+      <Default>SING, we are willing to make a deal of this size, but you do not offer enough to make it worthwhile for us.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_Reject_NearRival</DialogType>
-      <Default>Another power holds worlds in that system, SING, and we have no open borders with them. The Founders would not want a war over a single world. We must decline.</Default>
-      <DL_Agg>We pick our own wars. Do not try to pick them for us.</DL_Agg>
+      <Default>Another power has worlds in that system, SING, and we have no open borders with them. The Founders would not want a war over a single world. We must decline.</Default>
+      <DL_Agg>We choose our own wars. Do not try to choose them for us.</DL_Agg>
       <DL_Xeno>Aliens meddling at our borders. We knew you could not be trusted.</DL_Xeno>
-      <DL_Hon>Trying to set neighbors against each other is dishonorable. We expected better.</DL_Hon>
-      <DL_Pac>You would start a war between us and our neighbors? That angers us.</DL_Pac>
+      <DL_Hon>Trying to set neighbours against each other is dishonourable. We expected better.</DL_Hon>
+      <DL_Pac>You would start a war between us and our neighbours? That angers us.</DL_Pac>
       <DL_Ruth>A clever scheme, but we are the ones who set others against each other. Remember that.</DL_Ruth>
       <DL_Cunn>We see the trap you laid. We will trust you far less from now on.</DL_Cunn>
     </DialogLine>
@@ -104,321 +104,321 @@
       <Default>Our enemies hold worlds in that system, SING. A world there could not be held. We must decline.</Default>
       <DL_Agg>When we want worlds there, we will take them from our enemies ourselves.</DL_Agg>
       <DL_Xeno>We need no alien worlds to fight our war.</DL_Xeno>
-      <DL_Hon>We will not put your settlers in the middle of our war, but we thank you for the thought.</DL_Hon>
+      <DL_Hon>We will not put your colonists in the middle of our war, but we thank you for the thought.</DL_Hon>
       <DL_Pac>We hope to end that war, not to spread it. Thank you all the same.</DL_Pac>
-      <DL_Ruth>Their worlds will be ours soon enough, by our own hand.</DL_Ruth>
+      <DL_Ruth>Their worlds will be ours very soon, by our own hand.</DL_Ruth>
       <DL_Cunn>A world on the front line is a burden, not a prize. Perhaps another time.</DL_Cunn>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_Reject_Insulting</DialogType>
-      <Default>You must think me some simple-minded Owlwok! Of course I won't accept this deal!</Default>
+      <Default>You take the Dominion for fools, SING. Of course we will not accept this.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_Accept_Fair</DialogType>
-      <Default>A good trade. We accept. </Default>
+      <Default>A reasonable deal. The Dominion accepts.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_Accept_Good</DialogType>
-      <Default>Beautiful! A fair and fine deal. We accept. </Default>
+      <Default>An excellent agreement. The Dominion accepts.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_Accept_Great</DialogType>
-      <Default>But of course you would offer us such a fine gift! This is a gift, isn't it? Or did you think we were making equal trades here?</Default>
+      <Default>Ah, a very generous offer. I suppose it is a gift. The Founders will be pleased.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_Accept_Gift</DialogType>
-      <Default>Ah yes, a fine gift! Thank you so very much. </Default>
+      <Default>A fine gift, SING. The Founders thank you.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_Accept_Fair_Pleading</DialogType>
-      <Default>Oh...fine. Don't let it be said that we never did something beautiful for you! </Default>
+      <Default>Very well. Do not say the Dominion has never done you a favour.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_InsufficientFear</DialogType>
-      <Default>How dare you threaten me, you, you UGLY little owlwok dung! I never! </Default>
+      <Default>You dare threaten the Dominion? How amusing. The Jem'Hadar will enjoy hearing of it.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_Accept_Fair_Threatening</DialogType>
-      <Default>You know, SING, threats are so very ugly. We would have made this deal without the ugliness! </Default>
+      <Default>We accept your terms, SING, but not your tone. The Founders will remember it.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_Accept_Bad_Threatening</DialogType>
-      <Default>Fine! Take your spoils and go. Your presence offends me. </Default>
+      <Default>The terms are poor and the threats are worse. But the Founders prefer not to be hasty. We accept, for now.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>WarDeclared_FeelsBetrayed</DialogType>
-      <Default>You betray us! Why? We're so beautiful! You have never seen such fury as a Cordrazine scorned! </Default>
+      <Default>Treachery! We had a pact, SING, and you have broken it. The Founders do not forgive betrayal. The Jem'Hadar will make you regret it.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>WarDeclared_Generic</DialogType>
-      <Default>You wish to war on us? You know, there was once an independent race of creatures called Owlwoks who thought to do the same. Good luck, SING. </Default>
+      <Default>So be it. The Dominion is ready. Victory is life.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Greeting_AtWar</DialogType>
-      <Default>Finally come around to seeing our beauty, have you, SING? Very well, go ahead. We're ready to be showered with gifts! </Default>
+      <Default>We are at war, SING. If you wish to surrender, now is the time. If not, there is nothing more to say.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Declare War Defense</DialogType>
-      <Default>....HOOOO!!! Master says to shoot at your ships now! Unlucky, SING!</Default>
+      <Default>We had hoped to delay this, but PLURAL have left us no choice. The Dominion is now at war with you.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Declare War BC</DialogType>
-      <Default>....HOOOO!!! Master says to remove all PLURAL from our space! Get ready to die!.....  </Default>
+      <Default>We had hoped to delay this, but PLURAL have left us no choice. The Dominion is now at war with you.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Declare War BC TarSys</DialogType>
-      <Default>....HOOOO!!! Master says he warned you! You should have left TARSYS alone!.... </Default>
+      <Default>We had hoped to delay this, but your intrusion into TARSYS has left us no choice. The Dominion is now at war with you.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Offer NAPact</DialogType>
-      <Default>Behold! Imagine if you could bask in our radiant glow day in and day out without fear of mind-controlling chemicals being forcibly injected into your brains. Wouldn't that be nice? Let us enjoy a non-Aggression pact.</Default>
+      <Default>The Founders propose a pact of non-aggression, SING. It would be a great pity if our peoples came to blows.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>NAPact Accepted</DialogType>
-      <Default>Wonderful! OWLWOKS!! Send over the necessary paperwork! </Default>
+      <Default>A wise decision. The Founders are pleased. The Dominion and PLURAL shall remain at peace.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>NAPact Rejected</DialogType>
-      <Default>Well! I never! Maybe you DO need some mind-controlling chemicals after all! </Default>
+      <Default>A pity. The Founders had hoped you would be wiser.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Offer Trade</DialogType>
-      <Default>...Hello SING! Master wants to make some trades with PLURAL. Want to sign a trade treaty? </Default>
+      <Default>Greetings, SING. The Dominion wishes to trade with your people, to the benefit of both. Do you accept?</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Trade Accepted</DialogType>
-      <Default>.....HOOOO!!! Great! I'll tell Master..... </Default>
+      <Default>Excellent. The Dominion will make the arrangements.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Trade Rejected</DialogType>
-      <Default>....Hooo? Okay then.  </Default>
+      <Default>As you wish. The offer was generous and we will not repeat it soon.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>ComeAround_NAPACT</DialogType>
-      <Default>I seem to recall you Rejecting our offer of non-Aggression? Well no matter, the past is the past. What else do we have here? </Default>
+      <Default>Have you reconsidered, SING? The Founders still believe a non-aggression pact is best.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>ComeAround_TRADE</DialogType>
-      <Default>Didn't my owlwoks offer this same trade treaty to you and you rejected it? Well no matter, those disgusting creatures are worthless sometimes. Let's see...</Default>
+      <Default>You refused our proposal and now you offer us the same terms. Curious. PLURAL are very inconsistent.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Xeno Demand Tech</DialogType>
-      <Default>Behold! Beautiful beings such as ourselves require gifts to help ease our insecurities. Won't you give us TECH_DEMAND ? </Default>
+      <Default>The Founders would be pleased to receive the technology of TECH_DEMAND. We would not want you to refuse.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Xeno Demand Tech Accepted</DialogType>
-      <Default>Oh I just knew you thought I was beautiful! I see great things in our futures! </Default>
+      <Default>A wise choice, SING. The Founders will remember it.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Xeno Demand Tech Rejected</DialogType>
-      <Default>Well! We're definitely putting you on the to-inject-with-mind-controlling-chemicals list!</Default>
+      <Default>That is regrettable, SING. The Founders will remember that too.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Insult Military</DialogType>
-      <Default>I was just having the most hilarious conversation with the Owlwoks about how sad your fleet is! Really! What a joke! </Default>
+      <Default>We have examined your fleet, SING. It would not last an hour against the Jem'Hadar. Perhaps you should build more ships.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Compliment Military</DialogType>
-      <Default>The Owlwoks told me that your fleet is pretty nice. Obviously it isn't as beautiful as our fleet, but it's pretty good. </Default>
+      <Default>Your fleet is impressive, SING. The Founders take note of the strong, though none are stronger than we are.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Compliment Military Better</DialogType>
-      <Default>Hello, SING. You know, the reason we say mean things to you is to help you get better. And look at your fleet now! A lot stronger! Good for you! </Default>
+      <Default>Your fleet has improved greatly. The Founders are pleased that you heeded our advice.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Declare War Imperialism</DialogType>
-      <Default>Well, SING, we have thought long and hard about this and we think ultimately that you will be a much better friend if we hook you up with some mind-controlling chemicals. So we're coming to enslave you now! Fighting only makes it harder!</Default>
+      <Default>The time has come, SING. The Dominion will bring your worlds to order, whether you wish it or not. Victory is life.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Positive_Kulrathi</DialogType>
-      <Default>Those hideous bear things? We like them well enough.</Default>
+      <Default>The Kulrathi are strong and understand discipline. The Founders admire that.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Neutral_Kulrathi</DialogType>
-      <Default>They are so digusting! Beyond that we have no opinion. </Default>
+      <Default>The Kulrathi are of no great interest to the Dominion for now.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Negative_Kulrathi</DialogType>
-      <Default>Ugly, odiferous, rude, far too large for their own good, resistant to mind-control drugs...no, we don't like them one bit.</Default>
+      <Default>The Kulrathi are belligerent and undisciplined. They will have to be dealt with.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Positive_Pollops</DialogType>
-      <Default>Well it's just so hard to NOT like those little guys! All they want to do is just play me music, and you know I really do appreciate that. </Default>
+      <Default>The Pollops are harmless and the Founders find them rather charming.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Neutral_Pollops</DialogType>
-      <Default>I definitely want a few for my collection! But other than that, no opinion!</Default>
+      <Default>The Pollops are of no particular interest.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Negative_Pollops</DialogType>
-      <Default>Those weedy little bastards? Ugh! Disgusting. </Default>
+      <Default>The Pollops have caused trouble for the Dominion. They will be reminded of their place.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Positive_Vulfen</DialogType>
-      <Default>Hideous and stupid, but mostly harmless! </Default>
+      <Default>The Vulfar are fierce and would make excellent soldiers. We hold them in high regard.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Neutral_Vulfen</DialogType>
-      <Default>Well, one of them tried to mate with one of my Owlwoks once and it was pretty funny. But other than that, no opinion!</Default>
+      <Default>The Vulfar are of little importance to us.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Negative_Vulfen</DialogType>
-      <Default>We hate them with every fiber of our being. </Default>
+      <Default>The Vulfar are savage and uncontrollable. The Founders have no use for them.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Positive_Terran</DialogType>
-      <Default>Hideous and smelly, but overall a good bunch of aliens. </Default>
+      <Default>Humans are a remarkably resourceful species. The Founders find them... interesting.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Neutral_Terran</DialogType>
-      <Default>We really haven't dealt much with the Humans, sorry.</Default>
+      <Default>Humans are a solid people, neither better nor worse than the rest. We hold no particular opinion.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Negative_Terran</DialogType>
-      <Default>Those disgusting apes! Can you believe that they thought the OWLWOKS were the leaders of our race? Outrageous! </Default>
+      <Default>Humans are meddlesome and proud. They believe they can resist the Dominion. They will learn otherwise.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Positive_Ralyeh</DialogType>
-      <Default>Oh, they're SO beautiful! It makes us jealous sometimes, doesn't it, Owlwoks?  </Default>
+      <Default>The Ralyeh are peculiar, but they keep to themselves, and that is a quality the Founders appreciate.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Neutral_Ralyeh</DialogType>
-      <Default>Hmmm we do not know them well enough to really give an opinion, except to say that they obviously are not as beautiful as us.</Default>
+      <Default>We do not know the Ralyeh well enough to hold an opinion.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Negative_Ralyeh</DialogType>
-      <Default>Hideous! Disgusting! And so depressing! Always talking about death and dying and so on! Get over yourselves, Ralyeh!</Default>
+      <Default>The Ralyeh are morbid and tedious, always talking of death. The Founders have no patience for them.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Declare War Imperialism Break NA</DialogType>
-      <Default>SING presence in this galaxy offends my Owlwoks, doesn't it you guys? Yes it does. And we don't care about treaties at all! So we're at war now. </Default>
+      <Default>The Founders have decided that our pact no longer serves the Dominion. It is hereby ended, and we are at war. Victory is life.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Conquered_Player</DialogType>
-      <Default>Take a good long look, SING! Gaze upon the beautiful eye of your conqueror. Your people are dead. Your planets belong to us. In short, YOU LOSE! </Default>
+      <Default>Your fleets are destroyed and your worlds belong to the Dominion. The war is over. Order is restored and PLURAL will find it comfortable.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Offer Open Borders</DialogType>
-      <Default>We like you, SING, don't we, Owlwoks? But we have a problem in that we are sharing the same space. We would rather declare an Open Borders treaty and just put this whole mess behind us. What do you say: friends?</Default>
+      <Default>You have been useful friends to the Dominion. We would like our borders to cause no more trouble between us. Let us sign an open borders treaty.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Open Borders Accepted</DialogType>
-      <Default>That's just terrific! We don't often make friends that aren't pumped full of mind-controlling chemicals! </Default>
+      <Default>A wise decision, SING. The Founders are pleased.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Open Borders Rejected</DialogType>
-      <Default>Oh! Well! I suppose we had better get our defenses prepared then. Goodbye!</Default>
+      <Default>What a pity. The Founders had hoped for a more cooperative answer.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Invaded NA Pact</DialogType>
-      <Default>What!? Why!! I thought we were friends! Is TARSYS really so important to you? Prepare to meet the Owlwok death squads!</Default>
+      <Default>Treachery! We had a pact and you invaded us anyway. The Founders thought better of you. No matter. Now we see the truth. Let it be war.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Invaded Start War</DialogType>
-      <Default>Sneaky little PLURAL! TARSYS is mine! War it is, then!</Default>
+      <Default>You land troops on TARSYS. It is an act of war against the Dominion and the Jem'Hadar will respond.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Positive_Opteris</DialogType>
-      <Default>Well, they're certainly a strange lot! But we like them just fine. </Default>
+      <Default>The Opteris are orderly and efficient. The Founders approve of such machines.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Neutral_Opteris</DialogType>
-      <Default>They're just machines, aren't they? No real opinion.</Default>
+      <Default>We hold no particular opinion of the Opteris.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Negative_Opteris</DialogType>
-      <Default>Those bugbots are crazy! Trust me, SING, you don't want a piece of them!</Default>
+      <Default>The Opteris follow no master. That is dangerous and the Founders do not allow it.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Stole Claim</DialogType>
-      <Default>Master is VERY unhappy about you stealing his claim in TARSYS! </Default>
+      <Default>You have taken TARSYS, which the Dominion had claimed. The Founders are not pleased.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Claim System</DialogType>
-      <Friendly>Helloooo! Just for your information, SING, we have claimed the TARSYS system. So between friends, you should definitely stay out! </Friendly>
-      <Neutral>The most wise and graceful and, uhmm, magnificent and beautiful and pretty smart Cordrazine do greet you! We claim the TARSYS system! Stay out!</Neutral>
-      <Hostile>KWWAAAAK. Hey, SING, Master says he owns the TARSYS system so you had better stay out. </Hostile>
+      <Friendly>We tell you as friends, SING: the Dominion has claimed the TARSYS system. We ask that you keep away.</Friendly>
+      <Neutral>The Dominion has claimed the TARSYS system. Keep away, SING.</Neutral>
+      <Hostile>Know this: the Dominion has claimed the TARSYS system. Settle there at your own risk.</Hostile>
     </DialogLine>
 
     <DialogLine>
       <DialogType>Opinion_JustMetUs</DialogType>
-      <Default>Well we've just met you, SING! We will have to see how things develop, won't we my dear Owlwoks? Yes we will. </Default>
+      <Default>We have only just met. The Founders will form their opinion in time.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_NoProblems</DialogType>
-      <Default>Everything is looking fabulous on our end, SING! We're going to be such good friends, aren't we? </Default>
+      <Default>The Dominion has no complaints about you, SING. Relations between us are pleasant.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Problems</DialogType>
-      <Default>Honestly, SING, we have a few nits to pick with you!</Default>
+      <Default>The Founders are displeased with you in several respects.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Problem_JustTerritorial</DialogType>
-      <Default>Well, just one really. We keep competing for the same systems, and this is bothering us. </Default>
+      <Default>The main issue is our competition for star systems.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Problem_Territorial</DialogType>
-      <Default>First, we keep competing over star systems and this is a problem for us.</Default>
+      <Default>The main issue is our competition for star systems.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Problem_AlsoMilitary</DialogType>
-      <Default>Second, you have a huge military and that makes the Owlwoks a little scared sometimes.</Default>
+      <Default>The Founders are also concerned about the size of your fleet and what you intend to do with it.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Problem_AlsoMilitaryWeak</DialogType>
-      <Default>Also, your military is a TOTAL JOKE! The Owlwoks think it is hilarious. </Default>
+      <Default>Also, your fleet is weak. The Dominion does not respect weakness.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Problem_MilitaryWeak</DialogType>
-      <Default>Mainly, we just think your military is a joke! </Default>
+      <Default>The main issue is your weakness. The Founders have no use for those who cannot defend themselves.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Problem_PrimaryMilitary</DialogType>
-      <Default>Mainly, the size of your fleets scares the Owlwoks. But you're nice, aren't you? Not going to attack us or anything?</Default>
+      <Default>The main issue is the size of your fleet and what you intend to do with it.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Problem_AlliedWithEnemy</DialogType>
-      <Default>We are not very thrilled about your friendship with TAREMP.</Default>
+      <Default>Your alliance with TAREMP, an enemy of the Dominion, is cause for concern.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Problem_AlsoAlliedWithEnemy</DialogType>
-      <Default>Oh, and you're also allied with TAREMP, who are a bunch of jerks.</Default>
+      <Default>Also, your alliance with TAREMP, an enemy of the Dominion, is cause for concern.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_NothingMajor</DialogType>
-      <Default>Well, things aren't exactly great between our empires, but we don't have any specific problems. Maybe we can improve things a bit? I love gifts, you know!</Default>
+      <Default>We have nothing of great concern. See that it stays that way.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>AtWar_Winning</DialogType>
-      <Default>Ha! Come to beg for mercy? Unlikely, but please! Do beg! </Default>
+      <Default>The outcome is no longer in doubt, SING. Surrender now and the Founders may be merciful.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>AtWar_Losing</DialogType>
-      <Default>If it isn't the bloodthirsty PLURAL! What do you want? </Default>
+      <Default>You resist more than we expected, SING. What is it that you want?</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>HelpUS_War</DialogType>
-      <Default>SING! We're in rough shape in our war with TAREMP. We could really use some help. Join us in this war! Please!?</Default>
+      <Default>The Founders ask that you join the Dominion against TAREMP. It would be a mistake to refuse. What is your answer?</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>HelpUS_War_Yes</DialogType>
-      <Default>Fabulous! We'll race you to their homeworld!</Default>
+      <Default>Excellent. The Founders will remember your loyalty.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>HelpUS_War_No</DialogType>
-      <Default>Crud. </Default>
+      <Default>You refuse the Dominion? That was unwise. Do not think we will forget it.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Positive_Draylok</DialogType>
-      <Default>They're so...sneaky! I love it! Very exotic, don't you agree? </Default>
+      <Default>The Draylok have not troubled the Dominion, so we have no dispute with them.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Neutral_Draylok</DialogType>
-      <Default>Sorry but we don't really know them very well.</Default>
+      <Default>The Draylok are beneath our attention.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Negative_Draylok</DialogType>
-      <Default>Ugh. Their whole hologram thing is just super pathetic.</Default>
+      <Default>The Draylok have betrayed us. The Founders have made a note of it.</Default>
     </DialogLine>
     
     
@@ -426,226 +426,226 @@
 
     <DialogLine>
       <DialogType>OFFERPEACE_FAIR</DialogType>
-      <Default>This was has been traumatizing for the Owlwoks. Let us end it now before more fur is shed. </Default>
+      <Default>The Founders consider that this war has served its purpose. The Dominion offers you a peace treaty.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OFFERPEACE_FAIR_WINNING</DialogType>
-      <Default>By now you must surely have realized the superiority of Owlwok troopers. Won't you accept a fair peace with us?</Default>
+      <Default>Although the Dominion is winning, the Founders are willing to be merciful. We offer a peace treaty.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OFFERPEACE_EVENLY_MATCHED</DialogType>
-      <Default>Back and forth we fight. I'm tired of this war. Let us make peace?</Default>
+      <Default>You have fought well, SING, better than we expected. The Founders offer a treaty to end this war.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OFFERPEACE_PLEADING</DialogType>
-      <Default>For the love of all that's furry! Please, SING, please let us make a peace?</Default>
+      <Default>The Founders... ask that you end this war. It is... costing us more than expected. Please, let us make peace.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OFFERPEACE_WINNINGBC</DialogType>
-      <Default>Do you remember when you used to own some of the star systems that WE now own? Give it up, SING! Make peace with us.</Default>
+      <Default>These border conflicts are a distraction. The Dominion has won this round and is willing to end the fighting now.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OFFERPEACE_LOSINGBC</DialogType>
-      <Default>On reflection, perhaps it was a bad idea to war over these trivial planets. Let us end the war?</Default>
+      <Default>You have defended your claims well. The Founders offer a treaty to end the hostilities.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OFFERPEACE_REJECTED</DialogType>
-      <Default>Well! I never!</Default>
+      <Default>Very well. Peace was merely a courtesy.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OFFERPEACE_ACCEPTED</DialogType>
-      <Default>Yes, yes. This is good. Let's try to avoid a repeat of this incident, shall we?</Default>
+      <Default>Wise. The Dominion is at peace with you.</Default>
     </DialogLine>
 
     <DialogLine>
       <DialogType>ACCEPT_OFFER_PEACE</DialogType>
-      <Default>Very well! We are happy to see and end to these hostilities.</Default>
+      <Default>The Founders accept. There will be peace between us.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>REJECT_OFFER_PEACE_POOROFFER</DialogType>
-      <Default>Even with but one eye I can see that you are trying to rob me blind! There will be no peace under these terms. </Default>
+      <Default>You take the Dominion for fools? These terms are unacceptable. No.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>REJECT_OFFER_PEACE_UNWILLING_BC</DialogType>
-      <Default>My claim to the disputed system is valid and I am not abandoning it for the trinkets you are offering!</Default>
+      <Default>The Dominion's claims are not settled. We will not abandon them without good reason.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>ACCEPT_OFFER_PEACE_RELUCTANT</DialogType>
-      <Default>Curse you, SING! Fine! You shall have your peace. Take your winnings and go from my sight. </Default>
+      <Default>You have forced our hand, SING. Very well. The Dominion agrees.</Default>
     </DialogLine>
 
     <DialogLine>
       <DialogType>PROBLEM_RECENTWAR</DialogType>
-      <Default>Grievances? Do you not recall the horrible war with millions of suffering Owlwoks? Of course we have grievances. </Default>
+      <Default>That you survived our war against you is a continuing irritation.</Default>
     </DialogLine>
 
     <DialogLine>
       <DialogType>OFFER_ALLIANCE</DialogType>
-      <Default>We have been friends for so long, SING, that we believe it is time to cement our friendship with a formal alliance. We will stand together in all things. What do you think? </Default>
+      <Default>The galaxy is dangerous, SING, and the Dominion can offer protection. We propose an alliance. Do not reject it lightly.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>ALLIANCE_ACCEPTED</DialogType>
-      <Default>Beautiful! We are so happy to hear it! </Default>
+      <Default>A wise decision. The Founders are pleased.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>ALLIANCE_REJECTED</DialogType>
-      <Default>I...well. Well I didn't want an alliance with you anyway! Leave me alone! </Default>
+      <Default>You decline? How foolish. The Founders will remember it.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OFFER_ALLIANCE_TOO_COMPLICATED</DialogType>
-      <Default>There is too much being asked of us here. If you want to discuss an alliance with us then we need to consider it alone. </Default>
+      <Default>An alliance is a delicate matter, SING. Offer us an alliance alone, with no other conditions, and we will consider it.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>TREATY_TOO_SOON_REJECT</DialogType>
-      <Default>The Founders counsel patience, SING. It is too soon for that kind of treaty.</Default>
+      <Default>It is too soon for such a treaty, SING. Trust takes time.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>AI_ALLIANCE_ACCEPT</DialogType>
-      <Default>I thought you would never ask! Yes!!! We will be your allies!</Default>
+      <Default>Yes. The Founders see the wisdom in this. Let us be allies.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>AI_ALLIANCE_REJECT</DialogType>
-      <Default>Oooooohhh. Well, we appreciate you asking us but...it isn't you, it's me. I'm just not ready for this level of commitment.</Default>
+      <Default>No, SING. The Dominion will not be your ally.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Declare War Defense BrokenNA</DialogType>
-      <Default>What Treachery is this!? We had a PACT! Doesn't that mean anything to you brutes?! We will defend ourselves! </Default>
+      <Default>Treachery! We had a pact, SING, and you have broken it. We will defend ourselves and the Jem'Hadar will not be kind.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>REJECT_PEACE_RUTHLESS</DialogType>
-      <Default>Haha! Oh you PLURAL really can be a delight sometimes. But there will be no peace between us, I'm afriad! Not without the chemicals!</Default>
+      <Default>Peace? After what you have done? What can you offer the Founders that would make them forget? Think carefully before you ask again.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>ACCEPT_PEACE_COLDWAR</DialogType>
-      <Default>Well, considering that no actual Owlwoks were harmed in this little "war" of ours, I suppose we could have a peace treaty.</Default>
+      <Default>A peace before any real fighting has taken place? The Founders accept. It saves us the trouble.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>HelpUS_War_No_BreakAlliance</DialogType>
-      <Default>NO!?? HOW COULD YOU DO THIS TO ME!!???? Our alliance is CANCELED!</Default>
+      <Default>Allies are supposed to stand together, SING. You did not. Our alliance is over.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Stole Claim 2</DialogType>
-      <Default>KWWWAAAAAK!! Are you CRAZY!? When Master finds out you colonized TARSYS he....KWAAK!!</Default>
+      <Default>You have taken another system that was ours. The Founders begin to wonder whether you wish to provoke us.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Stole Claim 3</DialogType>
-      <Default>Hello, SING. Have you no respect at all? Do you really hate me that much? That you would steal from me and my poor Owlwoks over and over and over?</Default>
+      <Default>Again you take what we had claimed. The Founders' patience is not infinite, SING.</Default>
     </DialogLine>
 
     <DialogLine>
       <DialogType>Caught_Spying_1</DialogType>
-      <Default>KWAK! Hey! Master KNOWS that you were spying on him and is pretty unhappy about it!</Default>
+      <Default>PLURAL. Lurking in the shadows, stealing secrets. How tedious.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Caught_Spying_2</DialogType>
-      <Default>PLURAL are crazy! Why do you keep spying on us?! Mind your own business!</Default>
+      <Default>We know you are spying on us, SING. The Founders see everything. Stop, or you will regret it.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Caught_Spying_3</DialogType>
-      <Default>Ahem! We warned you! Whatever treaties we have, they are off! Jerks!</Default>
+      <Default>Your espionage has gone too far. The Founders will tolerate no more. Our treaties are cancelled.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Killed_Spy_1</DialogType>
-      <Default>Oh I'm sorry, SING, was that YOUR spy we just floated out the airlock? OH IT WAS? Well then. Maybe you shouldn't be spying on us?</Default>
+      <Default>Your agent has been eliminated, SING. We trust you will not send another.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Caught_Spying_Ally_1</DialogType>
-      <Default>I don't know where you got your notions about alliances from, but you shouldn't spy on your allies!</Default>
+      <Default>Why do you spy on us, SING? We are allies. The Founders will give you one chance to stop.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Caught_Spying_Ally_2</DialogType>
-      <Default>We just don't believe that you want to be allies. If you did, you wouldn't spy on us. Our alliance is canceled!</Default>
+      <Default>And you wasted your chance. Our alliance is over.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Offer Open Borders Friends</DialogType>
-      <Default>Now that we are such good friends, what do you say that we open our borders up to one another? Then we could be BEST friends!</Default>
+      <Default>Come, SING. Let us open our borders to each other, as friends. Do you agree?</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Open Borders Friends Rejected</DialogType>
-      <Default>That's great news! We'll just...wait. No? But aren't we friends?</Default>
+      <Default>As you wish. But the borders of the Dominion will not remain open for long.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Federation_JustMet</DialogType>
-      <Default>Well! This is unexpected! But no. We aren't going to just get swept off of our feet by the first xeno to show some interest in us!</Default>
+      <Default>This is unexpected. But no. The Dominion does not join the first people that shows an interest in us.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Federation_NoAlliance</DialogType>
-      <Default>Well! We are friends, aren't we? But we aren't ALLIES. Show me you love me and maybe we can get to it.</Default>
+      <Default>We are friends, SING, but not yet allies. Show us your worth and perhaps we will speak of it later.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Federation_AllianceTooYoung</DialogType>
-      <Default>My my! So forward! With our alliance so young, we cannot say yes. But give it time and I think we could do it.</Default>
+      <Default>How eager! Our alliance is still young, SING. Give it time and perhaps we will consider it.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Federation_WeAreTooStrong</DialogType>
-      <Default>Oooohh. Well, it's not me, it's you. You just...aren't strong enough for us to join you. Friends?</Default>
+      <Default>Why would the Dominion join a union with those who are weaker than we are? We would only be carrying you. We decline.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Federation_Accept</DialogType>
-      <Default>YES! A hundred times yes! Oh the Owlwoks are going to be SO happy in their new homes! Wow! I just...I'm so happy right now. Yes, you beautiful fools, we'll join your Federation!</Default>
+      <Default>The Founders have considered your proposal and found it acceptable. The Dominion joins your Federation and will help to guide it. Victory is life.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Federation_Quest_DestroyEnemy</DialogType>
-      <Default>We require a gift! Destroy our most hated enemies, TAREMP, and we will join you!</Default>
+      <Default>You ask a great deal, SING. We will join you only if you first destroy our enemy, TAREMP. Prove your strength and the Dominion will join.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Federation_YouDidIt_KilledEnemy</DialogType>
-      <Default>You did it! You killed TAREMP and won my heart! We'll join your Federation now!</Default>
+      <Default>TAREMP is defeated. The Dominion keeps its word and joins your Federation.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Federation_RelationsPoor</DialogType>
-      <Default>As if! We're hardly friends at this point, SING. A few gifts though...that might help!</Default>
+      <Default>Perhaps you should improve relations between us and settle our differences before making such grand proposals.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Federation_Quest_AllyFriend</DialogType>
-      <Default>Well what would TAREMP think if we joined with you? You are at war with them and we are their friends. Tell you what - you make an ally of them and we will definitely join you.</Default>
+      <Default>We would join you, SING, if you first prove yourself a friend to our friends. Make an alliance with TAREMP and the Dominion will join your Federation.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Federation_YouDidIt_AllyFriend</DialogType>
-      <Default>Such great news! About you and TAREMP! We'll join your Federation now.</Default>
+      <Default>You have done what we asked. TAREMP is now your ally and so the Dominion joins your Federation.</Default>
     </DialogLine>
 
 
     <DialogLine>
       <DialogType>JoinWar_YouAreNotAtWar</DialogType>
-      <Default>Haha! You must think we have Owlwok dung for brains! No way! </Default>
+      <Default>You want the Dominion to start a war on your behalf? The Jem'Hadar are not for hire. The answer is no.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>JoinWar_WeAreAtWar</DialogType>
-      <Default>We ARE at war with them, SING! </Default>
+      <Default>The Dominion is already at war with TAREMP, SING.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>JoinWar_Allied_OK</DialogType>
-      <Default>Well what ARE friends for if not for nuking our enemies together from orbit! We're definitely coming to this party!</Default>
+      <Default>As your allies, we are obliged to heed your request. The Jem'Hadar will join the war.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>JoinWar_Allied_DECLINE</DialogType>
-      <Default>Ooooh. Awk-ward! You see we are also friends with TAREMP so we are going to have to sit this one out.</Default>
+      <Default>We cannot make war on TAREMP. They are also friends and allies of the Dominion.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>JoinWar_Reject_PoorRelations</DialogType>
-      <Default>Ohwhahaha! Did you hear that one, Owlwoks?! They want US to join them in a war! They don't even know that we hate them! OK turn the sound back on. Ahem. Sorry, SING, but we must unfortunately deny your request.</Default>
+      <Default>No, SING. Our relations do not support such a request. Do not ask again.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>JoinWar_Reject_Pacifist</DialogType>
-      <Default>And risk my Owlwoks!? No!</Default>
+      <Default>The Dominion does not make war without good cause.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>JoinWar_Reject_TooDangerous</DialogType>
-      <Default>We just can't afford another war right now. Sorry, SING.</Default>
+      <Default>No. They are too strong. The Founders would not approve.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>JoinWar_OK</DialogType>
-      <Default>Well. We don't have much else going on, so...sure.</Default>
+      <Default>Very well. They are weak and vulnerable. Let the Jem'Hadar finish them.</Default>
     </DialogLine>
 <!-- Treaties With Low Trust -->
     <DialogLine>
       <DialogType>TRUST_LOW_ALLIANCE</DialogType>
-      <Default>The Council is worried that you are not to be trusted as an ally, SING.</Default>
+      <Default>The Founders fear you cannot be trusted as an ally, SING.</Default>
     </DialogLine>              
     <DialogLine>
       <DialogType>TRUST_LOW_OPEN_BORDERS</DialogType>
-      <Default>The Council has decided to revoke our Open Borders Treaty as we have trust issues with your empire.</Default>
+      <Default>The Founders have decided to end our open borders treaty. We do not trust your empire enough.</Default>
     </DialogLine>
   </Dialogs>
 </DiplomacyDialog>

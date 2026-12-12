@@ -48,6 +48,6 @@
   <ProjectileTexturePath>projTear_01_orange</ProjectileTexturePath>
   <ModelPath>projTear</ModelPath>
   <WeaponEffectType>DisruptorCannon</WeaponEffectType>
-  <WeaponType>Phaser Cannons</WeaponType>
+  <WeaponType>Energy Cannons</WeaponType>
   <FireDelay>4</FireDelay>
 </Weapon>

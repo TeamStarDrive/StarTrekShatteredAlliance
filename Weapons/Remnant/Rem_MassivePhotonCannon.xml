@@ -19,7 +19,7 @@
   <ExcludesFighters>true</ExcludesFighters>  
 
   <UID>Rem_MassivePhotonCannon</UID>
-  <FireDelay>5.33</FireDelay>
+  <FireDelay>4</FireDelay>
   <Range>7200</Range>
   <PowerRequiredToFire>2390</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
@@ -30,7 +30,7 @@
   <InFlightCue>sd_weapon_photon_flight_01</InFlightCue>
   
   <!-- Projectile Information -->
-  <DamageAmount>1750</DamageAmount>
+  <DamageAmount>2187.5</DamageAmount>
   <EMPDamage>50</EMPDamage>
   <ProjectileSpeed>2150</ProjectileSpeed>
   <SalvoCount>2</SalvoCount>
@@ -53,7 +53,7 @@
   <Scale>0.7</Scale>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
-  <WeaponType>Energy Cannon</WeaponType>
+  <WeaponType>Remnant Weapons</WeaponType>
   <WeaponHitEffect></WeaponHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>
   <WeaponTrailEffect>EcannonTrail</WeaponTrailEffect>

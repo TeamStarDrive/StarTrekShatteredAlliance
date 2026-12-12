@@ -34,7 +34,8 @@
   <ProjectileTexturePath>Nuke_d</ProjectileTexturePath>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
-  <WeaponType>Missile</WeaponType>
+  <WeaponType>Draugar Weapons</WeaponType>
+  <UseVisibleMesh>true</UseVisibleMesh>
   <WeaponHitEffect></WeaponHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>
   <WeaponTrailEffect>RemnMissile</WeaponTrailEffect>

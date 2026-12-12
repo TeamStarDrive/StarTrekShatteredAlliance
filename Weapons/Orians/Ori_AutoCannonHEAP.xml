@@ -24,7 +24,7 @@
   <ProjectileSpeed>2150</ProjectileSpeed>
   <ProjectileTexturePath>projTear_01_orange_dual</ProjectileTexturePath>
   <ModelPath>projTear</ModelPath>
-  <WeaponType>Phased Defense</WeaponType>
+  <WeaponType>Orion Weapons</WeaponType>
   <FireCone>2</FireCone>
   <WeaponEffectType>MuzzleSmokeFire</WeaponEffectType>  
   <ProjectileRadius>16</ProjectileRadius>

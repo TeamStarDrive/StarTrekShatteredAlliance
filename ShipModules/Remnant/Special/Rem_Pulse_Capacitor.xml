@@ -19,14 +19,13 @@
   <Mass>4</Mass>
   <HealthMax>1840</HealthMax>
   
-  <Description>This is an inexpensive but bulky electromagnetic capacitor. Any ship equipped with pulse capacitors will be substantially more difficult to disable with electromagnetic pulse weaponry.
-  </Description>
+  <Description>This is an inexpensive but bulky electromagnetic capacitor. Any ship equipped with pulse capacitors will be substantially more difficult to disable with electromagnetic pulse weaponry.</Description>
   
   
   <PowerDraw>1</PowerDraw>
 
-  <NameIndex>64936</NameIndex>
-  <DescriptionIndex>64937</DescriptionIndex>
+  <NameIndex>42196</NameIndex>
+  <DescriptionIndex>42197</DescriptionIndex>
 
 
 

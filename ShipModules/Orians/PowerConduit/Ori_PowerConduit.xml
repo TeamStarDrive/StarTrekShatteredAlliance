@@ -19,15 +19,14 @@
   <Mass>1</Mass>
   <HealthMax>200</HealthMax>
   
-  <Description>Carries power across a ship
-  </Description>
+  <Description>Carries power across a ship</Description>
   
   
   <PowerDraw>0</PowerDraw>
 
 
-  <NameIndex>64306</NameIndex>
-  <DescriptionIndex>64307</DescriptionIndex>
+  <NameIndex>42108</NameIndex>
+  <DescriptionIndex>42109</DescriptionIndex>
 
 
 

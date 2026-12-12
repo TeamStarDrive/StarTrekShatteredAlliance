@@ -15,14 +15,14 @@
   <IconTexturePath>Modules/RemnantDrisruptor_2x2</IconTexturePath>
   <Mass>36</Mass>
   <HealthMax>5760</HealthMax>
-  <Description>A crude but effective high-energy cannon weapon </Description>
+  <Description>A crude but effective high-energy cannon weapon</Description>
   <CrewRequired>12</CrewRequired>
   
   <PowerDraw>10</PowerDraw>
 
 
-  <NameIndex>64944</NameIndex>
-  <DescriptionIndex>64945</DescriptionIndex>
+  <NameIndex>42246</NameIndex>
+  <DescriptionIndex>42247</DescriptionIndex>
 
 
 

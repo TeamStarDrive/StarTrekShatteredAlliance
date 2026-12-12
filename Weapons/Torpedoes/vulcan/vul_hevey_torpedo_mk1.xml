@@ -51,7 +51,7 @@
   
   <ProjectileTexturePath>projBall_01_orange</ProjectileTexturePath>
   <ModelPath>projBall</ModelPath>
-  <WeaponType>Energy Torpedo</WeaponType>
+  <WeaponType>Photon Torpedoes</WeaponType>
 
 
   <FireArc>45</FireArc>

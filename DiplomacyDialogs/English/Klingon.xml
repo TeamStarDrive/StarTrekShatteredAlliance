@@ -6,96 +6,96 @@
     </DialogLine>
     <DialogLine>
       <DialogType>First Contact</DialogType>
-      <Friendly>We are Klingon. Your ship is...impressive.</Friendly>
-      <Neutral>We are Klingon. Your armor looks thin.</Neutral>
-      <Hostile>Grrrrr. We had no idea the galaxy was filled with such...creatures...as yourselves. The Vulfen Imperium will soon set things right! </Hostile>
+      <Friendly>We are Klingons, SING. Your ship is... impressive. Perhaps you are worthy of our respect. Perhaps.</Friendly>
+      <Neutral>We are Klingons, SING. Your armour looks thin. Let us hope your courage is thicker.</Neutral>
+      <Hostile>We are Klingons, SING! You stand in the Empire's way. Step aside, or be crushed.</Hostile>
     </DialogLine>
     <DialogLine>
       <DialogType>Colonized Warning</DialogType>
-      <Friendly>Frrrriend, your colonization of the TARSYS system is seen by many in our empire as an act of aggrrrression. Stay out of our territory! </Friendly>
-      <Neutral>SING, your...grrr...planting of your den in the TARSYS system is...not good.  For you.</Neutral>
-      <Hostile>Grrrrawwww!! Why is this lesser race settling in TARSYS? This is our system! </Hostile>
+      <Friendly>SING, you have planted a colony in a system the Empire has claimed. A true friend would not be so careless. Abandon it.</Friendly>
+      <Neutral>This colony of yours stands in Klingon space. Abandon it, or the Empire will take it.</Neutral>
+      <Hostile>You dare to colonize in Klingon territory? Your colony will burn, SING, and you with it.</Hostile>
     </DialogLine>
     <DialogLine>
       <DialogType>Aggression Warning</DialogType>
-      <Friendly>Grr? You destroy our ships when we expected loyalty? Grrr.... </Friendly>
-      <Neutral>Grrrrrrr...you attack a lone Klingon but forget the pack, SING. Be wary. </Neutral>
-      <Hostile>Filthy, filthy, filthy, PLURAL ... this agggrression will not stand!  </Hostile>
+      <Friendly>You fired on our ships. Was it a mistake? Honour demands that we ask once. Do not make the mistake twice.</Friendly>
+      <Neutral>You attack a Klingon ship and forget the Empire behind it, SING. Tread carefully.</Neutral>
+      <Hostile>You attack Klingon ships? Good! It has been too long since we had a worthy fight!</Hostile>
     </DialogLine>
     <DialogLine>
       <DialogType>Warning Ships</DialogType>
-      <Friendly>Rrrrrm! Why do your packs linger so long near our dens? We...like...you, but stay away! </Friendly>
-      <Neutral>Grrrrrrr....disgusting PLURAL. Your ships in our space rile our younger packs to rash action.  Leave now! </Neutral>
-      <Hostile>Grrrrrrr....disgusting PLURAL. Your ships in our space rile our younger packs to rash action.  Leave now! </Hostile>
+      <Friendly>SING, your ships are in Klingon space. Withdraw them, or we will wonder what you intend.</Friendly>
+      <Neutral>Your ships are in Klingon space, SING. Withdraw them. We have been patient long enough.</Neutral>
+      <Hostile>Your ships are in Klingon space! Withdraw them, or the Empire will remove them for you, in pieces.</Hostile>
     </DialogLine>
     <DialogLine>
       <DialogType>Warning Ships then Colonized</DialogType>
-      <Friendly>We say to you, "Leave our space!"  We wish to like you. Then you take TARSYS in our space. Grrrrrr.</Friendly>
-      <Neutral>The TARSYS systems is not for PLURAL!  You come to our space with your ships and now you take our planets!  Grrrrrmmm!</Neutral>
-      <Hostile>Your packs defiled our borders and we told you to stay away! Now you plant your dens in TARSYS, and the Vulfen prepare for war! </Hostile>
+      <Friendly>We warned you, SING, and still you colonize in our space. The High Council is not pleased. Neither am I.</Friendly>
+      <Neutral>You ignored our warning and colonized TARSYS. A Klingon does not forget an insult like this.</Neutral>
+      <Hostile>Fools! You colonized TARSYS after we warned you! You have chosen your own death.</Hostile>
     </DialogLine>
     <DialogLine>
       <DialogType>Warning Colonized then Ships</DialogType>
-      <Friendly>You challenged us at TARSYS and we remain loyal, yet now your packs are in our space.  We grow angry...grrrr. </Friendly>
-      <Neutral>First you took the TARSYS den from us, and your ships now fill our space. Grrrr!</Neutral>
-      <Hostile>First you planted your dens in TARSYS and now your ships threaten our space beyond tolerance! Awwoooooo!  </Hostile>
+      <Friendly>You colonized in our space and now your ships gather there, SING. The High Council is not pleased. Neither am I.</Friendly>
+      <Neutral>You colonize TARSYS and now your ships lurk there. A Klingon does not forget an insult like that.</Neutral>
+      <Hostile>Fools! You colonized TARSYS and now you guard it with warships! You have chosen your own death.</Hostile>
     </DialogLine>
     <DialogLine>
       <DialogType>Declare War</DialogType>
-      <misc1>Awooooooooo!!!! Your lands will soon be those of the Klingon! </misc1>
-      <misc2>Run if you must! The Klingon love a chase.</misc2>>
+      <misc1>SING, the Empire is at war with you! Your worlds will be ours and your names will be sung by our warriors! Qapla'!</misc1>
+      <misc2>Run if you must! A Klingon enjoys the chase. But when we catch you, you will fight, and you will die facing the enemy.</misc2>>
     </DialogLine>
     <DialogLine>
       <DialogType>Greeting</DialogType>
-      <Friendly>It is you. Well?</Friendly>
-      <Neutral>The pup comes sniffing around its betters. Speak!</Neutral>
-      <Hostile>Grrrrrrrr.</Hostile>
+      <Friendly>Greetings, SING! It is good to speak with a friend of the Empire. What do you want?</Friendly>
+      <Neutral>What do you want, SING? A Klingon has little time for talk.</Neutral>
+      <Hostile>PLURAL. Speak quickly, before I lose my patience.</Hostile>
     </DialogLine>
     <DialogLine>
       <DialogType>Dunno_Anybody</DialogType>
-      <Default>There are MORE creatures like you out there? Grrr. We have not met any others.</Default>
+      <Default>Are there other peoples worth fighting? We have not found them yet. But we will.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>AboutUS</DialogType>
-      <DL_Xeno>You wish to know the Klingon? Then know this: we are pack, we are legion, and we are better than...whatever it is that you are. </DL_Xeno>
-      <DL_Agg>You wish to know the Klingon? Grrrrrrrr. We are warriors of the purest blood. Pack is all. If you do not fear us, you should. </DL_Agg>
-      <DL_Ruth>You wish to know the Klingon?? Grrrrrrrr. Savages and mongrels and runty pups, this is what the Universe holds. We mean to rid it of all weakness and to bring about the rise of our master race. </DL_Ruth>
-      <DL_Exp>Many new worlds for us to take, this is the will of the pack.</DL_Exp>
-      <DL_Mil>Gaze in fear upon our mighty ships!</DL_Mil>
-      <DL_Ind>Soon you shall learn that the pack is so much stronger than the individual. Our numbers give us strength in the factories and the mines as well as in the battlefield.</DL_Ind>
-      <DL_Gen>The greatest packs are both wise and strong, fleet and hardy. We are the greatest pack.</DL_Gen>
+      <DL_Xeno>You want to know the Klingons? We trust outsiders little, SING. Prove your worth in battle and perhaps we will talk,</DL_Xeno>
+      <DL_Agg>You want to know the Klingons? We are warriors, SING, and we live for the fight,</DL_Agg>
+      <DL_Ruth>You want to know the Klingons? We are conquerors, SING. The weak serve the strong, and that is the order of things,</DL_Ruth>
+      <DL_Exp>and the Empire will carry its glory to every star in the sky.</DL_Exp>
+      <DL_Mil>and our fleets are feared across the quadrant. No Klingon flees.</DL_Mil>
+      <DL_Ind>and our forges burn day and night, for a warrior is worth what his ship is worth.</DL_Ind>
+      <DL_Gen>and we know that a warrior needs a strong house behind him. We honour both the blade and the hearth.</DL_Gen>
     </DialogLine>
     <DialogLine>
       <DialogType>Racial_Inquiry_1</DialogType>
-      <Default>Your crew looks very fierce!</Default>
+      <Default>What is that blade you carry, and why do you carry it everywhere?</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Racial_Response_1</DialogType>
-      <Default>Grrrrr...</Default>
+      <Default>It is a bat'leth, the weapon of Kahless himself. A Klingon without a blade is no Klingon at all. You carry none? Then you are already half dead.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_InsufficientTrust</DialogType>
-      <Default>No.</Default>
+      <Default>We do not trust you enough for this, SING. Trust is earned in battle, not with words.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_AcceptGreatOffer_LowTrust</DialogType>
-      <Default>Hahaha. PLURAL are so stupid! Of course we accept this deal. Please feel free to make similar offers in the future.</Default>
+      <Default>We do not trust you, SING, but the offer is too good to refuse. The Empire accepts.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_Reject_PoorOffer_LowTrust</DialogType>
-      <Default>No. You are dumb and we are smart and we see that you think we are dumb. This is very smart of us.</Default>
+      <Default>You take a Klingon for a fool? Withdraw this offer and bring a better one.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_Reject_PoorOffer_EnoughTrust</DialogType>
-      <Default>Grrrrr. We are not so dumb as you think. Make a better offer!</Default>
+      <Default>We trust you enough to trade, SING, but this offer is poor. Improve it, or we will find another partner.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_Reject_NearRival</DialogType>
-      <Default>Another race holds worlds in that system, SING, and we have no open borders with them. We will not let you light a fire between us and them.</Default>
-      <DL_Agg>We pick our own wars. Do not try to pick them for us.</DL_Agg>
+      <Default>Another race holds worlds in that system, SING, and we have no open borders with them. We will not let you light a fire between them and us.</Default>
+      <DL_Agg>We choose our own wars. Do not try to choose them for us.</DL_Agg>
       <DL_Xeno>Aliens meddling at our borders. We knew you could not be trusted.</DL_Xeno>
-      <DL_Hon>Trying to set neighbors against each other is dishonorable. We expected better.</DL_Hon>
-      <DL_Pac>You would start a war between us and our neighbors? That angers us.</DL_Pac>
+      <DL_Hon>Trying to set neighbours against each other is dishonourable. We expected better.</DL_Hon>
+      <DL_Pac>You want to start a war between us and our neighbours? That angers us.</DL_Pac>
       <DL_Ruth>A clever scheme, but we are the ones who set others against each other. Remember that.</DL_Ruth>
       <DL_Cunn>We see the trap you laid. We will trust you far less from now on.</DL_Cunn>
     </DialogLine>
@@ -104,540 +104,540 @@
       <Default>Our enemies hold worlds in that system, SING. A Klingon takes his enemy's worlds in battle, not across a table.</Default>
       <DL_Agg>When we want worlds there, we will take them from our enemies ourselves.</DL_Agg>
       <DL_Xeno>We need no alien worlds to fight our war.</DL_Xeno>
-      <DL_Hon>We will not put your settlers in the middle of our war, but we thank you for the thought.</DL_Hon>
+      <DL_Hon>We will not put your colonists in the middle of our war, but we thank you for the thought.</DL_Hon>
       <DL_Pac>We hope to end that war, not to spread it. Thank you all the same.</DL_Pac>
-      <DL_Ruth>Their worlds will be ours soon enough, by our own hand.</DL_Ruth>
+      <DL_Ruth>Their worlds will be ours very soon, by our own hand.</DL_Ruth>
       <DL_Cunn>A world on the front line is a burden, not a prize. Perhaps another time.</DL_Cunn>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_Reject_Insulting</DialogType>
-      <Default>Grrrrrrrrrrrr! No! </Default>
+      <Default>This offer is an insult! A Klingon does not forget an insult, SING.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_Accept_Fair</DialogType>
-      <Default>Yes, we can grow stronger with this arrangement. It is agreed.</Default>
+      <Default>A fair deal. The Empire accepts.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_Accept_Good</DialogType>
-      <Default>Yes, we can grow stronger with this arrangement. It is agreed.</Default>
+      <Default>A good offer! The Empire accepts!</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_Accept_Great</DialogType>
-      <Default>Stupid PLURAL! You give us too much! We accept, of course!</Default>
+      <Default>You are generous, SING. A Klingon honours generosity. We accept.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_Accept_Gift</DialogType>
-      <Default>Hmm. Yes. Tribute for us.</Default>
+      <Default>A gift! The Empire accepts and will not forget who gave it.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_Accept_Fair_Pleading</DialogType>
-      <Default>You can have these scraps. But next time you get something good, we want it.</Default>
+      <Default>You ask with humility, and so we agree. Do not make a habit of it.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_InsufficientFear</DialogType>
-      <Default>Grrr. Come take it if you can. </Default>
+      <Default>You threaten a Klingon? Ha! Your fleet would not frighten a targ. Your demand is rejected.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_Accept_Fair_Threatening</DialogType>
-      <Default>Yes, fine. </Default>
+      <Default>The terms are acceptable, SING, but we do not like your tone. A Klingon will remember it.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OfferResponse_Accept_Bad_Threatening</DialogType>
-      <Default>Grrrrrr. Take your scraps!  </Default>
+      <Default>It is a bad deal, forced on us by threats. We accept, for now. Do not mistake it for submission.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>WarDeclared_Generic</DialogType>
-      <Default>Stupid PLURAL. We would have come for you soon anyway. War it is.</Default>
+      <Default>So it is war! Good! Today is a good day for it.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Greeting_AtWar</DialogType>
-      <Default>No time for speaking! Time for fighting! Speak fast!</Default>
+      <Default>We are at war, SING. If you wish to surrender, speak. If not, die.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Declare War Defense</DialogType>
-      <Default>You bring your puny ships to fight us and now we bring our strong ships to fight yours. </Default>
+      <Default>You have left the Empire no choice, SING. We are now at war. Qapla'!</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Declare War Defense BrokenNA</DialogType>
-      <Default>Hmm. We never trusted this stupid treaty anyway. War!</Default>
+      <Default>You have broken our pact, SING. A Klingon cannot forgive such dishonour. We are at war!</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Declare War BC</DialogType>
-      <Default>Why are the PLURAL so stupid? You come into our territory and we said that you cannot come into our territory. Now we have war! </Default>
+      <Default>We warned you about your intrusion into Klingon space. The High Council has decided. We are now at war.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Declare War BC TarSys</DialogType>
-      <Default>PLURAL are so stupid to try and stay in the TARSYS system when this is Klingon territory. We have war now! </Default>
+      <Default>It was foolish to remain in TARSYS, which is Klingon territory. The High Council has decided. We are now at war.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Offer NAPact</DialogType>
-      <Default>Grrrmm. We think that you should promise to never attack us! Make a treaty thing of Non Aggression!</Default>
+      <Default>The Empire offers you a pact of non-aggression, SING. There are better enemies to fight than each other.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>NAPact Accepted</DialogType>
-      <Default>Hurr hurr hurr! Good idea. </Default>
+      <Default>A wise choice. The Empire and PLURAL will not turn their blades on each other.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>NAPact Rejected</DialogType>
-      <Default>Grr? Grrrrrrrrr. Fine! You may wish to have made a treaty thing later. </Default>
+      <Default>You refuse? Then you are no friends of the Empire. We will remember it.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Offer Trade</DialogType>
-      <Default>The Klingon make the best stuff. You should trade with us for it. Make a trade treaty! </Default>
+      <Default>Klingons make the finest weapons and armour in the quadrant. Trade with us and sign a treaty!</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Trade Accepted</DialogType>
-      <Default>Grmmm. Good. Go now. </Default>
+      <Default>Good. The Empire will arrange it. Qapla'!</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Trade Rejected</DialogType>
-      <Default>GRRRRRWHAAT! Why have you told us no? PLURAL are so stupid.  </Default>
+      <Default>As you wish. It is your loss, SING.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>ComeAround_NAPACT</DialogType>
-      <Default>PLURAL are so wishy-washy. First you don't want a treaty and now you do? </Default>
+      <Default>You refused a pact and now you reconsider? A Klingon wonders what has changed.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>ComeAround_TRADE</DialogType>
-      <Default>Grr? Why say no earlier to trade with the Klingon? Are you trying to trick us?</Default>
+      <Default>You said no to trading with Klingons and now you want it? Are you trying to deceive us?</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Xeno Demand Tech</DialogType>
-      <Default>You will give us TECH_DEMAND or else we will not be friends. </Default>
+      <Default>The Empire wants the technology of TECH_DEMAND, SING. Hand it over and we remain friends.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Xeno Demand Tech Accepted</DialogType>
-      <Default>Hurr! Maybe you are not as stupid as you are ugly.  </Default>
+      <Default>Good. The Empire will remember your wisdom, SING.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Xeno Demand Tech Rejected</DialogType>
-      <Default>GRRR?! Grrrrrrr. </Default>
+      <Default>You refuse the Empire? Then expect a visit from our warriors.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Insult Military</DialogType>
-      <Default>Hurr hurr hurr! PLURAL are both ugly and weak! Conquering you will be easy when we get around to it.</Default>
+      <Default>We have seen your fleet, SING. It would not last an hour against a Klingon battle group. Improve.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Compliment Military</DialogType>
-      <Default>Grrmmm. Your fleet looks strong. Maybe we should pick easier prey. </Default>
+      <Default>Your fleet is strong, SING. A Klingon respects strength.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Compliment Military Better</DialogType>
-      <Default>Stupid PLURAL, why did you make your fleet better? We liked it better when you were weak. </Default>
+      <Default>Your fleet has improved greatly. The Empire is impressed.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Declare War Imperialism</DialogType>
-      <Default>You are too weak to survive, SING. We come for your planets!</Default>
+      <Default>The Empire must grow, SING, and your worlds are in the way. Prepare to fight! Qapla'!</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Positive_Terran</DialogType>
-      <Default>Humans are nice to us and we like them. Sometimes they will throw a ball for us and we will get it and bring it back to them and this is a great honor among our people. </Default>
+      <Default>Humans are weak and soft, but they fight bravely when they must. The Empire has begun to respect them.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Neutral_Terran</DialogType>
-      <Default>Humans have no hair and they are ugly. Other than this, we have no opinion on Humans. </Default>
+      <Default>Humans are of no great importance to us.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Negative_Terran</DialogType>
-      <Default>Grrr. We do not like humans! They talk to us like we are dumb and we are NOT DUMB! </Default>
+      <Default>Humans speak of honour but do not understand it. We have no patience with them.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Positive_Pollops</DialogType>
-      <Default>Grmm. Yes, talking bush people. We like them. We like their songs.</Default>
+      <Default>The Pollops are harmless and amuse us. They may live.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Neutral_Pollops</DialogType>
-      <Default>Grmm. We do not know the bush people too well. Plants are not smart like us.</Default>
+      <Default>The Pollops are weak and not worth the effort of a war.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Negative_Pollops</DialogType>
-      <Default>Grrrrrr. We cannot eat them. Their music annoys us. We need to kill them all and take their worlds. </Default>
+      <Default>The Pollops are cowards. We have no use for them.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Positive_Kulrathi</DialogType>
-      <Default>We are pack with Kulrathi. They are strong and smart like us.</Default>
+      <Default>The Kulrathi are strong and do not run from a fight. The Empire respects them.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Neutral_Kulrathi</DialogType>
-      <Default>We know them but we do not know them. They are probably not as smart as us.</Default>
+      <Default>The Kulrathi have not yet given us reason for love or hatred.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Negative_Kulrathi</DialogType>
-      <Default>Grrrr! They are no pack to us! They are prey! They think they are predator but they are PREY! </Default>
+      <Default>The Kulrathi are brutes without honour. We will be glad to fight them.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Positive_Cordrazine</DialogType>
-      <Default>The Cordrazine are strong and we respect that. </Default>
+      <Default>The Cordrazine are vain, but amusing. The Empire has no quarrel with them.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Neutral_Cordrazine</DialogType>
-      <Default>We don't know them well. </Default>
+      <Default>The Cordrazine are of no importance.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Negative_Cordrazine</DialogType>
-      <Default>We like the taste of their Owlwoks. </Default>
+      <Default>The Cordrazine keep slaves. A warrior fights his enemies, he does not chain them. We despise them.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Declare War Imperialism Break NA</DialogType>
-      <Default>Hurrr hurr hurr. PLURAL think that words will stop the mighty Klingon. Hurr hurr. Most Klingon cannot even read! The treaty is over now, and war begins!</Default>
+      <Default>Words will not stop the Empire, SING. Our pact is ended and we are at war. Qapla'!</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Conquered_Player</DialogType>
-      <Default>Hurrrrrr hurr hurr. Stupid PLURAL are DEAD! The Klingon are the strongest! You lose, SING!</Default>
+      <Default>PLURAL are defeated! The Klingons are the strongest! You lose, SING, but you fought well enough.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Offer Open Borders</DialogType>
-      <Default>Grrm! You PLURAL are good to us and we have no need to fight you unless you are too dumb to enter into an Open Borders treaty. This will make us happy. </Default>
+      <Default>You have been worthy allies of the Empire, SING. Let us open our borders to each other and leave these disputes behind.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Open Borders Accepted</DialogType>
-      <Default>Good thing you are smart like us!</Default>
+      <Default>A wise choice. The Empire is pleased. Qapla'!</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Open Borders Rejected</DialogType>
-      <Default>Dumb PLURAL are so dumb. Soon it will be too late for you.</Default>
+      <Default>That is regrettable. The Empire will remember that you refused.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Invaded NA Pact</DialogType>
-      <Default>Grrrr! We had a stupid treaty! And you broke it! WAAAAAAR!</Default>
+      <Default>You break our pact and land troops on our world! A Klingon thought better of you. No matter. Let it be war!</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Invaded Start War</DialogType>
-      <Default>Grrrrr. TARSYS is OURS! WAR WAR WAR!</Default>
+      <Default>You land troops on TARSYS. It is an act of war, SING! The Empire will respond!</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Positive_Opteris</DialogType>
-      <Default>Bug people! Fine warriors! </Default>
+      <Default>The Opteris are machines, but they fight with precision. We do not dislike them.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Neutral_Opteris</DialogType>
-      <Default>Grrm. Don't care about them.</Default>
+      <Default>The Opteris do not interest us.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Negative_Opteris</DialogType>
-      <Default>Stupid bug robots!</Default>
+      <Default>Machines have no honour. We will tear them apart.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Claim System</DialogType>
-      <Friendly>Hey. The TARSYS system is for us and not for you. Stay out! </Friendly>
-      <Neutral>Grr. The TARSYS system is for us and not for you. Stay out!</Neutral>
-      <Hostile>Grrrr. The TARSYS system is for us and not for you stupid PLURAL. Stay out!</Hostile>
+      <Friendly>We tell you as friends, SING: the Klingon Empire has claimed the TARSYS system. Keep away.</Friendly>
+      <Neutral>The Klingon Empire has claimed the TARSYS system. Keep away, SING.</Neutral>
+      <Hostile>Know this: the Klingons have claimed the TARSYS system. Settle there and your colony will burn.</Hostile>
     </DialogLine>
 
     <DialogLine>
       <DialogType>Opinion_JustMetUs</DialogType>
-      <Default>Grrrr. Why do you have to use such big words? We don't have problems with PLURAL yet. </Default>
+      <Default>We have only just met, SING. A Klingon judges a warrior by his deeds.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_NoProblems</DialogType>
-      <Default>We like PLURAL. You treat us nice. </Default>
+      <Default>We have no quarrel with you, SING. Relations between us are good.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Problems</DialogType>
-      <Default>Grrrr. </Default>
+      <Default>We have several quarrels with you, SING.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Problem_JustTerritorial</DialogType>
-      <Default>You have taken worlds that we should have! </Default>
+      <Default>The main issue is our competition for star systems.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Problem_Territorial</DialogType>
-      <Default>You have taken worlds that we should have! </Default>
+      <Default>The main issue is our competition for star systems.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Problem_AlsoMilitary</DialogType>
-      <Default>Your fleet, it is too big! </Default>
+      <Default>We are also concerned about the size of your fleet and what you intend to do with it.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Problem_AlsoMilitaryWeak</DialogType>
-      <Default>Your fleet is so puny and weak. </Default>
+      <Default>Also, your fleet is weak. A Klingon does not respect weakness.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Problem_MilitaryWeak</DialogType>
-      <Default>Your fleet is so puny and weak. </Default>
+      <Default>The main issue is your weakness. A Klingon despises those who cannot fight.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Problem_PrimaryMilitary</DialogType>
-      <Default>Your fleet, it is too big! </Default>
+      <Default>The main issue is the size of your fleet and what you intend to do with it.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Problem_AlliedWithEnemy</DialogType>
-      <Default>You are friends with TAREMP and they are dumb. </Default>
+      <Default>Your alliance with TAREMP, an enemy of the Empire, is an insult.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Problem_AlsoAlliedWithEnemy</DialogType>
-      <Default>You are friends with TAREMP and they are dumb </Default>
+      <Default>Also, your alliance with TAREMP, an enemy of the Empire, is an insult.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_NothingMajor</DialogType>
-      <Default>Grr? We are not mad at you. </Default>
+      <Default>We have no serious quarrel with you. See that it stays that way.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>AtWar_Winning</DialogType>
-      <Default>Hurrr hurr hur! You can run, SING, but you will just die tired! Hurrr hurr! Speak, if you have the breath! </Default>
+      <Default>The outcome is clear, SING. Surrender and the Empire may let you live.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>AtWar_Losing</DialogType>
-      <Default>Grrrrrrr. SPEAK! </Default>
+      <Default>You fight better than we expected, SING. What do you want?</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>HelpUS_War</DialogType>
-      <Default>Hey. Let's kill TAREMP together. </Default>
+      <Default>The Empire asks you to join us against TAREMP. A warrior fights beside his friends. What is your answer?</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>HelpUS_War_Yes</DialogType>
-      <Default>AWWOOOO!!! WARRRRR! </Default>
+      <Default>Good! We will fight side by side. Qapla'!</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>HelpUS_War_No</DialogType>
-      <Default>Grrrrrrr. Stupid PLURAL. </Default>    
+      <Default>You refuse to fight at our side? Remember it, SING. We will.</Default>    
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Positive_Draylok</DialogType>
-      <Default>We like to watch them change shapes. It is very fun. </Default>
+      <Default>The Draylok are cunning, and a Klingon can respect that. We maintain good relations.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Neutral_Draylok</DialogType>
-      <Default>Grr.</Default>
+      <Default>The Draylok do not interest us.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Negative_Draylok</DialogType>
-      <Default>GRRRRR!!!</Default>
+      <Default>The Draylok are schemers without honour. We will deal with them.</Default>
     </DialogLine>
 
 
     <!-- Second Run Localization -->
     <DialogLine>
       <DialogType>OFFERPEACE_FAIR</DialogType>
-      <Default>Grrr! We think that war should stop for now. Make peace with us?</Default>
+      <Default>This war has lasted long enough. The Empire offers you peace.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OFFERPEACE_FAIR_WINNING</DialogType>
-      <Default>Grrr! We are winning this war! But the Alphas say that war should stop for now. Make peace with us?</Default>
+      <Default>The Empire is winning, but is willing to be merciful. We offer you peace.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OFFERPEACE_EVENLY_MATCHED</DialogType>
-      <Default>We fight against you and you fight against us, and we go nowhere. We should stop now.</Default>
+      <Default>You have fought well, SING, as well as a Klingon. The Empire offers a treaty to end the war.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OFFERPEACE_PLEADING</DialogType>
-      <Default>Grrr. You are beating us. Grrrrrr. We will make peace if you will.</Default>
+      <Default>The Empire... asks that this war end. It has cost us dearly. Please, let us have peace.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OFFERPEACE_LOSINGBC</DialogType>
-      <Default>Grrr. You keep your planets and give us peace. For now.</Default>
+      <Default>You have defended your claims with honour. The Empire offers a treaty to end the fighting.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OFFERPEACE_WINNINGBC</DialogType>
-      <Default>Grrr hurr hurr! We have your planets. Sign this treaty and we will end the war.</Default>
+      <Default>These border fights are beneath us. The Empire has won and is willing to end them.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OFFERPEACE_REJECTED</DialogType>
-      <Default>Good. We didn't want peace anyway.</Default>
+      <Default>Very well. Then we will keep fighting.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OFFERPEACE_ACCEPTED</DialogType>
-      <Default>Grrrr. Fine, we will have peace.</Default>
+      <Default>A wise decision. The Empire is at peace with you.</Default>
     </DialogLine>
     
     
     <DialogLine>
       <DialogType>ACCEPT_OFFER_PEACE</DialogType>
-      <Default>Hurrm. OK. This is a good deal. We will have peace. </Default>
+      <Default>The Empire accepts. There will be peace between us.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>REJECT_OFFER_PEACE_POOROFFER</DialogType>
-      <Default>NO PEACE. </Default>
+      <Default>You take a Klingon for a fool? These terms are an insult. No.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>REJECT_OFFER_PEACE_UNWILLING_BC</DialogType>
-      <Default>You still have lands the Klingon want. NO PEACE. </Default>
+      <Default>You still hold lands the Empire claims. There will be no peace.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>ACCEPT_OFFER_PEACE_RELUCTANT</DialogType>
-      <Default>Grrrrm? We make this peace and are not happy with it.</Default>
+      <Default>You have forced our hand, SING. Very well. The Empire agrees.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>PROBLEM_RECENTWAR</DialogType>
-      <Default>Hurm. You are not dead even after we made a war with you.</Default>
+      <Default>That you survived our war is a continuing insult to the Empire.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OFFER_ALLIANCE</DialogType>
-      <Default>Klingon and PLURAL are good friends. We should make an alliance now, right?</Default>
+      <Default>Klingons and PLURAL are good friends. Let us make an alliance and fight our enemies together!</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>ALLIANCE_ACCEPTED</DialogType>
-      <Default>Grmm. This is good!</Default>
+      <Default>A wise decision. The Empire welcomes the alliance. Qapla'!</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>ALLIANCE_REJECTED</DialogType>
-      <Default>So we are not friends then? Maybe we need to think about this harder.</Default>
+      <Default>You refuse an alliance with the Empire? Remember it, SING.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>OFFER_ALLIANCE_TOO_COMPLICATED</DialogType>
-      <Default>This is too confusing! If you want to make an alliance then just offer us an alliance! </Default>
+      <Default>An alliance is a matter of honour, SING. Offer us an alliance alone, without these other conditions, and we will consider it.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>AI_ALLIANCE_ACCEPT</DialogType>
-      <Default>Grrmm? OK! We will be your allies!</Default>
+      <Default>Yes. The High Council sees the wisdom of it. Let us be allies!</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>AI_ALLIANCE_REJECT</DialogType>
-      <Default>Grrrrrrr! You think you are friends with us? You are not!</Default>
+      <Default>No, SING. The Empire will not be your ally.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>REJECT_PEACE_RUTHLESS</DialogType>
-      <Default>Hurrr hurrr! No! No peace!</Default>
+      <Default>Peace? After what you have done? Keep fighting, or prove that you deserve it.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>ACCEPT_PEACE_COLDWAR</DialogType>
-      <Default>Hrmmm. You make a good deal. No Klingon died, and no PLURAL died...soooo. OK. We will have peace.</Default>
+      <Default>Peace, with no blood spilled? Hmm. A Klingon would rather fight, but the offer is fair. We accept.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>WarDeclared_FeelsBetrayed</DialogType>
-      <Default>Huhhh? Why do stupid PLURAL make a pact if they only want to break the pact? Grrrrr! War!</Default>
+      <Default>Traitors! You gave your word and you broke it! There is no worse crime, SING. The Klingons will hunt you across the stars!</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>HelpUS_War_No_BreakAlliance</DialogType>
-      <Default>Hurrm? Grrrrr! We are supposed to be pack. You are not pack with us if you do not help us!</Default>
+      <Default>Allies fight side by side, SING. You did not. Our alliance is over.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Stole Claim</DialogType>
-      <Default>GRRR!! GRRRR!!! TARSYS was ours! The Klingon claimed it!  </Default>
+      <Default>TARSYS was ours! The Empire claimed it and you took it! This is an insult!</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Stole Claim 2</DialogType>
-      <Default>Two times you have angered the Klingon! Few live to do so...seven..err..four?..grrr! More than two times!</Default>
+      <Default>Twice you have insulted the Empire! Few live to do so even once!</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Stole Claim 3</DialogType>
-      <Default>Grrrrr! Too many times you have stolen from us! DIE SOON!</Default>
+      <Default>Again you take what the Empire has claimed! Our patience is spent, SING!</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Positive_Ralyeh</DialogType>
-      <Default>The fish men do not bother us. </Default>
+      <Default>The Ralyeh talk much of death. A Klingon understands that. We maintain good relations.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Neutral_Ralyeh</DialogType>
-      <Default>We don't care about the fish men.</Default>
+      <Default>The Ralyeh do not interest us.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Negative_Ralyeh</DialogType>
-      <Default>The ones with the fish faces! Hurrrr hurrr hurr! Let's just say we like sea food!</Default>
+      <Default>The Ralyeh chatter about death but do not fight. They are cowards.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Caught_Spying_1</DialogType>
-      <Default>Grrr! We know you want to steal our secrets because we are so smart, but this makes us mad so you must stop.</Default>
+      <Default>PLURAL. Crawling in the dark, stealing secrets. It is the trade of cowards.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Caught_Spying_2</DialogType>
-      <Default>Grrr! Don't STUPID PLURAL listen!? We said to stop spying!</Default>
+      <Default>We know you are spying on us, SING. A Klingon fights openly. Stop, or you will regret it.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Caught_Spying_3</DialogType>
-      <Default>GRRRRR!!!!!!! STOP SPYING ON US!!! We are done making deals with you! (Treaties Canceled)</Default>
+      <Default>Your spying has gone too far! The High Council will tolerate no more! Our treaties are cancelled!</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Killed_Spy_1</DialogType>
-      <Default>Hurr hurr hurr. We ate your spy. He didn't taste too good.</Default>
+      <Default>We have captured your agent, SING. He did not die well.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Caught_Spying_Ally_1</DialogType>
-      <Default>Hrrrmmm? Are we friends? Why did we catch this spy thing? Stop now.</Default>
+      <Default>Why do you spy on us, SING? We are allies. The Empire will give you one chance to stop.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Caught_Spying_Ally_2</DialogType>
-      <Default>We are NOT friends! Our friend-treaty thing is over!</Default>
+      <Default>You wasted your chance. Our alliance is over.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Offer Open Borders Friends</DialogType>
-      <Default>Grrmmm how about you open your borders to us, SING? That would be good for us.</Default>
+      <Default>Come, SING. Let us open our borders to each other, as friends. Do you agree?</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Open Borders Friends Rejected</DialogType>
-      <Default>You PLURAL are very territorial...</Default>
+      <Default>As you wish. The offer stands, should you reconsider.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Federation_JustMet</DialogType>
-      <Default>Ruhh? No! We do not even know what you smell like yet. Probably not good.</Default>
+      <Default>You ask the Empire to join you? We have only just met. The answer is no.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Federation_NoAlliance</DialogType>
-      <Default>Mrmrmm. We like you but we are not even allies. First comes step one...then step two. Three? ALLIES FIRST.</Default>
+      <Default>We are friends, SING, but not allies. Prove your worth and perhaps we will speak of it.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Federation_AllianceTooYoung</DialogType>
-      <Default>Grrm. We are allies now. This is good. But we need to be allies for a longer time we think. Then maybe we can be pack.</Default>
+      <Default>You are hasty. Our alliance is young. Give it time.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Federation_WeAreTooStrong</DialogType>
-      <Default>Why would you be in charge? We are stronger than you.</Default>
+      <Default>Why would the Empire join a union with those who are weaker than itself? We would only carry you. The answer is no.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Federation_Accept</DialogType>
-      <Default>You want us to be pack? Yes! We agree! Awoooo! From here on out, PLURAL and Klingon are pack!</Default>
+      <Default>You ask us to stand with you as one? Yes! The Empire accepts! From now on, PLURAL and the Klingons will fight together! Qapla'!</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Federation_Quest_DestroyEnemy</DialogType>
-      <Default>You want to be pack with the Klingon? Then you must prove yourself. Destroy TAREMP! Then we will be pack!</Default>
+      <Default>You want the Klingons at your side? Then prove your worth! Destroy TAREMP! Then we will join you.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Federation_YouDidIt_KilledEnemy</DialogType>
-      <Default>TAREMP is dead now. You make a good pack mate. We are now pack, and join your Federation.</Default>
+      <Default>TAREMP is destroyed! The Empire keeps its word and joins your Federation.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Federation_RelationsPoor</DialogType>
-      <Default>Hurr! You want us to become pack with you? We don't even like you!</Default>
+      <Default>Improve relations between us before making such grand proposals.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Federation_Quest_AllyFriend</DialogType>
-      <Default>We will be pack with you, but you have to become pack with our friends, TAREMP. Gain an alliance with them and we will join you.</Default>
+      <Default>We would join you, SING, if you first prove yourself a friend to our friends. Make an alliance with TAREMP and the Empire will join.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Federation_YouDidIt_AllyFriend</DialogType>
-      <Default>We like you. You have made Pack with our Pack. Now we will become your Pack! </Default>
+      <Default>You have done what we asked. TAREMP is now your ally and so the Empire joins your Federation.</Default>
     </DialogLine>
     
     <DialogLine>
       <DialogType>JoinWar_YouAreNotAtWar</DialogType>
-      <Default>Do PLURAL think that we Klingon are so stupid? You are not even at war with TAREMP. Why would we fight for you?</Default>
+      <Default>You take the Klingons for fools? You are not even at war with TAREMP. Why would we join you?</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>JoinWar_WeAreAtWar</DialogType>
-      <Default>Errmm. Hello? Stupid PLURAL? We already are at war with TAREMP.</Default>
+      <Default>The Empire is already at war with TAREMP, SING.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>JoinWar_Allied_OK</DialogType>
-      <Default>We will always hunt with our Pack! Death to TAREMP!</Default>
+      <Default>As your allies, we are obliged to heed your request. The Empire will join the war. Qapla'!</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>JoinWar_Allied_DECLINE</DialogType>
-      <Default>Errrr! But we are Pack with TAREMP! We...cannot. I am sorry.</Default>
+      <Default>We cannot make war on TAREMP. They are also friends and allies of the Empire.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>JoinWar_Reject_PoorRelations</DialogType>
-      <Default>Hurrr hurrr hurr! Why would we help stupid PLURAL? When TAREMP is done with you, maybe we will pick up the scraps!</Default>
+      <Default>No, SING. Our relations do not support such a request.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>JoinWar_Reject_Pacifist</DialogType>
-      <Default>I cannot believe I am saying this, but we are pacifists and will not go to war with TAREMP.</Default>
+      <Default>The Empire does not make war without good cause.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>JoinWar_Reject_TooDangerous</DialogType>
-      <Default>Grrmmm. TAREMP seems very strong. Probably we should not go to war with them.</Default>
+      <Default>No. They are too strong. There is no honour in a hopeless fight.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>JoinWar_OK</DialogType>
-      <Default>Grrr....OK! We will hunt them too. </Default>
+      <Default>Agreed! They are weak and vulnerable. Let us destroy them!</Default>
     </DialogLine>
 <!-- Treaties With Low Trust -->
     <DialogLine>
       <DialogType>TRUST_LOW_ALLIANCE</DialogType>
-      <Default>The Council is worried that you are not to be trusted as an ally, SING.</Default>
+      <Default>The Council fears you cannot be trusted as an ally, SING.</Default>
     </DialogLine>              
     <DialogLine>
       <DialogType>TRUST_LOW_OPEN_BORDERS</DialogType>
-      <Default>The Council has decided to revoke our Open Borders Treaty as we have trust issues with your empire.</Default>
+      <Default>The Council has decided to revoke our open borders treaty, as we have trust problems with your empire.</Default>
     </DialogLine>
   </Dialogs>
 </DiplomacyDialog>

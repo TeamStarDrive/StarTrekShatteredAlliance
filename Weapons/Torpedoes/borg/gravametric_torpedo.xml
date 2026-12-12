@@ -58,7 +58,7 @@
   
   <ProjectileTexturePath>projBall_01_green</ProjectileTexturePath>
   <ModelPath>projBall</ModelPath>
-  <WeaponType>Trilithium Torpedoes</WeaponType>
+  <WeaponType>Photon Torpedoes</WeaponType>
 
 
   <FireArc>45</FireArc>

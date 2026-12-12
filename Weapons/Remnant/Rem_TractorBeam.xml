@@ -42,7 +42,7 @@
   <WeaponRotation>6</WeaponRotation>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
-  <WeaponType>Energy Beam</WeaponType>
+  <WeaponType>Remnant Weapons</WeaponType>
   <WeaponHitEffect></WeaponHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>
 

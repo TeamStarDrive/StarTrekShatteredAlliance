@@ -44,7 +44,8 @@
   <RotationRadsPerSecond>0.6</RotationRadsPerSecond>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
-  <WeaponType>Missile</WeaponType>
+  <WeaponType>Corsair Weapons</WeaponType>
+  <UseVisibleMesh>true</UseVisibleMesh>
   <WeaponHitEffect></WeaponHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>
   <WeaponTrailEffect>TorpTrail</WeaponTrailEffect>

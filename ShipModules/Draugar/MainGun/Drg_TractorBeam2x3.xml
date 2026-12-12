@@ -10,14 +10,14 @@
   <XSize>2</XSize>
   <YSize>3</YSize>
   <ModuleType>MainGun</ModuleType>
-  <Name>Draug Heavy Tractor Beam</Name>
+  <Name>Draugar Heavy Tractor Beam</Name>
   <Restrictions>IO</Restrictions>
 
   <IconTexturePath>Modules/tractorbeamcannon_2x3</IconTexturePath>3
 
 
-  <NameIndex>64744</NameIndex>
-  <DescriptionIndex>64745</DescriptionIndex>
+  <NameIndex>42068</NameIndex>
+  <DescriptionIndex>42069</DescriptionIndex>
 
 
   <!-- Mass and Health -->

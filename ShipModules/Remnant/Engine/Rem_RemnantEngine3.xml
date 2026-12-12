@@ -22,7 +22,7 @@
   
   <!-- common traits shared by all ship modules -->
   <ModuleType>Engine</ModuleType>
-  <Name>Remnant Remnant Capital Engine</Name>
+  <Name>Remnant Capital Engine</Name>
   <XSize>3</XSize>
   <YSize>3</YSize>
   <Restrictions>E</Restrictions>
@@ -33,15 +33,15 @@
   <Mass>45</Mass>
   <HealthMax>6080</HealthMax>
   
-  <Description>This massive engine will provide awesome thrust at an awesome power cost.  </Description>
+  <Description>This massive engine will provide awesome thrust at an awesome power cost.</Description>
   
   
   <PowerDraw>75</PowerDraw>
     <PowerDrawAtWarp>-75</PowerDrawAtWarp>
 
 
-  <NameIndex>64950</NameIndex>
-  <DescriptionIndex>64951</DescriptionIndex>
+  <NameIndex>42148</NameIndex>
+  <DescriptionIndex>42149</DescriptionIndex>
 
   <!-- for shield items -->
   

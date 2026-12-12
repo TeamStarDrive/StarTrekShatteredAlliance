@@ -44,7 +44,7 @@
   
   <ProjectileTexturePath>projTear_01_green</ProjectileTexturePath>
   <ModelPath>projBall</ModelPath>
-  <WeaponType>Plasma</WeaponType>
+  <WeaponType>Antimatter and Plasma</WeaponType>
   <FireCone>1</FireCone>
   
   <ProjectileRadius>4</ProjectileRadius>

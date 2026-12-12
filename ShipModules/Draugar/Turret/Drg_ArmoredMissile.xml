@@ -17,7 +17,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Draug Armoured Missile</Name>
+  <Name>Draugar Armoured Missile</Name>
   <Restrictions>O</Restrictions>
   <UID>Drg_ArmoredMissile</UID> 
   <Version>2</Version>
@@ -26,14 +26,13 @@
   <Mass>1300</Mass>
   <HealthMax>9000</HealthMax>
   <RepairDifficulty>2</RepairDifficulty>
-  <Description>This is a long range multiple rocket launching system.
-  </Description>
+  <Description>This is a long range multiple rocket launching system.</Description>
   <CrewRequired>12</CrewRequired>
   
   <PowerDraw>8</PowerDraw>
 
-  <NameIndex>64612</NameIndex>
-  <DescriptionIndex>64613</DescriptionIndex>
+  <NameIndex>42086</NameIndex>
+  <DescriptionIndex>42087</DescriptionIndex>
 
     <KineticResist>0.35</KineticResist>
     <BeamResist>0.35</BeamResist>  

@@ -20,7 +20,7 @@
   <ExcludesFighters>true</ExcludesFighters>  
   
   <UID>Rem_MassivePolaronCannon</UID>
-  <FireDelay>5.33</FireDelay>
+  <FireDelay>4</FireDelay>
   <Range>7700</Range>
   <PowerRequiredToFire>3100</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
@@ -29,7 +29,7 @@
   <FireCueName>heavylaser1</FireCueName>
 
   <!-- Projectile Information -->
-  <DamageAmount>2340</DamageAmount>
+  <DamageAmount>2925</DamageAmount>
   <EMPDamage>70</EMPDamage>
   <ProjectileSpeed>2300</ProjectileSpeed>
   <SalvoCount>2</SalvoCount>
@@ -42,7 +42,7 @@
   <FireArc>0</FireArc>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
-  <WeaponType>Energy Cannon</WeaponType>
+  <WeaponType>Remnant Weapons</WeaponType>
   <WeaponHitEffect></WeaponHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>
   <WeaponTrailEffect>EcannonTrail</WeaponTrailEffect>

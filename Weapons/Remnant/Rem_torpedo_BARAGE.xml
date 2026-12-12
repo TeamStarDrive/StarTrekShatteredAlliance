@@ -21,7 +21,7 @@
   <ExcludesCorvettes>true</ExcludesCorvettes>  
   
   <UID>Rem_torpedo_BARAGE</UID>
-  <FireDelay>82.67</FireDelay>
+  <FireDelay>62</FireDelay>
   <Range>11000</Range>
   <PowerRequiredToFire>45000</PowerRequiredToFire>
   <OrdinanceRequiredToFire>150</OrdinanceRequiredToFire>
@@ -35,7 +35,7 @@
  <!-- <ToggleSoundName>sd_weapon_vulcan_spinloop_01</ToggleSoundName> -->
 
   <!-- Projectile Information -->
-  <DamageAmount>168750</DamageAmount>
+  <DamageAmount>210938</DamageAmount>
   <Scale>1</Scale>
   <MuzzleFlash>Yes</MuzzleFlash>
   <ProjectileSpeed>2500</ProjectileSpeed>
@@ -50,5 +50,5 @@
   <ProjectileTexturePath>projBall_03_purple</ProjectileTexturePath>
   <ModelPath>projBall</ModelPath>
   <RotationRadsPerSecond>2</RotationRadsPerSecond>
-  <WeaponType>Energy Torpedo</WeaponType>
+  <WeaponType>Remnant Weapons</WeaponType>
 </Weapon>

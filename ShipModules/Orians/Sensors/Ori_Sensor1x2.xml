@@ -18,14 +18,13 @@
   <Mass>2</Mass>
   <HealthMax>500</HealthMax>
   <RepairDifficulty>1</RepairDifficulty>
-  <Description>Ships equipped with a subspace scanning module have an effective sensor range of 200,000.
-  </Description>
+  <Description>Ships equipped with a subspace scanning module have an effective sensor range of 200,000.</Description>
   <PowerDraw>3</PowerDraw>
 
   <SensorRange>70000</SensorRange>
 
-  <NameIndex>64316</NameIndex>
-  <DescriptionIndex>64317</DescriptionIndex>
+  <NameIndex>42112</NameIndex>
+  <DescriptionIndex>42113</DescriptionIndex>
 
   <TargetTracking>4</TargetTracking>
   <!-- for shield items -->

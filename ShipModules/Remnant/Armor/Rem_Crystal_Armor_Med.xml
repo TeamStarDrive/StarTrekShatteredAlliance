@@ -15,8 +15,8 @@
 
     <TexturePath>Textures/transparent</TexturePath>
     <IconTexturePath>Modules/Crystal Armor Med</IconTexturePath>
-    <NameIndex>64850</NameIndex>
-    <DescriptionIndex>64851</DescriptionIndex>
+    <NameIndex>42128</NameIndex>
+    <DescriptionIndex>42129</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>32</Mass>
     <HealthMax>37000</HealthMax>
@@ -30,6 +30,6 @@
     <PlasmaResist>0</PlasmaResist>
 
     <!-- Description -->
-    <Description>Through using Crystal materials, the mass of armor has been greatly decreased. </Description>
+    <Description>Through using Crystal materials, the mass of armor has been greatly decreased.</Description>
     <APResist>2</APResist>    
 </ShipModule>

@@ -47,7 +47,7 @@
   <ProjectileTexturePath>projTear_01_green</ProjectileTexturePath>
   <ModelPath>projTear</ModelPath>
   <WeaponEffectType>DisruptorCannon</WeaponEffectType>
-  <WeaponType>Phaser Cannons</WeaponType>
+  <WeaponType>Energy Cannons</WeaponType>
   <FireDelay>2</FireDelay>
   <EffectVsArmor>0.4</EffectVsArmor>
   <EffectVsShields>0.2</EffectVsShields>

@@ -41,7 +41,7 @@
   <FireCone>0</FireCone>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
-  <WeaponType>Ballistic Cannon</WeaponType>
+  <WeaponType>Draugar Weapons</WeaponType>
   <WeaponHitEffect>Kinetic_Hit_Armor</WeaponHitEffect>
   <WeaponShieldHitEffect>Kinetic_Hit_Shield</WeaponShieldHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>

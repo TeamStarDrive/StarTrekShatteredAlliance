@@ -14,16 +14,15 @@
   <IconTexturePath>Modules/EMPTurret2x2</IconTexturePath>
   <Mass>16</Mass>
   <HealthMax>3120</HealthMax>
-  <Description>A turret mounted EMP cannon weapon, useful for disabling enemy ships. 
-  </Description>
+  <Description>A turret mounted EMP cannon weapon, useful for disabling enemy ships.</Description>
   <CrewRequired>12</CrewRequired>
   
   <PowerDraw>10</PowerDraw>
 
 
 
-  <NameIndex>64860</NameIndex>
-  <DescriptionIndex>64861</DescriptionIndex>
+  <NameIndex>42218</NameIndex>
+  <DescriptionIndex>42219</DescriptionIndex>
 
 
   <!-- for shield items -->

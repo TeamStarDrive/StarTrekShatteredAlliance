@@ -21,7 +21,7 @@
  
   <ProjectileTexturePath>blank</ProjectileTexturePath>
   <ModelPath>projTear</ModelPath>
-  <WeaponType>Plasma</WeaponType>
+  <WeaponType>Draugar Weapons</WeaponType>
   <FireCone>5</FireCone>
   <WeaponTrailEffect>PlasmaGreen</WeaponTrailEffect>
   <WeaponHitEffect></WeaponHitEffect>

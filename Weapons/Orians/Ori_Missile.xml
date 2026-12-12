@@ -48,7 +48,8 @@
   <Scale>1</Scale>
   
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
-  <WeaponType>Missile</WeaponType>
+  <WeaponType>Orion Weapons</WeaponType>
+  <UseVisibleMesh>true</UseVisibleMesh>
   <WeaponHitEffect></WeaponHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>
   <WeaponTrailEffect>RocketTrail</WeaponTrailEffect>

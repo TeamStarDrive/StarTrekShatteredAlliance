@@ -14,7 +14,7 @@
   <Tag_Torpedo>true</Tag_Torpedo>
   <Tag_Cannon>false</Tag_Cannon>  
      
-  <FireDelay>10.67</FireDelay>
+  <FireDelay>8</FireDelay>
   <Range>12000</Range>
   <HitPoints>10</HitPoints>
   <PowerRequiredToFire>10</PowerRequiredToFire>
@@ -25,7 +25,7 @@
   <DieCue>Explo1</DieCue>
   <!-- Projectile Information -->
   <ShieldPenChance>15</ShieldPenChance>
-  <DamageAmount>1300</DamageAmount>
+  <DamageAmount>1625</DamageAmount>
   <EMPDamage>100</EMPDamage>  
   <ProjectileSpeed>1600</ProjectileSpeed>
   <ExplosionRadius>140</ExplosionRadius> <!-- This Projectile Explodes -->
@@ -34,7 +34,8 @@
   <ProjectileTexturePath>Nuke_d</ProjectileTexturePath>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
-  <WeaponType>Missile</WeaponType>
+  <WeaponType>Remnant Weapons</WeaponType>
+  <UseVisibleMesh>true</UseVisibleMesh>
   <WeaponHitEffect></WeaponHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>
   <WeaponTrailEffect>RemnMissile</WeaponTrailEffect>

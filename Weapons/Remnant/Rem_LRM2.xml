@@ -24,13 +24,13 @@
   
   
   <HitPoints>10</HitPoints>
-  <FireDelay>29.33</FireDelay>
+  <FireDelay>22</FireDelay>
   <Range>13000</Range>
   <PowerRequiredToFire>0</PowerRequiredToFire>
   <OrdinanceRequiredToFire>23</OrdinanceRequiredToFire>
 
 <!-- Projectile stats -->
-  <DamageAmount>3900</DamageAmount>
+  <DamageAmount>4875</DamageAmount>
   <ProjectileSpeed>1250</ProjectileSpeed>
   <ExplosionRadius>64</ExplosionRadius> <!-- This Projectile Explodes -->
   <SalvoCount>2</SalvoCount>
@@ -51,7 +51,8 @@
   <InFlightCue>sd_weapon_rocket_flight_01</InFlightCue>
   
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
-  <WeaponType>Missile</WeaponType>
+  <WeaponType>Remnant Weapons</WeaponType>
+  <UseVisibleMesh>true</UseVisibleMesh>
   <WeaponHitEffect></WeaponHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>
   <WeaponTrailEffect>RocketTrail</WeaponTrailEffect>

@@ -33,14 +33,14 @@
   <Mass>70</Mass>
   <HealthMax>12080</HealthMax>
   
-  <Description>This titanic engine requires considerable power but provides unparalleled thrust.  </Description>
+  <Description>This titanic engine requires considerable power but provides unparalleled thrust.</Description>
   
   
   <PowerDraw>130</PowerDraw>
     <PowerDrawAtWarp>-130</PowerDrawAtWarp>
 
-  <NameIndex>64952</NameIndex>
-  <DescriptionIndex>64953</DescriptionIndex>
+  <NameIndex>42150</NameIndex>
+  <DescriptionIndex>42151</DescriptionIndex>
 
 
 

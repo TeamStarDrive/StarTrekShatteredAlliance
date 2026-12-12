@@ -32,15 +32,15 @@
   <IconTexturePath>Modules/DarkMatterCannon_3x3</IconTexturePath>
   <Mass>36</Mass>
   <HealthMax>6480</HealthMax>
-  <Description>A crude but effective high-energy cannon weapon </Description>
+  <Description>A crude but effective high-energy cannon weapon</Description>
   <CrewRequired>12</CrewRequired>
   
   <PowerDraw>200</PowerDraw>
 
 
 
-  <NameIndex>64856</NameIndex>
-  <DescriptionIndex>64857</DescriptionIndex>
+  <NameIndex>42216</NameIndex>
+  <DescriptionIndex>42217</DescriptionIndex>
   <RepairDifficulty>4</RepairDifficulty>
 
   <!-- for shield items -->

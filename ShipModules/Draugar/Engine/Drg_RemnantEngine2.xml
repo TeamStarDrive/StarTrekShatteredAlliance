@@ -26,7 +26,7 @@
   <ModuleType>Engine</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Draug Medium Engine (2)</Name>
+  <Name>Draugar Medium Engine (2)</Name>
   <Restrictions>E</Restrictions>
   <UID>Drg_RemnantEngine2</UID> 
   <Version>2</Version>
@@ -36,15 +36,15 @@
   <Mass>20</Mass>
   <HealthMax>2000</HealthMax>
   
-  <Description>This is a medium-sized engine.  It is more efficient than using four smaller engines in every way. </Description>
+  <Description>This is a medium-sized engine.  It is more efficient than using four smaller engines in every way.</Description>
   
   
   <PowerDraw>35</PowerDraw>
   <PowerDrawAtWarp>-35</PowerDrawAtWarp>
   <SensorRange>80000</SensorRange>
 
-  <NameIndex>64718</NameIndex>
-  <DescriptionIndex>64719</DescriptionIndex>
+  <NameIndex>42056</NameIndex>
+  <DescriptionIndex>42057</DescriptionIndex>
 
 
   <!-- for shield items -->

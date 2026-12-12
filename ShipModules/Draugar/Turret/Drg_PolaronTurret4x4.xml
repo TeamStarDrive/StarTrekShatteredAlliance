@@ -11,7 +11,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>4</XSize>
   <YSize>4</YSize>
-  <Name>Draug Massive Polaron Turret (4x4)</Name>
+  <Name>Draugar Massive Polaron Turret (4x4)</Name>
   <Restrictions>O</Restrictions>
   <UID>Drg_PolaronTurret4x4</UID> 
   <Version>2</Version>
@@ -19,8 +19,8 @@
   <IconTexturePath>Modules/PolaronTurret4x4</IconTexturePath>
 
 
-  <NameIndex>64710</NameIndex>
-  <DescriptionIndex>64711</DescriptionIndex>
+  <NameIndex>42094</NameIndex>
+  <DescriptionIndex>42095</DescriptionIndex>
   <RepairDifficulty>4.5</RepairDifficulty>
 
 

@@ -14,15 +14,14 @@
   <IconTexturePath>Modules/Ordnance</IconTexturePath>
   <Mass>10</Mass>
   <HealthMax>2100</HealthMax>
-  <Description>Ordnance represents a ship's stores of munitions and explosives such as bullets, missiles, torpedoes, mines, and other special weapons.  A basic ordnance locker such as this one provides a captain with a safe and convenient place to store his munitions.
-  </Description>
+  <Description>Ordnance represents a ship's stores of munitions and explosives such as bullets, missiles, torpedoes, mines, and other special weapons.  A basic ordnance locker such as this one provides a captain with a safe and convenient place to store his munitions.</Description>
   
   
   <PowerDraw>0</PowerDraw>
 
 
-  <NameIndex>64910</NameIndex>
-  <DescriptionIndex>64911</DescriptionIndex>
+  <NameIndex>42204</NameIndex>
+  <DescriptionIndex>42205</DescriptionIndex>
 
 
 

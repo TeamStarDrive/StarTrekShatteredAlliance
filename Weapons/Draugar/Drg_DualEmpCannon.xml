@@ -44,7 +44,7 @@
   <ModelPath>projLong</ModelPath>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
-  <WeaponType>Energy Cannon</WeaponType>
+  <WeaponType>Draugar Weapons</WeaponType>
   <WeaponHitEffect></WeaponHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>
   <WeaponTrailEffect>EmpProj</WeaponTrailEffect>

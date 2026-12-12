@@ -10,6 +10,7 @@
   
   <XSize>6</XSize>
   <YSize>6</YSize>
+  <Description>Orion Shuttlebay</Description>
   <UID>Ori_Shuttlebay_5x9</UID> 
   <Version>2</Version>
 
@@ -24,8 +25,8 @@
   <PowerDraw>40</PowerDraw>
 
 
-  <NameIndex>64318</NameIndex>
-  <DescriptionIndex>64319</DescriptionIndex>
+  <NameIndex>42106</NameIndex>
+  <DescriptionIndex>42107</DescriptionIndex>
 
 
 

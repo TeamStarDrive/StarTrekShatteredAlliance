@@ -19,7 +19,7 @@
   
   
   <UID>Rem_DualPolaronCannon</UID>
-  <FireDelay>4</FireDelay>
+  <FireDelay>3</FireDelay>
   <Range>7400</Range>
   <PowerRequiredToFire>1853</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
@@ -28,7 +28,7 @@
   <FireCueName>weak laser</FireCueName>
 
   <!-- Projectile Information -->
-  <DamageAmount>1600</DamageAmount>
+  <DamageAmount>2000</DamageAmount>
   <ProjectileSpeed>2300</ProjectileSpeed>
 
   
@@ -40,7 +40,7 @@
   <FireArc>0</FireArc>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
-  <WeaponType>Energy Cannon</WeaponType>
+  <WeaponType>Remnant Weapons</WeaponType>
   <WeaponHitEffect></WeaponHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>
   <MuzzleFlash>EcannonMuzzle</MuzzleFlash>

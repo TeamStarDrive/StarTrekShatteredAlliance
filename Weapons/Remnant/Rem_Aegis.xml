@@ -23,7 +23,7 @@
   <Range>14000</Range>
   <PowerRequiredToFire>0</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <BeamDuration>2.4</BeamDuration>
+  <BeamDuration>3</BeamDuration>
   <!-- name of XACT audio cue to play on firing this weapon -->
 
   <FireCueName>sd_weapon_flame_start_01</FireCueName>
@@ -31,13 +31,13 @@
   <BeamTexture>beam_yellow</BeamTexture>
   
   <!-- Projectile Information -->
-  <DamageAmount>328.5</DamageAmount>
+  <DamageAmount>361.35</DamageAmount>
   <BeamThickness>140</BeamThickness>
   <BeamPowerCostPerSecond>7500</BeamPowerCostPerSecond>
   <EffectVsArmor>1.35</EffectVsArmor>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
-  <WeaponType>Energy Beam</WeaponType>
+  <WeaponType>Remnant Weapons</WeaponType>
   <WeaponHitEffect>Beam_Hit_Armor</WeaponHitEffect>
   <WeaponShieldHitEffect>Beam_Hit_Shield</WeaponShieldHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>

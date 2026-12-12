@@ -28,14 +28,15 @@
   <ModuleType>MainGun</ModuleType>
   <Name>Remnant Dark Matter Cannon (1x2)</Name>
   <Restrictions>IO</Restrictions>
+  <Description>Remnant Dark Matter Cannon (1x2)</Description>
   <UID>Rem_DarkMatterCannon_1x2</UID> 
   <Version>2</Version>
 
   <IconTexturePath>Modules/DarkMatterCannon_1x2</IconTexturePath>
 
 
-  <NameIndex>64854</NameIndex>
-  <DescriptionIndex>64855</DescriptionIndex>
+  <NameIndex>42166</NameIndex>
+  <DescriptionIndex>42167</DescriptionIndex>
 
 
   <!-- Mass and Health -->

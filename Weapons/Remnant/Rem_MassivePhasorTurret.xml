@@ -8,11 +8,11 @@
   
   <UID>Rem_MassivePhasorTurret</UID>
   <IsBeam>true</IsBeam>
-  <FireDelay>3.47</FireDelay>
+  <FireDelay>2.6</FireDelay>
   <Range>7000</Range>
   <PowerRequiredToFire>0</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <BeamDuration>0.54</BeamDuration>
+  <BeamDuration>3</BeamDuration>
   <!-- name of XACT audio cue to play on firing this weapon -->
 
   <FireCueName>sd_weapon_flame_start_01</FireCueName>
@@ -20,12 +20,12 @@
   <BeamTexture>Rem_lightning_beam_fullhelix_blue</BeamTexture>
   
   <!-- Projectile Information -->
-  <DamageAmount>116.25</DamageAmount>
+  <DamageAmount>127.88</DamageAmount>
   <BeamThickness>80</BeamThickness>
   <BeamPowerCostPerSecond>12118</BeamPowerCostPerSecond>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
-  <WeaponType>Energy Beam</WeaponType>
+  <WeaponType>Remnant Weapons</WeaponType>
   <WeaponHitEffect>Beam_Hit_Armor</WeaponHitEffect>
   <WeaponShieldHitEffect>Beam_Hit_Shield</WeaponShieldHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>

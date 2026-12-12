@@ -49,7 +49,7 @@
   <ModelPath>projBall</ModelPath>
 
 
-  <WeaponType>Trilithium Torpedoes</WeaponType>
+  <WeaponType>Photon Torpedoes</WeaponType>
   
   <FireArc>90</FireArc>
   <DieCue>Explo1</DieCue>

@@ -12,7 +12,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Draug Advanced Medium Fuel Cell</Name>
+  <Name>Draugar Advanced Medium Fuel Cell</Name>
   <IconTexturePath>Modules/Med_AdvancedCell</IconTexturePath>
   <Mass>4</Mass>
   <HealthMax>2080</HealthMax>
@@ -23,8 +23,8 @@
   <PowerDraw>0</PowerDraw>
 
 
-  <NameIndex>64600</NameIndex>
-  <DescriptionIndex>64601</DescriptionIndex>
+  <NameIndex>42062</NameIndex>
+  <DescriptionIndex>42063</DescriptionIndex>
 
   <!-- for shield items -->
   

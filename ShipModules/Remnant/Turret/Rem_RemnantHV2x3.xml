@@ -15,14 +15,14 @@
   <IconTexturePath>Modules/RemnantHV2x3</IconTexturePath>
   <Mass>80</Mass>
   <HealthMax>7760</HealthMax>
-  <Description>A crude but effective high-energy cannon weapon </Description>
+  <Description>A crude but effective high-energy cannon weapon</Description>
   <CrewRequired>12</CrewRequired>
   
   <PowerDraw>10</PowerDraw>
 
 
-  <NameIndex>64954</NameIndex>
-  <DescriptionIndex>64955</DescriptionIndex>
+  <NameIndex>42248</NameIndex>
+  <DescriptionIndex>42249</DescriptionIndex>
 
 
 

@@ -36,7 +36,7 @@
   <Scale>1.3</Scale>
   <ProjectileTexturePath>projBall_01_purple</ProjectileTexturePath>
   <ModelPath>projBall</ModelPath>
-  <WeaponType>Anti-Matter</WeaponType>
+  <WeaponType>Antimatter and Plasma</WeaponType>
   <ProjectileCount>3</ProjectileCount>
   <MuzzleFlash>Yes</MuzzleFlash>
   <FireCone>20</FireCone>

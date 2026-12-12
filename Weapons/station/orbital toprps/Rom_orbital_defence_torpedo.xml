@@ -49,6 +49,6 @@
   <ProjectileTexturePath>projBall_03_purple</ProjectileTexturePath>
   <ModelPath>projBall</ModelPath>
   <RotationRadsPerSecond>2</RotationRadsPerSecond>
-  <WeaponType>Energy Torpedo</WeaponType>
+  <WeaponType>Orbital Weapons</WeaponType>
   <EffectVsArmor>1.12</EffectVsArmor>
 </Weapon>

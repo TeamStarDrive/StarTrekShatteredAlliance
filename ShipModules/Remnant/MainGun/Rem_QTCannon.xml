@@ -15,14 +15,13 @@
   <IconTexturePath>Modules/QT_Cannon_3x8</IconTexturePath>
   <Mass>250</Mass>
   <HealthMax>20500</HealthMax>
-  <Description>A devastatingly powerful energy cannon
-  </Description>
+  <Description>A devastatingly powerful energy cannon</Description>
   <CrewRequired>12</CrewRequired>
   
   <PowerDraw>80</PowerDraw>
 
-  <NameIndex>64938</NameIndex>
-  <DescriptionIndex>64939</DescriptionIndex>
+  <NameIndex>42170</NameIndex>
+  <DescriptionIndex>42171</DescriptionIndex>
 
 
   <!-- for shield items -->

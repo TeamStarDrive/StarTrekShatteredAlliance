@@ -6,7 +6,7 @@
   <ModuleType>Shield</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Draug Ancient Shield</Name>
+  <Name>Draugar Ancient Shield</Name>
   <Restrictions>IO</Restrictions>
   <UID>Drg_AncientShield2kw</UID> 
   <Version>2</Version>
@@ -19,8 +19,8 @@
   
   
   <PowerDraw>50</PowerDraw>
-  <NameIndex>64606</NameIndex>
-  <DescriptionIndex>64607</DescriptionIndex>
+  <NameIndex>42080</NameIndex>
+  <DescriptionIndex>42081</DescriptionIndex>
   <!-- for shield items -->
   <ShieldPowerMax>55775</ShieldPowerMax>
   <ShieldRechargeDelay>6</ShieldRechargeDelay>

@@ -15,8 +15,8 @@
 
     <TexturePath>Textures/transparent</TexturePath>
     <IconTexturePath>Modules/Ceramic Armor Med</IconTexturePath>
-    <NameIndex>64438</NameIndex>
-    <DescriptionIndex>64439</DescriptionIndex>
+    <NameIndex>42008</NameIndex>
+    <DescriptionIndex>42009</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>24</Mass>
     <HealthMax>15600</HealthMax>

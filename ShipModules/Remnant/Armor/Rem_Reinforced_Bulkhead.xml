@@ -12,14 +12,15 @@
   <ModuleType>Armor</ModuleType>
   <Name>Remnant Reinforced Bulkhead</Name>
   <Restrictions>I</Restrictions>
+  <Description>Remnant Reinforced Bulkhead</Description>
   <UID>Rem_Reinforced_Bulkhead</UID> 
   <Version>2</Version>
 
   <IconTexturePath>Modules/Bulkhead_2x2</IconTexturePath>
 
 
-  <NameIndex>64942</NameIndex>
-  <DescriptionIndex>64943</DescriptionIndex>
+  <NameIndex>42132</NameIndex>
+  <DescriptionIndex>42133</DescriptionIndex>
 
 
   <!-- Mass and Health -->

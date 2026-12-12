@@ -41,7 +41,7 @@
   <BeamPowerCostPerSecond>60</BeamPowerCostPerSecond>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
-  <WeaponType>Energy Beam</WeaponType>
+  <WeaponType>Corsair Weapons</WeaponType>
   <WeaponHitEffect></WeaponHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>
 

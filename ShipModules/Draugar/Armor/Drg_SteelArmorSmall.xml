@@ -10,7 +10,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>Armor</ModuleType>
-  <Name>Draug Steel Armour (Small)</Name>
+  <Name>Draugar Steel Armour (Small)</Name>
   <Restrictions>O</Restrictions>
   <UID>Drg_SteelArmorSmall</UID> 
   <Version>2</Version>
@@ -19,8 +19,8 @@
   <IconTexturePath>Modules/SteelArmorSmall</IconTexturePath>
 
 
-  <NameIndex>64742</NameIndex>
-  <DescriptionIndex>64743</DescriptionIndex>
+  <NameIndex>42050</NameIndex>
+  <DescriptionIndex>42051</DescriptionIndex>
 
 
   <!-- Mass and Health -->

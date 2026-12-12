@@ -19,7 +19,7 @@
   <Tag_Cannon>true</Tag_Cannon>
   
   <UID>Rem_RemnantDrisruptor_2x2</UID>
-  <FireDelay>5.33</FireDelay>
+  <FireDelay>4</FireDelay>
   <Range>6500</Range>
   <PowerRequiredToFire>70</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
@@ -28,7 +28,7 @@
   <FireCueName>disruptor</FireCueName>
 
   <!-- Projectile Information -->
-  <DamageAmount>292</DamageAmount>
+  <DamageAmount>365</DamageAmount>
   <SalvoCount>3</SalvoCount>
   <SalvoTimer>0.6</SalvoTimer>
   <FireCone>1</FireCone>
@@ -40,7 +40,7 @@
   <Scale>0.6</Scale>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
-  <WeaponType>Energy Cannon</WeaponType>
+  <WeaponType>Remnant Weapons</WeaponType>
   <WeaponHitEffect></WeaponHitEffect>
   <WeaponDeathEffect>Energy_Hit_Armor</WeaponDeathEffect>
   <WeaponTrailEffect>BubbleTrail</WeaponTrailEffect>

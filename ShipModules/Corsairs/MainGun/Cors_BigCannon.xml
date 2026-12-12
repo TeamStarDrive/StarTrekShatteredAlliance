@@ -15,14 +15,13 @@
   <IconTexturePath>Modules/railgun_3x8</IconTexturePath>
   <Mass>240</Mass>
   <HealthMax>20880</HealthMax>
-  <Description>This monstrous cannon fires fast-moving, high explosive shells.  It consumes considerable ordnance to fire this weapon but its power is unquestionable.  That said, only a few few ships are large enough to mount this weapon.
-  </Description>
+  <Description>This monstrous cannon fires fast-moving, high explosive shells.  It consumes considerable ordnance to fire this weapon but its power is unquestionable.  That said, only a few few ships are large enough to mount this weapon.</Description>
   <CrewRequired>12</CrewRequired>
   
   <PowerDraw>40</PowerDraw>
   <TechLevel>4</TechLevel>
-  <NameIndex>64426</NameIndex>
-  <DescriptionIndex>64427</DescriptionIndex>
+  <NameIndex>42022</NameIndex>
+  <DescriptionIndex>42023</DescriptionIndex>
 
   <!-- for shield items -->
   

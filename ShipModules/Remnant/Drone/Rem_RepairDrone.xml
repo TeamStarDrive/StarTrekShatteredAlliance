@@ -17,13 +17,12 @@
   <IconTexturePath>Modules/Repairdrone</IconTexturePath>
   <Mass>30</Mass>
   <HealthMax>4000</HealthMax>
-  <Description>
-  </Description>
+  <Description>Remnant Repair Drone</Description>
 
   <PowerDraw>10</PowerDraw>
 
-  <NameIndex>64964</NameIndex>
-  <DescriptionIndex>64965</DescriptionIndex>
+  <NameIndex>42138</NameIndex>
+  <DescriptionIndex>42139</DescriptionIndex>
 
 
   <!-- for shield items -->

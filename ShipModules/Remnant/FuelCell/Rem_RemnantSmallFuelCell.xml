@@ -11,7 +11,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Remnant Remnant Small Power Cell</Name>
+  <Name>Remnant Small Power Cell</Name>
   <IconTexturePath>Modules/Remnant_small_fuelcell</IconTexturePath>
   <Mass>1</Mass>
   <HealthMax>220</HealthMax>
@@ -21,8 +21,8 @@
   <Description>The mysterious aliens known as the Remnant have advanced power technologies such as this capacitor.</Description>
   <PowerDraw>0</PowerDraw>
 
-  <NameIndex>64960</NameIndex>
-  <DescriptionIndex>64961</DescriptionIndex>
+  <NameIndex>42156</NameIndex>
+  <DescriptionIndex>42157</DescriptionIndex>
 
 
   <!-- for shield items -->

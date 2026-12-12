@@ -7,6 +7,7 @@
   <!-- common traits shared by all ship modules -->
   <ModuleType>Engine</ModuleType>
   <Restrictions>OE</Restrictions>
+  <Description>Remnant Manoeuvring Thruster (1x4)</Description>
   <UID>Rem_Maneuvering_Thruster_1x4</UID>
   <Name>Remnant Manoeuvring Thruster (1x4)</Name> 
   <Version>2</Version>
@@ -18,8 +19,8 @@
   <PowerDraw>40</PowerDraw>
     <PowerDrawAtWarp>-40</PowerDrawAtWarp>
 
-  <NameIndex>64900</NameIndex>
-  <DescriptionIndex>64901</DescriptionIndex>
+  <NameIndex>42142</NameIndex>
+  <DescriptionIndex>42143</DescriptionIndex>
 
 
   <!-- for shield items -->

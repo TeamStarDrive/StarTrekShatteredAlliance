@@ -21,11 +21,11 @@
 
   <UID>Rem_Disintegrator</UID>
   <IsBeam>true</IsBeam>
-  <FireDelay>17.87</FireDelay>
+  <FireDelay>13.4</FireDelay>
   <Range>11000</Range>
   <PowerRequiredToFire>0</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <BeamDuration>2.16</BeamDuration>
+  <BeamDuration>3</BeamDuration>
   <!-- name of XACT audio cue to play on firing this weapon -->
 
   <FireCueName>sd_weapon_flame_start_01</FireCueName>
@@ -33,13 +33,13 @@
   <BeamTexture>Rem_lightning_beam_full_cyan</BeamTexture>
   
   <!-- Projectile Information -->
-  <DamageAmount>234</DamageAmount>
+  <DamageAmount>257.4</DamageAmount>
   <BeamThickness>80</BeamThickness>
   <BeamPowerCostPerSecond>23958</BeamPowerCostPerSecond>
   <EffectVsArmor>1.20</EffectVsArmor>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
-  <WeaponType>Energy Beam</WeaponType>
+  <WeaponType>Remnant Weapons</WeaponType>
   <WeaponHitEffect>Beam_Hit_Armor</WeaponHitEffect>
   <WeaponShieldHitEffect>Beam_Hit_Shield</WeaponShieldHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>

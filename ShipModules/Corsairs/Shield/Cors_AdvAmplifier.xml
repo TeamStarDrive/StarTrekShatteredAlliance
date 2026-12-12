@@ -14,8 +14,8 @@
   <Version>2</Version>
 
     <IconTexturePath>Modules/AdvAmplifier</IconTexturePath>
-    <NameIndex>64400</NameIndex>
-    <DescriptionIndex>64401</DescriptionIndex>
+    <NameIndex>42030</NameIndex>
+    <DescriptionIndex>42031</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>8</Mass>
     <HealthMax>12760</HealthMax>

@@ -50,6 +50,6 @@
   
   <ProjectileTexturePath>projTear_03_red</ProjectileTexturePath>
   <ModelPath>projBall</ModelPath>
-  <WeaponType>Anti-Matter</WeaponType>
+  <WeaponType>Antimatter and Plasma</WeaponType>
   <OffPowerMod>0.5</OffPowerMod> 
 </Weapon>

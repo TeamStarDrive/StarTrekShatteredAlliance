@@ -22,13 +22,13 @@
     <XSize>1</XSize>
     <YSize>1</YSize>
     <ModuleType>Shield</ModuleType>
-    <Name>Draug Shield Amplifier</Name>
+    <Name>Draugar Shield Amplifier</Name>
     <UID>Drg_Amplifier</UID> 
   <Version>2</Version>
 
     <IconTexturePath>Modules/Amplifier</IconTexturePath>
-    <NameIndex>64604</NameIndex>
-    <DescriptionIndex>64605</DescriptionIndex>
+    <NameIndex>42078</NameIndex>
+    <DescriptionIndex>42079</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>2</Mass>
     <HealthMax>1600</HealthMax>

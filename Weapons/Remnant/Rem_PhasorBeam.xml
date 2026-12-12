@@ -21,11 +21,11 @@
 
   <UID>Rem_PhasorBeam</UID>
   <IsBeam>true</IsBeam>
-  <FireDelay>3</FireDelay>
+  <FireDelay>2.25</FireDelay>
   <Range>5900</Range>
   <PowerRequiredToFire>0</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <BeamDuration>0.34</BeamDuration>
+  <BeamDuration>3</BeamDuration>
   <!-- name of XACT audio cue to play on firing this weapon -->
 
  
@@ -33,14 +33,14 @@
   <BeamTexture>Rem_lightning_beam_helix_orange</BeamTexture>
   
   <!-- Projectile Information -->
-  <DamageAmount>39</DamageAmount>
+  <DamageAmount>42.9</DamageAmount>
   <EffectVsShields>1.1</EffectVsShields> 
   <BeamThickness>100</BeamThickness>
   <BeamPowerCostPerSecond>2320</BeamPowerCostPerSecond>
   <WeaponRotation>2</WeaponRotation>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
-  <WeaponType>Energy Beam</WeaponType>
+  <WeaponType>Remnant Weapons</WeaponType>
   <WeaponHitEffect>Beam_Hit_Armor</WeaponHitEffect>
   <WeaponShieldHitEffect>Beam_Hit_Shield</WeaponShieldHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>

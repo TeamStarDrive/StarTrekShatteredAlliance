@@ -10,6 +10,7 @@
   
   <XSize>3</XSize>
   <YSize>5</YSize>
+  <Description>Orion Raider Bay</Description>
   <UID>Ori_Raider_Bay</UID> 
   <Version>2</Version>
 
@@ -24,8 +25,8 @@
   <PowerDraw>20</PowerDraw>
 
 
-  <NameIndex>64310</NameIndex>
-  <DescriptionIndex>64311</DescriptionIndex>
+  <NameIndex>42104</NameIndex>
+  <DescriptionIndex>42105</DescriptionIndex>
 
 
 

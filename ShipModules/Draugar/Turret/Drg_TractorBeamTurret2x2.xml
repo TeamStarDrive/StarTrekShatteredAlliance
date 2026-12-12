@@ -11,14 +11,14 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Turret</ModuleType>
-  <Name>Draug Tractor Beam Turret</Name>
+  <Name>Draugar Tractor Beam Turret</Name>
   <Restrictions>O</Restrictions>
 
   <IconTexturePath>Modules/tractorbeamturret_2x2</IconTexturePath>3
 
 
-  <NameIndex>64746</NameIndex>
-  <DescriptionIndex>64747</DescriptionIndex>
+  <NameIndex>42098</NameIndex>
+  <DescriptionIndex>42099</DescriptionIndex>
 
 
   <!-- Mass and Health -->

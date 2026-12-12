@@ -17,13 +17,13 @@
 
   <IconTexturePath>Modules/engineering_4x4</IconTexturePath>
 
-  <NameIndex>64898</NameIndex>
-  <DescriptionIndex>64899</DescriptionIndex>
+  <NameIndex>42180</NameIndex>
+  <DescriptionIndex>42181</DescriptionIndex>
 
   <Mass>200</Mass>
   <HealthMax>7060</HealthMax>
   
-  <Description>If the bridge is the brain of a starship then Main Engineering is its beating heart. This module provides advanced, integrated power systems, damage control, and a boost to ship speed while at warp. However, if the main reactor is destroyed then a massive explosion will undoubtedly claim the ship. </Description>
+  <Description>If the bridge is the brain of a starship then Main Engineering is its beating heart. This module provides advanced, integrated power systems, damage control, and a boost to ship speed while at warp. However, if the main reactor is destroyed then a massive explosion will undoubtedly claim the ship.</Description>
   <CrewRequired>10</CrewRequired>
   
   <PowerDraw>0</PowerDraw>

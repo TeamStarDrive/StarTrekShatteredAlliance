@@ -12,7 +12,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Draug Adv Small Fuel Cell</Name>
+  <Name>Draugar Adv Small Fuel Cell</Name>
   <IconTexturePath>Modules/Small_AdvancedCell</IconTexturePath>
   <Mass>1</Mass>
   <HealthMax>520</HealthMax>
@@ -23,8 +23,8 @@
   <PowerDraw>0</PowerDraw>
 
 
-  <NameIndex>64602</NameIndex>
-  <DescriptionIndex>64603</DescriptionIndex>
+  <NameIndex>42064</NameIndex>
+  <DescriptionIndex>42065</DescriptionIndex>
 
   <!-- for shield items -->
   

@@ -27,7 +27,7 @@
   <OffPowerMod>0.3</OffPowerMod>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
-  <WeaponType>Energy Beam</WeaponType>
+  <WeaponType>Orion Weapons</WeaponType>
   <WeaponHitEffect>Beam_Hit_Armor</WeaponHitEffect>
   <WeaponShieldHitEffect>Beam_Hit_Shield</WeaponShieldHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>

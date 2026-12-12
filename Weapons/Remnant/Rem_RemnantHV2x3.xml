@@ -20,7 +20,7 @@
 
 
   <UID>Rem_RemnantHV2x3</UID>
-  <FireDelay>10.67</FireDelay>
+  <FireDelay>8.0</FireDelay>
   <Range>9400</Range>
   <PowerRequiredToFire>150</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
@@ -29,11 +29,11 @@
   <FireCueName>sd_weapon_railgun_massive_01</FireCueName>
   <DieCue>sd_weapon_impact_explode_01</DieCue> 
 
-  <Scale>2.5</Scale>
+  <Scale>0.875</Scale>
   <!-- Projectile Information -->
-  <DamageAmount>2250</DamageAmount>
-  <EffectVsShields>1.90</EffectVsShields>  
-  <SalvoCount>2</SalvoCount>
+  <DamageAmount>1800</DamageAmount>
+  <EffectVsShields>2.85</EffectVsShields>  
+  <SalvoCount>5</SalvoCount>
   <SalvoTimer>0.2</SalvoTimer>
   <ProjectileSpeed>2200</ProjectileSpeed>
   <Light>Blue</Light>
@@ -42,7 +42,7 @@
   <ModelPath>projBall</ModelPath>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
-  <WeaponType>Energy Cannon</WeaponType>
+  <WeaponType>Remnant Weapons</WeaponType>
   <WeaponHitEffect></WeaponHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>
   <WeaponTrailEffect>BubbleTrail</WeaponTrailEffect>

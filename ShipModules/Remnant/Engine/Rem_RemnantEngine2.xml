@@ -36,15 +36,15 @@
   <Mass>20</Mass>
   <HealthMax>2000</HealthMax>
   
-  <Description>This is a medium-sized engine.  It is more efficient than using four smaller engines in every way. </Description>
+  <Description>This is a medium-sized engine.  It is more efficient than using four smaller engines in every way.</Description>
   
   
   <PowerDraw>35</PowerDraw>
   <PowerDrawAtWarp>-35</PowerDrawAtWarp>
   <SensorRange>80000</SensorRange>
 
-  <NameIndex>64948</NameIndex>
-  <DescriptionIndex>64949</DescriptionIndex>
+  <NameIndex>42146</NameIndex>
+  <DescriptionIndex>42147</DescriptionIndex>
 
 
   <!-- for shield items -->

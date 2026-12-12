@@ -47,7 +47,7 @@
   <ProjectileTexturePath>projTear_02_blue</ProjectileTexturePath>
   <ModelPath>projTear</ModelPath>
   <WeaponEffectType>DisruptorCannon</WeaponEffectType>
-  <WeaponType>Phaser Cannons</WeaponType>
+  <WeaponType>Orion Weapons</WeaponType>
   <FireDelay>2</FireDelay>
   <EffectVsArmor>0.4</EffectVsArmor>
   <EffectVsShields>0.2</EffectVsShields>

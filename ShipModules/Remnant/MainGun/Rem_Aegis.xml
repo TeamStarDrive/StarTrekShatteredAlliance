@@ -16,8 +16,8 @@
   <IconTexturePath>Modules/Aegis</IconTexturePath>3
   <TechLevel>4</TechLevel>
 
-  <NameIndex>64806</NameIndex>
-  <DescriptionIndex>64807</DescriptionIndex>
+  <NameIndex>42164</NameIndex>
+  <DescriptionIndex>42165</DescriptionIndex>
 
   <!-- Mass and Health -->
   <Mass>12000</Mass>

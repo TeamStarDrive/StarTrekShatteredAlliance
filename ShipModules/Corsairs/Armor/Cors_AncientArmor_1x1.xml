@@ -29,6 +29,7 @@
   <ModuleType>Armor</ModuleType>
   <Name>Corsair Ancient Armour (1x1)</Name>
   <Restrictions>IO</Restrictions>
+  <Description>Corsair Ancient Armour (1x1)</Description>
   <UID>Cors_AncientArmor_1x1</UID> 
   <Version>2</Version>
 
@@ -36,8 +37,8 @@
   <IconTexturePath>Modules/AncientArmor_1x1</IconTexturePath>
 
 
-  <NameIndex>64408</NameIndex>
-  <DescriptionIndex>64409</DescriptionIndex>
+  <NameIndex>42000</NameIndex>
+  <DescriptionIndex>42001</DescriptionIndex>
 
 
   <!-- Mass and Health -->

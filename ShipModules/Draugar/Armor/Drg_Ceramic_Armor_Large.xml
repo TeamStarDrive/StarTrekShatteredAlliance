@@ -9,15 +9,15 @@
     <XSize>3</XSize>
     <YSize>3</YSize>
     <ModuleType>Armor</ModuleType>
-    <Name>Draug Ceramic Armour (Large)</Name>
+    <Name>Draugar Ceramic Armour (Large)</Name>
     <Restrictions>O</Restrictions>
     <UID>Drg_Ceramic_Armor_Large</UID> 
   <Version>2</Version>
 
     <TexturePath>Textures/transparent</TexturePath>
     <IconTexturePath>Modules/Ceramic Armor Large</IconTexturePath>
-    <NameIndex>64622</NameIndex>
-    <DescriptionIndex>64623</DescriptionIndex>
+    <NameIndex>42042</NameIndex>
+    <DescriptionIndex>42043</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>54</Mass>
     <HealthMax>42120</HealthMax>

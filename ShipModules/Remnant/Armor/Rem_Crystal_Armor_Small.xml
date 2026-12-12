@@ -31,8 +31,8 @@
   <IconTexturePath>Modules/Crystal Armor Small</IconTexturePath>
 
 
-  <NameIndex>64852</NameIndex>
-  <DescriptionIndex>64853</DescriptionIndex>
+  <NameIndex>42130</NameIndex>
+  <DescriptionIndex>42131</DescriptionIndex>
 
 
   <!-- Mass and Health -->
@@ -48,7 +48,7 @@
   <PlasmaResist>0</PlasmaResist>
 
   <!-- Description -->
-  <Description>Through using Crystal materials, the mass of armor has been greatly decreased. </Description>
+  <Description>Through using Crystal materials, the mass of armor has been greatly decreased.</Description>
   <APResist>2</APResist>  
 
 </ShipModule>

@@ -15,8 +15,7 @@
   <IconTexturePath>Modules/Fabricator</IconTexturePath>
   <Mass>15</Mass>
   <HealthMax>2600</HealthMax>
-  <Description>.
-  </Description>
+  <Description>.</Description>
   
   
   <PowerDraw>50</PowerDraw>
@@ -24,8 +23,8 @@
 
 
 
-  <NameIndex>64870</NameIndex>
-  <DescriptionIndex>64871</DescriptionIndex>
+  <NameIndex>42198</NameIndex>
+  <DescriptionIndex>42199</DescriptionIndex>
 
 
   <OrdnanceAddedPerSecond>1.9</OrdnanceAddedPerSecond>

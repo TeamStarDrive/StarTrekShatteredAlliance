@@ -18,7 +18,7 @@
   <Tag_Cannon>true</Tag_Cannon>
 
   <UID>Rem_HVTurret_3x3</UID>
-  <FireDelay>8</FireDelay>
+  <FireDelay>6</FireDelay>
   <Range>8000</Range>
   <PowerRequiredToFire>0</PowerRequiredToFire>
   <OrdinanceRequiredToFire>8.5</OrdinanceRequiredToFire>
@@ -28,7 +28,7 @@
   <FireCueName>sd_troop_attack_01</FireCueName>
   <DieCue>sd_weapon_flakcannon_explode_01</DieCue>
   <!-- Projectile Information -->
-  <DamageAmount>1330</DamageAmount>
+  <DamageAmount>1662.5</DamageAmount>
   <MuzzleFlash>BallisticMuzzle</MuzzleFlash>
   <ProjectileSpeed>1900</ProjectileSpeed>
   
@@ -43,7 +43,7 @@
   <FireCone>0</FireCone>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
-  <WeaponType>Ballistic Cannon</WeaponType>
+  <WeaponType>Remnant Weapons</WeaponType>
   <WeaponHitEffect>Kinetic_Hit_Armor</WeaponHitEffect>
   <WeaponShieldHitEffect>Kinetic_Hit_Shield</WeaponShieldHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>

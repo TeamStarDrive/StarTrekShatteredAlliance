@@ -48,7 +48,7 @@
   <ProjectileTexturePath>projTear_01_orange</ProjectileTexturePath>
   <ModelPath>projTear</ModelPath>
   <WeaponEffectType>DisruptorCannon</WeaponEffectType>
-  <WeaponType>Phaser Cannons</WeaponType>
+  <WeaponType>Orbital Weapons</WeaponType>
   <FireDelay>25</FireDelay>
   <EffectVsShields>1.15</EffectVsShields>
 </Weapon>

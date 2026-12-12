@@ -26,14 +26,13 @@
   <Mass>1300</Mass>
   <HealthMax>9000</HealthMax>
   <RepairDifficulty>2</RepairDifficulty>
-  <Description>This is a long range multiple rocket launching system.
-  </Description>
+  <Description>This is a long range multiple rocket launching system.</Description>
   <CrewRequired>12</CrewRequired>
   
   <PowerDraw>8</PowerDraw>
 
-  <NameIndex>64418</NameIndex>
-  <DescriptionIndex>64419</DescriptionIndex>
+  <NameIndex>42038</NameIndex>
+  <DescriptionIndex>42039</DescriptionIndex>
 
     <KineticResist>0.35</KineticResist>
     <BeamResist>0.35</BeamResist>  

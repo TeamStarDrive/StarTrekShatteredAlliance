@@ -18,14 +18,13 @@
   <IconTexturePath>Modules/HVTurret_3x3</IconTexturePath>
   <Mass>54</Mass>
   <HealthMax>7830</HealthMax>
-  <Description>Flak Turrets are mounted on omni-directional swivel platforms for a full field of fire.  They fire explosive shells with a wide damaging radius, but the projectiles are somewhat slow and have a limited range.  Furthermore, this weapon requires ordnance to fire.
-  </Description>
+  <Description>Flak Turrets are mounted on omni-directional swivel platforms for a full field of fire.  They fire explosive shells with a wide damaging radius, but the projectiles are somewhat slow and have a limited range.  Furthermore, this weapon requires ordnance to fire.</Description>
   <CrewRequired>12</CrewRequired>
   
   <PowerDraw>14</PowerDraw>
 
-  <NameIndex>64878</NameIndex>
-  <DescriptionIndex>64879</DescriptionIndex>
+  <NameIndex>42228</NameIndex>
+  <DescriptionIndex>42229</DescriptionIndex>
 
 
 

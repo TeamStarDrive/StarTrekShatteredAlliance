@@ -6,11 +6,11 @@
 
   <UID>Rem_FusionBeam</UID>
   <IsBeam>true</IsBeam>
-  <FireDelay>3</FireDelay>
+  <FireDelay>2.25</FireDelay>
   <Range>5600</Range>
   <PowerRequiredToFire>0</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <BeamDuration>0.34</BeamDuration>
+  <BeamDuration>3</BeamDuration>
   <!-- name of XACT audio cue to play on firing this weapon -->
 
 
@@ -21,13 +21,13 @@
   <BeamTexture>Rem_lightning_beam_simple_purple</BeamTexture>
   <EffectVsShields>0.90</EffectVsShields> 
   
-  <DamageAmount>25.5</DamageAmount>
+  <DamageAmount>28.05</DamageAmount>
   <BeamThickness>100</BeamThickness>
   <BeamPowerCostPerSecond>1504</BeamPowerCostPerSecond>
   <WeaponRotation>2</WeaponRotation>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
-  <WeaponType>Energy Beam</WeaponType>
+  <WeaponType>Remnant Weapons</WeaponType>
   <WeaponHitEffect>Beam_Hit_Armor</WeaponHitEffect>
   <WeaponShieldHitEffect>Beam_Hit_Shield</WeaponShieldHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>

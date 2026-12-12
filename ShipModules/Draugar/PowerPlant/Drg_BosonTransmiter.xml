@@ -10,7 +10,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>PowerPlant</ModuleType>
-  <Name>Draug Boson Power Transmitter</Name>
+  <Name>Draugar Boson Power Transmitter</Name>
   <Restrictions>IOE</Restrictions>
   <UID>Drg_BosonTransmiter</UID> 
   <Version>2</Version>
@@ -25,8 +25,8 @@
   <PowerDraw>10</PowerDraw>
 
 
-  <NameIndex>64618</NameIndex>
-  <DescriptionIndex>64619</DescriptionIndex>
+  <NameIndex>42074</NameIndex>
+  <DescriptionIndex>42075</DescriptionIndex>
 
 
 

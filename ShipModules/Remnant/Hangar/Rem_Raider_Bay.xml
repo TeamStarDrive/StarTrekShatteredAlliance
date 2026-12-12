@@ -10,6 +10,7 @@
   
   <XSize>3</XSize>
   <YSize>5</YSize>
+  <Description>Remnant Raider Bay</Description>
   <UID>Rem_Raider_Bay</UID> 
   <Version>2</Version>
 
@@ -24,8 +25,8 @@
   <PowerDraw>20</PowerDraw>
 
 
-  <NameIndex>64940</NameIndex>
-  <DescriptionIndex>64941</DescriptionIndex>
+  <NameIndex>42160</NameIndex>
+  <DescriptionIndex>42161</DescriptionIndex>
 
 
 

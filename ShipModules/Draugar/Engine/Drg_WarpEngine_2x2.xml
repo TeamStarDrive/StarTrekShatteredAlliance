@@ -9,7 +9,7 @@
   <ModuleType>Engine</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Draug Medium Warp Engine</Name>
+  <Name>Draugar Medium Warp Engine</Name>
   <Restrictions>E</Restrictions>
   <UID>Drg_WarpEngine_2x2</UID> 
   <Version>2</Version>
@@ -19,14 +19,14 @@
   <Mass>20</Mass>
   <HealthMax>1840</HealthMax>
   
-  <Description>This medium-sized warp engine provides greater warp performance at the expense of sublight performance. </Description>
+  <Description>This medium-sized warp engine provides greater warp performance at the expense of sublight performance.</Description>
   
   
   <PowerDraw>35</PowerDraw>
 
 
-  <NameIndex>64748</NameIndex>
-  <DescriptionIndex>64749</DescriptionIndex>
+  <NameIndex>42060</NameIndex>
+  <DescriptionIndex>42061</DescriptionIndex>
 
 
   <!-- for shield items -->

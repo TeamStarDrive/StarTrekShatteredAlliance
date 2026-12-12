@@ -16,8 +16,8 @@
   <IconTexturePath>Modules/beamcannon_3x8</IconTexturePath>3
   <TechLevel>4</TechLevel>
 
-  <NameIndex>64858</NameIndex>
-  <DescriptionIndex>64859</DescriptionIndex>
+  <NameIndex>42168</NameIndex>
+  <DescriptionIndex>42169</DescriptionIndex>
 
   <!-- Mass and Health -->
   <Mass>205</Mass>

@@ -11,7 +11,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Command</ModuleType>
-  <Name>Draug Bridge</Name>
+  <Name>Draugar Bridge</Name>
   <Restrictions>I</Restrictions>
   <UID>Drg_Bridge</UID> 
   <Version>2</Version>
@@ -31,8 +31,8 @@
   
   <TargetTracking>6</TargetTracking>
 
-  <NameIndex>64620</NameIndex>
-  <DescriptionIndex>64621</DescriptionIndex>
+  <NameIndex>42052</NameIndex>
+  <DescriptionIndex>42053</DescriptionIndex>
 
   <MechanicalBoardingDefense>30</MechanicalBoardingDefense>
 

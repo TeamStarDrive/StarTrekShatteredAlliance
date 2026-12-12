@@ -22,8 +22,8 @@
   
   <PowerDraw>25</PowerDraw>
 
-  <NameIndex>64320</NameIndex>
-  <DescriptionIndex>64321</DescriptionIndex>
+  <NameIndex>42100</NameIndex>
+  <DescriptionIndex>42101</DescriptionIndex>
 
   <HealPerTurn>1</HealPerTurn>
 
@@ -51,7 +51,7 @@
   <Thrust>0</Thrust>
 
   <!-- Description -->
-  <Description>See loc file.</Description>
+  <Description>Orion Sickbay</Description>
 
 
 

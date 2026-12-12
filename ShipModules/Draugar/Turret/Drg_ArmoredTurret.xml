@@ -17,7 +17,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Draug Armoured Magnetic Turret</Name>
+  <Name>Draugar Armoured Magnetic Turret</Name>
   <Restrictions>O</Restrictions>
   <UID>Drg_ArmoredTurret</UID> 
   <Version>2</Version>
@@ -25,14 +25,13 @@
   <IconTexturePath>Modules/ArmoredTurret</IconTexturePath>
   <Mass>700</Mass>
   <HealthMax>6000</HealthMax>
-  <Description>Flak Turrets are mounted on omni-directional swivel platforms for a 90 degree field of fire.  They fire explosive shells with a moderate damaging radius, but the projectiles are somewhat slow and ill-suited for tracking swift targets.  Furthermore, this weapon requires ordnance to fire.
-  </Description>
+  <Description>Flak Turrets are mounted on omni-directional swivel platforms for a 90 degree field of fire.  They fire explosive shells with a moderate damaging radius, but the projectiles are somewhat slow and ill-suited for tracking swift targets.  Furthermore, this weapon requires ordnance to fire.</Description>
   <CrewRequired>12</CrewRequired>
   
   <PowerDraw>6</PowerDraw>
 
-  <NameIndex>64616</NameIndex>
-  <DescriptionIndex>64617</DescriptionIndex>
+  <NameIndex>42088</NameIndex>
+  <DescriptionIndex>42089</DescriptionIndex>
 
 
   <!-- for shield items -->

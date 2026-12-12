@@ -20,7 +20,7 @@
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
   <FireCueName></FireCueName>
   <DieCue>sd_weapon_impact_explode_01</DieCue>
-  <DamageAmount>100</DamageAmount>
+  <DamageAmount>125</DamageAmount>
   <EffectVsShields>1.90</EffectVsShields>
   <ProjectileSpeed>2000</ProjectileSpeed>
   <ProjectileCount>5</ProjectileCount>
@@ -29,7 +29,7 @@
   <Light>Green</Light>
   <ProjectileTexturePath>Rem_corkscrew_cyan</ProjectileTexturePath>
   <ModelPath>projTear</ModelPath>
-  <WeaponType>Energy Cannon</WeaponType>
+  <WeaponType>Remnant Weapons</WeaponType>
   <WeaponHitEffect>Energy_Hit_Armor</WeaponHitEffect>
   <WeaponShieldHitEffect>Energy_Hit_Shield</WeaponShieldHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>

@@ -25,7 +25,7 @@
   <HealthMax>12480</HealthMax>
   <RepairDifficulty>8</RepairDifficulty>
   
-  <Description>The combat information center consolidates all command and control functions into a single module. From here the crew can coordinate sensor data, manage damage control teams, organize shipboard defensive actions, and more. </Description>
+  <Description>The combat information center consolidates all command and control functions into a single module. From here the crew can coordinate sensor data, manage damage control teams, organize shipboard defensive actions, and more.</Description>
   <PowerDraw>32</PowerDraw>
   <!-- Repair rate multiplier, see BaseSelfRepair in Globals.yaml -->
   <!-- This is 4x bigger than Bridge again, but having too insane of a modifier would break the game
@@ -36,8 +36,8 @@
   <TargetTracking>10</TargetTracking>
 
 
-  <NameIndex>64434</NameIndex>
-  <DescriptionIndex>64435</DescriptionIndex>
+  <NameIndex>42014</NameIndex>
+  <DescriptionIndex>42015</DescriptionIndex>
 
   <MechanicalBoardingDefense>50</MechanicalBoardingDefense>
 

@@ -18682,3 +18682,852 @@ Rem_TractorBeamTurret2x2_Name:
 Rem_TractorBeamTurret2x2_Desc:
  Id: 64979
  ENG: "This turret-mounted tractor beam is useful for slowing fast moving ships to make them easier targets."
+orbital_antifighter_2x2_Name:
+ Id: 41000
+ ENG: "Orbital Anti-Fighter Cannon"
+orbital_antifighter_2x2_Desc:
+ Id: 41001
+ ENG: "A rapid-fire flak mount on a station ring, made to sweep fighters and small craft out of the sky. Built for stations: three times the toughness and firepower of a ship's point-defence gun."
+orbital_shield_2x1_Name:
+ Id: 41002
+ ENG: "Orbital Shield Emitter (2x1)"
+orbital_shield_2x1_Desc:
+ Id: 41003
+ ENG: "A compact emitter that gives a station a strong, fast-recharging shield. Built for stations: it holds more than three times the energy of the best ship shield of its size."
+Fed_orbital_antifighter_2x2_Name:
+ Id: 41004
+ ENG: "Starfleet Point-Defence Battery"
+Fed_orbital_antifighter_2x2_Desc:
+ Id: 41005
+ ENG: "A rapid-fire phaser battery that guards a starbase ring against fighters and small craft. Built for stations: three times the toughness and firepower of a ship's point-defence gun."
+Fed_orbital_shield_2x1_Name:
+ Id: 41006
+ ENG: "Starfleet Picket Deflector"
+Fed_orbital_shield_2x1_Desc:
+ Id: 41007
+ ENG: "A deflector emitter for pickets and small stations, drawing on the station grid. Built for stations: it holds more than three times the energy of the best ship shield of its size."
+Kli_orbital_antifighter_2x2_Name:
+ Id: 41008
+ ENG: "Klingon Fighter-Killer Battery"
+Kli_orbital_antifighter_2x2_Desc:
+ Id: 41009
+ ENG: "A pair of disruptor mounts that turn fighter swarms into drifting scrap above a Klingon outpost. Built for stations: three times the toughness and firepower of a ship's point-defence gun."
+Kli_orbital_shield_2x1_Name:
+ Id: 41010
+ ENG: "Klingon Outpost Deflector Emitter"
+Kli_orbital_shield_2x1_Desc:
+ Id: 41011
+ ENG: "A deflector emitter bolted to the hull of a frontier outpost, built to take a beating. Built for stations: it holds more than three times the energy of the best ship shield of its size."
+Rom_orbital_antifighter_2x2_Name:
+ Id: 41012
+ ENG: "Romulan Picket Disruptor Battery"
+Rom_orbital_antifighter_2x2_Desc:
+ Id: 41013
+ ENG: "A green-bolt disruptor battery that watches the approaches to a Romulan station. Built for stations: three times the toughness and firepower of a ship's point-defence gun."
+Rom_orbital_shield_2x1_Name:
+ Id: 41014
+ ENG: "Romulan Station Shield Emitter"
+Rom_orbital_shield_2x1_Desc:
+ Id: 41015
+ ENG: "A shield emitter for stations on the Neutral Zone border, tuned for fast recovery. Built for stations: it holds more than three times the energy of the best ship shield of its size."
+Car_orbital_antifighter_2x2_Name:
+ Id: 41016
+ ENG: "Cardassian Orbital Defence Battery"
+Car_orbital_antifighter_2x2_Desc:
+ Id: 41017
+ ENG: "A spiral-cannon battery in the style of Terok Nor, made for driving off raiders and fighters. Built for stations: three times the toughness and firepower of a ship's point-defence gun."
+Car_orbital_shield_2x1_Name:
+ Id: 41018
+ ENG: "Cardassian Station Shield Emitter"
+Car_orbital_shield_2x1_Desc:
+ Id: 41019
+ ENG: "A shield emitter for Cardassian orbital works, thick with uridium-alloy plating. Built for stations: it holds more than three times the energy of the best ship shield of its size."
+Dom_orbital_antifighter_2x2_Name:
+ Id: 41020
+ ENG: "Dominion Orbital Defence Array"
+Dom_orbital_antifighter_2x2_Desc:
+ Id: 41021
+ ENG: "A polaron-fire array that fills the space around a Dominion station with fast, accurate shots. Built for stations: three times the toughness and firepower of a ship's point-defence gun."
+Dom_orbital_shield_2x1_Name:
+ Id: 41022
+ ENG: "Dominion Station Shield Emitter"
+Dom_orbital_shield_2x1_Desc:
+ Id: 41023
+ ENG: "A shield emitter that keeps Dominion stations safe long after a fleet has gone. Built for stations: it holds more than three times the energy of the best ship shield of its size."
+Vul_orbital_antifighter_2x2_Name:
+ Id: 41024
+ ENG: "Vulcan Orbital Defence Array"
+Vul_orbital_antifighter_2x2_Desc:
+ Id: 41025
+ ENG: "A precise, logical battery that engages every fighter in range, one at a time. Built for stations: three times the toughness and firepower of a ship's point-defence gun."
+Vul_orbital_shield_2x1_Name:
+ Id: 41026
+ ENG: "Vulcan Station Deflector Emitter"
+Vul_orbital_shield_2x1_Desc:
+ Id: 41027
+ ENG: "A well-tuned deflector emitter that holds its field steadily under fire. Built for stations: it holds more than three times the energy of the best ship shield of its size."
+S8472_orbital_antifighter_2x2_Name:
+ Id: 41028
+ ENG: "Species 8472 Bio-Defence Spine"
+S8472_orbital_antifighter_2x2_Desc:
+ Id: 41029
+ ENG: "A living spine that spits bolts of bio-plasma at anything small and fast. Built for stations: three times the toughness and firepower of a ship's point-defence gun."
+S8472_orbital_shield_2x1_Name:
+ Id: 41030
+ ENG: "Species 8472 Bio-Membrane Shield"
+S8472_orbital_shield_2x1_Desc:
+ Id: 41031
+ ENG: "A living membrane that thickens and repairs itself as it is hurt. Built for stations: it holds more than three times the energy of the best ship shield of its size."
+Bor_orbital_antifighter_2x2_Name:
+ Id: 41032
+ ENG: "Borg Defence Node"
+Bor_orbital_antifighter_2x2_Desc:
+ Id: 41033
+ ENG: "A defence node that tracks and shoots down every small craft at once. Built for stations: three times the toughness and firepower of a ship's point-defence gun."
+Bor_orbital_shield_2x1_Name:
+ Id: 41034
+ ENG: "Borg Shield Node"
+Bor_orbital_shield_2x1_Desc:
+ Id: 41035
+ ENG: "A shield node that adapts to the fire it takes. Built for stations: it holds more than three times the energy of the best ship shield of its size."
+Cors_AncientArmor_1x1_Name:
+ Id: 42000
+ ENG: "Corsair Ancient Armour (1x1)"
+Cors_AncientArmor_1x1_Desc:
+ Id: 42001
+ ENG: "Corsair Ancient Armour (1x1)"
+Cors_AncientArmor_2x2_Name:
+ Id: 42002
+ ENG: "Corsair Ancient Armour (2x2)"
+Cors_AncientArmor_2x2_Desc:
+ Id: 42003
+ ENG: "Corsair Ancient Armour (2x2)"
+Cors_AncientArmor_3x3_Name:
+ Id: 42004
+ ENG: "Corsair Ancient Armour (3x3)"
+Cors_AncientArmor_3x3_Desc:
+ Id: 42005
+ ENG: "Corsair Ancient Armour (3x3)"
+Cors_Ceramic_Armor_Large_Name:
+ Id: 42006
+ ENG: "Corsair Ceramic Armour (Large)"
+Cors_Ceramic_Armor_Large_Desc:
+ Id: 42007
+ ENG: "New generation of Ceramic Armor."
+Cors_Ceramic_Armor_Med_Name:
+ Id: 42008
+ ENG: "Corsair Ceramic Armour (Medium)"
+Cors_Ceramic_Armor_Med_Desc:
+ Id: 42009
+ ENG: "New generation of Ceramic Armor."
+Cors_Ceramic_Armor_Small_Name:
+ Id: 42010
+ ENG: "Corsair Ceramic Armour (Small)"
+Cors_Ceramic_Armor_Small_Desc:
+ Id: 42011
+ ENG: "New generation of Ceramic Armor."
+Cors_Bridge_Name:
+ Id: 42012
+ ENG: "Corsair Bridge"
+Cors_Bridge_Desc:
+ Id: 42013
+ ENG: "The bridge is the nerve center of a starship, providing basic sensor functionality, damage control, and life support for a moderate sized crew."
+Cors_CIC_Name:
+ Id: 42014
+ ENG: "Corsair Combat Information Center"
+Cors_CIC_Desc:
+ Id: 42015
+ ENG: "The combat information center consolidates all command and control functions into a single module. From here the crew can coordinate sensor data, manage damage control teams, organize shipboard defensive actions, and more."
+Cors_AdvancedCellMed_Name:
+ Id: 42016
+ ENG: "Corsair Advanced Medium Fuel Cell"
+Cors_AdvancedCellMed_Desc:
+ Id: 42017
+ ENG: "Fuel cells capture and store power from a ship's powerplant, increasing the ship's effective operational range as well as its stamina in combat."
+Cors_AdvancedCellSmall_Name:
+ Id: 42018
+ ENG: "Corsair Adv Small Fuel Cell"
+Cors_AdvancedCellSmall_Desc:
+ Id: 42019
+ ENG: "Fuel cells capture and store power from a ship's powerplant, increasing the ship's effective operational range as well as its stamina in combat."
+Cors_BasicFuelCell_Name:
+ Id: 42020
+ ENG: "Corsair Small Fuel Cell"
+Cors_BasicFuelCell_Desc:
+ Id: 42021
+ ENG: "Fuel cells capture and store power from a ship's powerplant, increasing the ship's effective operational range as well as its stamina in combat."
+Cors_BigCannon_Name:
+ Id: 42022
+ ENG: "Corsair Massive Cannon"
+Cors_BigCannon_Desc:
+ Id: 42023
+ ENG: "This monstrous cannon fires fast-moving, high explosive shells.  It consumes considerable ordnance to fire this weapon but its power is unquestionable.  That said, only a few few ships are large enough to mount this weapon."
+Cors_BlueLaser1x2_Name:
+ Id: 42024
+ ENG: "Corsair Blue Laser (1x2)"
+Cors_BlueLaser1x2_Desc:
+ Id: 42025
+ ENG: "This is a heavier variant of the standard laser cannon.  Its increased size allows for the creation and delivery of a higher-energy laser pulse."
+Cors_AntiMatterReactor_Name:
+ Id: 42026
+ ENG: "Corsair Anti-Matter Reactor"
+Cors_AntiMatterReactor_Desc:
+ Id: 42027
+ ENG: "Harnesses a matter/anti-matter reaction to create large amounts of power"
+Cors_BosonTransmiter_Name:
+ Id: 42028
+ ENG: "Corsair Boson Power Transmitter"
+Cors_BosonTransmiter_Desc:
+ Id: 42029
+ ENG: "Carries power across a ship"
+Cors_AdvAmplifier_Name:
+ Id: 42030
+ ENG: "Corsair Advanced Shield Amplifier"
+Cors_AdvAmplifier_Desc:
+ Id: 42031
+ ENG: "An advanced armoured solar collector that supplies extra power within a small radius."
+Cors_Amplifier_Name:
+ Id: 42032
+ ENG: "Corsair Shield Amplifier"
+Cors_Amplifier_Desc:
+ Id: 42033
+ ENG: "An armoured solar collector that supplies extra power within a small radius."
+Cors_AncientShield2kw_Name:
+ Id: 42034
+ ENG: "Corsair Ancient Shield"
+Cors_AncientShield2kw_Desc:
+ Id: 42035
+ ENG: "An ancient yet very advanced small shield generator, with twice the output of our best 2x2 designs."
+Cors_ArmoredShield4x4_Name:
+ Id: 42036
+ ENG: "Corsair Armoured Shield 4x4"
+Cors_ArmoredShield4x4_Desc:
+ Id: 42037
+ ENG: "A large shield that gives heavy protection at a heavy power cost."
+Cors_ArmoredMissile_Name:
+ Id: 42038
+ ENG: "Corsair Armoured Missile"
+Cors_ArmoredMissile_Desc:
+ Id: 42039
+ ENG: "This is a long range multiple rocket launching system."
+Cors_ArmoredTurret_Name:
+ Id: 42040
+ ENG: "Corsair Armoured Magnetic Turret"
+Cors_ArmoredTurret_Desc:
+ Id: 42041
+ ENG: "Flak Turrets are mounted on omni-directional swivel platforms for a 90 degree field of fire.  They fire explosive shells with a moderate damaging radius, but the projectiles are somewhat slow and ill-suited for tracking swift targets.  Furthermore, this weapon requires ordnance to fire."
+Drg_Ceramic_Armor_Large_Name:
+ Id: 42042
+ ENG: "Draugar Ceramic Armour (Large)"
+Drg_Ceramic_Armor_Large_Desc:
+ Id: 42043
+ ENG: "New generation of Ceramic Armor."
+Drg_PlaSteelArmorMed_Name:
+ Id: 42044
+ ENG: "Draugar Plasteel Armour (Medium)"
+Drg_PlaSteelArmorMed_Desc:
+ Id: 42045
+ ENG: "A plastic and steel laminate: light, strong and cheap to build."
+Drg_PlaSteelArmorSmall_Name:
+ Id: 42046
+ ENG: "Draugar Plasteel Armour (Small)"
+Drg_PlaSteelArmorSmall_Desc:
+ Id: 42047
+ ENG: "A plastic and steel laminate: light, strong and cheap to build."
+Drg_SteelArmorMed_Name:
+ Id: 42048
+ ENG: "Draugar Steel Armour (Medium)"
+Drg_SteelArmorMed_Desc:
+ Id: 42049
+ ENG: "Thick plates of forged steel: heavy and basic, but dependable."
+Drg_SteelArmorSmall_Name:
+ Id: 42050
+ ENG: "Draugar Steel Armour (Small)"
+Drg_SteelArmorSmall_Desc:
+ Id: 42051
+ ENG: "Thick plates of forged steel: heavy and basic, but dependable."
+Drg_Bridge_Name:
+ Id: 42052
+ ENG: "Draugar Bridge"
+Drg_Bridge_Desc:
+ Id: 42053
+ ENG: "The bridge is the nerve center of a starship, providing basic sensor functionality, damage control, and life support for a moderate sized crew."
+Drg_RemnantEngine1_Name:
+ Id: 42054
+ ENG: "Draugar Small Engine"
+Drg_RemnantEngine1_Desc:
+ Id: 42055
+ ENG: "This basic engine provides ample thrust for a moderate energy cost.  The maximum speed and maneuverability of a ship is directly related to a ship's thrust to mass ratio."
+Drg_RemnantEngine2_Name:
+ Id: 42056
+ ENG: "Draugar Medium Engine (2)"
+Drg_RemnantEngine2_Desc:
+ Id: 42057
+ ENG: "This is a medium-sized engine.  It is more efficient than using four smaller engines in every way."
+Drg_RemnantEngine3_Name:
+ Id: 42058
+ ENG: "Draugar Capital Engine"
+Drg_RemnantEngine3_Desc:
+ Id: 42059
+ ENG: "This massive engine will provide awesome thrust at an awesome power cost."
+Drg_WarpEngine_2x2_Name:
+ Id: 42060
+ ENG: "Draugar Medium Warp Engine"
+Drg_WarpEngine_2x2_Desc:
+ Id: 42061
+ ENG: "This medium-sized warp engine provides greater warp performance at the expense of sublight performance."
+Drg_AdvancedCellMed_Name:
+ Id: 42062
+ ENG: "Draugar Advanced Medium Fuel Cell"
+Drg_AdvancedCellMed_Desc:
+ Id: 42063
+ ENG: "Fuel cells capture and store power from a ship's powerplant, increasing the ship's effective operational range as well as its stamina in combat."
+Drg_AdvancedCellSmall_Name:
+ Id: 42064
+ ENG: "Draugar Adv Small Fuel Cell"
+Drg_AdvancedCellSmall_Desc:
+ Id: 42065
+ ENG: "Fuel cells capture and store power from a ship's powerplant, increasing the ship's effective operational range as well as its stamina in combat."
+Drg_PirateAssaultBay_Name:
+ Id: 42066
+ ENG: "Draugar Assault Shuttle Bay"
+Drg_PirateAssaultBay_Desc:
+ Id: 42067
+ ENG: "This hangar bay will launch an assault shuttle capable of performing a ship-to-ship boarding action. A ship that launches an assault shuttle will have its Boarding Defense lowered by the power of the troops leaving the ship for the assault. Only one shuttle per bay may be launched at a time."
+Drg_TractorBeam2x3_Name:
+ Id: 42068
+ ENG: "Draugar Heavy Tractor Beam"
+Drg_TractorBeam2x3_Desc:
+ Id: 42069
+ ENG: "This heavy tractor beam can slow even the mightiest vessels."
+Drg_PowerConduit_Name:
+ Id: 42070
+ ENG: "Draugar Power Conduit"
+Drg_PowerConduit_Desc:
+ Id: 42071
+ ENG: "Carries power across a ship"
+Drg_AntiMatterReactor_Name:
+ Id: 42072
+ ENG: "Draugar Anti-Matter Reactor"
+Drg_AntiMatterReactor_Desc:
+ Id: 42073
+ ENG: "Harnesses a matter/anti-matter reaction to create large amounts of power"
+Drg_BosonTransmiter_Name:
+ Id: 42074
+ ENG: "Draugar Boson Power Transmitter"
+Drg_BosonTransmiter_Desc:
+ Id: 42075
+ ENG: "Carries power across a ship"
+Drg_PowerSolar_Name:
+ Id: 42076
+ ENG: "Draugar Solar Panel"
+Drg_PowerSolar_Desc:
+ Id: 42077
+ ENG: "Solar Panels can be placed on the outside of a ship to provide additional power. Whilst their output is minimal compared to a Nuclear Reactor, they do not explode."
+Drg_Amplifier_Name:
+ Id: 42078
+ ENG: "Draugar Shield Amplifier"
+Drg_Amplifier_Desc:
+ Id: 42079
+ ENG: "An armoured solar collector that supplies extra power within a small radius."
+Drg_AncientShield2kw_Name:
+ Id: 42080
+ ENG: "Draugar Ancient Shield"
+Drg_AncientShield2kw_Desc:
+ Id: 42081
+ ENG: "An ancient yet very advanced small shield generator, with twice the output of our best 2x2 designs."
+Drg_AncientShield_3x3_Name:
+ Id: 42082
+ ENG: "Draugar Ancient Shield 3x3"
+Drg_AncientShield_3x3_Desc:
+ Id: 42083
+ ENG: "An ancient yet very advanced shield generator, far beyond our own designs."
+Drg_ArmoredShield4x4_Name:
+ Id: 42084
+ ENG: "Draugar Armoured Shield 4x4"
+Drg_ArmoredShield4x4_Desc:
+ Id: 42085
+ ENG: "A large shield that gives heavy protection at a heavy power cost."
+Drg_ArmoredMissile_Name:
+ Id: 42086
+ ENG: "Draugar Armoured Missile"
+Drg_ArmoredMissile_Desc:
+ Id: 42087
+ ENG: "This is a long range multiple rocket launching system."
+Drg_ArmoredTurret_Name:
+ Id: 42088
+ ENG: "Draugar Armoured Magnetic Turret"
+Drg_ArmoredTurret_Desc:
+ Id: 42089
+ ENG: "Flak Turrets are mounted on omni-directional swivel platforms for a 90 degree field of fire.  They fire explosive shells with a moderate damaging radius, but the projectiles are somewhat slow and ill-suited for tracking swift targets.  Furthermore, this weapon requires ordnance to fire."
+Drg_PlasmaThrower_Name:
+ Id: 42090
+ ENG: "Draugar Plasma Thrower"
+Drg_PlasmaThrower_Desc:
+ Id: 42091
+ ENG: "This weapon is best used at low speeds and close ranges. Higher speeds cause the plasma to disperse ineffectively, and the weapon is simply useless at range. But up close, it is devastating."
+Drg_PolaronTurret3x3_Name:
+ Id: 42092
+ ENG: "Draugar Twin Polaron Cannons (3x3)"
+Drg_PolaronTurret3x3_Desc:
+ Id: 42093
+ ENG: "Twin polaron cannons mounted on a turret platform with advance cooling systems for rapid and sustained fire."
+Drg_PolaronTurret4x4_Name:
+ Id: 42094
+ ENG: "Draugar Massive Polaron Turret (4x4)"
+Drg_PolaronTurret4x4_Desc:
+ Id: 42095
+ ENG: "Twin polaron cannons mounted on a turret platform with advance cooling systems for rapid and sustained fire."
+Drg_RemnantHV2x3_Name:
+ Id: 42096
+ ENG: "Draugar Disruptor Cannon Turret"
+Drg_RemnantHV2x3_Desc:
+ Id: 42097
+ ENG: "A crude but effective high-energy cannon weapon"
+Drg_TractorBeamTurret2x2_Name:
+ Id: 42098
+ ENG: "Draugar Tractor Beam Turret"
+Drg_TractorBeamTurret2x2_Desc:
+ Id: 42099
+ ENG: "This turret-mounted tractor beam is useful for slowing fast moving ships to make them easier targets."
+Ori_Sickbay_Name:
+ Id: 42100
+ ENG: "Orion Sickbay"
+Ori_RepairDrone_Name:
+ Id: 42102
+ ENG: "Orion Repair Drone"
+Ori_RepairDrone_Desc:
+ Id: 42103
+ ENG: "Orion Repair Drone"
+Ori_Raider_Bay_Name:
+ Id: 42104
+ ENG: "Orion Raider Bay"
+Ori_Raider_Bay_Desc:
+ Id: 42105
+ ENG: "Orion Raider Bay"
+Ori_Shuttlebay_5x9_Name:
+ Id: 42106
+ ENG: "Orion Shuttlebay"
+Ori_Shuttlebay_5x9_Desc:
+ Id: 42107
+ ENG: "Orion Shuttlebay"
+Ori_PowerConduit_Name:
+ Id: 42108
+ ENG: "Orion Power Conduit"
+Ori_PowerConduit_Desc:
+ Id: 42109
+ ENG: "Carries power across a ship"
+Ori_PowerSolar_Name:
+ Id: 42110
+ ENG: "Orion Solar Panel"
+Ori_PowerSolar_Desc:
+ Id: 42111
+ ENG: "Solar Panels can be placed on the outside of a ship to provide additional power. Whilst their output is minimal compared to a Nuclear Reactor, they do not explode."
+Ori_Sensor1x2_Name:
+ Id: 42112
+ ENG: "Orion Sensor Array (1x2)"
+Ori_Sensor1x2_Desc:
+ Id: 42113
+ ENG: "Ships equipped with a subspace scanning module have an effective sensor range of 200,000."
+Ori_PhotonTurret4x4_Name:
+ Id: 42114
+ ENG: "Orion Twin Photon Cannons (4x4)"
+Ori_PhotonTurret4x4_Desc:
+ Id: 42115
+ ENG: "Twin photon cannons mounted on a turret platform with advance cooling systems for rapid and sustained fire."
+Ori_PolaronTurret3x3_Name:
+ Id: 42116
+ ENG: "Orion Twin Polaron Cannons (3x3)"
+Ori_PolaronTurret3x3_Desc:
+ Id: 42117
+ ENG: "Twin polaron cannons mounted on a turret platform with advance cooling systems for rapid and sustained fire."
+Ori_PolaronTurret4x4_Name:
+ Id: 42118
+ ENG: "Orion Massive Polaron Turret (4x4)"
+Ori_PolaronTurret4x4_Desc:
+ Id: 42119
+ ENG: "Twin polaron cannons mounted on a turret platform with advance cooling systems for rapid and sustained fire."
+Ori_RemnantDrisruptor_2x2_Name:
+ Id: 42120
+ ENG: "Orion Disruptor Cannon Turret"
+Ori_RemnantDrisruptor_2x2_Desc:
+ Id: 42121
+ ENG: "A crude but effective high-energy cannon weapon"
+Rem_AncientArmor_1x1_Name:
+ Id: 42122
+ ENG: "Remnant Ancient Armour (1x1)"
+Rem_AncientArmor_1x1_Desc:
+ Id: 42123
+ ENG: "Remnant Ancient Armour (1x1)"
+Rem_AncientArmor_2x2_Name:
+ Id: 42124
+ ENG: "Remnant Ancient Armour (2x2)"
+Rem_AncientArmor_2x2_Desc:
+ Id: 42125
+ ENG: "Remnant Ancient Armour (2x2)"
+Rem_AncientArmor_3x3_Name:
+ Id: 42126
+ ENG: "Remnant Ancient Armour (3x3)"
+Rem_AncientArmor_3x3_Desc:
+ Id: 42127
+ ENG: "Remnant Ancient Armour (3x3)"
+Rem_Crystal_Armor_Med_Name:
+ Id: 42128
+ ENG: "Remnant Crystal Armor Med"
+Rem_Crystal_Armor_Med_Desc:
+ Id: 42129
+ ENG: "Through using Crystal materials, the mass of armor has been greatly decreased."
+Rem_Crystal_Armor_Small_Name:
+ Id: 42130
+ ENG: "Remnant Crystal Armor Small"
+Rem_Crystal_Armor_Small_Desc:
+ Id: 42131
+ ENG: "Through using Crystal materials, the mass of armor has been greatly decreased."
+Rem_Reinforced_Bulkhead_Name:
+ Id: 42132
+ ENG: "Remnant Reinforced Bulkhead"
+Rem_Reinforced_Bulkhead_Desc:
+ Id: 42133
+ ENG: "Remnant Reinforced Bulkhead"
+Rem_NuclearBombBay2x2_Name:
+ Id: 42134
+ ENG: "Remnant Tactical Nuclear Bomb Bay"
+Rem_NuclearBombBay2x2_Desc:
+ Id: 42135
+ ENG: "A bomb bay that allows a ship to strike a planet with low-yield tactical nuclear bombs."
+Rem_CIC_Name:
+ Id: 42136
+ ENG: "Remnant Combat Information Center"
+Rem_CIC_Desc:
+ Id: 42137
+ ENG: "The combat information center consolidates all command and control functions into a single module. From here the crew can coordinate sensor data, manage damage control teams, organize shipboard defensive actions, and more."
+Rem_RepairDrone_Name:
+ Id: 42138
+ ENG: "Remnant Repair Drone"
+Rem_Engine_Name:
+ Id: 42140
+ ENG: "Remnant Small Engine Mk2"
+Rem_Engine_Desc:
+ Id: 42141
+ ENG: "This basic engine provides ample thrust for a moderate energy cost.  The maximum speed and maneuverability of a ship is directly related to a ship's thrust to mass ratio."
+Rem_Maneuvering_Thruster_1x4_Name:
+ Id: 42142
+ ENG: "Remnant Manoeuvring Thruster (1x4)"
+Rem_Maneuvering_Thruster_1x4_Desc:
+ Id: 42143
+ ENG: "Remnant Manoeuvring Thruster (1x4)"
+Rem_RemnantEngine1_Name:
+ Id: 42144
+ ENG: "Remnant Small Engine Mk1"
+Rem_RemnantEngine1_Desc:
+ Id: 42145
+ ENG: "This basic engine provides ample thrust for a moderate energy cost.  The maximum speed and maneuverability of a ship is directly related to a ship's thrust to mass ratio."
+Rem_RemnantEngine2_Name:
+ Id: 42146
+ ENG: "Remnant Medium Engine"
+Rem_RemnantEngine2_Desc:
+ Id: 42147
+ ENG: "This is a medium-sized engine.  It is more efficient than using four smaller engines in every way."
+Rem_RemnantEngine3_Name:
+ Id: 42148
+ ENG: "Remnant Capital Engine"
+Rem_RemnantEngine3_Desc:
+ Id: 42149
+ ENG: "This massive engine will provide awesome thrust at an awesome power cost."
+Rem_RemnantEngine4_Name:
+ Id: 42150
+ ENG: "Remnant Titan Engine"
+Rem_RemnantEngine4_Desc:
+ Id: 42151
+ ENG: "This titanic engine requires considerable power but provides unparalleled thrust."
+Rem_AdvancedCellMed_Name:
+ Id: 42152
+ ENG: "Remnant Advanced Medium Fuel Cell"
+Rem_AdvancedCellMed_Desc:
+ Id: 42153
+ ENG: "Fuel cells capture and store power from a ship's powerplant, increasing the ship's effective operational range as well as its stamina in combat."
+Rem_AdvancedCellSmall_Name:
+ Id: 42154
+ ENG: "Remnant Adv Small Fuel Cell"
+Rem_AdvancedCellSmall_Desc:
+ Id: 42155
+ ENG: "Fuel cells capture and store power from a ship's powerplant, increasing the ship's effective operational range as well as its stamina in combat."
+Rem_RemnantSmallFuelCell_Name:
+ Id: 42156
+ ENG: "Remnant Small Power Cell"
+Rem_RemnantSmallFuelCell_Desc:
+ Id: 42157
+ ENG: "The mysterious aliens known as the Remnant have advanced power technologies such as this capacitor."
+Rem_FighterBay_Name:
+ Id: 42158
+ ENG: "Remnant Fighter Bay"
+Rem_FighterBay_Desc:
+ Id: 42159
+ ENG: "This hangar bay supports a single fighter-class ship at a time.  If the fighter is destroyed in combat, it will respawn from this bay after a cooldown. You may designate which of your fighter designs launches from this bay in the ship design screen"
+Rem_Raider_Bay_Name:
+ Id: 42160
+ ENG: "Remnant Raider Bay"
+Rem_Raider_Bay_Desc:
+ Id: 42161
+ ENG: "Remnant Raider Bay"
+Rem_RemnantPort_Name:
+ Id: 42162
+ ENG: "Remnant Assault Shuttle Bay"
+Rem_RemnantPort_Desc:
+ Id: 42163
+ ENG: "This hangar bay will launch an assault shuttle capable of performing a ship-to-ship boarding action. A ship that launches an assault shuttle will have its Boarding Defense lowered by the power of the troops leaving the ship for the assault. Only one shuttle per bay may be launched at a time."
+Rem_Aegis_Name:
+ Id: 42164
+ ENG: "Remnant Disintegrator Array"
+Rem_Aegis_Desc:
+ Id: 42165
+ ENG: "This massively powerful directed energy weapon strikes fear into the hearts of capital ship commanders everywhere."
+Rem_DarkMatterCannon_1x2_Name:
+ Id: 42166
+ ENG: "Remnant Dark Matter Cannon (1x2)"
+Rem_DarkMatterCannon_1x2_Desc:
+ Id: 42167
+ ENG: "Remnant Dark Matter Cannon (1x2)"
+Rem_DisintegratorArray_Name:
+ Id: 42168
+ ENG: "Remnant Meson Array"
+Rem_DisintegratorArray_Desc:
+ Id: 42169
+ ENG: "A heavy mount for the Imperium Meson Gun. It sprays short-lived micro-singularities that cripple fighter craft and chew through small ships."
+Rem_QTCannon_Name:
+ Id: 42170
+ ENG: "Remnant Quantum Torpedo Cannon"
+Rem_QTCannon_Desc:
+ Id: 42171
+ ENG: "A devastatingly powerful energy cannon"
+Rem_RemnantNuker_Name:
+ Id: 42172
+ ENG: "Remnant Nuker"
+Rem_RemnantNuker_Desc:
+ Id: 42173
+ ENG: "RemnantNuker"
+Rem_PowerConduit_Name:
+ Id: 42174
+ ENG: "Remnant Power Conduit"
+Rem_PowerConduit_Desc:
+ Id: 42175
+ ENG: "Carries power across a ship"
+Rem_AncientReactorMed_Name:
+ Id: 42176
+ ENG: "Remnant Ancient Reactor"
+Rem_AncientReactorMed_Desc:
+ Id: 42177
+ ENG: "This is an ancient but powerful anti-matter reactor."
+Rem_AntiMatterReactor_Name:
+ Id: 42178
+ ENG: "Remnant Anti-Matter Reactor"
+Rem_AntiMatterReactor_Desc:
+ Id: 42179
+ ENG: "Harnesses a matter/anti-matter reaction to create large amounts of power"
+Rem_Main_Engineering_Name:
+ Id: 42180
+ ENG: "Remnant Main Engineering"
+Rem_Main_Engineering_Desc:
+ Id: 42181
+ ENG: "If the bridge is the brain of a starship then Main Engineering is its beating heart. This module provides advanced, integrated power systems, damage control, and a boost to ship speed while at warp. However, if the main reactor is destroyed then a massive explosion will undoubtedly claim the ship."
+Rem_RemnantSmallReactor_Name:
+ Id: 42182
+ ENG: "Remnant Small Reactor"
+Rem_RemnantSmallReactor_Desc:
+ Id: 42183
+ ENG: "The mysterious Remnant race have advanced power generation capabilities, including this spectacular small power plant."
+Rem_AdvAmplifier_Name:
+ Id: 42184
+ ENG: "Remnant Advanced Shield Amplifier"
+Rem_AdvAmplifier_Desc:
+ Id: 42185
+ ENG: "An advanced armoured solar collector that supplies extra power within a small radius."
+Rem_Amplifier_Name:
+ Id: 42186
+ ENG: "Remnant Shield Amplifier"
+Rem_Amplifier_Desc:
+ Id: 42187
+ ENG: "An armoured solar collector that supplies extra power within a small radius."
+Rem_AncientShield2kw_Name:
+ Id: 42188
+ ENG: "Remnant Ancient Shield"
+Rem_AncientShield2kw_Desc:
+ Id: 42189
+ ENG: "An ancient yet very advanced small shield generator, with twice the output of our best 2x2 designs."
+Rem_AncientShield_3x3_Name:
+ Id: 42190
+ ENG: "Remnant Ancient Shield 3x3"
+Rem_AncientShield_3x3_Desc:
+ Id: 42191
+ ENG: "An ancient yet very advanced shield generator, far beyond our own designs."
+Rem_Fighter_Shield_Name:
+ Id: 42192
+ ENG: "Remnant Fighter Shield"
+Rem_Fighter_Shield_Desc:
+ Id: 42193
+ ENG: "This shield has a decent sized protection radius but is only capable of taking a few hits. However it does have a quick recharge rate."
+Rem_Inertial_Damper_Name:
+ Id: 42194
+ ENG: "Remnant Inertial Damper"
+Rem_Inertial_Damper_Desc:
+ Id: 42195
+ ENG: "Fields that cancel the crushing force of acceleration, so ships can turn and boost harder."
+Rem_Pulse_Capacitor_Name:
+ Id: 42196
+ ENG: "Remnant Pulse Capacitor"
+Rem_Pulse_Capacitor_Desc:
+ Id: 42197
+ ENG: "This is an inexpensive but bulky electromagnetic capacitor. Any ship equipped with pulse capacitors will be substantially more difficult to disable with electromagnetic pulse weaponry."
+Rem_Fabricator_Name:
+ Id: 42198
+ ENG: "Remnant Ordnance Fabricator"
+Rem_Fabricator_Desc:
+ Id: 42199
+ ENG: "."
+Rem_LargeFabricator_Name:
+ Id: 42200
+ ENG: "Remnant Large Fabricators"
+Rem_LargeFabricator_Desc:
+ Id: 42201
+ ENG: "Industrial fabricators that build ships and components faster."
+Rem_LargeOrdStorage_Name:
+ Id: 42202
+ ENG: "Remnant Large Ordnance Storage"
+Rem_LargeOrdStorage_Desc:
+ Id: 42203
+ ENG: "Bigger magazines for torpedoes and missiles, so ships can fire for longer."
+Rem_OrdnanceLocker_Name:
+ Id: 42204
+ ENG: "Remnant Ordnance Storage"
+Rem_OrdnanceLocker_Desc:
+ Id: 42205
+ ENG: "Ordnance represents a ship's stores of munitions and explosives such as bullets, missiles, torpedoes, mines, and other special weapons.  A basic ordnance locker such as this one provides a captain with a safe and convenient place to store his munitions."
+Rem_OrdnanceLockerSmall_Name:
+ Id: 42206
+ ENG: "Remnant Small Ordnance"
+Rem_OrdnanceLockerSmall_Desc:
+ Id: 42207
+ ENG: "Ordnance represents a ship's stores of munitions and explosives such as bullets, missiles, torpedoes, mines, and other special weapons.  A basic ordnance locker such as this one provides a captain with a safe and convenient place to store his munitions."
+Rem_MarineBarracks2x2_Name:
+ Id: 42208
+ ENG: "Remnant Marine Barracks (Small)"
+Rem_MarineBarracks2x2_Desc:
+ Id: 42209
+ ENG: "These cramped quarters provide enough living space for a single platoon of marines. Marines increase a ship's boarding defense and can also be used offensively if their ship has an assault shuttle. Marines receive any racial ground combat bonuses or penalties."
+Rem_MarineBarracks6x3_Name:
+ Id: 42210
+ ENG: "Remnant Marine Barracks (Large)"
+Rem_MarineBarracks6x3_Desc:
+ Id: 42211
+ ENG: "This barracks houses 4 Marine platoons. Marines increase a ship's boarding defense and can also be used offensively if their ship has an assault shuttle. Marines receive any racial ground combat bonuses or penalties."
+Rem_MarineBarracks8x4_Name:
+ Id: 42212
+ ENG: "Remnant Large Marine Barracks"
+Rem_MarineBarracks8x4_Desc:
+ Id: 42213
+ ENG: "This barracks houses 4 Marine platoons. Marines increase a ship's boarding defense and can also be used offensively if their ship has an assault shuttle. Marines receive any racial ground combat bonuses or penalties."
+Rem_ArmoredMissile_Name:
+ Id: 42214
+ ENG: "Remnant Armoured Missile"
+Rem_DarkMatterCannon_3x3_Name:
+ Id: 42216
+ ENG: "Remnant Dark Matter Cannon 3x3"
+Rem_DarkMatterCannon_3x3_Desc:
+ Id: 42217
+ ENG: "A crude but effective high-energy cannon weapon"
+Rem_EMPTurret2x2_Name:
+ Id: 42218
+ ENG: "Remnant EMP Turret (2x2)"
+Rem_EMPTurret2x2_Desc:
+ Id: 42219
+ ENG: "A turret mounted EMP cannon weapon, useful for disabling enemy ships."
+Rem_EMPTurret3x3_Name:
+ Id: 42220
+ ENG: "Remnant Twin EMP Cannons (3x3)"
+Rem_EMPTurret3x3_Desc:
+ Id: 42221
+ ENG: "Twin EMP cannons mounted on a turret platform with advance cooling systems for rapid and sustained fire."
+Rem_EnergyPDHeavy_Name:
+ Id: 42222
+ ENG: "Remnant Heavy Point-Defence Turret"
+Rem_EnergyPDHeavy_Desc:
+ Id: 42223
+ ENG: "This weapon is a laser cannon mounted on a swivel turret to provide a 90 degree field of fire."
+Rem_EnergyPDRapid_Name:
+ Id: 42224
+ ENG: "Remnant Rapid-Fire Point-Defence Turret"
+Rem_EnergyPDRapid_Desc:
+ Id: 42225
+ ENG: "This weapon is a heavy laser cannon mounted on a swivel turret to provide a 180 degree field of fire."
+Rem_FusionTurret2x2_Name:
+ Id: 42226
+ ENG: "Remnant Pulse Laser Turret (2x2)"
+Rem_FusionTurret2x2_Desc:
+ Id: 42227
+ ENG: "A compact turret version of the Imperium Pulse Laser. It fires the same rapid pulses, and its small size lets it cover the flanks of light ships."
+Rem_HVTurret_3x3_Name:
+ Id: 42228
+ ENG: "Remnant HVTurret big"
+Rem_HVTurret_3x3_Desc:
+ Id: 42229
+ ENG: "Flak Turrets are mounted on omni-directional swivel platforms for a full field of fire.  They fire explosive shells with a wide damaging radius, but the projectiles are somewhat slow and have a limited range.  Furthermore, this weapon requires ordnance to fire."
+Rem_LRMmk3_Name:
+ Id: 42230
+ ENG: "Remnant LRMmk3"
+Rem_LRMmk3_Desc:
+ Id: 42231
+ ENG: "This is a long range multiple rocket launching system."
+Rem_LaserCannon_Name:
+ Id: 42232
+ ENG: "Remnant PD Laser Cannon"
+Rem_LaserCannon_Desc:
+ Id: 42233
+ ENG: "This is a point defense laser cannon with a swivel mount, making it ideal for fighter-class vessels or for capital ship defense"
+Rem_Phalanx_PD_Name:
+ Id: 42234
+ ENG: "Remnant Flak Turret"
+Rem_Phalanx_PD_Desc:
+ Id: 42235
+ ENG: "Remnant Flak Turret"
+Rem_PhasorTurret2x2_Name:
+ Id: 42236
+ ENG: "Remnant Light Phasor Array"
+Rem_PhasorTurret2x2_Desc:
+ Id: 42237
+ ENG: "Phasors are powerful and efficient directed energy weapons."
+Rem_PhasorTurret4x4_Name:
+ Id: 42238
+ ENG: "Remnant Massive Phasor Array"
+Rem_PhasorTurret4x4_Desc:
+ Id: 42239
+ ENG: "Phasors are powerful and efficient directed energy weapons."
+Rem_PhotonTurret4x4_Name:
+ Id: 42240
+ ENG: "Remnant Twin Photon Cannons (4x4)"
+Rem_PhotonTurret4x4_Desc:
+ Id: 42241
+ ENG: "Twin photon cannons mounted on a turret platform with advance cooling systems for rapid and sustained fire."
+Rem_PolaronTurret3x3_Name:
+ Id: 42242
+ ENG: "Remnant Twin Polaron Cannons (3x3)"
+Rem_PolaronTurret3x3_Desc:
+ Id: 42243
+ ENG: "Twin polaron cannons mounted on a turret platform with advance cooling systems for rapid and sustained fire."
+Rem_PolaronTurret4x4_Name:
+ Id: 42244
+ ENG: "Remnant Massive Polaron Turret (4x4)"
+Rem_PolaronTurret4x4_Desc:
+ Id: 42245
+ ENG: "Twin polaron cannons mounted on a turret platform with advance cooling systems for rapid and sustained fire."
+Rem_RemnantDrisruptor_2x2_Name:
+ Id: 42246
+ ENG: "Remnant Disruptor Cannon Turret"
+Rem_RemnantDrisruptor_2x2_Desc:
+ Id: 42247
+ ENG: "A crude but effective high-energy cannon weapon"
+Rem_RemnantHV2x3_Name:
+ Id: 42248
+ ENG: "Remnant Disruptor Cannon Turret (2)"
+Rem_RemnantHV2x3_Desc:
+ Id: 42249
+ ENG: "A crude but effective high-energy cannon weapon"

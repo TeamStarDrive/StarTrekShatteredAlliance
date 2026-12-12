@@ -33,7 +33,7 @@
   <FireArc>20</FireArc>  
   <ProjectileTexturePath>projBall_01_green</ProjectileTexturePath>
   <ModelPath>projBall</ModelPath>
-  <WeaponType>Plasma</WeaponType>
+  <WeaponType>Antimatter and Plasma</WeaponType>
   <ProjectileCount>3</ProjectileCount>
   <FireCone>17</FireCone>
   <EffectVsArmor>1.65</EffectVsArmor>

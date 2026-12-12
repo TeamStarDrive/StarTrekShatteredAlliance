@@ -22,7 +22,7 @@
   <!--<FireCueName>heavylaser1</FireCueName>-->
   <FireCueName>energy_light_1</FireCueName>
   <!-- Projectile Information -->
-  <DamageAmount>15</DamageAmount>
+  <DamageAmount>18.75</DamageAmount>
   <ProjectileSpeed>2000</ProjectileSpeed>
   <ProjectileRadius>48</ProjectileRadius>  
   
@@ -35,7 +35,7 @@
   <FireCone>2</FireCone>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
-  <WeaponType>AA Weapons</WeaponType>
+  <WeaponType>Remnant Weapons</WeaponType>
   <WeaponHitEffect></WeaponHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>
   <MuzzleFlash>EcannonMuzzle</MuzzleFlash>

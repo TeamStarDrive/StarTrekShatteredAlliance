@@ -9,6 +9,7 @@
   <YSize>2</YSize>
   <Name>Remnant Flak Turret</Name>
   <Restrictions>O</Restrictions>
+  <Description>Remnant Flak Turret</Description>
   <UID>Rem_Phalanx_PD</UID> 
   <Version>2</Version>
 
@@ -22,8 +23,8 @@
   
   <PowerDraw>4</PowerDraw>
 
-  <NameIndex>64914</NameIndex>
-  <DescriptionIndex>64915</DescriptionIndex>
+  <NameIndex>42234</NameIndex>
+  <DescriptionIndex>42235</DescriptionIndex>
 
 
   <!-- for shield items -->

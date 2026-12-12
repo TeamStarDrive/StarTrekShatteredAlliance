@@ -6,7 +6,7 @@
   <Tag_Cannon>true</Tag_Cannon>
 
   <UID>Rem_PlasmaThrower</UID>
-  <FireDelay>0.27</FireDelay>
+  <FireDelay>0.2</FireDelay>
   <Range>800</Range>
   <PowerRequiredToFire>0</PowerRequiredToFire>
   <OrdinanceRequiredToFire>1.6</OrdinanceRequiredToFire>
@@ -15,13 +15,13 @@
   <ToggleSoundName>sd_weapon_flame_loop_01</ToggleSoundName>
   <Name>PlasmaThrower</Name>
   <!-- Projectile Information -->
-  <DamageAmount>168</DamageAmount>
+  <DamageAmount>210</DamageAmount>
   
   <ProjectileSpeed>1500</ProjectileSpeed>
  
   <ProjectileTexturePath>blank</ProjectileTexturePath>
   <ModelPath>projTear</ModelPath>
-  <WeaponType>Plasma</WeaponType>
+  <WeaponType>Remnant Weapons</WeaponType>
   <FireCone>5</FireCone>
   <WeaponTrailEffect>PlasmaGreen</WeaponTrailEffect>
   <WeaponHitEffect></WeaponHitEffect>

@@ -15,7 +15,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Draug Armoured Shield 4x4</Name>
+  <Name>Draugar Armoured Shield 4x4</Name>
   <IconTexturePath>Modules/ArmoredShield4x4</IconTexturePath>
   <Mass>144</Mass>
   <HealthMax>27500</HealthMax>
@@ -25,8 +25,8 @@
   
   <PowerDraw>300</PowerDraw>
 
-  <NameIndex>64614</NameIndex>
-  <DescriptionIndex>64615</DescriptionIndex>
+  <NameIndex>42084</NameIndex>
+  <DescriptionIndex>42085</DescriptionIndex>
 
   <ExplosiveResist>0.25</ExplosiveResist>
 

@@ -49,5 +49,5 @@
   <ProjectileTexturePath>projBall_01_cyan</ProjectileTexturePath>
   <ModelPath>projBall</ModelPath>
   <RotationRadsPerSecond>2</RotationRadsPerSecond>
-  <WeaponType>Energy Torpedo</WeaponType>
+  <WeaponType>Photon Torpedoes</WeaponType>
 </Weapon>

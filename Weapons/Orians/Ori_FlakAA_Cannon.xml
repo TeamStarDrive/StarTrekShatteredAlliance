@@ -37,7 +37,7 @@
   <FireCone>2</FireCone>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
-  <WeaponType>AA Weapons</WeaponType>
+  <WeaponType>Orion Weapons</WeaponType>
   <WeaponHitEffect></WeaponHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>
   <MuzzleFlash>BallisticMuzzle</MuzzleFlash>

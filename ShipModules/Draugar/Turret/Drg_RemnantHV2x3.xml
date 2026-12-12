@@ -7,7 +7,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>2</XSize>
   <YSize>3</YSize>
-  <Name>Draug Disruptor Cannon Turret</Name>
+  <Name>Draugar Disruptor Cannon Turret</Name>
   <Restrictions>IO</Restrictions>
   <UID>Drg_RemnantHV2x3</UID> 
   <Version>2</Version>
@@ -15,14 +15,14 @@
   <IconTexturePath>Modules/RemnantHV2x3</IconTexturePath>
   <Mass>80</Mass>
   <HealthMax>7760</HealthMax>
-  <Description>A crude but effective high-energy cannon weapon </Description>
+  <Description>A crude but effective high-energy cannon weapon</Description>
   <CrewRequired>12</CrewRequired>
   
   <PowerDraw>10</PowerDraw>
 
 
-  <NameIndex>64722</NameIndex>
-  <DescriptionIndex>64723</DescriptionIndex>
+  <NameIndex>42096</NameIndex>
+  <DescriptionIndex>42097</DescriptionIndex>
 
 
 

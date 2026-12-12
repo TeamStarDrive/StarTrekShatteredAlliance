@@ -25,6 +25,6 @@
   <ProjectileTexturePath>projTear_01_orange</ProjectileTexturePath>
   <ModelPath>projTear</ModelPath>
   <WeaponEffectType>DisruptorCannon</WeaponEffectType>
-  <WeaponType>Phaser Cannons</WeaponType>
+  <WeaponType>IG Weapons</WeaponType>
   <FireDelay>6</FireDelay>
 </Weapon>

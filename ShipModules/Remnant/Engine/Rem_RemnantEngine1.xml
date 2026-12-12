@@ -5,7 +5,7 @@
   
   <!-- common traits shared by all ship modules -->
   <ModuleType>Engine</ModuleType>
-  <Name>Remnant Remnant Small Engine</Name>
+  <Name>Remnant Small Engine Mk1</Name>
   <Restrictions>E</Restrictions>
   <UID>Rem_RemnantEngine1</UID> 
   <Version>2</Version>
@@ -14,15 +14,15 @@
   <Mass>5</Mass>
   <HealthMax>500</HealthMax>
   
-  <Description>This basic engine provides ample thrust for a moderate energy cost.  The maximum speed and maneuverability of a ship is directly related to a ship's thrust to mass ratio.   </Description>
+  <Description>This basic engine provides ample thrust for a moderate energy cost.  The maximum speed and maneuverability of a ship is directly related to a ship's thrust to mass ratio.</Description>
   
   
    <PowerDraw>10</PowerDraw>
     <PowerDrawAtWarp>-10</PowerDrawAtWarp>
 
 
-  <NameIndex>64946</NameIndex>
-  <DescriptionIndex>64947</DescriptionIndex>
+  <NameIndex>42144</NameIndex>
+  <DescriptionIndex>42145</DescriptionIndex>
 
   <SensorRange>80000</SensorRange>
   <!-- for shield items -->

@@ -28,13 +28,13 @@
   <Mass>108</Mass>
   <HealthMax>10800</HealthMax>
   
-  <Description>This barracks houses 4 Marine platoons. Marines increase a ship's boarding defense and can also be used offensively if their ship has an assault shuttle. Marines receive any racial ground combat bonuses or penalties. </Description>
+  <Description>This barracks houses 4 Marine platoons. Marines increase a ship's boarding defense and can also be used offensively if their ship has an assault shuttle. Marines receive any racial ground combat bonuses or penalties.</Description>
   
   <CrewSupplied>9</CrewSupplied>
   <PowerDraw>0</PowerDraw>
 
-  <NameIndex>64906</NameIndex>
-  <DescriptionIndex>64907</DescriptionIndex>
+  <NameIndex>42212</NameIndex>
+  <DescriptionIndex>42213</DescriptionIndex>
 
 
   <TroopCapacity>6</TroopCapacity>
