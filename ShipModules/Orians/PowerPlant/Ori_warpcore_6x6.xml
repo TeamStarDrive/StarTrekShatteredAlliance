@@ -10,7 +10,7 @@
   <XSize>6</XSize>
   <YSize>6</YSize>
   <ModuleType>PowerPlant</ModuleType>
-  <Name>Orion Warp Core 6x6</Name>
+  <Name>Ori Warp Core 6x6</Name>
   <Restrictions>I</Restrictions>
   <UID>Ori_warpcore_6x6</UID> 
   <Version>2</Version>
@@ -27,7 +27,7 @@
   <BonusRepairRate>800.0</BonusRepairRate>
   <EMPProtection>1600</EMPProtection>
 
-  <NameIndex>64390</NameIndex>
+  <NameIndex>43416</NameIndex>
   <DescriptionIndex>64391</DescriptionIndex>
 
   <!-- for PowerPlant Items -->

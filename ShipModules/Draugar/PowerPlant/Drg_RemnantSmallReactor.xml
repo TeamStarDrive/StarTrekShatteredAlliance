@@ -10,7 +10,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>PowerPlant</ModuleType>
-  <Name>Draug Remnant Small Reactor</Name>
+  <Name>Drg Remnant Small Reactor</Name>
   <Restrictions>I</Restrictions>
   <UID>Drg_RemnantSmallReactor</UID> 
   <Version>2</Version>
@@ -25,7 +25,7 @@
   
   <PowerDraw>0</PowerDraw>
 
-  <NameIndex>64726</NameIndex>
+  <NameIndex>43345</NameIndex>
   <DescriptionIndex>64727</DescriptionIndex>
   <PowerRadius>2</PowerRadius>
 

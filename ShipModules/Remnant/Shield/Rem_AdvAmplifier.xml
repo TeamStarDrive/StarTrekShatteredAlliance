@@ -9,13 +9,13 @@
     <XSize>2</XSize>
     <YSize>2</YSize>
     <ModuleType>Shield</ModuleType>
-    <Name>Remnant Advanced Shield Amplifier</Name>
+    <Name>Rem Advanced Shield Amplifier</Name>
     <UID>Rem_AdvAmplifier</UID> 
   <Version>2</Version>
 
     <IconTexturePath>Modules/AdvAmplifier</IconTexturePath>
-    <NameIndex>42184</NameIndex>
-    <DescriptionIndex>42185</DescriptionIndex>
+    <NameIndex>43184</NameIndex>
+    <DescriptionIndex>43185</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>8</Mass>
     <HealthMax>12760</HealthMax>

@@ -10,14 +10,14 @@
   <XSize>4</XSize>
   <YSize>4</YSize>
   <ModuleType>PowerPlant</ModuleType>
-  <Name>Corsair Main Engineering</Name>
+  <Name>Cors Main Engineering</Name>
   <Restrictions>I</Restrictions>
   <UID>Cors_Main_Engineering</UID> 
   <Version>2</Version>
 
   <IconTexturePath>Modules/engineering_4x4</IconTexturePath>
 
-  <NameIndex>64502</NameIndex>
+  <NameIndex>43285</NameIndex>
   <DescriptionIndex>64503</DescriptionIndex>
 
   <Mass>200</Mass>

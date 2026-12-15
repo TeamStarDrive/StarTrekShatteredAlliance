@@ -6,7 +6,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Remnant EMP Turret (2x2)</Name>
+  <Name>Rem EMP Turret (2x2)</Name>
   <Restrictions>O</Restrictions>
   <UID>Rem_EMPTurret2x2</UID> 
   <Version>2</Version>
@@ -21,8 +21,8 @@
 
 
 
-  <NameIndex>42218</NameIndex>
-  <DescriptionIndex>42219</DescriptionIndex>
+  <NameIndex>43218</NameIndex>
+  <DescriptionIndex>43219</DescriptionIndex>
 
 
   <!-- for shield items -->

@@ -11,7 +11,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Orion Small Fuel Cell</Name>
+  <Name>Ori Small Fuel Cell</Name>
   <IconTexturePath>Modules/small_fuelcell</IconTexturePath>
   <Mass>1</Mass>
   <HealthMax>400</HealthMax>
@@ -22,7 +22,7 @@
   <PowerDraw>0</PowerDraw>
 
 
-  <NameIndex>64216</NameIndex>
+  <NameIndex>43395</NameIndex>
   <DescriptionIndex>64217</DescriptionIndex>
 
   <!-- for shield items -->

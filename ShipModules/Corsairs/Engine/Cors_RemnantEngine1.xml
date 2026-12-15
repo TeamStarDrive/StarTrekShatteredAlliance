@@ -5,7 +5,7 @@
   
   <!-- common traits shared by all ship modules -->
   <ModuleType>Engine</ModuleType>
-  <Name>Corsair Remnant Small Engine</Name>
+  <Name>Cors Remnant Small Engine</Name>
   <Restrictions>E</Restrictions>
   <UID>Cors_RemnantEngine1</UID> 
   <Version>2</Version>
@@ -21,7 +21,7 @@
     <PowerDrawAtWarp>-10</PowerDrawAtWarp>
 
 
-  <NameIndex>64548</NameIndex>
+  <NameIndex>43263</NameIndex>
   <DescriptionIndex>64549</DescriptionIndex>
 
   <SensorRange>80000</SensorRange>

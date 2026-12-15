@@ -4,7 +4,7 @@
    <Cost>4</Cost>
   <!-- common traits shared by all ship modules -->
   <ModuleType>MainGun</ModuleType>
-  <Name>Corsair PD Vulcan Cannon</Name>
+  <Name>Cors PD Vulcan Cannon</Name>
   <Restrictions>O</Restrictions>
   <UID>Cors_VulcanCannon</UID> 
   <Version>2</Version>
@@ -17,7 +17,7 @@
   <Description>The Vulcan cannon is a small, rapid fire machine gun capable of shredding lightly armored targets in a storm of uranium-tipped rounds.  Point Defense weapons automatically track and engage incoming missiles. </Description>
   <PowerDraw>1</PowerDraw>
 
-  <NameIndex>64576</NameIndex>
+  <NameIndex>43276</NameIndex>
   <DescriptionIndex>64577</DescriptionIndex>
 
 

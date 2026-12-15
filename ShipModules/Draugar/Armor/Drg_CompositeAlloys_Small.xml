@@ -22,7 +22,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>Armor</ModuleType>
-  <Name>Draug Composite Alloys (Small)</Name>
+  <Name>Drg Composite Alloy Armour (Small)</Name>
   <Restrictions>O</Restrictions>
   <UID>Drg_CompositeAlloys_Small</UID> 
   <Version>2</Version>
@@ -31,7 +31,7 @@
   <IconTexturePath>Modules/CompositeAlloys Small</IconTexturePath>
 
 
-  <NameIndex>64636</NameIndex>
+  <NameIndex>43323</NameIndex>
   <DescriptionIndex>64637</DescriptionIndex>
 
 

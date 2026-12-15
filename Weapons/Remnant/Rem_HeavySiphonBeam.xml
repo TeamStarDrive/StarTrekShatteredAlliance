@@ -32,7 +32,7 @@
   
   
   <!-- Projectile Information -->
-  <BeamTexture>beam_blue_yellow</BeamTexture>
+  <BeamTexture>Rem_lightning_beam</BeamTexture>
 
 
   <SiphonDamage>20</SiphonDamage>

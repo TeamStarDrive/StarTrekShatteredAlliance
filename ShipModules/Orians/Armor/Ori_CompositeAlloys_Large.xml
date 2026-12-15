@@ -9,14 +9,14 @@
     <XSize>3</XSize>
     <YSize>3</YSize>
     <ModuleType>Armor</ModuleType>
-    <Name>Orion Composite Alloys Large</Name>
+    <Name>Ori Composite Alloy Armour (Large)</Name>
     <Restrictions>O</Restrictions>
     <UID>Ori_CompositeAlloys_Large</UID> 
   <Version>2</Version>
 
     <TexturePath>Textures/transparent</TexturePath>
     <IconTexturePath>Modules/CompositeAlloys Large</IconTexturePath>
-    <NameIndex>64236</NameIndex>
+    <NameIndex>43370</NameIndex>
     <DescriptionIndex>64237</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>63</Mass>

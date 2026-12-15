@@ -6,7 +6,7 @@
   <ModuleType>Sensors</ModuleType>
   <XSize>3</XSize>
   <YSize>3</YSize>
-  <Name>Orion Astrometrics Lab</Name>
+  <Name>Ori Astrometrics</Name>
   <Restrictions>IO</Restrictions>
   <UID>Ori_Astrometrics_3x3</UID> 
   <Version>2</Version>
@@ -19,7 +19,7 @@
 
   <SensorRange>200000</SensorRange>
 
-  <NameIndex>64212</NameIndex>
+  <NameIndex>43417</NameIndex>
   <DescriptionIndex>64213</DescriptionIndex>
 
   <TargetTracking>18</TargetTracking>

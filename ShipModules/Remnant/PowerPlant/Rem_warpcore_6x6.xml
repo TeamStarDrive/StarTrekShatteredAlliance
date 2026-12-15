@@ -10,7 +10,7 @@
   <XSize>6</XSize>
   <YSize>6</YSize>
   <ModuleType>PowerPlant</ModuleType>
-  <Name>Remnant Warp Core 6x6</Name>
+  <Name>Rem Warp Core 6x6</Name>
   <Restrictions>I</Restrictions>
   <UID>Rem_warpcore_6x6</UID> 
   <Version>2</Version>
@@ -27,7 +27,7 @@
   <BonusRepairRate>800.0</BonusRepairRate>
   <EMPProtection>1600</EMPProtection>
 
-  <NameIndex>65002</NameIndex>
+  <NameIndex>43477</NameIndex>
   <DescriptionIndex>65003</DescriptionIndex>
 
   <!-- for PowerPlant Items -->

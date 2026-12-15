@@ -9,7 +9,7 @@
   <ModuleType>Engine</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Corsair Combat Engine (2x2)</Name>
+  <Name>Cors Combat Thruster</Name>
   <Restrictions>E</Restrictions>
   <UID>Cors_CombatEngine_2x2</UID> 
   <Version>2</Version>
@@ -25,7 +25,7 @@
   <PowerDraw>50</PowerDraw>
 
 
-  <NameIndex>64444</NameIndex>
+  <NameIndex>43258</NameIndex>
   <DescriptionIndex>64445</DescriptionIndex>
 
 

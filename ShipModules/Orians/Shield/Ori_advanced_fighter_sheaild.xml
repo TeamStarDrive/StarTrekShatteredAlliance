@@ -21,7 +21,7 @@
   <ModuleType>Shield</ModuleType>
   <XSize>1</XSize>
   <YSize>1</YSize>
-  <Name>Orion Advanced Fighter Shield</Name>
+  <Name>Ori Advanced Fighter Shield</Name>
   <Restrictions>IO</Restrictions>
   <UID>Ori_advanced_fighter_sheaild</UID> 
   <Version>2</Version>
@@ -35,7 +35,7 @@
   
   <PowerDraw>30</PowerDraw>
 
-  <NameIndex>64348</NameIndex>
+  <NameIndex>43424</NameIndex>
   <DescriptionIndex>64349</DescriptionIndex>
 
   <!-- for shield items -->
@@ -46,5 +46,6 @@
   <ShieldRadius>85</ShieldRadius>
   <ShieldEnergyResist>0.19</ShieldEnergyResist>
   <ShieldBeamResist>0.19</ShieldBeamResist>
-  <ShieldKineticResist>-1.0</ShieldKineticResist>
+  <ShieldExplosiveResist>0.35</ShieldExplosiveResist>
+  <ShieldKineticResist>0.4</ShieldKineticResist>
 </ShipModule>

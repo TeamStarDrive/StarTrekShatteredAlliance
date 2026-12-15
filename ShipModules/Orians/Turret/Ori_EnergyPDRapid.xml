@@ -12,7 +12,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Turret</ModuleType>
-  <Name>Orion Rapid-Fire Point-Defence Turret</Name>
+  <Name>Ori Rapid-Fire Energy Point Defense</Name>
   <Restrictions>O</Restrictions>
   <UID>Ori_EnergyPDRapid</UID> 
   <Version>2</Version>
@@ -22,7 +22,7 @@
   <IconTexturePath>Modules/EnergyPD3x3</IconTexturePath>
 
 
-  <NameIndex>64264</NameIndex>
+  <NameIndex>43442</NameIndex>
   <DescriptionIndex>64265</DescriptionIndex>
 
 

@@ -9,7 +9,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>Turret</ModuleType>
-  <Name>Draug PD Laser Cannon</Name>
+  <Name>Drg PD Laser Cannon</Name>
   <Restrictions>O</Restrictions>
   <UID>Drg_LaserCannon</UID> 
   <Version>2</Version>
@@ -19,7 +19,7 @@
   <IconTexturePath>Modules/laserCannon</IconTexturePath>3
 
 
-  <NameIndex>64670</NameIndex>
+  <NameIndex>43359</NameIndex>
   <DescriptionIndex>64671</DescriptionIndex>
 
 

@@ -10,7 +10,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>PowerPlant</ModuleType>
-  <Name>Remnant Boson Power Transmitter</Name>
+  <Name>Rem Boson Transmiter.</Name>
   <Restrictions>IOE</Restrictions>
   <UID>Rem_BosonTransmiter</UID> 
   <Version>2</Version>
@@ -25,7 +25,7 @@
   <PowerDraw>10</PowerDraw>
 
 
-  <NameIndex>64826</NameIndex>
+  <NameIndex>43475</NameIndex>
   <DescriptionIndex>64827</DescriptionIndex>
 
 

@@ -10,7 +10,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>PowerPlant</ModuleType>
-  <Name>Corsair Remnant Small Reactor</Name>
+  <Name>Cors Remnant Small Reactor</Name>
   <Restrictions>I</Restrictions>
   <UID>Cors_RemnantSmallReactor</UID> 
   <Version>2</Version>
@@ -25,7 +25,7 @@
   
   <PowerDraw>0</PowerDraw>
 
-  <NameIndex>64554</NameIndex>
+  <NameIndex>43289</NameIndex>
   <DescriptionIndex>64555</DescriptionIndex>
   <PowerRadius>2</PowerRadius>
 

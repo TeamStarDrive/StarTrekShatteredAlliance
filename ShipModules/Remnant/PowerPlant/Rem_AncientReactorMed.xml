@@ -12,14 +12,14 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>PowerPlant</ModuleType>
-  <Name>Remnant Ancient Reactor</Name>
+  <Name>Rem Ancient Reactor</Name>
   <Restrictions>I</Restrictions>
   <UID>Rem_AncientReactorMed</UID> 
   <Version>2</Version>
 
 
-  <NameIndex>42176</NameIndex>
-  <DescriptionIndex>42177</DescriptionIndex>
+  <NameIndex>43176</NameIndex>
+  <DescriptionIndex>43177</DescriptionIndex>
   
   <IconTexturePath>Modules/AncientReactorMed</IconTexturePath>
   

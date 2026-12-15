@@ -6,7 +6,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Corsair EMP Turret (2x2)</Name>
+  <Name>Cors EMP Turret</Name>
   <Restrictions>O</Restrictions>
   <UID>Cors_EMPTurret2x2</UID> 
   <Version>2</Version>
@@ -22,7 +22,7 @@
 
 
 
-  <NameIndex>64454</NameIndex>
+  <NameIndex>43304</NameIndex>
   <DescriptionIndex>64455</DescriptionIndex>
 
 

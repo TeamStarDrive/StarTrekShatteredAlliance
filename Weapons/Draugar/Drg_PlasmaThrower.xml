@@ -15,7 +15,7 @@
   <ToggleSoundName>sd_weapon_flame_loop_01</ToggleSoundName>
   <Name>PlasmaThrower</Name>
   <!-- Projectile Information -->
-  <DamageAmount>168</DamageAmount>
+  <DamageAmount>336</DamageAmount>
   
   <ProjectileSpeed>1500</ProjectileSpeed>
  

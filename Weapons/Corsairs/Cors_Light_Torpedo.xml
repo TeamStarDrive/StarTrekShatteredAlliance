@@ -30,7 +30,7 @@
   
 <!-- Projectile stats -->
   <ProjectileCount>1</ProjectileCount>
-  <DamageAmount>6900</DamageAmount>
+  <DamageAmount>13800</DamageAmount>
   <ProjectileSpeed>1350</ProjectileSpeed>
   <ExplosionRadius>80</ExplosionRadius> <!-- This Projectile Explodes -->
   <SalvoCount>1</SalvoCount>

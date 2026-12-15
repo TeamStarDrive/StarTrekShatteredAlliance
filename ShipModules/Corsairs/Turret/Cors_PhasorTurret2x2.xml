@@ -13,13 +13,13 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Turret</ModuleType>
-  <Name>Corsair Light Phasor Array</Name>
+  <Name>Cors Light Phasor Array</Name>
   <Restrictions>O</Restrictions>
 
   <IconTexturePath>Modules/phasorbeam_2x2</IconTexturePath>3
 
 
-  <NameIndex>64526</NameIndex>
+  <NameIndex>43314</NameIndex>
   <DescriptionIndex>64527</DescriptionIndex>
 
 

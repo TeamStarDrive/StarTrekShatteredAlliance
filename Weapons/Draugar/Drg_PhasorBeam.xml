@@ -33,7 +33,7 @@
   <BeamTexture>beam_red</BeamTexture>
   
   <!-- Projectile Information -->
-  <DamageAmount>39</DamageAmount>
+  <DamageAmount>78</DamageAmount>
   <EffectVsShields>1.1</EffectVsShields> 
   <BeamThickness>25</BeamThickness>
   <BeamPowerCostPerSecond>2320</BeamPowerCostPerSecond>

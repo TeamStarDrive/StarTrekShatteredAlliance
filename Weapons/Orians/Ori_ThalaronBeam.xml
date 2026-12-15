@@ -32,7 +32,7 @@
   <BeamTexture>beam_red</BeamTexture>
   
   <!-- Projectile Information -->
-  <DamageAmount>2</DamageAmount>
+  <DamageAmount>4</DamageAmount>
   <TroopDamageChance>5</TroopDamageChance>
   <BeamThickness>50</BeamThickness>
   <BeamPowerCostPerSecond>90</BeamPowerCostPerSecond>

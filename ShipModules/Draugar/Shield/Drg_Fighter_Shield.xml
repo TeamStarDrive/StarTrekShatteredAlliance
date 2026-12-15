@@ -7,7 +7,7 @@
   <ModuleType>Shield</ModuleType>
   <XSize>1</XSize>
   <YSize>1</YSize>
-  <Name>Draug Fighter Shield</Name>
+  <Name>Drg Fighter Shield</Name>
   <Restrictions>IO</Restrictions>
   <UID>Drg_Fighter_Shield</UID> 
   <Version>2</Version>
@@ -21,7 +21,7 @@
   
   <PowerDraw>20</PowerDraw>
 
-  <NameIndex>64656</NameIndex>
+  <NameIndex>43346</NameIndex>
   <DescriptionIndex>64657</DescriptionIndex>
 
   <!-- for shield items -->
@@ -32,5 +32,6 @@
   <ShieldRadius>55</ShieldRadius>
   <ShieldEnergyResist>0.05</ShieldEnergyResist>
   <ShieldBeamResist>0.05</ShieldBeamResist>
+  <ShieldExplosiveResist>0.35</ShieldExplosiveResist>
   <ShieldKineticResist>-0.14</ShieldKineticResist>
 </ShipModule>

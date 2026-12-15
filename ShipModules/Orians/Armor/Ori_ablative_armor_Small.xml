@@ -32,7 +32,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>Armor</ModuleType>
-  <Name>Orion Ablative Armour (Small)</Name>
+  <Name>Ori Ablative Armour (Small)</Name>
   <Restrictions>O</Restrictions>
   <UID>Ori_ablative_armor_Small</UID> 
   <Version>2</Version>
@@ -41,7 +41,7 @@
   <IconTexturePath>Modules/ablative_armor_Small</IconTexturePath>
 
 
-  <NameIndex>64344</NameIndex>
+  <NameIndex>43382</NameIndex>
   <DescriptionIndex>64345</DescriptionIndex>
 
 

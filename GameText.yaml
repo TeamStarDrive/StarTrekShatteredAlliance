@@ -19531,3 +19531,1467 @@ Rem_RemnantHV2x3_Name:
 Rem_RemnantHV2x3_Desc:
  Id: 42249
  ENG: "A crude but effective high-energy cannon weapon"
+Cors_AncientArmor_1x1_ShortName:
+ Id: 43000
+ ENG: "Cors Ancient Armour (1x1)"
+Cors_AncientArmor_1x1_ShortDesc:
+ Id: 43001
+ ENG: "Corsair Ancient Armour (1x1)"
+Cors_AncientArmor_2x2_ShortName:
+ Id: 43002
+ ENG: "Cors Ancient Armour (2x2)"
+Cors_AncientArmor_2x2_ShortDesc:
+ Id: 43003
+ ENG: "Corsair Ancient Armour (2x2)"
+Cors_AncientArmor_3x3_ShortName:
+ Id: 43004
+ ENG: "Cors Ancient Armour (3x3)"
+Cors_AncientArmor_3x3_ShortDesc:
+ Id: 43005
+ ENG: "Corsair Ancient Armour (3x3)"
+Cors_Ceramic_Armor_Large_ShortName:
+ Id: 43006
+ ENG: "Cors Ceramic Armour (Large)"
+Cors_Ceramic_Armor_Large_ShortDesc:
+ Id: 43007
+ ENG: "New generation of Ceramic Armor."
+Cors_Ceramic_Armor_Med_ShortName:
+ Id: 43008
+ ENG: "Cors Ceramic Armour (Medium)"
+Cors_Ceramic_Armor_Med_ShortDesc:
+ Id: 43009
+ ENG: "New generation of Ceramic Armor."
+Cors_Ceramic_Armor_Small_ShortName:
+ Id: 43010
+ ENG: "Cors Ceramic Armour (Small)"
+Cors_Ceramic_Armor_Small_ShortDesc:
+ Id: 43011
+ ENG: "New generation of Ceramic Armor."
+Cors_Internal_Bulkhead_ShortName:
+ Id: 43250
+ ENG: "Cors Internal Bulkhead"
+Cors_PlaSteelArmorLarge_ShortName:
+ Id: 43251
+ ENG: "Cors Plasteel Armour (Large)"
+Cors_PlaSteelArmorMed_ShortName:
+ Id: 43252
+ ENG: "Cors Plasteel Armour (Medium)"
+Cors_PlaSteelArmorSmall_ShortName:
+ Id: 43253
+ ENG: "Cors Plasteel Armour (Small)"
+Cors_Reinforced_Bulkhead_ShortName:
+ Id: 43254
+ ENG: "Cors Reinforced Bulkhead"
+Cors_SteelArmorSmall_ShortName:
+ Id: 43255
+ ENG: "Cors Steel Armour (Small)"
+Cors_Bridge_ShortName:
+ Id: 43012
+ ENG: "Cors Bridge"
+Cors_Bridge_ShortDesc:
+ Id: 43013
+ ENG: "The bridge is the nerve center of a starship, providing basic sensor functionality, damage control, and life support for a moderate sized crew."
+Cors_CIC_ShortName:
+ Id: 43014
+ ENG: "Cors Combat Information Center"
+Cors_CIC_ShortDesc:
+ Id: 43015
+ ENG: "The combat information center consolidates all command and control functions into a single module. From here the crew can coordinate sensor data, manage damage control teams, organize shipboard defensive actions, and more."
+Cors_Cockpit_ShortName:
+ Id: 43256
+ ENG: "Cors Cockpit"
+Cors_RepairDrone_ShortName:
+ Id: 43257
+ ENG: "Cors Repair Drone Launcher"
+Cors_CombatEngine_2x2_ShortName:
+ Id: 43258
+ ENG: "Cors Combat Thruster"
+Cors_Engine_ShortName:
+ Id: 43259
+ ENG: "Cors Small Engine"
+Cors_FrigateEngine_ShortName:
+ Id: 43260
+ ENG: "Cors Medium Engine"
+Cors_Maneuvering_Thruster_1x1_ShortName:
+ Id: 43261
+ ENG: "Cors Maneuvering Thruster"
+Cors_Maneuvering_Thruster_1x2_ShortName:
+ Id: 43262
+ ENG: "Cors Frigate Maneuvering Thruster"
+Cors_RemnantEngine1_ShortName:
+ Id: 43263
+ ENG: "Cors Remnant Small Engine"
+Cors_RemnantEngine3_ShortName:
+ Id: 43264
+ ENG: "Cors Remnant Capital Engine"
+Cors_Titan_Engine_ShortName:
+ Id: 43265
+ ENG: "Cors Titan Engine"
+Cors_WarpEngine_2x2_ShortName:
+ Id: 43266
+ ENG: "Cors Medium Warp Engine"
+Cors_AdvancedCellMed_ShortName:
+ Id: 43016
+ ENG: "Cors Advanced Medium Fuel Cell"
+Cors_AdvancedCellMed_ShortDesc:
+ Id: 43017
+ ENG: "Fuel cells capture and store power from a ship's powerplant, increasing the ship's effective operational range as well as its stamina in combat."
+Cors_AdvancedCellSmall_ShortName:
+ Id: 43018
+ ENG: "Cors Adv Small Fuel Cell"
+Cors_AdvancedCellSmall_ShortDesc:
+ Id: 43019
+ ENG: "Fuel cells capture and store power from a ship's powerplant, increasing the ship's effective operational range as well as its stamina in combat."
+Cors_BasicFuelCell_ShortName:
+ Id: 43020
+ ENG: "Cors Small Fuel Cell"
+Cors_BasicFuelCell_ShortDesc:
+ Id: 43021
+ ENG: "Fuel cells capture and store power from a ship's powerplant, increasing the ship's effective operational range as well as its stamina in combat."
+Cors_FuelCellMediumArmored_ShortName:
+ Id: 43267
+ ENG: "Cors Medium Armored Fuel Cell"
+Cors_FuelCellSmallArmored_ShortName:
+ Id: 43268
+ ENG: "Cors Small Armored Fuel Cell"
+Cors_MediumFuelCell_ShortName:
+ Id: 43269
+ ENG: "Cors Medium Fuel Cell"
+Cors_RemnantSmallFuelCell_ShortName:
+ Id: 43270
+ ENG: "Cors Remnant Small Power Cell"
+Cors_FighterBay_ShortName:
+ Id: 43271
+ ENG: "Cors Fighter Bay"
+Cors_PirateAssaultBay_ShortName:
+ Id: 43272
+ ENG: "Cors Assault Shuttle Bay"
+Cors_BigCannon_ShortName:
+ Id: 43022
+ ENG: "Cors Massive Cannon"
+Cors_BigCannon_ShortDesc:
+ Id: 43023
+ ENG: "This monstrous cannon fires fast-moving, high explosive shells.  It consumes considerable ordnance to fire this weapon but its power is unquestionable.  That said, only a few few ships are large enough to mount this weapon."
+Cors_BlueLaser1x2_ShortName:
+ Id: 43024
+ ENG: "Cors Blue Laser (1x2)"
+Cors_BlueLaser1x2_ShortDesc:
+ Id: 43025
+ ENG: "This is a heavier variant of the standard laser cannon.  Its increased size allows for the creation and delivery of a higher-energy laser pulse."
+Cors_IonCannon1x2_ShortName:
+ Id: 43273
+ ENG: "Cors Light Ionized Beam"
+Cors_IonCannon1x3_ShortName:
+ Id: 43274
+ ENG: "Cors Ion Cannon"
+Cors_SiphonBeam2x3_ShortName:
+ Id: 43275
+ ENG: "Cors Heavy Siphon Beam"
+Cors_VulcanCannon_ShortName:
+ Id: 43276
+ ENG: "Cors PD Vulcan Cannon"
+Cors_ConventionalTorpedo_ShortName:
+ Id: 43277
+ ENG: "Cors Conventional Torpedo Tube"
+Cors_Light_Torpedo_ShortName:
+ Id: 43278
+ ENG: "Cors Light Torpedo"
+Cors_MicroTorpedo_ShortName:
+ Id: 43279
+ ENG: "Cors Micro Torpedo"
+Cors_MissileLauncher1x3_ShortName:
+ Id: 43280
+ ENG: "Cors Missile Launcher"
+Cors_RocketLauncher_ShortName:
+ Id: 43281
+ ENG: "Cors Rocket Launcher"
+Cors_PowerConduit_ShortName:
+ Id: 43282
+ ENG: "Cors Power Conduit"
+Cors_AntiMatterReactor_ShortName:
+ Id: 43026
+ ENG: "Cors Anti-Matter Reactor"
+Cors_AntiMatterReactor_ShortDesc:
+ Id: 43027
+ ENG: "Harnesses a matter/anti-matter reaction to create large amounts of power"
+Cors_BosonTransmiter_ShortName:
+ Id: 43028
+ ENG: "Cors Boson Power Transmitter"
+Cors_BosonTransmiter_ShortDesc:
+ Id: 43029
+ ENG: "Carries power across a ship"
+Cors_Extreme_Fusion_Reactor_ShortName:
+ Id: 43283
+ ENG: "Cors Extreme Fusion Reactor"
+Cors_Fusion_Reactor_ShortName:
+ Id: 43284
+ ENG: "Cors Fusion Reactor"
+Cors_Main_Engineering_ShortName:
+ Id: 43285
+ ENG: "Cors Main Engineering"
+Cors_NuclearReactorMed_ShortName:
+ Id: 43286
+ ENG: "Cors Med. Nuclear Reactor"
+Cors_NuclearReactorSmall_ShortName:
+ Id: 43287
+ ENG: "Cors Nuclear Reactor"
+Cors_PowerSolar_ShortName:
+ Id: 43288
+ ENG: "Cors Solar Array"
+Cors_RemnantSmallReactor_ShortName:
+ Id: 43289
+ ENG: "Cors Remnant Small Reactor"
+Cors_Sensor1x2_ShortName:
+ Id: 43290
+ ENG: "Cors Small Sensor"
+Cors_AdvAmplifier_ShortName:
+ Id: 43030
+ ENG: "Cors Advanced Shield Amplifier"
+Cors_AdvAmplifier_ShortDesc:
+ Id: 43031
+ ENG: "An advanced armoured solar collector that supplies extra power within a small radius."
+Cors_Amplifier_ShortName:
+ Id: 43032
+ ENG: "Cors Shield Amplifier"
+Cors_Amplifier_ShortDesc:
+ Id: 43033
+ ENG: "An armoured solar collector that supplies extra power within a small radius."
+Cors_AncientShield2kw_ShortName:
+ Id: 43034
+ ENG: "Cors Ancient Shield"
+Cors_AncientShield2kw_ShortDesc:
+ Id: 43035
+ ENG: "An ancient yet very advanced small shield generator, with twice the output of our best 2x2 designs."
+Cors_ArmoredShield4x4_ShortName:
+ Id: 43036
+ ENG: "Cors Armoured Shield 4x4"
+Cors_ArmoredShield4x4_ShortDesc:
+ Id: 43037
+ ENG: "A large shield that gives heavy protection at a heavy power cost."
+Cors_Fighter_Shield_ShortName:
+ Id: 43291
+ ENG: "Cors Fighter Shield"
+Cors_Shield_10KW_ShortName:
+ Id: 43292
+ ENG: "Cors Heavy Shield (10 KW)"
+Cors_Shield_1KW_ShortName:
+ Id: 43293
+ ENG: "Cors Basic Shield (1 KW)"
+Cors_Pirate_Inhibitor_ShortName:
+ Id: 43294
+ ENG: "Cors Pirate Inhibitor"
+Cors_Fabricator_ShortName:
+ Id: 43295
+ ENG: "Cors Ordnance Fabricator"
+Cors_LargeFabricator_ShortName:
+ Id: 43296
+ ENG: "Cors Large Fabricators"
+Cors_LargeOrdStorage_ShortName:
+ Id: 43297
+ ENG: "Cors Large Ordnance Storage"
+Cors_OrdnanceLocker_ShortName:
+ Id: 43298
+ ENG: "Cors Ordnance Storage"
+Cors_OrdnanceLockerSmall_ShortName:
+ Id: 43299
+ ENG: "Cors Small Ordnance"
+Cors_MarineBarracks2x2_ShortName:
+ Id: 43300
+ ENG: "Cors Small Marine Barracks"
+Cors_ArmoredMissile_ShortName:
+ Id: 43038
+ ENG: "Cors Armoured Missile"
+Cors_ArmoredMissile_ShortDesc:
+ Id: 43039
+ ENG: "This is a long range multiple rocket launching system."
+Cors_ArmoredTurret_ShortName:
+ Id: 43040
+ ENG: "Cors Armoured Magnetic Turret"
+Cors_ArmoredTurret_ShortDesc:
+ Id: 43041
+ ENG: "Flak Turrets are mounted on omni-directional swivel platforms for a 90 degree field of fire.  They fire explosive shells with a moderate damaging radius, but the projectiles are somewhat slow and ill-suited for tracking swift targets.  Furthermore, this weapon requires ordnance to fire."
+Cors_DisruptorTurret2x2_ShortName:
+ Id: 43301
+ ENG: "Cors Disruptor Cannon Turret"
+Cors_DisruptorTurret3x3_ShortName:
+ Id: 43302
+ ENG: "Cors Dual Disruptor Cannons"
+Cors_DisruptorTurret4x4_ShortName:
+ Id: 43303
+ ENG: "Cors Massive Disruptor Turret"
+Cors_EMPTurret2x2_ShortName:
+ Id: 43304
+ ENG: "Cors EMP Turret"
+Cors_EnergyPDRapid_ShortName:
+ Id: 43305
+ ENG: "Cors Rapid-Fire Energy Point Defense"
+Cors_FusionTurret2x2_ShortName:
+ Id: 43306
+ ENG: "Cors Pulse Laser Turret (2x2)"
+Cors_LRMmk1_ShortName:
+ Id: 43307
+ ENG: "Cors Missile Turret"
+Cors_LaserBeamTurret2x2_ShortName:
+ Id: 43308
+ ENG: "Cors Laser Beam Turret"
+Cors_LaserCannon_ShortName:
+ Id: 43309
+ ENG: "Cors PD Laser Cannon"
+Cors_LaserTurret_ShortName:
+ Id: 43310
+ ENG: "Cors Laser Turret"
+Cors_LaserTurretHeavy_ShortName:
+ Id: 43311
+ ENG: "Cors Heavy Laser Turret"
+Cors_MagneticTurret_2x2_ShortName:
+ Id: 43312
+ ENG: "Cors Maglev Turret"
+Cors_Phalanx_PD_ShortName:
+ Id: 43313
+ ENG: "Cors Phalanx PD"
+Cors_PhasorTurret2x2_ShortName:
+ Id: 43314
+ ENG: "Cors Light Phasor Array"
+Cors_PhotonTurret3x3_ShortName:
+ Id: 43315
+ ENG: "Cors Twin Photon Cannons"
+Cors_PhotonTurret4x4_ShortName:
+ Id: 43316
+ ENG: "Cors Massive Photon Turret"
+Cors_SiphonBeamTurret2x2_ShortName:
+ Id: 43317
+ ENG: "Cors Siphon Beam Turret"
+Cors_TractorBeamTurret2x2_ShortName:
+ Id: 43318
+ ENG: "Cors Tractor Beam Turret"
+Drg_Ceramic_Armor_Large_ShortName:
+ Id: 43042
+ ENG: "Drg Ceramic Armour (Large)"
+Drg_Ceramic_Armor_Large_ShortDesc:
+ Id: 43043
+ ENG: "New generation of Ceramic Armor."
+Drg_Ceramic_Armor_Med_ShortName:
+ Id: 43319
+ ENG: "Drg Ceramic Armour (Medium)"
+Drg_Ceramic_Armor_Small_ShortName:
+ Id: 43320
+ ENG: "Drg Ceramic Armour (Small)"
+Drg_CompositeAlloys_Large_ShortName:
+ Id: 43321
+ ENG: "Drg Composite Alloy Armour (Large)"
+Drg_CompositeAlloys_Med_ShortName:
+ Id: 43322
+ ENG: "Drg Composite Alloy Armour (Medium)"
+Drg_CompositeAlloys_Small_ShortName:
+ Id: 43323
+ ENG: "Drg Composite Alloy Armour (Small)"
+Drg_Internal_Bulkhead_ShortName:
+ Id: 43324
+ ENG: "Drg Internal Bulkhead"
+Drg_PlaSteelArmorMed_ShortName:
+ Id: 43044
+ ENG: "Drg Plasteel Armour (Medium)"
+Drg_PlaSteelArmorMed_ShortDesc:
+ Id: 43045
+ ENG: "A plastic and steel laminate: light, strong and cheap to build."
+Drg_PlaSteelArmorSmall_ShortName:
+ Id: 43046
+ ENG: "Drg Plasteel Armour (Small)"
+Drg_PlaSteelArmorSmall_ShortDesc:
+ Id: 43047
+ ENG: "A plastic and steel laminate: light, strong and cheap to build."
+Drg_SteelArmorMed_ShortName:
+ Id: 43048
+ ENG: "Drg Steel Armour (Medium)"
+Drg_SteelArmorMed_ShortDesc:
+ Id: 43049
+ ENG: "Thick plates of forged steel: heavy and basic, but dependable."
+Drg_SteelArmorSmall_ShortName:
+ Id: 43050
+ ENG: "Drg Steel Armour (Small)"
+Drg_SteelArmorSmall_ShortDesc:
+ Id: 43051
+ ENG: "Thick plates of forged steel: heavy and basic, but dependable."
+Drg_Bridge_ShortName:
+ Id: 43052
+ ENG: "Drg Bridge"
+Drg_Bridge_ShortDesc:
+ Id: 43053
+ ENG: "The bridge is the nerve center of a starship, providing basic sensor functionality, damage control, and life support for a moderate sized crew."
+Drg_Cockpit_ShortName:
+ Id: 43325
+ ENG: "Drg Cockpit"
+Drg_RepairDrone_ShortName:
+ Id: 43326
+ ENG: "Drg Repair Drone Launcher"
+Drg_CombatEngine_2x1_ShortName:
+ Id: 43327
+ ENG: "Drg Combat Thrusters"
+Drg_Maneuvering_Thruster_1x1_ShortName:
+ Id: 43328
+ ENG: "Drg Maneuvering Thruster"
+Drg_RemnantEngine1_ShortName:
+ Id: 43054
+ ENG: "Drg Small Engine"
+Drg_RemnantEngine1_ShortDesc:
+ Id: 43055
+ ENG: "This basic engine provides ample thrust for a moderate energy cost.  The maximum speed and maneuverability of a ship is directly related to a ship's thrust to mass ratio."
+Drg_RemnantEngine2_ShortName:
+ Id: 43056
+ ENG: "Drg Medium Engine (2)"
+Drg_RemnantEngine2_ShortDesc:
+ Id: 43057
+ ENG: "This is a medium-sized engine.  It is more efficient than using four smaller engines in every way."
+Drg_RemnantEngine3_ShortName:
+ Id: 43058
+ ENG: "Drg Capital Engine"
+Drg_RemnantEngine3_ShortDesc:
+ Id: 43059
+ ENG: "This massive engine will provide awesome thrust at an awesome power cost."
+Drg_WarpEngine_2x2_ShortName:
+ Id: 43060
+ ENG: "Drg Medium Warp Engine"
+Drg_WarpEngine_2x2_ShortDesc:
+ Id: 43061
+ ENG: "This medium-sized warp engine provides greater warp performance at the expense of sublight performance."
+Drg_AdvancedCellMed_ShortName:
+ Id: 43062
+ ENG: "Drg Advanced Medium Fuel Cell"
+Drg_AdvancedCellMed_ShortDesc:
+ Id: 43063
+ ENG: "Fuel cells capture and store power from a ship's powerplant, increasing the ship's effective operational range as well as its stamina in combat."
+Drg_AdvancedCellSmall_ShortName:
+ Id: 43064
+ ENG: "Drg Adv Small Fuel Cell"
+Drg_AdvancedCellSmall_ShortDesc:
+ Id: 43065
+ ENG: "Fuel cells capture and store power from a ship's powerplant, increasing the ship's effective operational range as well as its stamina in combat."
+Drg_FuelCellMediumArmored_ShortName:
+ Id: 43329
+ ENG: "Drg Medium Armored Fuel Cell"
+Drg_FuelCellSmallArmored_ShortName:
+ Id: 43330
+ ENG: "Drg Small Armored Fuel Cell"
+Drg_MediumFuelCell_ShortName:
+ Id: 43331
+ ENG: "Drg Medium Fuel Cell"
+Drg_FighterBay_ShortName:
+ Id: 43332
+ ENG: "Drg Fighter Bay"
+Drg_OrdnanceSupplyBay_ShortName:
+ Id: 43333
+ ENG: "Drg Ordnance Supply Bay"
+Drg_PirateAssaultBay_ShortName:
+ Id: 43066
+ ENG: "Drg Assault Shuttle Bay"
+Drg_PirateAssaultBay_ShortDesc:
+ Id: 43067
+ ENG: "This hangar bay will launch an assault shuttle capable of performing a ship-to-ship boarding action. A ship that launches an assault shuttle will have its Boarding Defense lowered by the power of the troops leaving the ship for the assault. Only one shuttle per bay may be launched at a time."
+Drg_DarkMatterCannon_1x2_ShortName:
+ Id: 43334
+ ENG: "Drg Light Dark Matter Cannon"
+Drg_DisintegratorArray_ShortName:
+ Id: 43335
+ ENG: "Drg Meson Array"
+Drg_EmpDischarger_ShortName:
+ Id: 43336
+ ENG: "Drg EMP Discharger"
+Drg_SiphonBeam2x3_ShortName:
+ Id: 43337
+ ENG: "Drg Heavy Siphon Beam"
+Drg_TractorBeam2x3_ShortName:
+ Id: 43068
+ ENG: "Drg Heavy Tractor Beam"
+Drg_TractorBeam2x3_ShortDesc:
+ Id: 43069
+ ENG: "This heavy tractor beam can slow even the mightiest vessels."
+Drg_RemnantNuker_ShortName:
+ Id: 43338
+ ENG: "Drg Remnant Nuker."
+Drg_RocketLauncher_ShortName:
+ Id: 43339
+ ENG: "Drg Rocket Launcher"
+Drg_PowerConduit_ShortName:
+ Id: 43070
+ ENG: "Drg Power Conduit"
+Drg_PowerConduit_ShortDesc:
+ Id: 43071
+ ENG: "Carries power across a ship"
+Drg_AntiMatterReactor_ShortName:
+ Id: 43072
+ ENG: "Drg Anti-Matter Reactor"
+Drg_AntiMatterReactor_ShortDesc:
+ Id: 43073
+ ENG: "Harnesses a matter/anti-matter reaction to create large amounts of power"
+Drg_BosonTransmiter_ShortName:
+ Id: 43074
+ ENG: "Drg Boson Power Transmitter"
+Drg_BosonTransmiter_ShortDesc:
+ Id: 43075
+ ENG: "Carries power across a ship"
+Drg_Extreme_Fusion_Reactor_ShortName:
+ Id: 43340
+ ENG: "Drg Extreme Fusion Reactor"
+Drg_Fusion_Reactor_ShortName:
+ Id: 43341
+ ENG: "Drg Fusion Reactor"
+Drg_Main_Engineering_ShortName:
+ Id: 43342
+ ENG: "Drg Main Engineering"
+Drg_NuclearReactorMed_ShortName:
+ Id: 43343
+ ENG: "Drg Med. Nuclear Reactor"
+Drg_NuclearReactorSmall_ShortName:
+ Id: 43344
+ ENG: "Drg Nuclear Reactor"
+Drg_PowerSolar_ShortName:
+ Id: 43076
+ ENG: "Drg Solar Panel"
+Drg_PowerSolar_ShortDesc:
+ Id: 43077
+ ENG: "Solar Panels can be placed on the outside of a ship to provide additional power. Whilst their output is minimal compared to a Nuclear Reactor, they do not explode."
+Drg_RemnantSmallReactor_ShortName:
+ Id: 43345
+ ENG: "Drg Remnant Small Reactor"
+Drg_Amplifier_ShortName:
+ Id: 43078
+ ENG: "Drg Shield Amplifier"
+Drg_Amplifier_ShortDesc:
+ Id: 43079
+ ENG: "An armoured solar collector that supplies extra power within a small radius."
+Drg_AncientShield2kw_ShortName:
+ Id: 43080
+ ENG: "Drg Ancient Shield"
+Drg_AncientShield2kw_ShortDesc:
+ Id: 43081
+ ENG: "An ancient yet very advanced small shield generator, with twice the output of our best 2x2 designs."
+Drg_AncientShield_3x3_ShortName:
+ Id: 43082
+ ENG: "Drg Ancient Shield 3x3"
+Drg_AncientShield_3x3_ShortDesc:
+ Id: 43083
+ ENG: "An ancient yet very advanced shield generator, far beyond our own designs."
+Drg_ArmoredShield4x4_ShortName:
+ Id: 43084
+ ENG: "Drg Armoured Shield 4x4"
+Drg_ArmoredShield4x4_ShortDesc:
+ Id: 43085
+ ENG: "A large shield that gives heavy protection at a heavy power cost."
+Drg_Fighter_Shield_ShortName:
+ Id: 43346
+ ENG: "Drg Fighter Shield"
+Drg_Shield_10KW_ShortName:
+ Id: 43347
+ ENG: "Drg Heavy Shield (10 KW)"
+Drg_Shield_1KW_ShortName:
+ Id: 43348
+ ENG: "Drg Basic Shield (1 KW)"
+Drg_Pirate_Inhibitor_ShortName:
+ Id: 43349
+ ENG: "Drg Pirate Inhibitor"
+Drg_Fabricator_ShortName:
+ Id: 43350
+ ENG: "Drg Ordnance Fabricator"
+Drg_LargeFabricator_ShortName:
+ Id: 43351
+ ENG: "Drg Large Fabricators"
+Drg_OrdnanceLocker_ShortName:
+ Id: 43352
+ ENG: "Drg Ordnance Storage"
+Drg_OrdnanceLockerSmall_ShortName:
+ Id: 43353
+ ENG: "Drg Small Ordnance"
+Drg_MarineBarracks2x2_ShortName:
+ Id: 43354
+ ENG: "Drg Small Marine Barracks"
+Drg_ArmoredMissile_ShortName:
+ Id: 43086
+ ENG: "Drg Armoured Missile"
+Drg_ArmoredMissile_ShortDesc:
+ Id: 43087
+ ENG: "This is a long range multiple rocket launching system."
+Drg_ArmoredTurret_ShortName:
+ Id: 43088
+ ENG: "Drg Armoured Magnetic Turret"
+Drg_ArmoredTurret_ShortDesc:
+ Id: 43089
+ ENG: "Flak Turrets are mounted on omni-directional swivel platforms for a 90 degree field of fire.  They fire explosive shells with a moderate damaging radius, but the projectiles are somewhat slow and ill-suited for tracking swift targets.  Furthermore, this weapon requires ordnance to fire."
+Drg_DisruptorTurret4x4_ShortName:
+ Id: 43355
+ ENG: "Drg Massive Disruptor Turret"
+Drg_EMPTurret2x2_ShortName:
+ Id: 43356
+ ENG: "Drg EMP Turret"
+Drg_EMPTurret3x3_ShortName:
+ Id: 43357
+ ENG: "Drg Twin EMP Cannons"
+Drg_EnergyPDRapid_ShortName:
+ Id: 43358
+ ENG: "Drg Rapid-Fire Energy Point Defense"
+Drg_LaserCannon_ShortName:
+ Id: 43359
+ ENG: "Drg PD Laser Cannon"
+Drg_LaserTurretHeavy_ShortName:
+ Id: 43360
+ ENG: "Drg Heavy Laser Turret"
+Drg_Phalanx_PD_ShortName:
+ Id: 43361
+ ENG: "Drg Phalanx PD"
+Drg_PhasorTurret2x2_ShortName:
+ Id: 43362
+ ENG: "Drg Light Phasor Array"
+Drg_PhotonTurret4x4_ShortName:
+ Id: 43363
+ ENG: "Drg Massive Photon Turret"
+Drg_PlasmaThrower_ShortName:
+ Id: 43090
+ ENG: "Drg Plasma Thrower"
+Drg_PlasmaThrower_ShortDesc:
+ Id: 43091
+ ENG: "This weapon is best used at low speeds and close ranges. Higher speeds cause the plasma to disperse ineffectively, and the weapon is simply useless at range. But up close, it is devastating."
+Drg_PolaronTurret3x3_ShortName:
+ Id: 43092
+ ENG: "Drg Twin Polaron Cannons (3x3)"
+Drg_PolaronTurret3x3_ShortDesc:
+ Id: 43093
+ ENG: "Twin polaron cannons mounted on a turret platform with advance cooling systems for rapid and sustained fire."
+Drg_PolaronTurret4x4_ShortName:
+ Id: 43094
+ ENG: "Drg Massive Polaron Turret (4x4)"
+Drg_PolaronTurret4x4_ShortDesc:
+ Id: 43095
+ ENG: "Twin polaron cannons mounted on a turret platform with advance cooling systems for rapid and sustained fire."
+Drg_RemnantHV2x3_ShortName:
+ Id: 43096
+ ENG: "Drg Disruptor Cannon Turret"
+Drg_RemnantHV2x3_ShortDesc:
+ Id: 43097
+ ENG: "A crude but effective high-energy cannon weapon"
+Drg_SiphonBeamTurret2x2_ShortName:
+ Id: 43364
+ ENG: "Drg Siphon Beam Turret"
+Drg_TractorBeamTurret2x2_ShortName:
+ Id: 43098
+ ENG: "Drg Tractor Beam Turret"
+Drg_TractorBeamTurret2x2_ShortDesc:
+ Id: 43099
+ ENG: "This turret-mounted tractor beam is useful for slowing fast moving ships to make them easier targets."
+Ori_AncientArmor_1x1_ShortName:
+ Id: 43365
+ ENG: "Ori Ancient Armour 1x1"
+Ori_AncientArmor_2x2_ShortName:
+ Id: 43366
+ ENG: "Ori Ancient Armour 2x2"
+Ori_Ceramic_Armor_Large_ShortName:
+ Id: 43367
+ ENG: "Ori Ceramic Armour (Large)"
+Ori_Ceramic_Armor_Med_ShortName:
+ Id: 43368
+ ENG: "Ori Ceramic Armour (Medium)"
+Ori_Ceramic_Armor_Small_ShortName:
+ Id: 43369
+ ENG: "Ori Ceramic Armour (Small)"
+Ori_CompositeAlloys_Large_ShortName:
+ Id: 43370
+ ENG: "Ori Composite Alloy Armour (Large)"
+Ori_CompositeAlloys_Med_ShortName:
+ Id: 43371
+ ENG: "Ori Composite Alloy Armour (Medium)"
+Ori_CompositeAlloys_Small_ShortName:
+ Id: 43372
+ ENG: "Ori Composite Alloy Armour (Small)"
+Ori_Crystal_Armor_Large_ShortName:
+ Id: 43373
+ ENG: "Ori Crystal Armour (Large)"
+Ori_Crystal_Armor_Med_ShortName:
+ Id: 43374
+ ENG: "Ori Crystal Armour (Medium)"
+Ori_Crystal_Armor_Mk2_Large_ShortName:
+ Id: 43375
+ ENG: "Ori Crystal Armor Mk2 Large"
+Ori_Crystal_Armor_Mk2_Small_ShortName:
+ Id: 43376
+ ENG: "Ori Crystal Armor Mk2 Small"
+Ori_Crystal_Armor_Small_ShortName:
+ Id: 43377
+ ENG: "Ori Crystal Armour (Small)"
+Ori_Internal_Bulkhead_ShortName:
+ Id: 43378
+ ENG: "Ori Internal Bulkhead"
+Ori_Organic_Bioplates_Med_ShortName:
+ Id: 43379
+ ENG: "Ori Organic Bioplates (Medium)"
+Ori_SteelArmorSmall_ShortName:
+ Id: 43380
+ ENG: "Ori Steel Armour (Small)"
+Ori_ablative_armor_Large_ShortName:
+ Id: 43381
+ ENG: "Ori Ablative Armour (Large)"
+Ori_ablative_armor_Small_ShortName:
+ Id: 43382
+ ENG: "Ori Ablative Armour (Small)"
+Ori_Bridge_ShortName:
+ Id: 43383
+ ENG: "Ori Bridge"
+Ori_CIC_ShortName:
+ Id: 43384
+ ENG: "Ori Combat Information Center"
+Ori_Cockpit_ShortName:
+ Id: 43385
+ ENG: "Ori Cockpit"
+Ori_Sickbay_ShortName:
+ Id: 43100
+ ENG: "Ori Sickbay"
+Ori_Sickbay_ShortDesc:
+ Id: 43101
+ ENG: "Orion Sickbay"
+Ori_RepairDrone_ShortName:
+ Id: 43102
+ ENG: "Ori Repair Drone"
+Ori_RepairDrone_ShortDesc:
+ Id: 43103
+ ENG: "Orion Repair Drone"
+Ori_CapEngines_ShortName:
+ Id: 43386
+ ENG: "Ori Capital Engine"
+Ori_CombatEngine_2x1_ShortName:
+ Id: 43387
+ ENG: "Ori Combat Thrusters"
+Ori_Engine_ShortName:
+ Id: 43388
+ ENG: "Ori Small Engine"
+Ori_Maneuvering_Thruster_1x2_ShortName:
+ Id: 43389
+ ENG: "Ori Frigate Maneuvering Thruster"
+Ori_Maneuvering_Thruster_1x4_ShortName:
+ Id: 43390
+ ENG: "Ori Titan Maneuvering Thruster"
+Ori_Titan_Engine_ShortName:
+ Id: 43391
+ ENG: "Ori Titan Engine"
+Ori_WarpEngine_1x1_ShortName:
+ Id: 43392
+ ENG: "Ori Small Warp Engine"
+Ori_WarpEngine_2x2_ShortName:
+ Id: 43393
+ ENG: "Ori Medium Warp Engine"
+Ori_AdvancedCellSmall_ShortName:
+ Id: 43394
+ ENG: "Ori Small Advanced Power Cell"
+Ori_BasicFuelCell_ShortName:
+ Id: 43395
+ ENG: "Ori Small Fuel Cell"
+Ori_FighterBay_ShortName:
+ Id: 43396
+ ENG: "Ori Fighter Bay"
+Ori_Raider_Bay_ShortName:
+ Id: 43104
+ ENG: "Ori Raider Bay"
+Ori_Raider_Bay_ShortDesc:
+ Id: 43105
+ ENG: "Orion Raider Bay"
+Ori_Shuttlebay_5x9_ShortName:
+ Id: 43106
+ ENG: "Ori Shuttlebay"
+Ori_Shuttlebay_5x9_ShortDesc:
+ Id: 43107
+ ENG: "Orion Shuttlebay"
+Ori_TroopAssaultBay_ShortName:
+ Id: 43397
+ ENG: "Ori Assault Shuttle Bay"
+Ori_crusier_dock_ShortName:
+ Id: 43398
+ ENG: "Ori Cruiser Dock"
+Ori_DarkMatterCannon_1x2_ShortName:
+ Id: 43399
+ ENG: "Ori Light Dark Matter Cannon"
+Ori_EmpDischarger_ShortName:
+ Id: 43400
+ ENG: "Ori EMP Discharger"
+Ori_ThalaronBeam2x3_ShortName:
+ Id: 43401
+ ENG: "Ori Thalaron Blaster"
+Ori_particalPhasor_beam_mk2_ShortName:
+ Id: 43402
+ ENG: "Ori >particalPhasor beam mk2"
+Ori_particalPhasor_beam_mk3_ShortName:
+ Id: 43403
+ ENG: "Ori >particalPhasor beam mk3"
+Ori_particalPhasor_beam_mk4_ShortName:
+ Id: 43404
+ ENG: "Ori >particalPhasor beam mk4"
+Ori_particalPhasor_beam_mk5_ShortName:
+ Id: 43405
+ ENG: "Ori >particalPhasor beam mk5"
+Ori_MissileLauncher1x3_ShortName:
+ Id: 43406
+ ENG: "Ori Missile Launcher"
+Ori_torpedo_BARAGE_ShortName:
+ Id: 43407
+ ENG: "Ori Torpedo Barrage Launcher"
+Ori_PowerConduit_ShortName:
+ Id: 43108
+ ENG: "Ori Power Conduit"
+Ori_PowerConduit_ShortDesc:
+ Id: 43109
+ ENG: "Carries power across a ship"
+Ori_BosonTransmiter_ShortName:
+ Id: 43408
+ ENG: "Ori Boson Transmiter."
+Ori_Extreme_Fusion_Reactor_ShortName:
+ Id: 43409
+ ENG: "Ori Extreme Fusion Reactor"
+Ori_Fusion_Reactor_ShortName:
+ Id: 43410
+ ENG: "Ori Fusion Reactor"
+Ori_NuclearReactorSmall_ShortName:
+ Id: 43411
+ ENG: "Ori Nuclear Reactor"
+Ori_PowerSolar_ShortName:
+ Id: 43110
+ ENG: "Ori Solar Panel"
+Ori_PowerSolar_ShortDesc:
+ Id: 43111
+ ENG: "Solar Panels can be placed on the outside of a ship to provide additional power. Whilst their output is minimal compared to a Nuclear Reactor, they do not explode."
+Ori_small_antimatter_reactor_ShortName:
+ Id: 43412
+ ENG: "Ori \"small antimatter reactor"
+Ori_warpcore_2x2_ShortName:
+ Id: 43413
+ ENG: "Ori Warp Core 2x2"
+Ori_warpcore_3x3_ShortName:
+ Id: 43414
+ ENG: "Ori Warp Core 3x3"
+Ori_warpcore_4x4_ShortName:
+ Id: 43415
+ ENG: "Ori Warp Core 4x4"
+Ori_warpcore_6x6_ShortName:
+ Id: 43416
+ ENG: "Ori Warp Core 6x6"
+Ori_Astrometrics_3x3_ShortName:
+ Id: 43417
+ ENG: "Ori Astrometrics"
+Ori_Sensor1x2_ShortName:
+ Id: 43112
+ ENG: "Ori Sensor Array (1x2)"
+Ori_Sensor1x2_ShortDesc:
+ Id: 43113
+ ENG: "Ships equipped with a subspace scanning module have an effective sensor range of 200,000."
+Ori_SubspaceSensors_ShortName:
+ Id: 43418
+ ENG: "Ori Subspace Sensors"
+Ori_AdvAmplifier_ShortName:
+ Id: 43419
+ ENG: "Ori Advanced Shield Amplifier"
+Ori_Amplifier_ShortName:
+ Id: 43420
+ ENG: "Ori Shield Amplifier"
+Ori_ArmoredShield4x4_ShortName:
+ Id: 43421
+ ENG: "Ori Armoured Shield 4x4"
+Ori_ORBITAL_SHEAILD_2X2_ShortName:
+ Id: 43422
+ ENG: "Ori Orbital Shield 2x2"
+Ori_advanced_CanopyShields_ShortName:
+ Id: 43423
+ ENG: "Ori Advanced Canopy Shield"
+Ori_advanced_fighter_sheaild_ShortName:
+ Id: 43424
+ ENG: "Ori Advanced Fighter Shield"
+Ori_advanced_fighter_sheald_Amplifier_ShortName:
+ Id: 43425
+ ENG: "Ori Advanced Fighter Shield Amplifier"
+Ori_frigate_shealds_ShortName:
+ Id: 43426
+ ENG: "Ori Frigate Shield"
+Ori_prototype_fighter_shealds_ShortName:
+ Id: 43427
+ ENG: "Ori Prototype Fighter Shield"
+Ori_small_station_sheaild_mk1_ShortName:
+ Id: 43428
+ ENG: "Ori Small Station Shield Mk1"
+Ori_station_deflector_mk1_ShortName:
+ Id: 43429
+ ENG: "Ori Station Deflector Mk1"
+Ori_station_deflector_mk2_ShortName:
+ Id: 43430
+ ENG: "Ori Station Deflector Mk2"
+Ori_transphasic_fighter_shealds_ShortName:
+ Id: 43431
+ ENG: "Ori Transphasic Fighter Shield"
+Ori_OrdnanceLockerSmall_ShortName:
+ Id: 43432
+ ENG: "Ori Small Ordnance"
+Ori_TorpedoBay_2x1_ShortName:
+ Id: 43433
+ ENG: "Ori torpedo replicator"
+Ori_TorpedoBay_3x2_ShortName:
+ Id: 43434
+ ENG: "Ori torpedo replicator"
+Ori_MarineBarracks2x2_ShortName:
+ Id: 43435
+ ENG: "Ori Small Marine Barracks"
+Ori_MarineBarracks6x3_ShortName:
+ Id: 43436
+ ENG: "Ori Large Marine Barracks"
+Ori_AutoCannonHEAP_ShortName:
+ Id: 43437
+ ENG: "Ori Heavy Auto Cannon HEAP"
+Ori_DarkMatterCannon_2x2_ShortName:
+ Id: 43438
+ ENG: "Ori Dark Matter turret"
+Ori_EMPTurret2x2_ShortName:
+ Id: 43439
+ ENG: "Ori EMP Turret"
+Ori_EMPTurret3x3_ShortName:
+ Id: 43440
+ ENG: "Ori Twin EMP Cannons"
+Ori_EnergyPDHeavy_ShortName:
+ Id: 43441
+ ENG: "Ori Heavy Energy Point Defense"
+Ori_EnergyPDRapid_ShortName:
+ Id: 43442
+ ENG: "Ori Rapid-Fire Energy Point Defense"
+Ori_FlakAA_Cannon_ShortName:
+ Id: 43443
+ ENG: "Ori Flak AA Cannon"
+Ori_PhasorTurret3x3_ShortName:
+ Id: 43444
+ ENG: "Ori Heavy Phasor Array"
+Ori_PhotonTurret3x3_ShortName:
+ Id: 43445
+ ENG: "Ori Twin Photon Cannons"
+Ori_PhotonTurret4x4_ShortName:
+ Id: 43114
+ ENG: "Ori Twin Photon Cannons (4x4)"
+Ori_PhotonTurret4x4_ShortDesc:
+ Id: 43115
+ ENG: "Twin photon cannons mounted on a turret platform with advance cooling systems for rapid and sustained fire."
+Ori_PolaronTurret3x3_ShortName:
+ Id: 43116
+ ENG: "Ori Twin Polaron Cannons (3x3)"
+Ori_PolaronTurret3x3_ShortDesc:
+ Id: 43117
+ ENG: "Twin polaron cannons mounted on a turret platform with advance cooling systems for rapid and sustained fire."
+Ori_PolaronTurret4x4_ShortName:
+ Id: 43118
+ ENG: "Ori Massive Polaron Turret (4x4)"
+Ori_PolaronTurret4x4_ShortDesc:
+ Id: 43119
+ ENG: "Twin polaron cannons mounted on a turret platform with advance cooling systems for rapid and sustained fire."
+Ori_RemnantDrisruptor_2x2_ShortName:
+ Id: 43120
+ ENG: "Ori Disruptor Cannon Turret"
+Ori_RemnantDrisruptor_2x2_ShortDesc:
+ Id: 43121
+ ENG: "A crude but effective high-energy cannon weapon"
+Ori_TractorBeamTurret2x2_ShortName:
+ Id: 43446
+ ENG: "Ori Tractor Beam Turret"
+Ori_orbital_weapons_platform_ShortName:
+ Id: 43447
+ ENG: "Ori Orbital Weapons Platform"
+Ori_phased_cannon_mk3_ShortName:
+ Id: 43448
+ ENG: "Ori Phased Cannon Mk3"
+Ori_station_phasor_beem_mk1_ShortName:
+ Id: 43449
+ ENG: "Ori Orbital Phaser Beam Mk1"
+Rem_AncientArmor_1x1_ShortName:
+ Id: 43122
+ ENG: "Rem Ancient Armour (1x1)"
+Rem_AncientArmor_1x1_ShortDesc:
+ Id: 43123
+ ENG: "Remnant Ancient Armour (1x1)"
+Rem_AncientArmor_2x2_ShortName:
+ Id: 43124
+ ENG: "Rem Ancient Armour (2x2)"
+Rem_AncientArmor_2x2_ShortDesc:
+ Id: 43125
+ ENG: "Remnant Ancient Armour (2x2)"
+Rem_AncientArmor_3x3_ShortName:
+ Id: 43126
+ ENG: "Rem Ancient Armour (3x3)"
+Rem_AncientArmor_3x3_ShortDesc:
+ Id: 43127
+ ENG: "Remnant Ancient Armour (3x3)"
+Rem_Ceramic_Armor_Med_ShortName:
+ Id: 43450
+ ENG: "Rem Ceramic Armour (Medium)"
+Rem_Ceramic_Armor_Small_ShortName:
+ Id: 43451
+ ENG: "Rem Ceramic Armour (Small)"
+Rem_CompositeAlloys_Large_ShortName:
+ Id: 43452
+ ENG: "Rem Composite Alloy Armour (Large)"
+Rem_CompositeAlloys_Med_ShortName:
+ Id: 43453
+ ENG: "Rem Composite Alloy Armour (Medium)"
+Rem_CompositeAlloys_Small_ShortName:
+ Id: 43454
+ ENG: "Rem Composite Alloy Armour (Small)"
+Rem_Crystal_Armor_Large_ShortName:
+ Id: 43455
+ ENG: "Rem Crystal Armour (Large)"
+Rem_Crystal_Armor_Med_ShortName:
+ Id: 43128
+ ENG: "Rem Crystal Armor Med"
+Rem_Crystal_Armor_Med_ShortDesc:
+ Id: 43129
+ ENG: "Through using Crystal materials, the mass of armor has been greatly decreased."
+Rem_Crystal_Armor_Small_ShortName:
+ Id: 43130
+ ENG: "Rem Crystal Armor Small"
+Rem_Crystal_Armor_Small_ShortDesc:
+ Id: 43131
+ ENG: "Through using Crystal materials, the mass of armor has been greatly decreased."
+Rem_Internal_Bulkhead_ShortName:
+ Id: 43456
+ ENG: "Rem Internal Bulkhead"
+Rem_PlaSteelArmorMed_ShortName:
+ Id: 43457
+ ENG: "Rem Plasteel Armour (Medium)"
+Rem_PlaSteelArmorSmall_ShortName:
+ Id: 43458
+ ENG: "Rem Plasteel Armour (Small)"
+Rem_Reinforced_Bulkhead_ShortName:
+ Id: 43132
+ ENG: "Rem Reinforced Bulkhead"
+Rem_Reinforced_Bulkhead_ShortDesc:
+ Id: 43133
+ ENG: "Remnant Reinforced Bulkhead"
+Rem_SteelArmorSmall_ShortName:
+ Id: 43459
+ ENG: "Rem Steel Armour (Small)"
+Rem_ablative_armor_Large_ShortName:
+ Id: 43460
+ ENG: "Rem Ablative Armour (Large)"
+Rem_ablative_armor_Med_ShortName:
+ Id: 43461
+ ENG: "Rem Ablative Armour (Medium)"
+Rem_ablative_armor_Small_ShortName:
+ Id: 43462
+ ENG: "Rem Ablative Armour (Small)"
+Rem_NuclearBombBay2x2_ShortName:
+ Id: 43134
+ ENG: "Rem Tactical Nuclear Bomb Bay"
+Rem_NuclearBombBay2x2_ShortDesc:
+ Id: 43135
+ ENG: "A bomb bay that allows a ship to strike a planet with low-yield tactical nuclear bombs."
+Rem_Bridge_ShortName:
+ Id: 43463
+ ENG: "Rem Bridge"
+Rem_CIC_ShortName:
+ Id: 43136
+ ENG: "Rem Combat Information Center"
+Rem_CIC_ShortDesc:
+ Id: 43137
+ ENG: "The combat information center consolidates all command and control functions into a single module. From here the crew can coordinate sensor data, manage damage control teams, organize shipboard defensive actions, and more."
+Rem_Cockpit_ShortName:
+ Id: 43464
+ ENG: "Rem Cockpit"
+Rem_Sickbay_ShortName:
+ Id: 43465
+ ENG: "Rem Sickbay"
+Rem_RepairDrone_ShortName:
+ Id: 43138
+ ENG: "Rem Repair Drone"
+Rem_RepairDrone_ShortDesc:
+ Id: 43139
+ ENG: "Remnant Repair Drone"
+Rem_Engine_ShortName:
+ Id: 43140
+ ENG: "Rem Small Engine Mk2"
+Rem_Engine_ShortDesc:
+ Id: 43141
+ ENG: "This basic engine provides ample thrust for a moderate energy cost.  The maximum speed and maneuverability of a ship is directly related to a ship's thrust to mass ratio."
+Rem_Maneuvering_Thruster_1x4_ShortName:
+ Id: 43142
+ ENG: "Rem Manoeuvring Thruster (1x4)"
+Rem_Maneuvering_Thruster_1x4_ShortDesc:
+ Id: 43143
+ ENG: "Remnant Manoeuvring Thruster (1x4)"
+Rem_RemnantEngine1_ShortName:
+ Id: 43144
+ ENG: "Rem Small Engine Mk1"
+Rem_RemnantEngine1_ShortDesc:
+ Id: 43145
+ ENG: "This basic engine provides ample thrust for a moderate energy cost.  The maximum speed and maneuverability of a ship is directly related to a ship's thrust to mass ratio."
+Rem_RemnantEngine2_ShortName:
+ Id: 43146
+ ENG: "Rem Medium Engine"
+Rem_RemnantEngine2_ShortDesc:
+ Id: 43147
+ ENG: "This is a medium-sized engine.  It is more efficient than using four smaller engines in every way."
+Rem_RemnantEngine3_ShortName:
+ Id: 43148
+ ENG: "Rem Capital Engine"
+Rem_RemnantEngine3_ShortDesc:
+ Id: 43149
+ ENG: "This massive engine will provide awesome thrust at an awesome power cost."
+Rem_RemnantEngine4_ShortName:
+ Id: 43150
+ ENG: "Rem Titan Engine"
+Rem_RemnantEngine4_ShortDesc:
+ Id: 43151
+ ENG: "This titanic engine requires considerable power but provides unparalleled thrust."
+Rem_WarpEngine_1x1_ShortName:
+ Id: 43466
+ ENG: "Rem Small Warp Engine"
+Rem_WarpEngine_3x3_ShortName:
+ Id: 43467
+ ENG: "Rem Capital Warp Engine"
+Rem_AdvancedCellMed_ShortName:
+ Id: 43152
+ ENG: "Rem Advanced Medium Fuel Cell"
+Rem_AdvancedCellMed_ShortDesc:
+ Id: 43153
+ ENG: "Fuel cells capture and store power from a ship's powerplant, increasing the ship's effective operational range as well as its stamina in combat."
+Rem_AdvancedCellSmall_ShortName:
+ Id: 43154
+ ENG: "Rem Adv Small Fuel Cell"
+Rem_AdvancedCellSmall_ShortDesc:
+ Id: 43155
+ ENG: "Fuel cells capture and store power from a ship's powerplant, increasing the ship's effective operational range as well as its stamina in combat."
+Rem_RemnantSmallFuelCell_ShortName:
+ Id: 43156
+ ENG: "Rem Small Power Cell"
+Rem_RemnantSmallFuelCell_ShortDesc:
+ Id: 43157
+ ENG: "The mysterious aliens known as the Remnant have advanced power technologies such as this capacitor."
+Rem_FighterBay_ShortName:
+ Id: 43158
+ ENG: "Rem Fighter Bay"
+Rem_FighterBay_ShortDesc:
+ Id: 43159
+ ENG: "This hangar bay supports a single fighter-class ship at a time.  If the fighter is destroyed in combat, it will respawn from this bay after a cooldown. You may designate which of your fighter designs launches from this bay in the ship design screen"
+Rem_Raider_Bay_ShortName:
+ Id: 43160
+ ENG: "Rem Raider Bay"
+Rem_Raider_Bay_ShortDesc:
+ Id: 43161
+ ENG: "Remnant Raider Bay"
+Rem_RemnantPort_ShortName:
+ Id: 43162
+ ENG: "Rem Assault Shuttle Bay"
+Rem_RemnantPort_ShortDesc:
+ Id: 43163
+ ENG: "This hangar bay will launch an assault shuttle capable of performing a ship-to-ship boarding action. A ship that launches an assault shuttle will have its Boarding Defense lowered by the power of the troops leaving the ship for the assault. Only one shuttle per bay may be launched at a time."
+Rem_TroopAssaultBay_ShortName:
+ Id: 43468
+ ENG: "Rem Assault Shuttle Bay"
+Rem_Aegis_ShortName:
+ Id: 43164
+ ENG: "Rem Disintegrator Array"
+Rem_Aegis_ShortDesc:
+ Id: 43165
+ ENG: "This massively powerful directed energy weapon strikes fear into the hearts of capital ship commanders everywhere."
+Rem_DarkMatterCannon_1x2_ShortName:
+ Id: 43166
+ ENG: "Rem Dark Matter Cannon (1x2)"
+Rem_DarkMatterCannon_1x2_ShortDesc:
+ Id: 43167
+ ENG: "Remnant Dark Matter Cannon (1x2)"
+Rem_DisintegratorArray_ShortName:
+ Id: 43168
+ ENG: "Rem Meson Array"
+Rem_DisintegratorArray_ShortDesc:
+ Id: 43169
+ ENG: "A heavy mount for the Imperium Meson Gun. It sprays short-lived micro-singularities that cripple fighter craft and chew through small ships."
+Rem_IonCannon1x2_ShortName:
+ Id: 43469
+ ENG: "Rem Light Ionized Beam"
+Rem_IonCannon1x3_ShortName:
+ Id: 43470
+ ENG: "Rem Ion Cannon"
+Rem_QTCannon_ShortName:
+ Id: 43170
+ ENG: "Rem Quantum Torpedo Cannon"
+Rem_QTCannon_ShortDesc:
+ Id: 43171
+ ENG: "A devastatingly powerful energy cannon"
+Rem_SiphonBeam2x3_ShortName:
+ Id: 43471
+ ENG: "Rem Heavy Siphon Beam"
+Rem_ThalaronBeam2x3_ShortName:
+ Id: 43472
+ ENG: "Rem Thalaron Blaster"
+Rem_ConventionalTorpedo_ShortName:
+ Id: 43473
+ ENG: "Rem Conventional Torpedo Tube"
+Rem_RemnantNuker_ShortName:
+ Id: 43172
+ ENG: "Rem Nuker"
+Rem_RemnantNuker_ShortDesc:
+ Id: 43173
+ ENG: "RemnantNuker"
+Rem_torpedo_BARAGE_ShortName:
+ Id: 43474
+ ENG: "Rem Torpedo Barrage Launcher"
+Rem_PowerConduit_ShortName:
+ Id: 43174
+ ENG: "Rem Power Conduit"
+Rem_PowerConduit_ShortDesc:
+ Id: 43175
+ ENG: "Carries power across a ship"
+Rem_AncientReactorMed_ShortName:
+ Id: 43176
+ ENG: "Rem Ancient Reactor"
+Rem_AncientReactorMed_ShortDesc:
+ Id: 43177
+ ENG: "This is an ancient but powerful anti-matter reactor."
+Rem_AntiMatterReactor_ShortName:
+ Id: 43178
+ ENG: "Rem Anti-Matter Reactor"
+Rem_AntiMatterReactor_ShortDesc:
+ Id: 43179
+ ENG: "Harnesses a matter/anti-matter reaction to create large amounts of power"
+Rem_BosonTransmiter_ShortName:
+ Id: 43475
+ ENG: "Rem Boson Transmiter."
+Rem_Main_Engineering_ShortName:
+ Id: 43180
+ ENG: "Rem Main Engineering"
+Rem_Main_Engineering_ShortDesc:
+ Id: 43181
+ ENG: "If the bridge is the brain of a starship then Main Engineering is its beating heart. This module provides advanced, integrated power systems, damage control, and a boost to ship speed while at warp. However, if the main reactor is destroyed then a massive explosion will undoubtedly claim the ship."
+Rem_RemnantSmallReactor_ShortName:
+ Id: 43182
+ ENG: "Rem Small Reactor"
+Rem_RemnantSmallReactor_ShortDesc:
+ Id: 43183
+ ENG: "The mysterious Remnant race have advanced power generation capabilities, including this spectacular small power plant."
+Rem_warpcore_3x3_ShortName:
+ Id: 43476
+ ENG: "Rem Warp Core 3x3"
+Rem_warpcore_6x6_ShortName:
+ Id: 43477
+ ENG: "Rem Warp Core 6x6"
+Rem_Sensor1x2_ShortName:
+ Id: 43478
+ ENG: "Rem Small Sensor"
+Rem_SubspaceSensors_ShortName:
+ Id: 43479
+ ENG: "Rem Subspace Sensors"
+Rem_AdvAmplifier_ShortName:
+ Id: 43184
+ ENG: "Rem Advanced Shield Amplifier"
+Rem_AdvAmplifier_ShortDesc:
+ Id: 43185
+ ENG: "An advanced armoured solar collector that supplies extra power within a small radius."
+Rem_Amplifier_ShortName:
+ Id: 43186
+ ENG: "Rem Shield Amplifier"
+Rem_Amplifier_ShortDesc:
+ Id: 43187
+ ENG: "An armoured solar collector that supplies extra power within a small radius."
+Rem_AncientShield2kw_ShortName:
+ Id: 43188
+ ENG: "Rem Ancient Shield"
+Rem_AncientShield2kw_ShortDesc:
+ Id: 43189
+ ENG: "An ancient yet very advanced small shield generator, with twice the output of our best 2x2 designs."
+Rem_AncientShield_3x3_ShortName:
+ Id: 43190
+ ENG: "Rem Ancient Shield 3x3"
+Rem_AncientShield_3x3_ShortDesc:
+ Id: 43191
+ ENG: "An ancient yet very advanced shield generator, far beyond our own designs."
+Rem_CanopyShield_ShortName:
+ Id: 43480
+ ENG: "Rem Canopy Shield"
+Rem_Fighter_Shield_ShortName:
+ Id: 43192
+ ENG: "Rem Fighter Shield"
+Rem_Fighter_Shield_ShortDesc:
+ Id: 43193
+ ENG: "This shield has a decent sized protection radius but is only capable of taking a few hits. However it does have a quick recharge rate."
+Rem_advanced_CanopyShields_ShortName:
+ Id: 43481
+ ENG: "Rem Advanced Canopy Shield"
+Rem_station_deflector_mk2_ShortName:
+ Id: 43482
+ ENG: "Rem Station Deflector Mk2"
+Rem_Inertial_Damper_ShortName:
+ Id: 43194
+ ENG: "Rem Inertial Damper"
+Rem_Inertial_Damper_ShortDesc:
+ Id: 43195
+ ENG: "Fields that cancel the crushing force of acceleration, so ships can turn and boost harder."
+Rem_Pulse_Capacitor_ShortName:
+ Id: 43196
+ ENG: "Rem Pulse Capacitor"
+Rem_Pulse_Capacitor_ShortDesc:
+ Id: 43197
+ ENG: "This is an inexpensive but bulky electromagnetic capacitor. Any ship equipped with pulse capacitors will be substantially more difficult to disable with electromagnetic pulse weaponry."
+Rem_Warp_Inhibitor_ShortName:
+ Id: 43483
+ ENG: "Rem Warp Inhibitor"
+Rem_Fabricator_ShortName:
+ Id: 43198
+ ENG: "Rem Ordnance Fabricator"
+Rem_Fabricator_ShortDesc:
+ Id: 43199
+ ENG: "."
+Rem_LargeFabricator_ShortName:
+ Id: 43200
+ ENG: "Rem Large Fabricators"
+Rem_LargeFabricator_ShortDesc:
+ Id: 43201
+ ENG: "Industrial fabricators that build ships and components faster."
+Rem_LargeOrdStorage_ShortName:
+ Id: 43202
+ ENG: "Rem Large Ordnance Storage"
+Rem_LargeOrdStorage_ShortDesc:
+ Id: 43203
+ ENG: "Bigger magazines for torpedoes and missiles, so ships can fire for longer."
+Rem_OrdnanceLocker_ShortName:
+ Id: 43204
+ ENG: "Rem Ordnance Storage"
+Rem_OrdnanceLocker_ShortDesc:
+ Id: 43205
+ ENG: "Ordnance represents a ship's stores of munitions and explosives such as bullets, missiles, torpedoes, mines, and other special weapons.  A basic ordnance locker such as this one provides a captain with a safe and convenient place to store his munitions."
+Rem_OrdnanceLockerSmall_ShortName:
+ Id: 43206
+ ENG: "Rem Small Ordnance"
+Rem_OrdnanceLockerSmall_ShortDesc:
+ Id: 43207
+ ENG: "Ordnance represents a ship's stores of munitions and explosives such as bullets, missiles, torpedoes, mines, and other special weapons.  A basic ordnance locker such as this one provides a captain with a safe and convenient place to store his munitions."
+Rem_MarineBarracks2x2_ShortName:
+ Id: 43208
+ ENG: "Rem Marine Barracks (Small)"
+Rem_MarineBarracks2x2_ShortDesc:
+ Id: 43209
+ ENG: "These cramped quarters provide enough living space for a single platoon of marines. Marines increase a ship's boarding defense and can also be used offensively if their ship has an assault shuttle. Marines receive any racial ground combat bonuses or penalties."
+Rem_MarineBarracks6x3_ShortName:
+ Id: 43210
+ ENG: "Rem Marine Barracks (Large)"
+Rem_MarineBarracks6x3_ShortDesc:
+ Id: 43211
+ ENG: "This barracks houses 4 Marine platoons. Marines increase a ship's boarding defense and can also be used offensively if their ship has an assault shuttle. Marines receive any racial ground combat bonuses or penalties."
+Rem_MarineBarracks8x4_ShortName:
+ Id: 43212
+ ENG: "Rem Large Marine Barracks"
+Rem_MarineBarracks8x4_ShortDesc:
+ Id: 43213
+ ENG: "This barracks houses 4 Marine platoons. Marines increase a ship's boarding defense and can also be used offensively if their ship has an assault shuttle. Marines receive any racial ground combat bonuses or penalties."
+Rem_ArmoredMissile_ShortName:
+ Id: 43214
+ ENG: "Rem Armoured Missile"
+Rem_ArmoredMissile_ShortDesc:
+ Id: 43215
+ ENG: "This is a long range multiple rocket launching system."
+Rem_DarkMatterCannon_3x3_ShortName:
+ Id: 43216
+ ENG: "Rem Dark Matter Cannon 3x3"
+Rem_DarkMatterCannon_3x3_ShortDesc:
+ Id: 43217
+ ENG: "A crude but effective high-energy cannon weapon"
+Rem_EMPTurret2x2_ShortName:
+ Id: 43218
+ ENG: "Rem EMP Turret (2x2)"
+Rem_EMPTurret2x2_ShortDesc:
+ Id: 43219
+ ENG: "A turret mounted EMP cannon weapon, useful for disabling enemy ships."
+Rem_EMPTurret3x3_ShortName:
+ Id: 43220
+ ENG: "Rem Twin EMP Cannons (3x3)"
+Rem_EMPTurret3x3_ShortDesc:
+ Id: 43221
+ ENG: "Twin EMP cannons mounted on a turret platform with advance cooling systems for rapid and sustained fire."
+Rem_EnergyPDHeavy_ShortName:
+ Id: 43222
+ ENG: "Rem Heavy Point-Defence Turret"
+Rem_EnergyPDHeavy_ShortDesc:
+ Id: 43223
+ ENG: "This weapon is a laser cannon mounted on a swivel turret to provide a 90 degree field of fire."
+Rem_EnergyPDRapid_ShortName:
+ Id: 43224
+ ENG: "Rem Rapid-Fire Point-Defence Turret"
+Rem_EnergyPDRapid_ShortDesc:
+ Id: 43225
+ ENG: "This weapon is a heavy laser cannon mounted on a swivel turret to provide a 180 degree field of fire."
+Rem_FusionTurret2x2_ShortName:
+ Id: 43226
+ ENG: "Rem Pulse Laser Turret (2x2)"
+Rem_FusionTurret2x2_ShortDesc:
+ Id: 43227
+ ENG: "A compact turret version of the Imperium Pulse Laser. It fires the same rapid pulses, and its small size lets it cover the flanks of light ships."
+Rem_HVTurret_3x3_ShortName:
+ Id: 43228
+ ENG: "Rem HVTurret big"
+Rem_HVTurret_3x3_ShortDesc:
+ Id: 43229
+ ENG: "Flak Turrets are mounted on omni-directional swivel platforms for a full field of fire.  They fire explosive shells with a wide damaging radius, but the projectiles are somewhat slow and have a limited range.  Furthermore, this weapon requires ordnance to fire."
+Rem_LRMmk2_ShortName:
+ Id: 43484
+ ENG: "Rem Dual Missile Turret"
+Rem_LRMmk3_ShortName:
+ Id: 43230
+ ENG: "Rem LRMmk3"
+Rem_LRMmk3_ShortDesc:
+ Id: 43231
+ ENG: "This is a long range multiple rocket launching system."
+Rem_LaserCannon_ShortName:
+ Id: 43232
+ ENG: "Rem PD Laser Cannon"
+Rem_LaserCannon_ShortDesc:
+ Id: 43233
+ ENG: "This is a point defense laser cannon with a swivel mount, making it ideal for fighter-class vessels or for capital ship defense"
+Rem_Phalanx_PD_ShortName:
+ Id: 43234
+ ENG: "Rem Flak Turret"
+Rem_Phalanx_PD_ShortDesc:
+ Id: 43235
+ ENG: "Remnant Flak Turret"
+Rem_PhasorTurret2x2_ShortName:
+ Id: 43236
+ ENG: "Rem Light Phasor Array"
+Rem_PhasorTurret2x2_ShortDesc:
+ Id: 43237
+ ENG: "Phasors are powerful and efficient directed energy weapons."
+Rem_PhasorTurret3x3_ShortName:
+ Id: 43485
+ ENG: "Rem Heavy Phasor Array"
+Rem_PhasorTurret4x4_ShortName:
+ Id: 43238
+ ENG: "Rem Massive Phasor Array"
+Rem_PhasorTurret4x4_ShortDesc:
+ Id: 43239
+ ENG: "Phasors are powerful and efficient directed energy weapons."
+Rem_PhotonTurret4x4_ShortName:
+ Id: 43240
+ ENG: "Rem Twin Photon Cannons (4x4)"
+Rem_PhotonTurret4x4_ShortDesc:
+ Id: 43241
+ ENG: "Twin photon cannons mounted on a turret platform with advance cooling systems for rapid and sustained fire."
+Rem_PlasmaThrower_ShortName:
+ Id: 43486
+ ENG: "Rem Plasma Thrower"
+Rem_PolaronTurret3x3_ShortName:
+ Id: 43242
+ ENG: "Rem Twin Polaron Cannons (3x3)"
+Rem_PolaronTurret3x3_ShortDesc:
+ Id: 43243
+ ENG: "Twin polaron cannons mounted on a turret platform with advance cooling systems for rapid and sustained fire."
+Rem_PolaronTurret4x4_ShortName:
+ Id: 43244
+ ENG: "Rem Massive Polaron Turret (4x4)"
+Rem_PolaronTurret4x4_ShortDesc:
+ Id: 43245
+ ENG: "Twin polaron cannons mounted on a turret platform with advance cooling systems for rapid and sustained fire."
+Rem_RemnantDrisruptor_2x2_ShortName:
+ Id: 43246
+ ENG: "Rem Disruptor Cannon Turret"
+Rem_RemnantDrisruptor_2x2_ShortDesc:
+ Id: 43247
+ ENG: "A crude but effective high-energy cannon weapon"
+Rem_RemnantHV2x3_ShortName:
+ Id: 43248
+ ENG: "Rem Disruptor Cannon Turret (2)"
+Rem_RemnantHV2x3_ShortDesc:
+ Id: 43249
+ ENG: "A crude but effective high-energy cannon weapon"
+Rem_TractorBeamTurret2x2_ShortName:
+ Id: 43487
+ ENG: "Rem Tractor Beam Turret"

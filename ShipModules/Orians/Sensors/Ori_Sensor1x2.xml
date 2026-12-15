@@ -9,7 +9,7 @@
   <ModuleType>Sensors</ModuleType>
   <XSize>2</XSize>
   <YSize>1</YSize>
-  <Name>Orion Sensor Array (1x2)</Name>
+  <Name>Ori Sensor Array (1x2)</Name>
   <Restrictions>IO</Restrictions>
   <UID>Ori_Sensor1x2</UID> 
   <Version>2</Version>
@@ -23,8 +23,8 @@
 
   <SensorRange>70000</SensorRange>
 
-  <NameIndex>42112</NameIndex>
-  <DescriptionIndex>42113</DescriptionIndex>
+  <NameIndex>43112</NameIndex>
+  <DescriptionIndex>43113</DescriptionIndex>
 
   <TargetTracking>4</TargetTracking>
   <!-- for shield items -->

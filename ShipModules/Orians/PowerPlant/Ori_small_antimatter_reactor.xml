@@ -10,7 +10,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>PowerPlant</ModuleType>
-  <Name>Orion Small Antimatter Reactor</Name>
+  <Name>Ori "small antimatter reactor</Name>
   <Restrictions>I</Restrictions>
   <UID>Ori_small_antimatter_reactor</UID> 
   <Version>2</Version>
@@ -26,7 +26,7 @@
   
   <PowerDraw>0</PowerDraw>
 
-  <NameIndex>64370</NameIndex>
+  <NameIndex>43412</NameIndex>
   <DescriptionIndex>64371</DescriptionIndex>
 
   <!-- for PowerPlant Items -->

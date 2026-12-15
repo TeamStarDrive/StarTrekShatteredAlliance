@@ -10,7 +10,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>PowerPlant</ModuleType>
-  <Name>Corsair Nuclear Reactor</Name>
+  <Name>Cors Nuclear Reactor</Name>
   <Restrictions>I</Restrictions>
   <UID>Cors_NuclearReactorSmall</UID> 
   <Version>2</Version>
@@ -26,7 +26,7 @@
   
   <PowerDraw>0</PowerDraw>
 
-  <NameIndex>64518</NameIndex>
+  <NameIndex>43287</NameIndex>
   <DescriptionIndex>64519</DescriptionIndex>
 
   <!-- for PowerPlant Items -->

@@ -6,7 +6,7 @@
   <XSize>3</XSize>
   <YSize>7</YSize>
   <ModuleType>MissileLauncher</ModuleType>
-  <Name>Orion Torpedo Barrage Launcher</Name>
+  <Name>Ori Torpedo Barrage Launcher</Name>
   <Restrictions>O</Restrictions>
   <UID>Ori_torpedo_BARAGE</UID> 
   <Version>2</Version>
@@ -27,7 +27,7 @@
   <ShieldRadius>0</ShieldRadius>
   <radius>0</radius>
 
-  <NameIndex>64380</NameIndex>
+  <NameIndex>43407</NameIndex>
   <DescriptionIndex>64381</DescriptionIndex>
 
   <!-- for PowerPlant Items -->

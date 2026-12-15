@@ -11,13 +11,13 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Corsair Medium Fuel Cell</Name>
+  <Name>Cors Medium Fuel Cell</Name>
   <IconTexturePath>Modules/med_fuelcell</IconTexturePath>
   <Mass>4</Mass>
   <HealthMax>1600</HealthMax>
   <PowerDraw>0</PowerDraw>
 
-  <NameIndex>64510</NameIndex>
+  <NameIndex>43269</NameIndex>
   <DescriptionIndex>64511</DescriptionIndex>
 
 

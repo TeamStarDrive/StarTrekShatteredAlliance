@@ -11,13 +11,13 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Turret</ModuleType>
-  <Name>Draug Siphon Beam Turret</Name>
+  <Name>Drg Siphon Beam Turret</Name>
   <Restrictions>O</Restrictions>
 
   <IconTexturePath>Modules/SiphonBeam2x2</IconTexturePath>3
 
 
-  <NameIndex>64738</NameIndex>
+  <NameIndex>43364</NameIndex>
   <DescriptionIndex>64739</DescriptionIndex>
 
 

@@ -15,7 +15,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Orion Shuttlebay</Name>
+  <Name>Ori Shuttlebay</Name>
   <IconTexturePath>Modules/Shuttlebay_5x9</IconTexturePath>
   <Mass>290</Mass>
   <HealthMax>17000</HealthMax>
@@ -25,8 +25,8 @@
   <PowerDraw>40</PowerDraw>
 
 
-  <NameIndex>42106</NameIndex>
-  <DescriptionIndex>42107</DescriptionIndex>
+  <NameIndex>43106</NameIndex>
+  <DescriptionIndex>43107</DescriptionIndex>
 
 
 

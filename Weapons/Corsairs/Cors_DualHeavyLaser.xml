@@ -30,7 +30,7 @@
   <FireCueName>heavylaser1</FireCueName>
 
   <!-- Projectile Information -->
-  <DamageAmount>470</DamageAmount>
+  <DamageAmount>940</DamageAmount>
   <ProjectileSpeed>1900</ProjectileSpeed>
   
   <Light>Red</Light>

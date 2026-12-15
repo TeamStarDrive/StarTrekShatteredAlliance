@@ -7,7 +7,7 @@
   <ModuleType>MainGun</ModuleType>
   <XSize>3</XSize>
   <YSize>8</YSize>
-  <Name>Remnant Quantum Torpedo Cannon</Name>
+  <Name>Rem Quantum Torpedo Cannon</Name>
   <Restrictions>O</Restrictions>
   <UID>Rem_QTCannon</UID> 
   <Version>2</Version>
@@ -20,8 +20,8 @@
   
   <PowerDraw>80</PowerDraw>
 
-  <NameIndex>42170</NameIndex>
-  <DescriptionIndex>42171</DescriptionIndex>
+  <NameIndex>43170</NameIndex>
+  <DescriptionIndex>43171</DescriptionIndex>
 
 
   <!-- for shield items -->

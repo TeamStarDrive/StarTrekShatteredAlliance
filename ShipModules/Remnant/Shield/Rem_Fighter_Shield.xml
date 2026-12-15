@@ -7,7 +7,7 @@
   <ModuleType>Shield</ModuleType>
   <XSize>1</XSize>
   <YSize>1</YSize>
-  <Name>Remnant Fighter Shield</Name>
+  <Name>Rem Fighter Shield</Name>
   <Restrictions>IO</Restrictions>
   <UID>Rem_Fighter_Shield</UID> 
   <Version>2</Version>
@@ -21,8 +21,8 @@
   
   <PowerDraw>20</PowerDraw>
 
-  <NameIndex>42192</NameIndex>
-  <DescriptionIndex>42193</DescriptionIndex>
+  <NameIndex>43192</NameIndex>
+  <DescriptionIndex>43193</DescriptionIndex>
 
   <!-- for shield items -->
   <ShieldPowerMax>500</ShieldPowerMax>

@@ -16,7 +16,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Remnant Assault Shuttle Bay (2)</Name>
+  <Name>Rem Assault Shuttle Bay</Name>
   <IconTexturePath>Modules/AssaultShuttleBay</IconTexturePath>
   <Mass>32</Mass>
   <HealthMax>4800</HealthMax>
@@ -28,7 +28,7 @@
   <PowerDraw>10</PowerDraw>
 
 
-  <NameIndex>64980</NameIndex>
+  <NameIndex>43468</NameIndex>
   <DescriptionIndex>64981</DescriptionIndex>
 
 

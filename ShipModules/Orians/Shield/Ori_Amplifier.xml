@@ -22,12 +22,12 @@
     <XSize>1</XSize>
     <YSize>1</YSize>
     <ModuleType>Shield</ModuleType>
-    <Name>Orion Shield Amplifier</Name>
+    <Name>Ori Shield Amplifier</Name>
     <UID>Ori_Amplifier</UID> 
   <Version>2</Version>
 
     <IconTexturePath>Modules/Amplifier</IconTexturePath>
-    <NameIndex>64204</NameIndex>
+    <NameIndex>43420</NameIndex>
     <DescriptionIndex>64205</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>2</Mass>

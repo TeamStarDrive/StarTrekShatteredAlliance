@@ -10,7 +10,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>Armor</ModuleType>
-  <Name>Orion Steel Armour (Small)</Name>
+  <Name>Ori Steel Armour (Small)</Name>
   <Restrictions>O</Restrictions>
   <UID>Ori_SteelArmorSmall</UID> 
   <Version>2</Version>
@@ -19,7 +19,7 @@
   <IconTexturePath>Modules/SteelArmorSmall</IconTexturePath>
 
 
-  <NameIndex>64322</NameIndex>
+  <NameIndex>43380</NameIndex>
   <DescriptionIndex>64323</DescriptionIndex>
 
 

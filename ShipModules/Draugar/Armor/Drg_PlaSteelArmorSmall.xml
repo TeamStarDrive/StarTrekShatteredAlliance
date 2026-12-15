@@ -10,7 +10,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>Armor</ModuleType>
-  <Name>Draugar Plasteel Armour (Small)</Name>
+  <Name>Drg Plasteel Armour (Small)</Name>
   <Restrictions>O</Restrictions>
   <UID>Drg_PlaSteelArmorSmall</UID> 
   <Version>2</Version>
@@ -19,8 +19,8 @@
   <IconTexturePath>Modules/Plasteel_1x1</IconTexturePath>
 
 
-  <NameIndex>42046</NameIndex>
-  <DescriptionIndex>42047</DescriptionIndex>
+  <NameIndex>43046</NameIndex>
+  <DescriptionIndex>43047</DescriptionIndex>
 
 
   <!-- Mass and Health -->

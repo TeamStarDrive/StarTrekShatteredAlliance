@@ -21,7 +21,7 @@
   
 <UID>EMPTorpedo</UID>
   <HitPoints>250</HitPoints>
-  <FireDelay>48</FireDelay>
+  <FireDelay>23.44</FireDelay>
   <Range>7500</Range>
   <PowerRequiredToFire>0</PowerRequiredToFire>
   <OrdinanceRequiredToFire>64</OrdinanceRequiredToFire>
@@ -30,7 +30,7 @@
   <ProjectileCount>1</ProjectileCount>
   <FireArc>15</FireArc>             <!--for shotgun effect-->
   <EMPDamage>36000</EMPDamage>
-  <DamageAmount>6000</DamageAmount>  
+  <DamageAmount>60000</DamageAmount>  
   <ProjectileSpeed>1050</ProjectileSpeed>
   <ExplosionRadius>40</ExplosionRadius> <!-- This projectile explodes -->
   <SalvoCount>1</SalvoCount>

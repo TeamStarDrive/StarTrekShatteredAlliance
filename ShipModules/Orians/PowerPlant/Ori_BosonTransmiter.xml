@@ -10,7 +10,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>PowerPlant</ModuleType>
-  <Name>Orion Boson Power Transmitter</Name>
+  <Name>Ori Boson Transmiter.</Name>
   <Restrictions>IOE</Restrictions>
   <UID>Ori_BosonTransmiter</UID> 
   <Version>2</Version>
@@ -25,7 +25,7 @@
   <PowerDraw>10</PowerDraw>
 
 
-  <NameIndex>64218</NameIndex>
+  <NameIndex>43408</NameIndex>
   <DescriptionIndex>64219</DescriptionIndex>
 
 

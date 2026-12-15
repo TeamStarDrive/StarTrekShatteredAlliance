@@ -22,7 +22,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>Armor</ModuleType>
-  <Name>Orion Composite Alloys Small</Name>
+  <Name>Ori Composite Alloy Armour (Small)</Name>
   <Restrictions>O</Restrictions>
   <UID>Ori_CompositeAlloys_Small</UID> 
   <Version>2</Version>
@@ -31,7 +31,7 @@
   <IconTexturePath>Modules/CompositeAlloys Small</IconTexturePath>
 
 
-  <NameIndex>64240</NameIndex>
+  <NameIndex>43372</NameIndex>
   <DescriptionIndex>64241</DescriptionIndex>
 
 

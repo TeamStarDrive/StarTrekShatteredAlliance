@@ -9,7 +9,7 @@
   <XSize>1</XSize>
   <YSize>3</YSize>
   <ModuleType>MissileLauncher</ModuleType>
-  <Name>Corsair Micro Torpedo</Name>
+  <Name>Cors Micro Torpedo</Name>
   <Restrictions>O</Restrictions>
   <UID>Cors_MicroTorpedo</UID> 
   <Version>2</Version>
@@ -17,7 +17,7 @@
   <IconTexturePath>Modules/MicroTorpedo</IconTexturePath>
 
 
-  <NameIndex>64512</NameIndex>
+  <NameIndex>43279</NameIndex>
   <DescriptionIndex>64513</DescriptionIndex>
 
 

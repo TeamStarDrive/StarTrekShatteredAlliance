@@ -10,7 +10,7 @@
   <XSize>3</XSize>
   <YSize>3</YSize>
   <ModuleType>Command</ModuleType>
-  <Name>Remnant Sickbay</Name>
+  <Name>Rem Sickbay</Name>
   <Restrictions>I</Restrictions>
   <UID>Rem_Sickbay</UID> 
   <Version>2</Version>
@@ -22,7 +22,7 @@
   
   <PowerDraw>25</PowerDraw>
 
-  <NameIndex>64968</NameIndex>
+  <NameIndex>43465</NameIndex>
   <DescriptionIndex>64969</DescriptionIndex>
 
   <HealPerTurn>1</HealPerTurn>

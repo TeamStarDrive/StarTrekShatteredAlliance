@@ -5,7 +5,7 @@
   
   <!-- common traits shared by all ship modules -->
   <ModuleType>Engine</ModuleType>
-  <Name>Orion Titan Engine</Name>
+  <Name>Ori Titan Engine</Name>
   <XSize>4</XSize>
   <YSize>4</YSize>
   <Restrictions>E</Restrictions>
@@ -23,7 +23,7 @@
   
   <PowerDraw>130</PowerDraw>
     <PowerDrawAtWarp>-130</PowerDrawAtWarp>
-  <NameIndex>64328</NameIndex>
+  <NameIndex>43391</NameIndex>
   <DescriptionIndex>64329</DescriptionIndex>
 
 

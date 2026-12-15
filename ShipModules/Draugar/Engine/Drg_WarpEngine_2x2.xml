@@ -9,7 +9,7 @@
   <ModuleType>Engine</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Draugar Medium Warp Engine</Name>
+  <Name>Drg Medium Warp Engine</Name>
   <Restrictions>E</Restrictions>
   <UID>Drg_WarpEngine_2x2</UID> 
   <Version>2</Version>
@@ -25,8 +25,8 @@
   <PowerDraw>35</PowerDraw>
 
 
-  <NameIndex>42060</NameIndex>
-  <DescriptionIndex>42061</DescriptionIndex>
+  <NameIndex>43060</NameIndex>
+  <DescriptionIndex>43061</DescriptionIndex>
 
 
   <!-- for shield items -->

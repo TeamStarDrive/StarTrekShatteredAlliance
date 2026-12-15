@@ -9,7 +9,7 @@
   <ModuleType>Drone</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Orion Repair Drone</Name>
+  <Name>Ori Repair Drone</Name>
   <Restrictions>IO</Restrictions>
   <UID>Ori_RepairDrone</UID> 
   <Version>2</Version>
@@ -21,8 +21,8 @@
 
   <PowerDraw>10</PowerDraw>
 
-  <NameIndex>42102</NameIndex>
-  <DescriptionIndex>42103</DescriptionIndex>
+  <NameIndex>43102</NameIndex>
+  <DescriptionIndex>43103</DescriptionIndex>
 
 
   <!-- for shield items -->

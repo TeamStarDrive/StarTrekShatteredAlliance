@@ -4,7 +4,7 @@
   <Cost>1</Cost>
   <!-- common traits shared by all ship modules -->
   <ModuleType>Storage</ModuleType>
-  <Name>Remnant Small Ordnance</Name>
+  <Name>Rem Small Ordnance</Name>
   <Restrictions>IO</Restrictions>
   <UID>Rem_OrdnanceLockerSmall</UID>
   <Version>2</Version>
@@ -17,8 +17,8 @@
   
   <PowerDraw>0</PowerDraw>
 
-  <NameIndex>42206</NameIndex>
-  <DescriptionIndex>42207</DescriptionIndex>
+  <NameIndex>43206</NameIndex>
+  <DescriptionIndex>43207</DescriptionIndex>
 
 
   <!-- for shield items -->

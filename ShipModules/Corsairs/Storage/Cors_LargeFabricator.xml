@@ -6,7 +6,7 @@
   <XSize>4</XSize>
   <YSize>4</YSize>
   <ModuleType>Storage</ModuleType>
-  <Name>Corsair Large Fabricators</Name>
+  <Name>Cors Large Fabricators</Name>
   <Restrictions>I</Restrictions>
   <UID>Cors_LargeFabricator</UID> 
   <Version>2</Version>
@@ -21,7 +21,7 @@
   <PowerDraw>400</PowerDraw>
   <PowerDrawAtWarp>-100</PowerDrawAtWarp>
 
-  <NameIndex>64486</NameIndex>
+  <NameIndex>43296</NameIndex>
   <DescriptionIndex>64487</DescriptionIndex>
 
 

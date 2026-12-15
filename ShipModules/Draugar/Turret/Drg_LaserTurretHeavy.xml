@@ -10,7 +10,7 @@
   <XSize>3</XSize>
   <YSize>3</YSize>
   <ModuleType>Turret</ModuleType>
-  <Name>Draug Heavy Laser Turret</Name>
+  <Name>Drg Heavy Laser Turret</Name>
   <Restrictions>O</Restrictions>
   <UID>Drg_LaserTurretHeavy</UID> 
   <Version>2</Version>
@@ -18,7 +18,7 @@
   <IconTexturePath>Modules/HeavyLaserTurret</IconTexturePath>
 
 
-  <NameIndex>64672</NameIndex>
+  <NameIndex>43360</NameIndex>
   <DescriptionIndex>64673</DescriptionIndex>
 
 

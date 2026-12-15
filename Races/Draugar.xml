@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <EmpireData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <Faction>1</Faction>
   <IsPirateFaction>true</IsPirateFaction>
@@ -9,6 +9,24 @@
   <DiplomacyDialogPath>Human</DiplomacyDialogPath>
   
   <StartingShip>Draug-Fighter</StartingShip>
+  <!-- SHIPS THIS RACE NEEDS (the game picks by level: Basic early, Improved mid, Advanced late). 5 roles x 3 levels + 1 flagship = 16 ships:
+       PirateSlaverBasic       = Draug-Slaver
+       PirateSlaverImproved    = Draug-Slaver-Mk2
+       PirateSlaverAdvanced    = Draug-Slaver-Mk3
+       PirateFighterBasic      = Draug-Fighter
+       PirateFighterImproved   = Draug-Fighter-Mk2
+       PirateFighterAdvanced   = Draug-Fighter-Mk3
+       PirateFrigateBasic      = Draug
+       PirateFrigateImproved   = Draug-Mk2
+       PirateFrigateAdvanced   = Draug-Mk3
+       PirateBaseBasic         = Draug Asteroid Base
+       PirateBaseImproved      = Draug Asteroid Base-Mk2
+       PirateBaseAdvanced      = Draug Asteroid Base-Mk3
+       PirateStationBasic      = Draug Station
+       PirateStationImproved   = Draug Station-Mk2
+       PirateStationAdvanced   = Draug Station-Mk3
+       PirateFlagShip          = Draug Flagship
+  -->
   <PirateSlaverBasic>Draug-Slaver</PirateSlaverBasic>
   <PirateSlaverImproved>Draug-Slaver-Mk2</PirateSlaverImproved>
   <PirateSlaverAdvanced>Draug-Slaver-Mk3</PirateSlaverAdvanced>
@@ -33,8 +51,8 @@
     <HomeSystemName>Sol</HomeSystemName>
     <HomeworldName>Earth</HomeworldName>
     <FlagIndex>63</FlagIndex>
-    <R>150</R>
-    <G>185</G>
-    <B>255</B>
+    <R>4</R>
+    <G>0</G>
+    <B>253</B>
   </Traits>
 </EmpireData>

@@ -8,14 +8,14 @@
     <XSize>2</XSize>
     <YSize>2</YSize>
     <ModuleType>Armor</ModuleType>
-    <Name>Orion Crystal Armour (Medium)</Name>
+    <Name>Ori Crystal Armour (Medium)</Name>
     <Restrictions>O</Restrictions>
     <UID>Ori_Crystal_Armor_Med</UID> 
   <Version>2</Version>
 
     <TexturePath>Textures/transparent</TexturePath>
     <IconTexturePath>Modules/Crystal Armor Med</IconTexturePath>
-    <NameIndex>64244</NameIndex>
+    <NameIndex>43374</NameIndex>
     <DescriptionIndex>64245</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>32</Mass>

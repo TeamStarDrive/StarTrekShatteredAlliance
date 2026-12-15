@@ -22,7 +22,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>Armor</ModuleType>
-  <Name>Remnant Ceramic Armour (Small)</Name>
+  <Name>Rem Ceramic Armour (Small)</Name>
   <Restrictions>O</Restrictions>
   <UID>Rem_Ceramic_Armor_Small</UID> 
   <Version>2</Version>
@@ -31,7 +31,7 @@
   <IconTexturePath>Modules/Ceramic Armor Small</IconTexturePath>
 
 
-  <NameIndex>64836</NameIndex>
+  <NameIndex>43451</NameIndex>
   <DescriptionIndex>64837</DescriptionIndex>
 
 

@@ -6,7 +6,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Orion EMP Turret (2x2)</Name>
+  <Name>Ori EMP Turret</Name>
   <Restrictions>O</Restrictions>
   <UID>Ori_EMPTurret2x2</UID> 
   <Version>2</Version>
@@ -22,7 +22,7 @@
 
 
 
-  <NameIndex>64256</NameIndex>
+  <NameIndex>43439</NameIndex>
   <DescriptionIndex>64257</DescriptionIndex>
 
 

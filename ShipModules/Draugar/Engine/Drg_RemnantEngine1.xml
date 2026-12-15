@@ -5,7 +5,7 @@
   
   <!-- common traits shared by all ship modules -->
   <ModuleType>Engine</ModuleType>
-  <Name>Draugar Small Engine</Name>
+  <Name>Drg Small Engine</Name>
   <Restrictions>E</Restrictions>
   <UID>Drg_RemnantEngine1</UID> 
   <Version>2</Version>
@@ -21,8 +21,8 @@
     <PowerDrawAtWarp>-10</PowerDrawAtWarp>
 
 
-  <NameIndex>42054</NameIndex>
-  <DescriptionIndex>42055</DescriptionIndex>
+  <NameIndex>43054</NameIndex>
+  <DescriptionIndex>43055</DescriptionIndex>
 
   <SensorRange>80000</SensorRange>
   <!-- for shield items -->

@@ -8,14 +8,14 @@
     <XSize>2</XSize>
     <YSize>2</YSize>
     <ModuleType>Armor</ModuleType>
-    <Name>Draug Composite Alloys (Medium)</Name>
+    <Name>Drg Composite Alloy Armour (Medium)</Name>
     <Restrictions>O</Restrictions>
     <UID>Drg_CompositeAlloys_Med</UID> 
   <Version>2</Version>
 
     <TexturePath>Textures/transparent</TexturePath>
     <IconTexturePath>Modules/CompositeAlloys Med</IconTexturePath>
-    <NameIndex>64634</NameIndex>
+    <NameIndex>43322</NameIndex>
     <DescriptionIndex>64635</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>28</Mass>

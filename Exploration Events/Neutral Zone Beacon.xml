@@ -16,14 +16,15 @@
     <Outcome>
       <Chance>30</Chance>
       <TitleText>It Was a Trap</TitleText>
-      <DescriptionText>The distress signal was a lure. Romulan warbirds decloak around the beacon and the neutral zone is suddenly very narrow. The beacon is still transmitting, so we can try again once they are dealt with.</DescriptionText>
+      <DescriptionText>The distress signal was a lure. Romulan warbirds decloak around the beacon and the neutral zone is suddenly very narrow. Once they are driven off, the beacon's logs give up the real rendezvous: a Romulan officer wants to talk. Research Neutral Zone Protocols to follow this lead up.</DescriptionText>
+      <SecretTechDiscovered>Neutral Zone Protocols</SecretTechDiscovered>
+      <MoneyGranted>150</MoneyGranted>
       <PirateShipsToSpawn>
         <string>V11Stormbird mk4</string>
         <string>DDeridex warbird mk1</string>
         <string>DDeridex warbird mk1</string>
       </PirateShipsToSpawn>
       <RemoveTrigger>true</RemoveTrigger>
-      <ReplaceWith>Neutral Zone Beacon</ReplaceWith>
       <Image>Encounters/st_01_Neutral_Zone_Beacon.png</Image>
       <ConfirmText>Raise shields</ConfirmText>
     </Outcome>

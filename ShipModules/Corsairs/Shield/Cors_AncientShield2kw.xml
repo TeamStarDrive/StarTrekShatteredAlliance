@@ -6,7 +6,7 @@
   <ModuleType>Shield</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Corsair Ancient Shield</Name>
+  <Name>Cors Ancient Shield</Name>
   <Restrictions>IO</Restrictions>
   <UID>Cors_AncientShield2kw</UID> 
   <Version>2</Version>
@@ -19,8 +19,8 @@
   
   
   <PowerDraw>50</PowerDraw>
-  <NameIndex>42034</NameIndex>
-  <DescriptionIndex>42035</DescriptionIndex>
+  <NameIndex>43034</NameIndex>
+  <DescriptionIndex>43035</DescriptionIndex>
   <!-- for shield items -->
   <ShieldPowerMax>55775</ShieldPowerMax>
   <ShieldRechargeDelay>6</ShieldRechargeDelay>
@@ -29,6 +29,7 @@
   <ShieldRechargeCombatRate>678</ShieldRechargeCombatRate>
   <ShieldEnergyResist>0.85</ShieldEnergyResist>
   <ShieldBeamResist>0.85</ShieldBeamResist>
+  <ShieldExplosiveResist>0.85</ShieldExplosiveResist>
   <ShieldMissileResist>0.5</ShieldMissileResist>
   <ShieldDeflection>90</ShieldDeflection>
       <ShieldKineticResist>0.6</ShieldKineticResist>

@@ -26,7 +26,7 @@
   <XSize>1</XSize>
   <YSize>2</YSize>
   <ModuleType>MainGun</ModuleType>
-  <Name>Remnant Dark Matter Cannon (1x2)</Name>
+  <Name>Rem Dark Matter Cannon (1x2)</Name>
   <Restrictions>IO</Restrictions>
   <Description>Remnant Dark Matter Cannon (1x2)</Description>
   <UID>Rem_DarkMatterCannon_1x2</UID> 
@@ -35,8 +35,8 @@
   <IconTexturePath>Modules/DarkMatterCannon_1x2</IconTexturePath>
 
 
-  <NameIndex>42166</NameIndex>
-  <DescriptionIndex>42167</DescriptionIndex>
+  <NameIndex>43166</NameIndex>
+  <DescriptionIndex>43167</DescriptionIndex>
 
 
   <!-- Mass and Health -->

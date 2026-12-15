@@ -9,7 +9,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Draugar Plasma Thrower</Name>
+  <Name>Drg Plasma Thrower</Name>
   <Restrictions>O</Restrictions>
   <UID>Drg_PlasmaThrower</UID>
   <IconTexturePath>Modules/Plasma_Thrower_Green</IconTexturePath>
@@ -21,8 +21,8 @@
   
   <PowerDraw>10</PowerDraw>
 
-  <NameIndex>42090</NameIndex>
-  <DescriptionIndex>42091</DescriptionIndex>
+  <NameIndex>43090</NameIndex>
+  <DescriptionIndex>43091</DescriptionIndex>
 
 
   <!-- for shield items -->

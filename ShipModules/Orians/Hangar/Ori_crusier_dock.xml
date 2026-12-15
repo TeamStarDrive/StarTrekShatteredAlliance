@@ -14,7 +14,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Orion Cruiser Dock</Name>
+  <Name>Ori Cruiser Dock</Name>
   <IconTexturePath>Modules/cruiser_dock</IconTexturePath>
   <Mass>4000</Mass>
   <HealthMax>19000</HealthMax>
@@ -24,7 +24,7 @@
   <PowerDraw>200</PowerDraw>
 
 
-  <NameIndex>64352</NameIndex>
+  <NameIndex>43398</NameIndex>
   <DescriptionIndex>64353</DescriptionIndex>
 
 

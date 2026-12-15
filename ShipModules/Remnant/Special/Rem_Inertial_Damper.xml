@@ -13,7 +13,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Special</ModuleType>
-  <Name>Remnant Inertial Damper</Name>
+  <Name>Rem Inertial Damper</Name>
   <Restrictions>I</Restrictions>
   <UID>Rem_Inertial_Damper</UID>
   <IconTexturePath>Modules/Inertial_Dampener</IconTexturePath>
@@ -26,8 +26,8 @@
   
   <PowerDraw>370</PowerDraw>
 
-  <NameIndex>42194</NameIndex>
-  <DescriptionIndex>42195</DescriptionIndex>
+  <NameIndex>43194</NameIndex>
+  <DescriptionIndex>43195</DescriptionIndex>
 
 
   <!-- for shield items -->

@@ -12,7 +12,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Orion Adv Small Fuel Cell</Name>
+  <Name>Ori Small Advanced Power Cell</Name>
   <IconTexturePath>Modules/Small_AdvancedCell</IconTexturePath>
   <Mass>1</Mass>
   <HealthMax>520</HealthMax>
@@ -23,7 +23,7 @@
   <PowerDraw>0</PowerDraw>
 
 
-  <NameIndex>64202</NameIndex>
+  <NameIndex>43394</NameIndex>
   <DescriptionIndex>64203</DescriptionIndex>
 
   <!-- for shield items -->

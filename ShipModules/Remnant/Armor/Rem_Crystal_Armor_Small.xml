@@ -22,7 +22,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>Armor</ModuleType>
-  <Name>Remnant Crystal Armor Small</Name>
+  <Name>Rem Crystal Armor Small</Name>
   <Restrictions>O</Restrictions>
   <UID>Rem_Crystal_Armor_Small</UID> 
   <Version>2</Version>
@@ -31,8 +31,8 @@
   <IconTexturePath>Modules/Crystal Armor Small</IconTexturePath>
 
 
-  <NameIndex>42130</NameIndex>
-  <DescriptionIndex>42131</DescriptionIndex>
+  <NameIndex>43130</NameIndex>
+  <DescriptionIndex>43131</DescriptionIndex>
 
 
   <!-- Mass and Health -->

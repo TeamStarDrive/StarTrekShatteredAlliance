@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <EmpireData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <Faction>1</Faction>
   <IsPirateFaction>true</IsPirateFaction>
@@ -9,6 +9,24 @@
   <DiplomacyDialogPath>Human</DiplomacyDialogPath>
   
   <StartingShip>Orion Syndicat frigate mk1</StartingShip>
+  <!-- SHIPS THIS RACE NEEDS (the game picks by level: Basic early, Improved mid, Advanced late). 5 roles x 3 levels + 1 flagship = 16 ships:
+       PirateSlaverBasic       = Orion Syndicat frigate mk1
+       PirateSlaverImproved    = Orion Syndicat frigate mk2
+       PirateSlaverAdvanced    = Orion Syndicat frigate mk3
+       PirateFighterBasic      = orian fighter mk1
+       PirateFighterImproved   = orian fighter mk2
+       PirateFighterAdvanced   = orian fighter mk3
+       PirateFrigateBasic      = orian crusier mk 1
+       PirateFrigateImproved   = orian crusier mk 2
+       PirateFrigateAdvanced   = orian crusier mk 3
+       PirateBaseBasic         = ORIAN SYNDICATE BASE MK1
+       PirateBaseImproved      = ORIAN SYNDICATE BASE MK2
+       PirateBaseAdvanced      = ORIAN SYNDICATE BASE MK3
+       PirateStationBasic      = ORIAN SYNDICATE PLATFORM MK1
+       PirateStationImproved   = ORIAN SYNDICATE PLATFORM MK2
+       PirateStationAdvanced   = ORIAN SYNDICATE PLATFORM MK3
+       PirateFlagShip          = Orion Syndicate Warcruiser mk3
+  -->
   <PirateSlaverBasic>Orion Syndicat frigate mk1</PirateSlaverBasic>
   <PirateSlaverImproved>Orion Syndicat frigate mk2</PirateSlaverImproved>
   <PirateSlaverAdvanced>Orion Syndicat frigate mk3</PirateSlaverAdvanced>
@@ -17,14 +35,14 @@
   <PirateFighterAdvanced>orian fighter mk3</PirateFighterAdvanced>
   <PirateFrigateBasic>orian crusier mk 1</PirateFrigateBasic>
   <PirateFrigateImproved>orian crusier mk 2</PirateFrigateImproved>
-  <PirateFrigateAdvanced>orian crusier mk 2</PirateFrigateAdvanced>
+  <PirateFrigateAdvanced>orian crusier mk 3</PirateFrigateAdvanced>
   <PirateBaseBasic>ORIAN SYNDICATE BASE MK1</PirateBaseBasic>
   <PirateBaseImproved>ORIAN SYNDICATE BASE MK2</PirateBaseImproved>
   <PirateBaseAdvanced>ORIAN SYNDICATE BASE MK3</PirateBaseAdvanced>
-  <PirateStationBasic>ORIAN SYNDICATE BASE MK1</PirateStationBasic>
-  <PirateStationImproved>ORIAN SYNDICATE BASE MK2</PirateStationImproved>
-  <PirateStationAdvanced>ORIAN SYNDICATE BASE MK3</PirateStationAdvanced>
-  <PirateFlagShip>Orion Syndicate Warcruiser mk1</PirateFlagShip>
+  <PirateStationBasic>ORIAN SYNDICATE PLATFORM MK1</PirateStationBasic>
+  <PirateStationImproved>ORIAN SYNDICATE PLATFORM MK2</PirateStationImproved>
+  <PirateStationAdvanced>ORIAN SYNDICATE PLATFORM MK3</PirateStationAdvanced>
+  <PirateFlagShip>Orion Syndicate Warcruiser mk3</PirateFlagShip>
 
   <Traits>
     <Name>Orion Syndicate</Name>
@@ -34,8 +52,8 @@
     <HomeSystemName>Sol</HomeSystemName>
     <HomeworldName>Earth</HomeworldName>
     <FlagIndex>7</FlagIndex>
-    <R>250</R>
-    <G>240</G>
-    <B>150</B>
+    <R>60</R>
+    <G>200</G>
+    <B>110</B>
   </Traits>
 </EmpireData>

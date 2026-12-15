@@ -39,7 +39,8 @@
   <LoopAnimation>1</LoopAnimation>
   
   <!-- Projectile Information -->
-  <DamageAmount>7500</DamageAmount>
+  <DamageAmount>22500</DamageAmount>
+  <ShieldPenChance>20</ShieldPenChance>
   <ProjectileSpeed>3200</ProjectileSpeed>
   <Light>Orange</Light>
   <Scale>1.0</Scale>

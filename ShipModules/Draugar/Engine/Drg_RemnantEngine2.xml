@@ -26,7 +26,7 @@
   <ModuleType>Engine</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Draugar Medium Engine (2)</Name>
+  <Name>Drg Medium Engine (2)</Name>
   <Restrictions>E</Restrictions>
   <UID>Drg_RemnantEngine2</UID> 
   <Version>2</Version>
@@ -43,8 +43,8 @@
   <PowerDrawAtWarp>-35</PowerDrawAtWarp>
   <SensorRange>80000</SensorRange>
 
-  <NameIndex>42056</NameIndex>
-  <DescriptionIndex>42057</DescriptionIndex>
+  <NameIndex>43056</NameIndex>
+  <DescriptionIndex>43057</DescriptionIndex>
 
 
   <!-- for shield items -->

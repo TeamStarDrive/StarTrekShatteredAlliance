@@ -10,13 +10,13 @@
   <XSize>2</XSize>
   <YSize>3</YSize>
   <ModuleType>MainGun</ModuleType>
-  <Name>Remnant Heavy Siphon Beam</Name>
+  <Name>Rem Heavy Siphon Beam</Name>
   <Restrictions>O</Restrictions>
 
   <IconTexturePath>Modules/SiphonBeam2x3</IconTexturePath>3
 
 
-  <NameIndex>64970</NameIndex>
+  <NameIndex>43471</NameIndex>
   <DescriptionIndex>64971</DescriptionIndex>
 
 

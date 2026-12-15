@@ -7,7 +7,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Orion Flak Cannon</Name>
+  <Name>Ori Flak AA Cannon</Name>
   <Restrictions>O</Restrictions>
   <UID>Ori_FlakAA_Cannon</UID> 
   <Version>2</Version>
@@ -24,7 +24,7 @@
   <PowerDraw>9</PowerDraw>
 
 
-  <NameIndex>64272</NameIndex>
+  <NameIndex>43443</NameIndex>
   <DescriptionIndex>64273</DescriptionIndex>
 
 

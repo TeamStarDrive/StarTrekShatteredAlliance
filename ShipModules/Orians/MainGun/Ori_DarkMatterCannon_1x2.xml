@@ -26,7 +26,7 @@
   <XSize>1</XSize>
   <YSize>2</YSize>
   <ModuleType>MainGun</ModuleType>
-  <Name>Orion Dark Matter Cannon (1x2)</Name>
+  <Name>Ori Light Dark Matter Cannon</Name>
   <Restrictions>IO</Restrictions>
   <UID>Ori_DarkMatterCannon_1x2</UID> 
   <Version>2</Version>
@@ -34,7 +34,7 @@
   <IconTexturePath>Modules/DarkMatterCannon_1x2</IconTexturePath>
 
 
-  <NameIndex>64252</NameIndex>
+  <NameIndex>43399</NameIndex>
   <DescriptionIndex>64253</DescriptionIndex>
 
 

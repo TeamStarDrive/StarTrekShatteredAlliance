@@ -9,7 +9,7 @@
   <ModuleType>Sensors</ModuleType>
   <XSize>2</XSize>
   <YSize>1</YSize>
-  <Name>Remnant Sensor Array (1x2)</Name>
+  <Name>Rem Small Sensor</Name>
   <Restrictions>IO</Restrictions>
   <UID>Rem_Sensor1x2</UID> 
   <Version>2</Version>
@@ -24,7 +24,7 @@
 
   <SensorRange>70000</SensorRange>
 
-  <NameIndex>64966</NameIndex>
+  <NameIndex>43478</NameIndex>
   <DescriptionIndex>64967</DescriptionIndex>
 
   <TargetTracking>4</TargetTracking>

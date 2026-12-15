@@ -28,7 +28,7 @@
   <Version>2</Version>
 
   <Restrictions>O</Restrictions>
-  <Name>Draugar Assault Shuttle Bay</Name>
+  <Name>Drg Assault Shuttle Bay</Name>
   <IconTexturePath>Modules/AssaultShuttleBay</IconTexturePath>
   <Mass>80</Mass>
   <HealthMax>6900</HealthMax>
@@ -39,8 +39,8 @@
   <PowerDraw>10</PowerDraw>
 
 
-  <NameIndex>42066</NameIndex>
-  <DescriptionIndex>42067</DescriptionIndex>
+  <NameIndex>43066</NameIndex>
+  <DescriptionIndex>43067</DescriptionIndex>
 
 
   <!-- for Hangar items -->

@@ -12,7 +12,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Troop</ModuleType>
-  <Name>Draug Marine Barracks (Small)</Name>
+  <Name>Drg Small Marine Barracks</Name>
   <Restrictions>I</Restrictions>
   <UID>Drg_MarineBarracks2x2</UID> 
   <Version>2</Version>
@@ -29,7 +29,7 @@
   <PowerDraw>0</PowerDraw>
 
 
-  <NameIndex>64678</NameIndex>
+  <NameIndex>43354</NameIndex>
   <DescriptionIndex>64679</DescriptionIndex>
 
 

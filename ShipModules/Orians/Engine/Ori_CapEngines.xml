@@ -5,7 +5,7 @@
   
   <!-- common traits shared by all ship modules -->
   <ModuleType>Engine</ModuleType>
-  <Name>Orion Capital Engine</Name>
+  <Name>Ori Capital Engine</Name>
   <XSize>3</XSize>
   <YSize>3</YSize>
   <Restrictions>E</Restrictions>
@@ -24,7 +24,7 @@
   <PowerDraw>75</PowerDraw>
     <PowerDrawAtWarp>-75</PowerDrawAtWarp>
 
-  <NameIndex>64224</NameIndex>
+  <NameIndex>43386</NameIndex>
   <DescriptionIndex>64225</DescriptionIndex>
 
   <!-- for shield items -->

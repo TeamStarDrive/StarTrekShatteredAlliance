@@ -10,7 +10,7 @@
   <XSize>1</XSize>
   <YSize>3</YSize>
   <ModuleType>MainGun</ModuleType>
-  <Name>Corsair Ion Cannon</Name>
+  <Name>Cors Ion Cannon</Name>
   <Restrictions>O</Restrictions>
   <UID>Cors_IonCannon1x3</UID> 
   <Version>2</Version>
@@ -18,7 +18,7 @@
   <IconTexturePath>Modules/IonCannon1x3</IconTexturePath>3
 
 
-  <NameIndex>64482</NameIndex>
+  <NameIndex>43274</NameIndex>
   <DescriptionIndex>64483</DescriptionIndex>
 
 

@@ -9,7 +9,7 @@
   <XSize>1</XSize>
   <YSize>3</YSize>
   <ModuleType>MissileLauncher</ModuleType>
-  <Name>Orion Missile Launcher</Name>
+  <Name>Ori Missile Launcher</Name>
   <Restrictions>O</Restrictions>
   <UID>Ori_MissileLauncher1x3</UID> 
   <Version>2</Version>
@@ -17,7 +17,7 @@
   <IconTexturePath>Modules/Missile1x3</IconTexturePath>
 
 
-  <NameIndex>64286</NameIndex>
+  <NameIndex>43406</NameIndex>
   <DescriptionIndex>64287</DescriptionIndex>
 
 

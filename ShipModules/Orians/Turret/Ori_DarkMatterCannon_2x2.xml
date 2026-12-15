@@ -24,7 +24,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Orion Dark Matter Cannon (2x2)</Name>
+  <Name>Ori Dark Matter turret</Name>
   <Restrictions>O</Restrictions>
   <UID>Ori_DarkMatterCannon_2x2</UID> 
   <Version>2</Version>
@@ -38,7 +38,7 @@
   <PowerDraw>100</PowerDraw>
 
 
-  <NameIndex>64254</NameIndex>
+  <NameIndex>43438</NameIndex>
   <DescriptionIndex>64255</DescriptionIndex>
   <RepairDifficulty>4</RepairDifficulty>
 

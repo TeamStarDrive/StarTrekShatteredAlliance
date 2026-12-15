@@ -11,7 +11,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Command</ModuleType>
-  <Name>Orion Bridge</Name>
+  <Name>Ori Bridge</Name>
   <Restrictions>I</Restrictions>
   <UID>Ori_Bridge</UID> 
   <Version>2</Version>
@@ -31,7 +31,7 @@
   
   <TargetTracking>6</TargetTracking>
 
-  <NameIndex>64220</NameIndex>
+  <NameIndex>43383</NameIndex>
   <DescriptionIndex>64221</DescriptionIndex>
 
   <MechanicalBoardingDefense>30</MechanicalBoardingDefense>

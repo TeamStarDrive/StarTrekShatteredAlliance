@@ -11,13 +11,13 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Turret</ModuleType>
-  <Name>Corsair Tractor Beam Turret</Name>
+  <Name>Cors Tractor Beam Turret</Name>
   <Restrictions>O</Restrictions>
 
   <IconTexturePath>Modules/tractorbeamturret_2x2</IconTexturePath>3
 
 
-  <NameIndex>64574</NameIndex>
+  <NameIndex>43318</NameIndex>
   <DescriptionIndex>64575</DescriptionIndex>
 
 

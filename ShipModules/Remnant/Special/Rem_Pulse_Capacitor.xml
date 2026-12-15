@@ -10,7 +10,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Special</ModuleType>
-  <Name>Remnant Pulse Capacitor</Name>
+  <Name>Rem Pulse Capacitor</Name>
   <Restrictions>I</Restrictions>
   <UID>Rem_Pulse_Capacitor</UID> 
   <Version>2</Version>
@@ -24,8 +24,8 @@
   
   <PowerDraw>1</PowerDraw>
 
-  <NameIndex>42196</NameIndex>
-  <DescriptionIndex>42197</DescriptionIndex>
+  <NameIndex>43196</NameIndex>
+  <DescriptionIndex>43197</DescriptionIndex>
 
 
 

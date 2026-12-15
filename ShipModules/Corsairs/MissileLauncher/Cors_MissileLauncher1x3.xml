@@ -9,7 +9,7 @@
   <XSize>1</XSize>
   <YSize>3</YSize>
   <ModuleType>MissileLauncher</ModuleType>
-  <Name>Corsair Missile Launcher</Name>
+  <Name>Cors Missile Launcher</Name>
   <Restrictions>O</Restrictions>
   <UID>Cors_MissileLauncher1x3</UID> 
   <Version>2</Version>
@@ -17,7 +17,7 @@
   <IconTexturePath>Modules/Missile1x3</IconTexturePath>
 
 
-  <NameIndex>64514</NameIndex>
+  <NameIndex>43280</NameIndex>
   <DescriptionIndex>64515</DescriptionIndex>
 
 

@@ -13,7 +13,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Orion Advanced Canopy Shield</Name>
+  <Name>Ori Advanced Canopy Shield</Name>
   <IconTexturePath>Modules/advanced_CanopyShields</IconTexturePath>
   <Mass>250</Mass>
   <HealthMax>99696</HealthMax>
@@ -23,7 +23,7 @@
   
   <PowerDraw>1400</PowerDraw>
 
-  <NameIndex>64346</NameIndex>
+  <NameIndex>43423</NameIndex>
   <DescriptionIndex>64347</DescriptionIndex>
 
   <!-- for shield items -->
@@ -34,6 +34,7 @@
   <ShieldRechargeCombatRate>1200</ShieldRechargeCombatRate>
   <ShieldEnergyResist>0.54</ShieldEnergyResist>
   <ShieldBeamResist>0.55</ShieldBeamResist>
-  <ShieldKineticResist>-0.57</ShieldKineticResist>
+  <ShieldExplosiveResist>0.55</ShieldExplosiveResist>
+  <ShieldKineticResist>0.4</ShieldKineticResist>
   <Deflection>240</Deflection>
 </ShipModule>

@@ -10,7 +10,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>Armor</ModuleType>
-  <Name>Orion Internal Bulkhead</Name>
+  <Name>Ori Internal Bulkhead</Name>
   <Restrictions>I</Restrictions>
   <UID>Ori_Internal_Bulkhead</UID> 
   <Version>2</Version>
@@ -19,7 +19,7 @@
   <IconTexturePath>Modules/Bulkhead_1x1</IconTexturePath>
 
 
-  <NameIndex>64276</NameIndex>
+  <NameIndex>43378</NameIndex>
   <DescriptionIndex>64277</DescriptionIndex>
 
 

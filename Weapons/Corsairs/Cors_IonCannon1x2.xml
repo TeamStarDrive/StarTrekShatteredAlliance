@@ -36,7 +36,7 @@
 
   <PowerDamage>15</PowerDamage>
   <SiphonDamage>4</SiphonDamage>
-  <DamageAmount>3</DamageAmount>
+  <DamageAmount>6</DamageAmount>
   <BeamThickness>25</BeamThickness>
   <BeamPowerCostPerSecond>60</BeamPowerCostPerSecond>
 

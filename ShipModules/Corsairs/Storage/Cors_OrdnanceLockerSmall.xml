@@ -4,7 +4,7 @@
   <Cost>1</Cost>
   <!-- common traits shared by all ship modules -->
   <ModuleType>Storage</ModuleType>
-  <Name>Corsair Small Ordnance</Name>
+  <Name>Cors Small Ordnance</Name>
   <Restrictions>IO</Restrictions>
   <UID>Cors_OrdnanceLockerSmall</UID>
   <Version>2</Version>
@@ -18,7 +18,7 @@
   
   <PowerDraw>0</PowerDraw>
 
-  <NameIndex>64522</NameIndex>
+  <NameIndex>43299</NameIndex>
   <DescriptionIndex>64523</DescriptionIndex>
 
 

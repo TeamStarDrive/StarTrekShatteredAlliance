@@ -19,14 +19,14 @@
     <XSize>2</XSize>
     <YSize>2</YSize>
     <ModuleType>Armor</ModuleType>
-    <Name>Remnant Ablative Armour (Medium)</Name>
+    <Name>Rem Ablative Armour (Medium)</Name>
     <Restrictions>O</Restrictions>
     <UID>Rem_ablative_armor_Med</UID> 
   <Version>2</Version>
 
     <TexturePath>Textures/transparent</TexturePath>
     <IconTexturePath>Modules/ablative_armor_Med</IconTexturePath>
-    <NameIndex>64990</NameIndex>
+    <NameIndex>43461</NameIndex>
     <DescriptionIndex>64991</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>31680</Mass>

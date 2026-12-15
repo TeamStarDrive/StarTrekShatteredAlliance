@@ -10,13 +10,13 @@
   <XSize>2</XSize>
   <YSize>3</YSize>
   <ModuleType>MainGun</ModuleType>
-  <Name>Remnant Thalaron Blaster</Name>
+  <Name>Rem Thalaron Blaster</Name>
   <Restrictions>O</Restrictions>
 
   <IconTexturePath>Modules/beamcannon_2x3</IconTexturePath>3
 
 
-  <NameIndex>64976</NameIndex>
+  <NameIndex>43472</NameIndex>
   <DescriptionIndex>64977</DescriptionIndex>
 
 

@@ -6,7 +6,7 @@
   <XSize>4</XSize>
   <YSize>4</YSize>
   <ModuleType>Storage</ModuleType>
-  <Name>Remnant Large Fabricators</Name>
+  <Name>Rem Large Fabricators</Name>
   <Restrictions>I</Restrictions>
   <UID>Rem_LargeFabricator</UID> 
   <Version>2</Version>
@@ -21,8 +21,8 @@
   <PowerDraw>400</PowerDraw>
   <PowerDrawAtWarp>-100</PowerDrawAtWarp>
 
-  <NameIndex>42200</NameIndex>
-  <DescriptionIndex>42201</DescriptionIndex>
+  <NameIndex>43200</NameIndex>
+  <DescriptionIndex>43201</DescriptionIndex>
 
 
   <OrdnanceAddedPerSecond>28</OrdnanceAddedPerSecond>

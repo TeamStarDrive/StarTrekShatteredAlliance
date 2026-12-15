@@ -4,7 +4,7 @@
   <Cost>1</Cost>
   <!-- common traits shared by all ship modules -->
   <ModuleType>Storage</ModuleType>
-  <Name>Draug Small Ordnance</Name>
+  <Name>Drg Small Ordnance</Name>
   <Restrictions>IO</Restrictions>
   <UID>Drg_OrdnanceLockerSmall</UID>
   <Version>2</Version>
@@ -18,7 +18,7 @@
   
   <PowerDraw>0</PowerDraw>
 
-  <NameIndex>64688</NameIndex>
+  <NameIndex>43353</NameIndex>
   <DescriptionIndex>64689</DescriptionIndex>
 
 

@@ -6,7 +6,7 @@
   <XSize>2</XSize>
   <YSize>5</YSize>
   <ModuleType>MissileLauncher</ModuleType>
-  <Name>Remnant Conventional Torpedo Tube</Name>
+  <Name>Rem Conventional Torpedo Tube</Name>
   <Restrictions>O</Restrictions>
   <UID>Rem_ConventionalTorpedo</UID> 
   <Version>2</Version>
@@ -27,7 +27,7 @@
   <ShieldRadius>0</ShieldRadius>
   <radius>0</radius>
 
-  <NameIndex>64846</NameIndex>
+  <NameIndex>43473</NameIndex>
   <DescriptionIndex>64847</DescriptionIndex>
 
   <!-- for PowerPlant Items -->

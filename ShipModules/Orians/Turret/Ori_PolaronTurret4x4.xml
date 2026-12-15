@@ -11,7 +11,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>4</XSize>
   <YSize>4</YSize>
-  <Name>Orion Massive Polaron Turret (4x4)</Name>
+  <Name>Ori Massive Polaron Turret (4x4)</Name>
   <Restrictions>O</Restrictions>
   <UID>Ori_PolaronTurret4x4</UID> 
   <Version>2</Version>
@@ -19,8 +19,8 @@
   <IconTexturePath>Modules/PolaronTurret4x4</IconTexturePath>
 
 
-  <NameIndex>42118</NameIndex>
-  <DescriptionIndex>42119</DescriptionIndex>
+  <NameIndex>43118</NameIndex>
+  <DescriptionIndex>43119</DescriptionIndex>
   <RepairDifficulty>4.5</RepairDifficulty>
 
 

@@ -29,10 +29,11 @@
     <Outcome>
       <Chance>15</Chance>
       <TitleText>A Fading Echo</TitleText>
-      <DescriptionText>The debris was only an echo, a ghost image of the wreck cast by the vortex. Our team found nothing to touch. Chroniton readings are still climbing, which means the vortex is still open somewhere. Another echo should resolve shortly. Keep monitoring.</DescriptionText>
-      <ReplaceWith>Temporal Debris Field</ReplaceWith>
+      <DescriptionText>The debris was only an echo, a ghost image of the wreck cast by the vortex. Our team found nothing to touch. But the echo held long enough for our sensors to map the real wreck beneath it: a Starfury from an Earth Alliance carrier unknown to the Federation. Above the site the vortex has left a scar on local space.</DescriptionText>
+      <UnlockTech>legendery tech</UnlockTech>
+      <ReplaceWith>Chronal Rift Scar</ReplaceWith>
       <Image>Encounters/3.png</Image>
-      <ConfirmText>Keep monitoring</ConfirmText>
+      <ConfirmText>Log it for Temporal Investigations</ConfirmText>
     </Outcome>
   </PotentialOutcomes>
 </ExplorationEvent>

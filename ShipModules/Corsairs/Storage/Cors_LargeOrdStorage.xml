@@ -6,7 +6,7 @@
   <XSize>4</XSize>
   <YSize>4</YSize>
   <ModuleType>Storage</ModuleType>
-  <Name>Corsair Large Ordnance Storage</Name>
+  <Name>Cors Large Ordnance Storage</Name>
   <Restrictions>IO</Restrictions>
   <UID>Cors_LargeOrdStorage</UID> 
   <Version>2</Version>
@@ -20,7 +20,7 @@
   <PowerDraw>0</PowerDraw>
 
 
-  <NameIndex>64488</NameIndex>
+  <NameIndex>43297</NameIndex>
   <DescriptionIndex>64489</DescriptionIndex>
 
 

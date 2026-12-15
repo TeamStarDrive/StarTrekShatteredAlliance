@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <EmpireData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <Faction>1</Faction>
   <IsPirateFaction>true</IsPirateFaction>
@@ -9,6 +9,24 @@
   <DiplomacyDialogPath>Human</DiplomacyDialogPath>
   
   <StartingShip>Corsair-Fighter</StartingShip>
+  <!-- SHIPS THIS RACE NEEDS (the game picks by level: Basic early, Improved mid, Advanced late). 5 roles x 3 levels + 1 flagship = 16 ships:
+       PirateSlaverBasic       = Corsair-Slaver
+       PirateSlaverImproved    = Corsair-Slaver-Mk2
+       PirateSlaverAdvanced    = Corsair-Slaver-Mk3
+       PirateFighterBasic      = Corsair-Fighter
+       PirateFighterImproved   = Corsair-Fighter-Mk2
+       PirateFighterAdvanced   = Corsair-Fighter-Mk3
+       PirateFrigateBasic      = Corsair
+       PirateFrigateImproved   = Corsair-Mk2
+       PirateFrigateAdvanced   = Corsair-Mk3
+       PirateBaseBasic         = Corsair Asteroid Base
+       PirateBaseImproved      = Corsair Asteroid Base-Mk2
+       PirateBaseAdvanced      = Corsair Asteroid Base-Mk3
+       PirateStationBasic      = Corsair Station
+       PirateStationImproved   = Corsair Station-Mk2
+       PirateStationAdvanced   = Corsair Station-Mk3
+       PirateFlagShip          = Corsair Flagship
+  -->
   <PirateSlaverBasic>Corsair-Slaver</PirateSlaverBasic>
   <PirateSlaverImproved>Corsair-Slaver-Mk2</PirateSlaverImproved>
   <PirateSlaverAdvanced>Corsair-Slaver-Mk3</PirateSlaverAdvanced>
@@ -33,8 +51,8 @@
     <HomeSystemName>Sol</HomeSystemName>
     <HomeworldName>Earth</HomeworldName>
     <FlagIndex>64</FlagIndex>
-    <R>255</R>
-    <G>150</G>
-    <B>150</B>
+    <R>247</R>
+    <G>148</G>
+    <B>29</B>
   </Traits>
 </EmpireData>

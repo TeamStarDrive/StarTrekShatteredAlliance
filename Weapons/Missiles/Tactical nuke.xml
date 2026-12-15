@@ -25,13 +25,13 @@
 <UID>Tactical nuke</UID>
 
   <HitPoints>725</HitPoints>
-  <FireDelay>20</FireDelay>
+  <FireDelay>14.65</FireDelay>
   <Range>17500</Range>
   <PowerRequiredToFire>0</PowerRequiredToFire>
   <OrdinanceRequiredToFire>300</OrdinanceRequiredToFire>
   <DelayedIgnition>1.5</DelayedIgnition>
 <!-- Projectile stats -->
-  <DamageAmount>195000</DamageAmount>
+  <DamageAmount>60000</DamageAmount>
   <EMPDamage>16000</EMPDamage>
   <ProjectileSpeed>1750</ProjectileSpeed>
   <ExplosionRadius>196</ExplosionRadius> <!-- This projectile explodes -->

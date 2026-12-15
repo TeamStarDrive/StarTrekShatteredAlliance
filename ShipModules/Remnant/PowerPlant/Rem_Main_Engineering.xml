@@ -10,15 +10,15 @@
   <XSize>4</XSize>
   <YSize>4</YSize>
   <ModuleType>PowerPlant</ModuleType>
-  <Name>Remnant Main Engineering</Name>
+  <Name>Rem Main Engineering</Name>
   <Restrictions>I</Restrictions>
   <UID>Rem_Main_Engineering</UID> 
   <Version>2</Version>
 
   <IconTexturePath>Modules/engineering_4x4</IconTexturePath>
 
-  <NameIndex>42180</NameIndex>
-  <DescriptionIndex>42181</DescriptionIndex>
+  <NameIndex>43180</NameIndex>
+  <DescriptionIndex>43181</DescriptionIndex>
 
   <Mass>200</Mass>
   <HealthMax>7060</HealthMax>

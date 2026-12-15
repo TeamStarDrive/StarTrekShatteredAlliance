@@ -2,7 +2,7 @@
 <Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <Tag_Kinetic>false</Tag_Kinetic>
   <Tag_Energy>true</Tag_Energy>
-  <Tag_Guided>false</Tag_Guided>
+  <Tag_Guided>true</Tag_Guided>
   <Tag_Missile>false</Tag_Missile>
   <Tag_Plasma>false</Tag_Plasma>
   <Tag_Beam>false</Tag_Beam>
@@ -21,7 +21,7 @@
   <PlaySoundOncePerSalvo>true</PlaySoundOncePerSalvo>
   <!-- Projectile Information -->
   <PowerDamage>179</PowerDamage>
-  <DamageAmount>735</DamageAmount>
+  <DamageAmount>653.3</DamageAmount>
   <ProjectileSpeed>2000</ProjectileSpeed>
   <ShieldPenChance>10</ShieldPenChance>
   <TroopDamageChance>7</TroopDamageChance>
@@ -32,7 +32,7 @@
   <Light>Blue</Light>
   <ProjectileTexturePath>blank</ProjectileTexturePath>
   <ModelPath>projLong</ModelPath>
-  <SalvoCount>4</SalvoCount>
+  <SalvoCount>9</SalvoCount>
   <SalvoTimer>0.6</SalvoTimer>
 
   <OffPowerMod>2</OffPowerMod>
@@ -45,4 +45,8 @@
   <WeaponTrailEffect>BubbleProj</WeaponTrailEffect>
   <MuzzleFlash>EcannonMuzzle</MuzzleFlash>
 
+  <ExcludesFighters>true</ExcludesFighters>
+  <ExcludesCorvettes>true</ExcludesCorvettes>
+  <FireCone>8</FireCone>
+  <RotationRadsPerSecond>4</RotationRadsPerSecond>
 </Weapon>

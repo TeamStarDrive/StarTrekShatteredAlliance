@@ -6,7 +6,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Storage</ModuleType>
-  <Name>Corsair Ordnance Storage</Name>
+  <Name>Cors Ordnance Storage</Name>
   <Restrictions>IO</Restrictions>
   <UID>Cors_OrdnanceLocker</UID>
   <Version>2</Version>
@@ -21,7 +21,7 @@
   <PowerDraw>0</PowerDraw>
 
 
-  <NameIndex>64520</NameIndex>
+  <NameIndex>43298</NameIndex>
   <DescriptionIndex>64521</DescriptionIndex>
 
 

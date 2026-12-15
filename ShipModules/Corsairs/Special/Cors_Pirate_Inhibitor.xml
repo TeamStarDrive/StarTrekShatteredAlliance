@@ -15,11 +15,11 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Special</ModuleType>
-  <Name>Corsair Warp Inhibitor</Name>
+  <Name>Cors Pirate Inhibitor</Name>
   <Restrictions>I</Restrictions>
 
   <IconTexturePath>Modules/Inhibitor_5x5</IconTexturePath>3
-  <NameIndex>64532</NameIndex>
+  <NameIndex>43294</NameIndex>
   <DescriptionIndex>64533</DescriptionIndex>
   <!-- Mass and Health -->
   <Mass>20</Mass>

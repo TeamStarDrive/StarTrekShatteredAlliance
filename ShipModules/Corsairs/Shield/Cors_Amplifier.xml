@@ -22,13 +22,13 @@
     <XSize>1</XSize>
     <YSize>1</YSize>
     <ModuleType>Shield</ModuleType>
-    <Name>Corsair Shield Amplifier</Name>
+    <Name>Cors Shield Amplifier</Name>
     <UID>Cors_Amplifier</UID> 
   <Version>2</Version>
 
     <IconTexturePath>Modules/Amplifier</IconTexturePath>
-    <NameIndex>42032</NameIndex>
-    <DescriptionIndex>42033</DescriptionIndex>
+    <NameIndex>43032</NameIndex>
+    <DescriptionIndex>43033</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>2</Mass>
     <HealthMax>1600</HealthMax>

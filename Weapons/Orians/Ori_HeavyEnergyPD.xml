@@ -22,7 +22,7 @@
   <!--<FireCueName>heavylaser1</FireCueName>-->
   <FireCueName>energy_light_1</FireCueName>
   <!-- Projectile Information -->
-  <DamageAmount>15</DamageAmount>
+  <DamageAmount>30</DamageAmount>
   <ProjectileSpeed>2000</ProjectileSpeed>
   <ProjectileRadius>48</ProjectileRadius>  
   

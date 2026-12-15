@@ -9,12 +9,12 @@
     <XSize>2</XSize>
     <YSize>1</YSize>
     <ModuleType>Shield</ModuleType>
-    <Name>Orion Advanced Fighter Shield Amplifier</Name>
+    <Name>Ori Advanced Fighter Shield Amplifier</Name>
     <UID>Ori_advanced_fighter_sheald_Amplifier</UID> 
   <Version>2</Version>
 
     <IconTexturePath>Modules/advanced_fighter_sheald_Amplifier</IconTexturePath>
-    <NameIndex>64350</NameIndex>
+    <NameIndex>43425</NameIndex>
     <DescriptionIndex>64351</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>8</Mass>

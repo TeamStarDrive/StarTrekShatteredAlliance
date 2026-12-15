@@ -22,7 +22,7 @@
   
   <!-- common traits shared by all ship modules -->
   <ModuleType>Engine</ModuleType>
-  <Name>Remnant Capital Engine</Name>
+  <Name>Rem Capital Engine</Name>
   <XSize>3</XSize>
   <YSize>3</YSize>
   <Restrictions>E</Restrictions>
@@ -40,8 +40,8 @@
     <PowerDrawAtWarp>-75</PowerDrawAtWarp>
 
 
-  <NameIndex>42148</NameIndex>
-  <DescriptionIndex>42149</DescriptionIndex>
+  <NameIndex>43148</NameIndex>
+  <DescriptionIndex>43149</DescriptionIndex>
 
   <!-- for shield items -->
   

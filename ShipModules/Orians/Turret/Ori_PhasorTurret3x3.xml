@@ -19,13 +19,13 @@
   <XSize>3</XSize>
   <YSize>3</YSize>
   <ModuleType>Turret</ModuleType>
-  <Name>Orion Heavy Phasor Array (3x3)</Name>
+  <Name>Ori Heavy Phasor Array</Name>
   <Restrictions>O</Restrictions>
 
   <IconTexturePath>Modules/Phasor3x3</IconTexturePath>
 
 
-  <NameIndex>64296</NameIndex>
+  <NameIndex>43444</NameIndex>
   <DescriptionIndex>64297</DescriptionIndex>
   <RepairDifficulty>4</RepairDifficulty>
 

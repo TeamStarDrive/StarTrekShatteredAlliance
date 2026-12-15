@@ -28,7 +28,7 @@
 
 
   <!-- Projectile Information -->
-  <DamageAmount>350</DamageAmount>
+  <DamageAmount>700</DamageAmount>
   <ProjectileSpeed>1900</ProjectileSpeed>
   
   <Light>Red</Light>

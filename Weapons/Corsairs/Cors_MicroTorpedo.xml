@@ -32,7 +32,7 @@
   <ExcludesFighters>true</ExcludesFighters>  
 
   <!-- Projectile Information -->
-  <DamageAmount>2300</DamageAmount>
+  <DamageAmount>4600</DamageAmount>
   <RotationRadsPerSecond>0.8</RotationRadsPerSecond>
   <ProjectileSpeed>1300</ProjectileSpeed>
   <ExplosionRadius>48</ExplosionRadius> <!-- This Projectile Explodes -->

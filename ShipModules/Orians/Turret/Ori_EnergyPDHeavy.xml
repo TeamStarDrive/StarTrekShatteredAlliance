@@ -12,7 +12,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Turret</ModuleType>
-  <Name>Orion Heavy Point-Defence Turret</Name>
+  <Name>Ori Heavy Energy Point Defense</Name>
   <Restrictions>O</Restrictions>
   <UID>Ori_EnergyPDHeavy</UID> 
   <Version>2</Version>
@@ -22,7 +22,7 @@
   <IconTexturePath>Modules/EnergyPD2x2</IconTexturePath>
 
 
-  <NameIndex>64262</NameIndex>
+  <NameIndex>43441</NameIndex>
   <DescriptionIndex>64263</DescriptionIndex>
 
 

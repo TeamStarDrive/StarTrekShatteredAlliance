@@ -17,7 +17,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Draugar Armoured Magnetic Turret</Name>
+  <Name>Drg Armoured Magnetic Turret</Name>
   <Restrictions>O</Restrictions>
   <UID>Drg_ArmoredTurret</UID> 
   <Version>2</Version>
@@ -30,8 +30,8 @@
   
   <PowerDraw>6</PowerDraw>
 
-  <NameIndex>42088</NameIndex>
-  <DescriptionIndex>42089</DescriptionIndex>
+  <NameIndex>43088</NameIndex>
+  <DescriptionIndex>43089</DescriptionIndex>
 
 
   <!-- for shield items -->

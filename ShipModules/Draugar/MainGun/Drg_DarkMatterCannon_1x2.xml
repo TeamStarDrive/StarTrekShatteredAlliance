@@ -26,7 +26,7 @@
   <XSize>1</XSize>
   <YSize>2</YSize>
   <ModuleType>MainGun</ModuleType>
-  <Name>Draug Dark Matter Cannon (1x2)</Name>
+  <Name>Drg Light Dark Matter Cannon</Name>
   <Restrictions>IO</Restrictions>
   <UID>Drg_DarkMatterCannon_1x2</UID> 
   <Version>2</Version>
@@ -34,7 +34,7 @@
   <IconTexturePath>Modules/DarkMatterCannon_1x2</IconTexturePath>
 
 
-  <NameIndex>64638</NameIndex>
+  <NameIndex>43334</NameIndex>
   <DescriptionIndex>64639</DescriptionIndex>
 
 

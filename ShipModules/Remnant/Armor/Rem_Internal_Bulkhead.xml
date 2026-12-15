@@ -10,7 +10,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>Armor</ModuleType>
-  <Name>Remnant Internal Bulkhead</Name>
+  <Name>Rem Internal Bulkhead</Name>
   <Restrictions>I</Restrictions>
   <UID>Rem_Internal_Bulkhead</UID> 
   <Version>2</Version>
@@ -19,7 +19,7 @@
   <IconTexturePath>Modules/Bulkhead_1x1</IconTexturePath>
 
 
-  <NameIndex>64882</NameIndex>
+  <NameIndex>43456</NameIndex>
   <DescriptionIndex>64883</DescriptionIndex>
 
 

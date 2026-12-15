@@ -48,7 +48,7 @@
   <ModelPath>projBall</ModelPath>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
-  <WeaponType>Energy Cannons</WeaponType>
+  <WeaponType>Spinal Cannons</WeaponType>
   <WeaponHitEffect></WeaponHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>
 

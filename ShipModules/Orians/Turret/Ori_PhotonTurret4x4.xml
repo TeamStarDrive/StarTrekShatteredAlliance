@@ -14,7 +14,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>4</XSize>
   <YSize>4</YSize>
-  <Name>Orion Twin Photon Cannons (4x4)</Name>
+  <Name>Ori Twin Photon Cannons (4x4)</Name>
   <Restrictions>O</Restrictions>
   <UID>Ori_PhotonTurret4x4</UID> 
   <Version>2</Version>
@@ -22,8 +22,8 @@
   <IconTexturePath>Modules/PhotonTurret4x4</IconTexturePath>
 
 
-  <NameIndex>42114</NameIndex>
-  <DescriptionIndex>42115</DescriptionIndex>
+  <NameIndex>43114</NameIndex>
+  <DescriptionIndex>43115</DescriptionIndex>
   <RepairDifficulty>3</RepairDifficulty>
 
 

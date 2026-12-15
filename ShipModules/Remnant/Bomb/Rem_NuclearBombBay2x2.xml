@@ -10,14 +10,14 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Bomb</ModuleType>
-  <Name>Remnant Tactical Nuclear Bomb Bay</Name>
+  <Name>Rem Tactical Nuclear Bomb Bay</Name>
   <Restrictions>O</Restrictions>
 
   <IconTexturePath>Modules/bombbay_2x2</IconTexturePath>
 
 
-  <NameIndex>42134</NameIndex>
-  <DescriptionIndex>42135</DescriptionIndex>
+  <NameIndex>43134</NameIndex>
+  <DescriptionIndex>43135</DescriptionIndex>
 
 
   <!-- Mass and Health -->

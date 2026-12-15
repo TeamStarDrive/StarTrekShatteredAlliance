@@ -12,7 +12,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Remnant Fighter Bay</Name>
+  <Name>Rem Fighter Bay</Name>
   <IconTexturePath>Modules/fighterBay</IconTexturePath>
   <Mass>144</Mass>
   <HealthMax>9600</HealthMax>
@@ -23,8 +23,8 @@
   <PowerDraw>10</PowerDraw>
 
 
-  <NameIndex>42158</NameIndex>
-  <DescriptionIndex>42159</DescriptionIndex>
+  <NameIndex>43158</NameIndex>
+  <DescriptionIndex>43159</DescriptionIndex>
 
 
 

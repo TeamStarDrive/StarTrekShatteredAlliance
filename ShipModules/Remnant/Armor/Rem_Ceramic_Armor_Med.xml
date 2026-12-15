@@ -8,14 +8,14 @@
     <XSize>2</XSize>
     <YSize>2</YSize>
     <ModuleType>Armor</ModuleType>
-    <Name>Remnant Ceramic Armour (Medium)</Name>
+    <Name>Rem Ceramic Armour (Medium)</Name>
     <Restrictions>O</Restrictions>
     <UID>Rem_Ceramic_Armor_Med</UID> 
   <Version>2</Version>
 
     <TexturePath>Textures/transparent</TexturePath>
     <IconTexturePath>Modules/Ceramic Armor Med</IconTexturePath>
-    <NameIndex>64834</NameIndex>
+    <NameIndex>43450</NameIndex>
     <DescriptionIndex>64835</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>24</Mass>

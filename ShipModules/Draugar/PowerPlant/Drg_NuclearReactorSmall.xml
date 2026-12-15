@@ -10,7 +10,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>PowerPlant</ModuleType>
-  <Name>Draug Nuclear Reactor</Name>
+  <Name>Drg Nuclear Reactor</Name>
   <Restrictions>I</Restrictions>
   <UID>Drg_NuclearReactorSmall</UID> 
   <Version>2</Version>
@@ -26,7 +26,7 @@
   
   <PowerDraw>0</PowerDraw>
 
-  <NameIndex>64684</NameIndex>
+  <NameIndex>43344</NameIndex>
   <DescriptionIndex>64685</DescriptionIndex>
 
   <!-- for PowerPlant Items -->

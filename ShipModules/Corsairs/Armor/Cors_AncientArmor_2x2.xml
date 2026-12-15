@@ -27,7 +27,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Armor</ModuleType>
-  <Name>Corsair Ancient Armour (2x2)</Name>
+  <Name>Cors Ancient Armour (2x2)</Name>
   <Restrictions>IO</Restrictions>
   <Description>Corsair Ancient Armour (2x2)</Description>
   <UID>Cors_AncientArmor_2x2</UID> 
@@ -37,8 +37,8 @@
   <IconTexturePath>Modules/AncientArmor_2x2</IconTexturePath>
 
 
-  <NameIndex>42002</NameIndex>
-  <DescriptionIndex>42003</DescriptionIndex>
+  <NameIndex>43002</NameIndex>
+  <DescriptionIndex>43003</DescriptionIndex>
 
 
   <!-- Mass and Health -->

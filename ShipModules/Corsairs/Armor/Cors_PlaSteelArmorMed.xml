@@ -10,7 +10,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Armor</ModuleType>
-  <Name>Corsair Plasteel Armour (Medium)</Name>
+  <Name>Cors Plasteel Armour (Medium)</Name>
   <Restrictions>O</Restrictions>
   <UID>Cors_PlaSteelArmorMed</UID> 
   <Version>2</Version>
@@ -19,7 +19,7 @@
   <IconTexturePath>Modules/Plasteel_2x2</IconTexturePath>
 
 
-  <NameIndex>64538</NameIndex>
+  <NameIndex>43252</NameIndex>
   <DescriptionIndex>64539</DescriptionIndex>
 
 

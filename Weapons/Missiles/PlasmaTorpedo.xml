@@ -24,7 +24,7 @@
   <ExcludesFighters>true</ExcludesFighters>  
   <ExcludesCorvettes>true</ExcludesCorvettes>   
   
-  <FireDelay>32</FireDelay>
+  <FireDelay>29.3</FireDelay>
   <Range>5000</Range>
   <HitPoints>188</HitPoints>
   <PowerRequiredToFire>1600</PowerRequiredToFire>
@@ -37,7 +37,7 @@
   <EffectVsArmor>1.5</EffectVsArmor>
   <!-- EffectVsShields>.5</EffectVsShields -->
   <!-- Projectile Information -->
-  <DamageAmount>5400</DamageAmount>
+  <DamageAmount>60000</DamageAmount>
   <ArmorPen>1</ArmorPen>
   <ExplosionRadius>30</ExplosionRadius> <!-- This projectile explodes -->
   

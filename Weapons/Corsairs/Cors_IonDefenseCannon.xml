@@ -29,7 +29,7 @@
 
 
   <!-- Projectile Information -->
-  <DamageAmount>4800</DamageAmount>
+  <DamageAmount>9600</DamageAmount>
   <EMPDamage>5000</EMPDamage>
   <PowerDamage>5000</PowerDamage>
   

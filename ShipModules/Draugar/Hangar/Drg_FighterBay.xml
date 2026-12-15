@@ -12,7 +12,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Draug Fighter Bay</Name>
+  <Name>Drg Fighter Bay</Name>
   <IconTexturePath>Modules/fighterBay</IconTexturePath>
   <Mass>144</Mass>
   <HealthMax>9600</HealthMax>
@@ -23,7 +23,7 @@
   <PowerDraw>10</PowerDraw>
 
 
-  <NameIndex>64658</NameIndex>
+  <NameIndex>43332</NameIndex>
   <DescriptionIndex>64659</DescriptionIndex>
 
 

@@ -23,7 +23,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Orion Small Station Shield Mk1</Name>
+  <Name>Ori Small Station Shield Mk1</Name>
   <IconTexturePath>Modules/small_station_sheaild_mk1</IconTexturePath>
   <Mass>9000</Mass>
   <HealthMax>56188</HealthMax>
@@ -33,7 +33,7 @@
   
   <PowerDraw>900</PowerDraw>
 
-  <NameIndex>64372</NameIndex>
+  <NameIndex>43428</NameIndex>
   <DescriptionIndex>64373</DescriptionIndex>
 
   <!-- for shield items -->
@@ -44,7 +44,8 @@
   <ShieldRechargeCombatRate>600</ShieldRechargeCombatRate>
   <ShieldEnergyResist>0.39</ShieldEnergyResist>
   <ShieldBeamResist>0.39</ShieldBeamResist>
-  <ShieldKineticResist>0.39</ShieldKineticResist>
+  <ShieldExplosiveResist>0.39</ShieldExplosiveResist>
+  <ShieldKineticResist>0.4</ShieldKineticResist>
   <PlasmaResist>0.43</PlasmaResist>
   <Deflection>200</Deflection>
   <ShieldKineticResist>0.6</ShieldKineticResist>

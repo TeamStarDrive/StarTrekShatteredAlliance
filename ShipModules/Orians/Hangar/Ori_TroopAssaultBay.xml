@@ -16,7 +16,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Orion Assault Shuttle Bay</Name>
+  <Name>Ori Assault Shuttle Bay</Name>
   <IconTexturePath>Modules/AssaultShuttleBay</IconTexturePath>
   <Mass>32</Mass>
   <HealthMax>4800</HealthMax>
@@ -28,7 +28,7 @@
   <PowerDraw>10</PowerDraw>
 
 
-  <NameIndex>64336</NameIndex>
+  <NameIndex>43397</NameIndex>
   <DescriptionIndex>64337</DescriptionIndex>
 
 

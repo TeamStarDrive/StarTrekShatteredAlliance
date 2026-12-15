@@ -1,0 +1,32 @@
+Version=1
+HullName=Orion Syndicate/Min Flyer
+VisibleName=Orion Syndicate Min Flyer
+Role=fighter
+Style=Orion Syndicate
+Size=10,18
+MeshOffset=0,0
+IconPath=ShipIcons/Min Flyer
+ModelPath=mod Model/orians/Orion_MinFlyer
+Animated=false
+IsShipyard=false
+IsOrbitalDefense=false
+#Thruster PosX,PosY,PosZ,Scale
+Slots
+O  |O  |___|___|___|___|___|___|O  |O  
+O  |O  |___|___|O  |O  |___|___|O  |O  
+O  |O  |O  |___|O  |O  |___|O  |O  |O  
+O  |O  |O  |O  |O  |O  |O  |O  |O  |O  
+O  |O  |I  |O  |IO |IO |O  |I  |O  |O  
+___|O  |O  |O  |I  |I  |O  |O  |O  |___
+___|___|O  |O  |I  |I  |O  |O  |___|___
+___|___|___|O  |O  |O  |O  |___|___|___
+O  |___|___|___|O  |O  |___|___|___|O  
+O  |___|___|___|O  |O  |___|___|___|O  
+O  |O  |___|___|O  |O  |___|___|O  |O  
+O  |O  |O  |O  |IO |IC |O  |O  |O  |O  
+O  |O  |O  |O  |I  |I  |O  |O  |O  |O  
+E  |O  |___|___|IO |IO |___|___|O  |E  
+E  |___|___|___|E  |E  |___|___|___|E  
+E  |___|___|___|E  |E  |___|___|___|E  
+E  |___|___|___|E  |E  |___|___|___|E  
+___|___|___|___|E  |E  |___|___|___|___

@@ -15,7 +15,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Corsair Heavy Shield (10 KW)</Name>
+  <Name>Cors Heavy Shield (10 KW)</Name>
   <IconTexturePath>Modules/shield_3x3</IconTexturePath>
   <Mass>81</Mass>
   <HealthMax>14200</HealthMax>
@@ -26,7 +26,7 @@
   
   <PowerDraw>200</PowerDraw>
 
-  <NameIndex>64562</NameIndex>
+  <NameIndex>43292</NameIndex>
   <DescriptionIndex>64563</DescriptionIndex>
 
   <!-- for shield items -->
@@ -37,6 +37,7 @@
   <ShieldRechargeCombatRate>100</ShieldRechargeCombatRate>
   <ShieldEnergyResist>0.38</ShieldEnergyResist>
   <ShieldBeamResist>0.30</ShieldBeamResist>
+  <ShieldExplosiveResist>0.35</ShieldExplosiveResist>
   <ShieldKineticResist>-0.30</ShieldKineticResist>
     <Deflection>50</Deflection>
 </ShipModule>

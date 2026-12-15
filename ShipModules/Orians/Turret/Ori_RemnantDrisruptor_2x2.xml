@@ -7,7 +7,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Orion Disruptor Cannon Turret</Name>
+  <Name>Ori Disruptor Cannon Turret</Name>
   <Restrictions>IO</Restrictions>
   <UID>Ori_RemnantDrisruptor_2x2</UID> 
   <Version>2</Version>
@@ -21,8 +21,8 @@
   <PowerDraw>10</PowerDraw>
 
 
-  <NameIndex>42120</NameIndex>
-  <DescriptionIndex>42121</DescriptionIndex>
+  <NameIndex>43120</NameIndex>
+  <DescriptionIndex>43121</DescriptionIndex>
 
 
 

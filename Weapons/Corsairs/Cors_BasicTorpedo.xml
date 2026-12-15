@@ -33,7 +33,7 @@
   
   
   <!-- Projectile Information -->
-  <DamageAmount>15500</DamageAmount>
+  <DamageAmount>31000</DamageAmount>
   <ProjectileSpeed>1400</ProjectileSpeed>
   <ExplosionRadius>96</ExplosionRadius> <!-- This Projectile Explodes -->
   

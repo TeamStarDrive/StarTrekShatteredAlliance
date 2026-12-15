@@ -10,7 +10,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>Armor</ModuleType>
-  <Name>Draug Internal Bulkhead</Name>
+  <Name>Drg Internal Bulkhead</Name>
   <Restrictions>I</Restrictions>
   <UID>Drg_Internal_Bulkhead</UID> 
   <Version>2</Version>
@@ -19,7 +19,7 @@
   <IconTexturePath>Modules/Bulkhead_1x1</IconTexturePath>
 
 
-  <NameIndex>64666</NameIndex>
+  <NameIndex>43324</NameIndex>
   <DescriptionIndex>64667</DescriptionIndex>
 
 

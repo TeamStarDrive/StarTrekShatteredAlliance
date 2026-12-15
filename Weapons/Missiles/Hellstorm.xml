@@ -21,13 +21,13 @@
    <UID>Hellstorm</UID> 
 
   <HitPoints>12</HitPoints>
-  <FireDelay>127.5</FireDelay>
+  <FireDelay>114.69</FireDelay>
   <Range>9000</Range>
   <PowerRequiredToFire>0</PowerRequiredToFire>
   <OrdinanceRequiredToFire>16</OrdinanceRequiredToFire>
 
 <!-- Projectile stats -->
-  <DamageAmount>4200</DamageAmount>
+  <DamageAmount>60000</DamageAmount>
   <ProjectileSpeed>1100</ProjectileSpeed>
   <ExplosionRadius>80</ExplosionRadius> <!-- This Projectile Explodes -->
   <SalvoCount>2</SalvoCount>

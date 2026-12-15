@@ -10,7 +10,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>PowerPlant</ModuleType>
-  <Name>Corsair Solar Panel</Name>
+  <Name>Cors Solar Array</Name>
   <Restrictions>O</Restrictions>
   <UID>Cors_PowerSolar</UID> 
   <Version>2</Version>
@@ -26,7 +26,7 @@
   
   <PowerDraw>0</PowerDraw>
 
-  <NameIndex>64544</NameIndex>
+  <NameIndex>43288</NameIndex>
   <DescriptionIndex>64545</DescriptionIndex>
 
   <!-- for PowerPlant Items -->

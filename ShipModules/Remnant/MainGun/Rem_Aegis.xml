@@ -10,14 +10,14 @@
   <XSize>6</XSize>
   <YSize>6</YSize>
   <ModuleType>MainGun</ModuleType>
-  <Name>Remnant Disintegrator Array</Name>
+  <Name>Rem Disintegrator Array</Name>
   <Restrictions>IO</Restrictions>
 
   <IconTexturePath>Modules/Aegis</IconTexturePath>3
   <TechLevel>4</TechLevel>
 
-  <NameIndex>42164</NameIndex>
-  <DescriptionIndex>42165</DescriptionIndex>
+  <NameIndex>43164</NameIndex>
+  <DescriptionIndex>43165</DescriptionIndex>
 
   <!-- Mass and Health -->
   <Mass>12000</Mass>

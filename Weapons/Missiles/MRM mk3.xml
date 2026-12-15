@@ -25,7 +25,7 @@
   <UID>MRM mk3</UID>
 
   <HitPoints>88</HitPoints>
-  <FireDelay>48</FireDelay>
+  <FireDelay>14.65</FireDelay>
   <Range>6000</Range>
   <PowerRequiredToFire>0</PowerRequiredToFire>
   <OrdinanceRequiredToFire>256</OrdinanceRequiredToFire>
@@ -35,7 +35,7 @@
   <DelayedIgnition>0.75</DelayedIgnition>    
   
 <!-- Projectile stats -->
-  <DamageAmount>18000</DamageAmount>
+  <DamageAmount>60000</DamageAmount>
   <ProjectileSpeed>1200</ProjectileSpeed>
   <ExplosionRadius>40</ExplosionRadius> <!-- This projectile explodes -->
   <SalvoCount>1</SalvoCount>

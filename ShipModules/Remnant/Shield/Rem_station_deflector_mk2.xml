@@ -23,7 +23,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Remnant Station Deflector Mk2</Name>
+  <Name>Rem Station Deflector Mk2</Name>
   <IconTexturePath>Modules/station_deflector_mk2</IconTexturePath>
   <Mass>12000</Mass>
   <HealthMax>99188</HealthMax>
@@ -33,7 +33,7 @@
   
   <PowerDraw>1600</PowerDraw>
 
-  <NameIndex>64996</NameIndex>
+  <NameIndex>43482</NameIndex>
   <DescriptionIndex>64997</DescriptionIndex>
 
   <!-- for shield items -->

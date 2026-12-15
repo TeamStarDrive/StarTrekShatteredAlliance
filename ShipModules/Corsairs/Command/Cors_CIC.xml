@@ -14,7 +14,7 @@
   <XSize>4</XSize>
   <YSize>4</YSize>
   <ModuleType>Command</ModuleType>
-  <Name>Corsair Combat Information Center</Name>
+  <Name>Cors Combat Information Center</Name>
   <Restrictions>I</Restrictions>
   <UID>Cors_CIC</UID> 
   <Version>2</Version>
@@ -36,8 +36,8 @@
   <TargetTracking>10</TargetTracking>
 
 
-  <NameIndex>42014</NameIndex>
-  <DescriptionIndex>42015</DescriptionIndex>
+  <NameIndex>43014</NameIndex>
+  <DescriptionIndex>43015</DescriptionIndex>
 
   <MechanicalBoardingDefense>50</MechanicalBoardingDefense>
 

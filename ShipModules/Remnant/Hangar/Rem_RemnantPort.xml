@@ -28,7 +28,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Remnant Assault Shuttle Bay</Name>
+  <Name>Rem Assault Shuttle Bay</Name>
   <IconTexturePath>Modules/RemnantPort</IconTexturePath>
   <Mass>200</Mass>
   <HealthMax>6900</HealthMax>
@@ -39,8 +39,8 @@
   <PowerDraw>0</PowerDraw>
 
 
-  <NameIndex>42162</NameIndex>
-  <DescriptionIndex>42163</DescriptionIndex>
+  <NameIndex>43162</NameIndex>
+  <DescriptionIndex>43163</DescriptionIndex>
 
 
   <!-- for Hangar items -->

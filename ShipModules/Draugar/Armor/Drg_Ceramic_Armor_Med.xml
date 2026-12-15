@@ -8,14 +8,14 @@
     <XSize>2</XSize>
     <YSize>2</YSize>
     <ModuleType>Armor</ModuleType>
-    <Name>Draug Ceramic Armour (Medium)</Name>
+    <Name>Drg Ceramic Armour (Medium)</Name>
     <Restrictions>O</Restrictions>
     <UID>Drg_Ceramic_Armor_Med</UID> 
   <Version>2</Version>
 
     <TexturePath>Textures/transparent</TexturePath>
     <IconTexturePath>Modules/Ceramic Armor Med</IconTexturePath>
-    <NameIndex>64624</NameIndex>
+    <NameIndex>43319</NameIndex>
     <DescriptionIndex>64625</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>24</Mass>

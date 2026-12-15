@@ -13,14 +13,14 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Turret</ModuleType>
-  <Name>Remnant Light Phasor Array</Name>
+  <Name>Rem Light Phasor Array</Name>
   <Restrictions>O</Restrictions>
 
   <IconTexturePath>Modules/phasorbeam_2x2</IconTexturePath>3
 
 
-  <NameIndex>42236</NameIndex>
-  <DescriptionIndex>42237</DescriptionIndex>
+  <NameIndex>43236</NameIndex>
+  <DescriptionIndex>43237</DescriptionIndex>
 
 
   <!-- Mass and Health -->

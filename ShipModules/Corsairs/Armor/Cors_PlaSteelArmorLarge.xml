@@ -10,7 +10,7 @@
   <XSize>3</XSize>
   <YSize>3</YSize>
   <ModuleType>Armor</ModuleType>
-  <Name>Corsair Plasteel Armour (Large)</Name>
+  <Name>Cors Plasteel Armour (Large)</Name>
   <Restrictions>O</Restrictions>
   <UID>Cors_PlaSteelArmorLarge</UID> 
   <Version>2</Version>
@@ -19,7 +19,7 @@
   <IconTexturePath>Modules/Plasteel_3x3</IconTexturePath>
 
 
-  <NameIndex>64536</NameIndex>
+  <NameIndex>43251</NameIndex>
   <DescriptionIndex>64537</DescriptionIndex>
 
 

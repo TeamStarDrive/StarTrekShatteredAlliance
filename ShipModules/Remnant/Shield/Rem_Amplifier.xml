@@ -22,13 +22,13 @@
     <XSize>1</XSize>
     <YSize>1</YSize>
     <ModuleType>Shield</ModuleType>
-    <Name>Remnant Shield Amplifier</Name>
+    <Name>Rem Shield Amplifier</Name>
     <UID>Rem_Amplifier</UID> 
   <Version>2</Version>
 
     <IconTexturePath>Modules/Amplifier</IconTexturePath>
-    <NameIndex>42186</NameIndex>
-    <DescriptionIndex>42187</DescriptionIndex>
+    <NameIndex>43186</NameIndex>
+    <DescriptionIndex>43187</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>2</Mass>
     <HealthMax>1600</HealthMax>

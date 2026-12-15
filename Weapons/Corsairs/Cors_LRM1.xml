@@ -31,7 +31,7 @@
 
   
 <!-- Projectile stats -->
-  <DamageAmount>2400</DamageAmount>
+  <DamageAmount>4800</DamageAmount>
   <ProjectileSpeed>1200</ProjectileSpeed>
   <ExplosionRadius>48</ExplosionRadius> <!-- This Projectile Explodes -->
   <RotationRadsPerSecond>1</RotationRadsPerSecond>

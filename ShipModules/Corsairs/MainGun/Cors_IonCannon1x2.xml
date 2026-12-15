@@ -15,13 +15,13 @@
   <XSize>1</XSize>
   <YSize>2</YSize>
   <ModuleType>MainGun</ModuleType>
-  <Name>Corsair Small Ion</Name>
+  <Name>Cors Light Ionized Beam</Name>
   <Restrictions>IO</Restrictions>
 
   <IconTexturePath>Modules/IonCannon1x2</IconTexturePath>3
 
 
-  <NameIndex>64480</NameIndex>
+  <NameIndex>43273</NameIndex>
   <DescriptionIndex>64481</DescriptionIndex>
 
 

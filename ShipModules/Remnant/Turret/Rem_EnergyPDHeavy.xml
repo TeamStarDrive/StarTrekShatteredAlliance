@@ -12,7 +12,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Turret</ModuleType>
-  <Name>Remnant Heavy Point-Defence Turret</Name>
+  <Name>Rem Heavy Point-Defence Turret</Name>
   <Restrictions>O</Restrictions>
   <UID>Rem_EnergyPDHeavy</UID> 
   <Version>2</Version>
@@ -22,8 +22,8 @@
   <IconTexturePath>Modules/EnergyPD2x2</IconTexturePath>
 
 
-  <NameIndex>42222</NameIndex>
-  <DescriptionIndex>42223</DescriptionIndex>
+  <NameIndex>43222</NameIndex>
+  <DescriptionIndex>43223</DescriptionIndex>
 
 
   <!-- Mass and Health -->

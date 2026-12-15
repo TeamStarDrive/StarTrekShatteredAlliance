@@ -32,8 +32,8 @@
 
   <!-- Projectile Information -->
   <DamageAmount>0</DamageAmount>
-  <EMPDamage>250</EMPDamage>
-  <SiphonDamage>500</SiphonDamage>
+  <EMPDamage>500</EMPDamage>
+  <SiphonDamage>1000</SiphonDamage>
   <ShieldPenChance>55</ShieldPenChance>
   
   <MuzzleFlash>Yes</MuzzleFlash>

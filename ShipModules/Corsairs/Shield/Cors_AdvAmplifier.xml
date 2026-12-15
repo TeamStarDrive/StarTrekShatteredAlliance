@@ -9,13 +9,13 @@
     <XSize>2</XSize>
     <YSize>2</YSize>
     <ModuleType>Shield</ModuleType>
-    <Name>Corsair Advanced Shield Amplifier</Name>
+    <Name>Cors Advanced Shield Amplifier</Name>
     <UID>Cors_AdvAmplifier</UID> 
   <Version>2</Version>
 
     <IconTexturePath>Modules/AdvAmplifier</IconTexturePath>
-    <NameIndex>42030</NameIndex>
-    <DescriptionIndex>42031</DescriptionIndex>
+    <NameIndex>43030</NameIndex>
+    <DescriptionIndex>43031</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>8</Mass>
     <HealthMax>12760</HealthMax>

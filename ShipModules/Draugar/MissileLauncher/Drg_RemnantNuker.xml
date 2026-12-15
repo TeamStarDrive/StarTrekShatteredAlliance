@@ -9,7 +9,7 @@
     <XSize>2</XSize>
     <YSize>2</YSize>
     <ModuleType>MissileLauncher</ModuleType>
-    <Name>Draug Remnant Nuker</Name>
+    <Name>Drg Remnant Nuker.</Name>
     <Restrictions>O</Restrictions>
     <UID>Drg_RemnantNuker</UID> 
   <Version>2</Version>
@@ -23,7 +23,7 @@
     
     <PowerDraw>10</PowerDraw>
 
-    <NameIndex>64724</NameIndex>
+    <NameIndex>43338</NameIndex>
     <DescriptionIndex>64725</DescriptionIndex>
     <!-- for PowerPlant Items -->
     

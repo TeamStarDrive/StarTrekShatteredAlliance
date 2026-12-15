@@ -22,7 +22,7 @@
   
   <!-- common traits shared by all ship modules -->
   <ModuleType>Engine</ModuleType>
-  <Name>Remnant Titan Engine</Name>
+  <Name>Rem Titan Engine</Name>
   <XSize>4</XSize>
   <YSize>4</YSize>
   <Restrictions>E</Restrictions>
@@ -39,8 +39,8 @@
   <PowerDraw>130</PowerDraw>
     <PowerDrawAtWarp>-130</PowerDrawAtWarp>
 
-  <NameIndex>42150</NameIndex>
-  <DescriptionIndex>42151</DescriptionIndex>
+  <NameIndex>43150</NameIndex>
+  <DescriptionIndex>43151</DescriptionIndex>
 
 
 

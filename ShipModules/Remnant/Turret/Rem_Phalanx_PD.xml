@@ -7,7 +7,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Remnant Flak Turret</Name>
+  <Name>Rem Flak Turret</Name>
   <Restrictions>O</Restrictions>
   <Description>Remnant Flak Turret</Description>
   <UID>Rem_Phalanx_PD</UID> 
@@ -23,8 +23,8 @@
   
   <PowerDraw>4</PowerDraw>
 
-  <NameIndex>42234</NameIndex>
-  <DescriptionIndex>42235</DescriptionIndex>
+  <NameIndex>43234</NameIndex>
+  <DescriptionIndex>43235</DescriptionIndex>
 
 
   <!-- for shield items -->

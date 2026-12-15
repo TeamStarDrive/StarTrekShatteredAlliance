@@ -12,7 +12,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Turret</ModuleType>
-  <Name>Remnant Rapid-Fire Point-Defence Turret</Name>
+  <Name>Rem Rapid-Fire Point-Defence Turret</Name>
   <Restrictions>O</Restrictions>
   <UID>Rem_EnergyPDRapid</UID> 
   <Version>2</Version>
@@ -22,8 +22,8 @@
   <IconTexturePath>Modules/EnergyPD3x3</IconTexturePath>
 
 
-  <NameIndex>42224</NameIndex>
-  <DescriptionIndex>42225</DescriptionIndex>
+  <NameIndex>43224</NameIndex>
+  <DescriptionIndex>43225</DescriptionIndex>
 
 
   <!-- Mass and Health -->

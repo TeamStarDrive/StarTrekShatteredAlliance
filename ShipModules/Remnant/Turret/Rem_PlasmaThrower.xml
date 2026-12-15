@@ -9,7 +9,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Remnant Plasma Thrower</Name>
+  <Name>Rem Plasma Thrower</Name>
   <Restrictions>O</Restrictions>
   <UID>Rem_PlasmaThrower</UID>
   <IconTexturePath>Modules/Plasma_Thrower_Green</IconTexturePath>
@@ -22,7 +22,7 @@
   
   <PowerDraw>10</PowerDraw>
 
-  <NameIndex>64928</NameIndex>
+  <NameIndex>43486</NameIndex>
   <DescriptionIndex>64929</DescriptionIndex>
 
 

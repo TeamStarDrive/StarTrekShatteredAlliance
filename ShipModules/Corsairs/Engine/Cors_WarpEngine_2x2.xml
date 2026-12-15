@@ -9,7 +9,7 @@
   <ModuleType>Engine</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Corsair Medium Warp Engine</Name>
+  <Name>Cors Medium Warp Engine</Name>
   <Restrictions>E</Restrictions>
   <UID>Cors_WarpEngine_2x2</UID> 
   <Version>2</Version>
@@ -25,7 +25,7 @@
   <PowerDraw>35</PowerDraw>
 
 
-  <NameIndex>64578</NameIndex>
+  <NameIndex>43266</NameIndex>
   <DescriptionIndex>64579</DescriptionIndex>
 
 

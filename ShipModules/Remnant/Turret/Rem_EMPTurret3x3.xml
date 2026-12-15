@@ -6,15 +6,15 @@
   <ModuleType>Turret</ModuleType>
   <XSize>3</XSize>
   <YSize>3</YSize>
-  <Name>Remnant Twin EMP Cannons (3x3)</Name>
+  <Name>Rem Twin EMP Cannons (3x3)</Name>
   <Restrictions>O</Restrictions>
   <UID>Rem_EMPTurret3x3</UID> 
   <Version>2</Version>
 
   <IconTexturePath>Modules/EMPTurret3x3</IconTexturePath>
 
-  <NameIndex>42220</NameIndex>
-  <DescriptionIndex>42221</DescriptionIndex>
+  <NameIndex>43220</NameIndex>
+  <DescriptionIndex>43221</DescriptionIndex>
 
 
 

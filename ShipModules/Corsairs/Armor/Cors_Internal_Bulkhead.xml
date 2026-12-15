@@ -10,7 +10,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>Armor</ModuleType>
-  <Name>Corsair Internal Bulkhead</Name>
+  <Name>Cors Internal Bulkhead</Name>
   <Restrictions>I</Restrictions>
   <UID>Cors_Internal_Bulkhead</UID> 
   <Version>2</Version>
@@ -19,7 +19,7 @@
   <IconTexturePath>Modules/Bulkhead_1x1</IconTexturePath>
 
 
-  <NameIndex>64478</NameIndex>
+  <NameIndex>43250</NameIndex>
   <DescriptionIndex>64479</DescriptionIndex>
 
 

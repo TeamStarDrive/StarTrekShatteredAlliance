@@ -19,14 +19,14 @@
     <XSize>2</XSize>
     <YSize>2</YSize>
     <ModuleType>Armor</ModuleType>
-    <Name>Orion Organic Bioplates (Medium)</Name>
+    <Name>Ori Organic Bioplates (Medium)</Name>
     <Restrictions>O</Restrictions>
     <UID>Ori_Organic_Bioplates_Med</UID> 
   <Version>2</Version>
 
     <TexturePath>Textures/transparent</TexturePath>
     <IconTexturePath>Modules/Organic_Bioplates_Med</IconTexturePath>
-    <NameIndex>64294</NameIndex>
+    <NameIndex>43379</NameIndex>
     <DescriptionIndex>64295</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>28000</Mass>

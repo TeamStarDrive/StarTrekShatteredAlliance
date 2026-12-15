@@ -10,7 +10,7 @@
   <XSize>3</XSize>
   <YSize>3</YSize>
   <ModuleType>Turret</ModuleType>
-  <Name>Corsair Heavy Laser Turret</Name>
+  <Name>Cors Heavy Laser Turret</Name>
   <Restrictions>O</Restrictions>
   <UID>Cors_LaserTurretHeavy</UID> 
   <Version>2</Version>
@@ -18,7 +18,7 @@
   <IconTexturePath>Modules/HeavyLaserTurret</IconTexturePath>
 
 
-  <NameIndex>64496</NameIndex>
+  <NameIndex>43311</NameIndex>
   <DescriptionIndex>64497</DescriptionIndex>
 
 

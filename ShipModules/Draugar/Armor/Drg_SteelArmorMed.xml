@@ -10,7 +10,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Armor</ModuleType>
-  <Name>Draugar Steel Armour (Medium)</Name>
+  <Name>Drg Steel Armour (Medium)</Name>
   <Restrictions>O</Restrictions>
   <UID>Drg_SteelArmorMed</UID> 
   <Version>2</Version>
@@ -19,8 +19,8 @@
   <IconTexturePath>Modules/SteelArmorMedium</IconTexturePath>
 
 
-  <NameIndex>42048</NameIndex>
-  <DescriptionIndex>42049</DescriptionIndex>
+  <NameIndex>43048</NameIndex>
+  <DescriptionIndex>43049</DescriptionIndex>
 
 
   <!-- Mass and Health -->

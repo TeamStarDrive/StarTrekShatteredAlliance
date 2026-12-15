@@ -6,7 +6,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>3</XSize>
   <YSize>3</YSize>
-  <Name>Orion Twin Polaron Cannons (3x3)</Name>
+  <Name>Ori Twin Polaron Cannons (3x3)</Name>
   <Restrictions>O</Restrictions>
   <UID>Ori_PolaronTurret3x3</UID> 
   <Version>2</Version>
@@ -14,8 +14,8 @@
   <IconTexturePath>Modules/PolaronTurret3x3</IconTexturePath>
 
 
-  <NameIndex>42116</NameIndex>
-  <DescriptionIndex>42117</DescriptionIndex>
+  <NameIndex>43116</NameIndex>
+  <DescriptionIndex>43117</DescriptionIndex>
 
 
   <Mass>45</Mass>

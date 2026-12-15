@@ -22,7 +22,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Orion Orbital Shield (2x2)</Name>
+  <Name>Ori Orbital Shield 2x2</Name>
   <IconTexturePath>Modules/ORBITAL_SHEAILD_2X2</IconTexturePath>
   <Mass>5000</Mass>
   <HealthMax>46188</HealthMax>
@@ -32,7 +32,7 @@
   
   <PowerDraw>100</PowerDraw>
 
-  <NameIndex>64290</NameIndex>
+  <NameIndex>43422</NameIndex>
   <DescriptionIndex>64291</DescriptionIndex>
 
   <!-- for shield items -->
@@ -43,7 +43,8 @@
   <ShieldRechargeCombatRate>400</ShieldRechargeCombatRate>
   <ShieldEnergyResist>0.39</ShieldEnergyResist>
   <ShieldBeamResist>0.39</ShieldBeamResist>
-  <ShieldKineticResist>0.37</ShieldKineticResist>
+  <ShieldExplosiveResist>0.39</ShieldExplosiveResist>
+  <ShieldKineticResist>0.4</ShieldKineticResist>
   <PlasmaResist>1.03</PlasmaResist>
   <Deflection>90</Deflection>
 </ShipModule>

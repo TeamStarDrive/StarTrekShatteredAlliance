@@ -15,11 +15,11 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Special</ModuleType>
-  <Name>Draug Warp Inhibitor</Name>
+  <Name>Drg Pirate Inhibitor</Name>
   <Restrictions>I</Restrictions>
 
   <IconTexturePath>Modules/Inhibitor_5x5</IconTexturePath>3
-  <NameIndex>64698</NameIndex>
+  <NameIndex>43349</NameIndex>
   <DescriptionIndex>64699</DescriptionIndex>
   <!-- Mass and Health -->
   <Mass>20</Mass>

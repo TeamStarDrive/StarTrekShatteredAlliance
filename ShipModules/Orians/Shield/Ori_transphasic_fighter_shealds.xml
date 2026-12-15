@@ -23,7 +23,7 @@
   <ModuleType>Shield</ModuleType>
   <XSize>1</XSize>
   <YSize>2</YSize>
-  <Name>Orion Transphasic Fighter Shield</Name>
+  <Name>Ori Transphasic Fighter Shield</Name>
   <Restrictions>IO</Restrictions>
   <UID>Ori_transphasic_fighter_shealds</UID> 
   <Version>2</Version>
@@ -37,7 +37,7 @@
   
   <PowerDraw>60</PowerDraw>
 
-  <NameIndex>64382</NameIndex>
+  <NameIndex>43431</NameIndex>
   <DescriptionIndex>64383</DescriptionIndex>
 
   <!-- for shield items -->
@@ -48,5 +48,6 @@
   <ShieldRadius>120</ShieldRadius>
   <ShieldEnergyResist>0.79</ShieldEnergyResist>
   <ShieldBeamResist>0.79</ShieldBeamResist>
-  <ShieldKineticResist>-0.1</ShieldKineticResist>
+  <ShieldExplosiveResist>0.79</ShieldExplosiveResist>
+  <ShieldKineticResist>0.4</ShieldKineticResist>
 </ShipModule>

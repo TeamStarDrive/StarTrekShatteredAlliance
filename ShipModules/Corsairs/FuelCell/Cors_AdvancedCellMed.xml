@@ -12,7 +12,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Corsair Advanced Medium Fuel Cell</Name>
+  <Name>Cors Advanced Medium Fuel Cell</Name>
   <IconTexturePath>Modules/Med_AdvancedCell</IconTexturePath>
   <Mass>4</Mass>
   <HealthMax>2080</HealthMax>
@@ -23,8 +23,8 @@
   <PowerDraw>0</PowerDraw>
 
 
-  <NameIndex>42016</NameIndex>
-  <DescriptionIndex>42017</DescriptionIndex>
+  <NameIndex>43016</NameIndex>
+  <DescriptionIndex>43017</DescriptionIndex>
 
   <!-- for shield items -->
   

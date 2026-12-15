@@ -12,7 +12,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Corsair Fighter Bay</Name>
+  <Name>Cors Fighter Bay</Name>
   <IconTexturePath>Modules/fighterBay</IconTexturePath>
   <Mass>144</Mass>
   <HealthMax>9600</HealthMax>
@@ -23,7 +23,7 @@
   <PowerDraw>10</PowerDraw>
 
 
-  <NameIndex>64466</NameIndex>
+  <NameIndex>43271</NameIndex>
   <DescriptionIndex>64467</DescriptionIndex>
 
 

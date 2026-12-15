@@ -12,7 +12,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Troop</ModuleType>
-  <Name>Remnant Marine Barracks (Small)</Name>
+  <Name>Rem Marine Barracks (Small)</Name>
   <Restrictions>I</Restrictions>
   <UID>Rem_MarineBarracks2x2</UID> 
   <Version>2</Version>
@@ -29,8 +29,8 @@
   <PowerDraw>0</PowerDraw>
 
 
-  <NameIndex>42208</NameIndex>
-  <DescriptionIndex>42209</DescriptionIndex>
+  <NameIndex>43208</NameIndex>
+  <DescriptionIndex>43209</DescriptionIndex>
 
 
   <TroopCapacity>1</TroopCapacity>

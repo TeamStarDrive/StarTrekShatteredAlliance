@@ -10,7 +10,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>PowerPlant</ModuleType>
-  <Name>Corsair Med. Nuclear Reactor</Name>
+  <Name>Cors Med. Nuclear Reactor</Name>
   <Restrictions>I</Restrictions>
   <UID>Cors_NuclearReactorMed</UID> 
   <Version>2</Version>
@@ -18,7 +18,7 @@
   <TexturePath>Textures/transparent</TexturePath>
   <IconTexturePath>Modules/NuclearReactorMedium</IconTexturePath>
 
-  <NameIndex>64516</NameIndex>
+  <NameIndex>43286</NameIndex>
   <DescriptionIndex>64517</DescriptionIndex>
 
   <Mass>30</Mass>

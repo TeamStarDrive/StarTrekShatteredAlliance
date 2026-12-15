@@ -18,7 +18,7 @@
   <XSize>5</XSize>
   <YSize>3</YSize>
   <ModuleType>Troop</ModuleType>
-  <Name>Orion Marine Barracks (Large)</Name>
+  <Name>Ori Large Marine Barracks</Name>
   <Restrictions>I</Restrictions>
   <UID>Ori_MarineBarracks6x3</UID> 
   <Version>2</Version>
@@ -33,7 +33,7 @@
   <CrewSupplied>9</CrewSupplied>
   <PowerDraw>0</PowerDraw>
 
-  <NameIndex>64284</NameIndex>
+  <NameIndex>43436</NameIndex>
   <DescriptionIndex>64285</DescriptionIndex>
 
 

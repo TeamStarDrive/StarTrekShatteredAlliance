@@ -10,7 +10,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Armor</ModuleType>
-  <Name>Corsair Reinforced Bulkhead</Name>
+  <Name>Cors Reinforced Bulkhead</Name>
   <Restrictions>I</Restrictions>
   <UID>Cors_Reinforced_Bulkhead</UID> 
   <Version>2</Version>
@@ -18,7 +18,7 @@
   <IconTexturePath>Modules/Bulkhead_2x2</IconTexturePath>
 
 
-  <NameIndex>64546</NameIndex>
+  <NameIndex>43254</NameIndex>
   <DescriptionIndex>64547</DescriptionIndex>
 
 

@@ -14,7 +14,7 @@
   <XSize>4</XSize>
   <YSize>4</YSize>
   <ModuleType>Command</ModuleType>
-  <Name>Remnant Combat Information Center</Name>
+  <Name>Rem Combat Information Center</Name>
   <Restrictions>I</Restrictions>
   <UID>Rem_CIC</UID> 
   <Version>2</Version>
@@ -36,8 +36,8 @@
   <TargetTracking>10</TargetTracking>
 
 
-  <NameIndex>42136</NameIndex>
-  <DescriptionIndex>42137</DescriptionIndex>
+  <NameIndex>43136</NameIndex>
+  <DescriptionIndex>43137</DescriptionIndex>
 
   <MechanicalBoardingDefense>50</MechanicalBoardingDefense>
 

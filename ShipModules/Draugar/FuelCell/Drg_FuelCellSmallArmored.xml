@@ -11,7 +11,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Draug Armoured Small Fuel Cell</Name>
+  <Name>Drg Small Armored Fuel Cell</Name>
   <IconTexturePath>Modules/small_fuelcell_armored</IconTexturePath>
   <Mass>2</Mass>
   <HealthMax>1100</HealthMax>
@@ -22,7 +22,7 @@
   <PowerDraw>0</PowerDraw>
 
 
-  <NameIndex>64662</NameIndex>
+  <NameIndex>43330</NameIndex>
   <DescriptionIndex>64663</DescriptionIndex>
 
 

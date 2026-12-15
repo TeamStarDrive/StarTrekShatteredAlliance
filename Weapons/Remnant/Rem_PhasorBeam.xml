@@ -30,7 +30,7 @@
 
  
   <ToggleSoundName>sd_weapon_phasor_01</ToggleSoundName>
-  <BeamTexture>Rem_lightning_beam_helix_orange</BeamTexture>
+  <BeamTexture>Rem_lightning_beam_helix_magenta</BeamTexture>
   
   <!-- Projectile Information -->
   <DamageAmount>42.9</DamageAmount>

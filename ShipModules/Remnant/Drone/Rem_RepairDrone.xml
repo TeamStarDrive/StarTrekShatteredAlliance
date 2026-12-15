@@ -9,7 +9,7 @@
   <ModuleType>Drone</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Remnant Repair Drone</Name>
+  <Name>Rem Repair Drone</Name>
   <Restrictions>IO</Restrictions>
   <UID>Rem_RepairDrone</UID> 
   <Version>2</Version>
@@ -21,8 +21,8 @@
 
   <PowerDraw>10</PowerDraw>
 
-  <NameIndex>42138</NameIndex>
-  <DescriptionIndex>42139</DescriptionIndex>
+  <NameIndex>43138</NameIndex>
+  <DescriptionIndex>43139</DescriptionIndex>
 
 
   <!-- for shield items -->

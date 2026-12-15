@@ -9,7 +9,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>Turret</ModuleType>
-  <Name>Remnant PD Laser Cannon</Name>
+  <Name>Rem PD Laser Cannon</Name>
   <Restrictions>O</Restrictions>
   <UID>Rem_LaserCannon</UID> 
   <Version>2</Version>
@@ -19,8 +19,8 @@
   <IconTexturePath>Modules/laserCannon</IconTexturePath>3
 
 
-  <NameIndex>42232</NameIndex>
-  <DescriptionIndex>42233</DescriptionIndex>
+  <NameIndex>43232</NameIndex>
+  <DescriptionIndex>43233</DescriptionIndex>
 
 
   <!-- Mass and Health -->

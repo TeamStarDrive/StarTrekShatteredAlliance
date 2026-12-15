@@ -7,7 +7,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Remnant Disruptor Cannon Turret</Name>
+  <Name>Rem Disruptor Cannon Turret</Name>
   <Restrictions>IO</Restrictions>
   <UID>Rem_RemnantDrisruptor_2x2</UID> 
   <Version>2</Version>
@@ -21,8 +21,8 @@
   <PowerDraw>10</PowerDraw>
 
 
-  <NameIndex>42246</NameIndex>
-  <DescriptionIndex>42247</DescriptionIndex>
+  <NameIndex>43246</NameIndex>
+  <DescriptionIndex>43247</DescriptionIndex>
 
 
 

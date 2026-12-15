@@ -29,7 +29,7 @@
   <OrdinanceRequiredToFire>5</OrdinanceRequiredToFire>
 
 <!-- Projectile stats -->
-  <DamageAmount>2800</DamageAmount>
+  <DamageAmount>5600</DamageAmount>
   <ProjectileSpeed>1600</ProjectileSpeed>
   <ExplosionRadius>48</ExplosionRadius> <!-- This Projectile Explodes -->
   <DelayedIgnition>1.5</DelayedIgnition>

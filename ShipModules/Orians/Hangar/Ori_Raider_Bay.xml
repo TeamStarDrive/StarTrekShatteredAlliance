@@ -15,7 +15,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Orion Raider Bay</Name>
+  <Name>Ori Raider Bay</Name>
   <IconTexturePath>Modules/fighterbay_4x8</IconTexturePath>
   <Mass>190</Mass>
   <HealthMax>13000</HealthMax>
@@ -25,8 +25,8 @@
   <PowerDraw>20</PowerDraw>
 
 
-  <NameIndex>42104</NameIndex>
-  <DescriptionIndex>42105</DescriptionIndex>
+  <NameIndex>43104</NameIndex>
+  <DescriptionIndex>43105</DescriptionIndex>
 
 
 

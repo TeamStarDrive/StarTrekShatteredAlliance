@@ -16,13 +16,13 @@
   <XSize>4</XSize>
   <YSize>4</YSize>
   <ModuleType>Special</ModuleType>
-  <Name>Remnant Warp Inhibitor</Name>
+  <Name>Rem Warp Inhibitor</Name>
   <Restrictions>I</Restrictions>
 
   <IconTexturePath>Modules/Inhibitor_5x5</IconTexturePath>3
 
 
-  <NameIndex>64982</NameIndex>
+  <NameIndex>43483</NameIndex>
   <DescriptionIndex>64983</DescriptionIndex>
 
 

@@ -5,7 +5,7 @@
   
   <!-- common traits shared by all ship modules -->
   <ModuleType>Engine</ModuleType>
-  <Name>Remnant Small Engine Mk1</Name>
+  <Name>Rem Small Engine Mk1</Name>
   <Restrictions>E</Restrictions>
   <UID>Rem_RemnantEngine1</UID> 
   <Version>2</Version>
@@ -21,8 +21,8 @@
     <PowerDrawAtWarp>-10</PowerDrawAtWarp>
 
 
-  <NameIndex>42144</NameIndex>
-  <DescriptionIndex>42145</DescriptionIndex>
+  <NameIndex>43144</NameIndex>
+  <DescriptionIndex>43145</DescriptionIndex>
 
   <SensorRange>80000</SensorRange>
   <!-- for shield items -->

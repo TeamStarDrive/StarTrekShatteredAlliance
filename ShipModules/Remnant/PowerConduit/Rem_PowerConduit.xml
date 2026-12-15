@@ -10,7 +10,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>PowerConduit</ModuleType>
-  <Name>Remnant Power Conduit</Name>
+  <Name>Rem Power Conduit</Name>
   <Restrictions>IOE</Restrictions>
   <UID>Rem_PowerConduit</UID> 
   <Version>2</Version>
@@ -25,8 +25,8 @@
   <PowerDraw>0</PowerDraw>
 
 
-  <NameIndex>42174</NameIndex>
-  <DescriptionIndex>42175</DescriptionIndex>
+  <NameIndex>43174</NameIndex>
+  <DescriptionIndex>43175</DescriptionIndex>
 
 
 

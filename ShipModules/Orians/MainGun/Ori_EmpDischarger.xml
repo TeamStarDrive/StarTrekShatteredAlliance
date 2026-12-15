@@ -13,13 +13,13 @@
   <XSize>1</XSize>
   <YSize>2</YSize>
   <ModuleType>MainGun</ModuleType>
-  <Name>Orion Ion Discharger (Small)</Name>
+  <Name>Ori EMP Discharger</Name>
   <Restrictions>IO</Restrictions>
 
   <IconTexturePath>Modules/EmpDischarger1x2</IconTexturePath>3
 
 
-  <NameIndex>64260</NameIndex>
+  <NameIndex>43400</NameIndex>
   <DescriptionIndex>64261</DescriptionIndex>
 
 

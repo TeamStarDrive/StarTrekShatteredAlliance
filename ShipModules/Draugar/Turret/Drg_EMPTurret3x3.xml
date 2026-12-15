@@ -6,14 +6,14 @@
   <ModuleType>Turret</ModuleType>
   <XSize>3</XSize>
   <YSize>3</YSize>
-  <Name>Draug Twin EMP Cannons (3x3)</Name>
+  <Name>Drg Twin EMP Cannons</Name>
   <Restrictions>O</Restrictions>
   <UID>Drg_EMPTurret3x3</UID> 
   <Version>2</Version>
 
   <IconTexturePath>Modules/EMPTurret3x3</IconTexturePath>
 
-  <NameIndex>64646</NameIndex>
+  <NameIndex>43357</NameIndex>
   <DescriptionIndex>64647</DescriptionIndex>
 
 

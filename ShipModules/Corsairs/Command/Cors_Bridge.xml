@@ -11,7 +11,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Command</ModuleType>
-  <Name>Corsair Bridge</Name>
+  <Name>Cors Bridge</Name>
   <Restrictions>I</Restrictions>
   <UID>Cors_Bridge</UID> 
   <Version>2</Version>
@@ -31,8 +31,8 @@
   
   <TargetTracking>6</TargetTracking>
 
-  <NameIndex>42012</NameIndex>
-  <DescriptionIndex>42013</DescriptionIndex>
+  <NameIndex>43012</NameIndex>
+  <DescriptionIndex>43013</DescriptionIndex>
 
   <MechanicalBoardingDefense>30</MechanicalBoardingDefense>
 

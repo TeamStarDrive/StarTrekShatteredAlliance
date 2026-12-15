@@ -9,7 +9,7 @@
   <ModuleType>Drone</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Corsair Repair Drone</Name>
+  <Name>Cors Repair Drone Launcher</Name>
   <Restrictions>IO</Restrictions>
   <UID>Cors_RepairDrone</UID> 
   <Version>2</Version>
@@ -22,7 +22,7 @@
 
   <PowerDraw>10</PowerDraw>
 
-  <NameIndex>64556</NameIndex>
+  <NameIndex>43257</NameIndex>
   <DescriptionIndex>64557</DescriptionIndex>
 
 

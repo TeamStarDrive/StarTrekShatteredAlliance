@@ -5,7 +5,7 @@
   
   <!-- common traits shared by all ship modules -->
   <ModuleType>Engine</ModuleType>
-  <Name>Remnant Small Warp Engine</Name>
+  <Name>Rem Small Warp Engine</Name>
   <Restrictions>E</Restrictions>
   <UID>Rem_WarpEngine_1x1</UID> 
   <Version>2</Version>
@@ -20,7 +20,7 @@
   <PowerDraw>10</PowerDraw>
 
 
-  <NameIndex>64984</NameIndex>
+  <NameIndex>43466</NameIndex>
   <DescriptionIndex>64985</DescriptionIndex>
 
 

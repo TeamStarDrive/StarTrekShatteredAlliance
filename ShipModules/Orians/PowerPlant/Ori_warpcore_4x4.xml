@@ -10,7 +10,7 @@
   <XSize>4</XSize>
   <YSize>4</YSize>
   <ModuleType>PowerPlant</ModuleType>
-  <Name>Orion Warp Core 4x4</Name>
+  <Name>Ori Warp Core 4x4</Name>
   <Restrictions>I</Restrictions>
   <UID>Ori_warpcore_4x4</UID> 
   <Version>2</Version>
@@ -27,7 +27,7 @@
   <BonusRepairRate>60.0</BonusRepairRate>
   <EMPProtection>800</EMPProtection>
 
-  <NameIndex>64388</NameIndex>
+  <NameIndex>43415</NameIndex>
   <DescriptionIndex>64389</DescriptionIndex>
 
   <!-- for PowerPlant Items -->

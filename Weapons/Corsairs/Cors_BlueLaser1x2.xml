@@ -27,7 +27,7 @@
    <FireCueName>sd_weapon_laser_burst_01</FireCueName>
   <PlaySoundOncePerSalvo>true</PlaySoundOncePerSalvo>
   <!-- Projectile Information -->
-  <DamageAmount>65</DamageAmount>
+  <DamageAmount>130</DamageAmount>
   <ProjectileSpeed>1700</ProjectileSpeed>
   
   <Scale>1.2</Scale>

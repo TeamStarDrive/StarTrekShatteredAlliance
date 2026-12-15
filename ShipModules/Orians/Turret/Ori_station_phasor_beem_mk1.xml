@@ -25,13 +25,13 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Turret</ModuleType>
-  <Name>Orion Orbital Phasor Beam Mk1</Name>
+  <Name>Ori Orbital Phaser Beam Mk1</Name>
   <Restrictions>O</Restrictions>
 
   <IconTexturePath>Modules/station_phasor_beem_mk1</IconTexturePath>3
 
 
-  <NameIndex>64378</NameIndex>
+  <NameIndex>43449</NameIndex>
   <DescriptionIndex>64379</DescriptionIndex>
 
 

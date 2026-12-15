@@ -6,7 +6,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>3</XSize>
   <YSize>3</YSize>
-  <Name>Draugar Twin Polaron Cannons (3x3)</Name>
+  <Name>Drg Twin Polaron Cannons (3x3)</Name>
   <Restrictions>O</Restrictions>
   <UID>Drg_PolaronTurret3x3</UID> 
   <Version>2</Version>
@@ -14,8 +14,8 @@
   <IconTexturePath>Modules/PolaronTurret3x3</IconTexturePath>
 
 
-  <NameIndex>42092</NameIndex>
-  <DescriptionIndex>42093</DescriptionIndex>
+  <NameIndex>43092</NameIndex>
+  <DescriptionIndex>43093</DescriptionIndex>
 
 
   <Mass>45</Mass>

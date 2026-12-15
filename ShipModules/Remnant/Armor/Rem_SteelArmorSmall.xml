@@ -10,7 +10,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>Armor</ModuleType>
-  <Name>Remnant Steel Armour (Small)</Name>
+  <Name>Rem Steel Armour (Small)</Name>
   <Restrictions>O</Restrictions>
   <UID>Rem_SteelArmorSmall</UID> 
   <Version>2</Version>
@@ -19,7 +19,7 @@
   <IconTexturePath>Modules/SteelArmorSmall</IconTexturePath>
 
 
-  <NameIndex>64972</NameIndex>
+  <NameIndex>43459</NameIndex>
   <DescriptionIndex>64973</DescriptionIndex>
 
 

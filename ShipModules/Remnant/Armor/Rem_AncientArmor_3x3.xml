@@ -27,7 +27,7 @@
   <XSize>3</XSize>
   <YSize>3</YSize>
   <ModuleType>Armor</ModuleType>
-  <Name>Remnant Ancient Armour (3x3)</Name>
+  <Name>Rem Ancient Armour (3x3)</Name>
   <Restrictions>IO</Restrictions>
   <Description>Remnant Ancient Armour (3x3)</Description>
   <UID>Rem_AncientArmor_3x3</UID> 
@@ -37,8 +37,8 @@
   <IconTexturePath>Modules/AncientArmor_3x3</IconTexturePath>
 
 
-  <NameIndex>42126</NameIndex>
-  <DescriptionIndex>42127</DescriptionIndex>
+  <NameIndex>43126</NameIndex>
+  <DescriptionIndex>43127</DescriptionIndex>
 
 
   <!-- Mass and Health -->

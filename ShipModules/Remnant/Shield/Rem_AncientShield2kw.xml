@@ -6,7 +6,7 @@
   <ModuleType>Shield</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Remnant Ancient Shield</Name>
+  <Name>Rem Ancient Shield</Name>
   <Restrictions>IO</Restrictions>
   <UID>Rem_AncientShield2kw</UID> 
   <Version>2</Version>
@@ -19,8 +19,8 @@
   
   
   <PowerDraw>50</PowerDraw>
-  <NameIndex>42188</NameIndex>
-  <DescriptionIndex>42189</DescriptionIndex>
+  <NameIndex>43188</NameIndex>
+  <DescriptionIndex>43189</DescriptionIndex>
   <!-- for shield items -->
   <ShieldPowerMax>55775</ShieldPowerMax>
   <ShieldRechargeDelay>6</ShieldRechargeDelay>

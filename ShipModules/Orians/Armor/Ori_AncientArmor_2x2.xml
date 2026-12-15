@@ -27,7 +27,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Armor</ModuleType>
-  <Name>Orion Ancient Armour (2x2)</Name>
+  <Name>Ori Ancient Armour 2x2</Name>
   <Restrictions>IO</Restrictions>
   <UID>Ori_AncientArmor_2x2</UID> 
   <Version>2</Version>
@@ -36,7 +36,7 @@
   <IconTexturePath>Modules/AncientArmor_2x2</IconTexturePath>
 
 
-  <NameIndex>64208</NameIndex>
+  <NameIndex>43366</NameIndex>
   <DescriptionIndex>64209</DescriptionIndex>
 
 

@@ -10,7 +10,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>3</XSize>
   <YSize>3</YSize>
-  <Name>Orion Twin Photon Cannons (3x3)</Name>
+  <Name>Ori Twin Photon Cannons</Name>
   <Restrictions>O</Restrictions>
   <UID>Ori_PhotonTurret3x3</UID> 
   <Version>2</Version>
@@ -18,7 +18,7 @@
   <IconTexturePath>Modules/PhotonTurret3x3</IconTexturePath>
 
 
-  <NameIndex>64298</NameIndex>
+  <NameIndex>43445</NameIndex>
   <DescriptionIndex>64299</DescriptionIndex>
 
 

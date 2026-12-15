@@ -31,7 +31,7 @@
 
   <Scale>1.5</Scale>
   <!-- Projectile Information -->
-  <DamageAmount>2250</DamageAmount>
+  <DamageAmount>4500</DamageAmount>
   <EffectVsShields>1.90</EffectVsShields>  
   <SalvoCount>2</SalvoCount>
   <SalvoTimer>0.2</SalvoTimer>

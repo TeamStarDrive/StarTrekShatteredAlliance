@@ -10,7 +10,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>PowerPlant</ModuleType>
-  <Name>Draug Med. Nuclear Reactor</Name>
+  <Name>Drg Med. Nuclear Reactor</Name>
   <Restrictions>I</Restrictions>
   <UID>Drg_NuclearReactorMed</UID> 
   <Version>2</Version>
@@ -18,7 +18,7 @@
   <TexturePath>Textures/transparent</TexturePath>
   <IconTexturePath>Modules/NuclearReactorMedium</IconTexturePath>
 
-  <NameIndex>64682</NameIndex>
+  <NameIndex>43343</NameIndex>
   <DescriptionIndex>64683</DescriptionIndex>
 
   <Mass>30</Mass>

@@ -4,7 +4,7 @@
 
   <Tag_Kinetic>false</Tag_Kinetic>
   <Tag_Energy>true</Tag_Energy>
-  <Tag_Guided>false</Tag_Guided>
+  <Tag_Guided>true</Tag_Guided>
   <Tag_Missile>false</Tag_Missile>
   <Tag_Plasma>false</Tag_Plasma>
   <Tag_Beam>false</Tag_Beam>
@@ -31,12 +31,12 @@
   
   <!-- Projectile Information -->
   <PowerDamage>2900</PowerDamage>
-  <DamageAmount>7552.5</DamageAmount>
+  <DamageAmount>9566.5</DamageAmount>
   <ProjectileSpeed>2000</ProjectileSpeed>
   <Scale>0.65</Scale>
-  <SalvoCount>19</SalvoCount>
+  <SalvoCount>15</SalvoCount>
   <SalvoTimer>0.6</SalvoTimer>
-  <FireCone>4</FireCone>
+  <FireCone>8</FireCone>
   <ShieldPenChance>95</ShieldPenChance>
   <TroopDamageChance>7</TroopDamageChance>
   <SiphonDamage>1600</SiphonDamage>
@@ -55,4 +55,7 @@
   <WeaponTrailEffect>CurveTrailProj</WeaponTrailEffect>
   <MuzzleFlash>EcannonMuzzle</MuzzleFlash>
 
+  <ExcludesFighters>true</ExcludesFighters>
+  <ExcludesCorvettes>true</ExcludesCorvettes>
+  <RotationRadsPerSecond>4</RotationRadsPerSecond>
 </Weapon>

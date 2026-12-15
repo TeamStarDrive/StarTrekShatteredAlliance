@@ -8,7 +8,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Corsair Long-Range Missile Mk1</Name>
+  <Name>Cors Missile Turret</Name>
   <Restrictions>O</Restrictions>
   <UID>Cors_LRMmk1</UID> 
   <Version>2</Version>
@@ -23,7 +23,7 @@
   
   <PowerDraw>4</PowerDraw>
 
-  <NameIndex>64484</NameIndex>
+  <NameIndex>43307</NameIndex>
   <DescriptionIndex>64485</DescriptionIndex>
 
 

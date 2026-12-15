@@ -28,7 +28,7 @@
   <FireCueName>disruptor</FireCueName>
   
   <!-- Projectile Information -->
-  <DamageAmount>900</DamageAmount>
+  <DamageAmount>1800</DamageAmount>
 
   <ProjectileSpeed>2000</ProjectileSpeed>
   <Light>Green</Light>

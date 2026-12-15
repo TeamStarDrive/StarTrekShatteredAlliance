@@ -10,7 +10,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>PowerPlant</ModuleType>
-  <Name>Draugar Solar Panel</Name>
+  <Name>Drg Solar Panel</Name>
   <Restrictions>O</Restrictions>
   <UID>Drg_PowerSolar</UID> 
   <Version>2</Version>
@@ -25,8 +25,8 @@
   
   <PowerDraw>0</PowerDraw>
 
-  <NameIndex>42076</NameIndex>
-  <DescriptionIndex>42077</DescriptionIndex>
+  <NameIndex>43076</NameIndex>
+  <DescriptionIndex>43077</DescriptionIndex>
 
   <!-- for PowerPlant Items -->
   

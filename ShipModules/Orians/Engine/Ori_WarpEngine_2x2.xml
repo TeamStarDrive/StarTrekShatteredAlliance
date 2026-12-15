@@ -9,7 +9,7 @@
   <ModuleType>Engine</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Orion Medium Warp Engine</Name>
+  <Name>Ori Medium Warp Engine</Name>
   <Restrictions>E</Restrictions>
   <UID>Ori_WarpEngine_2x2</UID> 
   <Version>2</Version>
@@ -25,7 +25,7 @@
   <PowerDraw>35</PowerDraw>
 
 
-  <NameIndex>64340</NameIndex>
+  <NameIndex>43393</NameIndex>
   <DescriptionIndex>64341</DescriptionIndex>
 
 

@@ -15,7 +15,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Remnant Raider Bay</Name>
+  <Name>Rem Raider Bay</Name>
   <IconTexturePath>Modules/fighterbay_4x8</IconTexturePath>
   <Mass>190</Mass>
   <HealthMax>13000</HealthMax>
@@ -25,8 +25,8 @@
   <PowerDraw>20</PowerDraw>
 
 
-  <NameIndex>42160</NameIndex>
-  <DescriptionIndex>42161</DescriptionIndex>
+  <NameIndex>43160</NameIndex>
+  <DescriptionIndex>43161</DescriptionIndex>
 
 
 

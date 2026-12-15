@@ -6,7 +6,7 @@
   <ModuleType>Sensors</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Orion Subspace Sensors</Name>
+  <Name>Ori Subspace Sensors</Name>
   <Restrictions>IO</Restrictions>
   <UID>Ori_SubspaceSensors</UID> 
   <Version>2</Version>
@@ -20,7 +20,7 @@
 
   <SensorRange>90000</SensorRange>
 
-  <NameIndex>64324</NameIndex>
+  <NameIndex>43418</NameIndex>
   <DescriptionIndex>64325</DescriptionIndex>
 
   <TargetTracking>8</TargetTracking>

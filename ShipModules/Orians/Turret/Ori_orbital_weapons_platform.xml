@@ -19,7 +19,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Orion Orbital Weapons Platform</Name>
+  <Name>Ori Orbital Weapons Platform</Name>
   <Restrictions>O</Restrictions>
   <UID>Ori_orbital_weapons_platform</UID>
   <IconTexturePath>Modules/orbital_weapons_platform</IconTexturePath>
@@ -30,7 +30,7 @@
   
   <PowerDraw>10</PowerDraw>
 
-  <NameIndex>64356</NameIndex>
+  <NameIndex>43447</NameIndex>
   <DescriptionIndex>64357</DescriptionIndex>
 
 

@@ -6,7 +6,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Storage</ModuleType>
-  <Name>Draug Ordnance Fabricator</Name>
+  <Name>Drg Ordnance Fabricator</Name>
   <Restrictions>I</Restrictions>
   <UID>Drg_Fabricator</UID> 
   <Version>2</Version>
@@ -24,7 +24,7 @@
 
 
 
-  <NameIndex>64654</NameIndex>
+  <NameIndex>43350</NameIndex>
   <DescriptionIndex>64655</DescriptionIndex>
 
 

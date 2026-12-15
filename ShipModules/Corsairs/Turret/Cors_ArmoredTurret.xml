@@ -17,7 +17,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Corsair Armoured Magnetic Turret</Name>
+  <Name>Cors Armoured Magnetic Turret</Name>
   <Restrictions>O</Restrictions>
   <UID>Cors_ArmoredTurret</UID> 
   <Version>2</Version>
@@ -30,8 +30,8 @@
   
   <PowerDraw>6</PowerDraw>
 
-  <NameIndex>42040</NameIndex>
-  <DescriptionIndex>42041</DescriptionIndex>
+  <NameIndex>43040</NameIndex>
+  <DescriptionIndex>43041</DescriptionIndex>
 
 
   <!-- for shield items -->

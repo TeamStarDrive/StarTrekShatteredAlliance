@@ -12,7 +12,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Troop</ModuleType>
-  <Name>Corsair Marine Barracks (Small)</Name>
+  <Name>Cors Small Marine Barracks</Name>
   <Restrictions>I</Restrictions>
   <UID>Cors_MarineBarracks2x2</UID> 
   <Version>2</Version>
@@ -29,7 +29,7 @@
   <PowerDraw>0</PowerDraw>
 
 
-  <NameIndex>64508</NameIndex>
+  <NameIndex>43300</NameIndex>
   <DescriptionIndex>64509</DescriptionIndex>
 
 

@@ -31,13 +31,14 @@
     <Outcome>
       <Chance>20</Chance>
       <TitleText>A Quiet Hail</TitleText>
-      <DescriptionText>Subspace chatter from the wreck was not a recording. Two Borg scouts are already on their way, and they have stopped transmitting.</DescriptionText>
+      <DescriptionText>Subspace chatter from the wreck was not a recording. Two Borg scouts are already on their way, and they have stopped transmitting. Once they are destroyed, the cube's data core is ours. Research Borg Technology Analysis to follow this lead up.</DescriptionText>
+      <SecretTechDiscovered>Borg Technology Analysis</SecretTechDiscovered>
+      <MoneyGranted>150</MoneyGranted>
       <PirateShipsToSpawn>
         <string>Borg-Scout mk5</string>
         <string>Borg-Scout mk5</string>
       </PirateShipsToSpawn>
       <RemoveTrigger>true</RemoveTrigger>
-      <ReplaceWith>Derelict Cube</ReplaceWith>
       <Image>Encounters/st_07_Derelict_Cube.png</Image>
       <ConfirmText>Go to red alert</ConfirmText>
     </Outcome>

@@ -6,7 +6,7 @@
   <ModuleType>Sensors</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Remnant Subspace Sensors</Name>
+  <Name>Rem Subspace Sensors</Name>
   <Restrictions>IO</Restrictions>
   <UID>Rem_SubspaceSensors</UID> 
   <Version>2</Version>
@@ -20,7 +20,7 @@
 
   <SensorRange>90000</SensorRange>
 
-  <NameIndex>64974</NameIndex>
+  <NameIndex>43479</NameIndex>
   <DescriptionIndex>64975</DescriptionIndex>
 
   <TargetTracking>8</TargetTracking>

@@ -11,7 +11,7 @@
   <XSize>2</XSize>
   <YSize>3</YSize>
   <ModuleType>MissileLauncher</ModuleType>
-  <Name>Corsair Light Torpedo</Name>
+  <Name>Cors Light Torpedo</Name>
   <Restrictions>O</Restrictions>
   <UID>Cors_Light_Torpedo</UID> 
   <Version>2</Version>
@@ -32,7 +32,7 @@
   <ShieldRadius>0</ShieldRadius>
   <radius>0</radius>
 
-  <NameIndex>64498</NameIndex>
+  <NameIndex>43278</NameIndex>
   <DescriptionIndex>64499</DescriptionIndex>
 
   <!-- for PowerPlant Items -->

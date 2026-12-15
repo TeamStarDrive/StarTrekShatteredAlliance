@@ -12,7 +12,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>PowerPlant</ModuleType>
-  <Name>Orion Fusion Reactor</Name>
+  <Name>Ori Fusion Reactor</Name>
   <Restrictions>I</Restrictions>
   <UID>Ori_Fusion_Reactor</UID> 
   <Version>2</Version>
@@ -28,7 +28,7 @@
   
   <PowerDraw>0</PowerDraw>
 
-  <NameIndex>64274</NameIndex>
+  <NameIndex>43410</NameIndex>
   <DescriptionIndex>64275</DescriptionIndex>
   <RepairDifficulty>3</RepairDifficulty>
 

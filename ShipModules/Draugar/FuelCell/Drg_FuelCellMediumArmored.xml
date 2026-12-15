@@ -11,7 +11,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Draug Armoured Medium Fuel Cell</Name>
+  <Name>Drg Medium Armored Fuel Cell</Name>
   <IconTexturePath>Modules/med_fuelcell_armored</IconTexturePath>
   <Mass>8</Mass>
   <HealthMax>4400</HealthMax>
@@ -23,7 +23,7 @@
 
 
 
-  <NameIndex>64660</NameIndex>
+  <NameIndex>43329</NameIndex>
   <DescriptionIndex>64661</DescriptionIndex>
 
 

@@ -6,7 +6,7 @@
   <YSize>1</YSize>
   <!-- common traits shared by all ship modules -->
   <ModuleType>Engine</ModuleType>
-  <Name>Draug Manoeuvring Thruster (1x1)</Name>
+  <Name>Drg Maneuvering Thruster</Name>
   <Restrictions>OE</Restrictions>
   <UID>Drg_Maneuvering_Thruster_1x1</UID> 
   <Version>2</Version>
@@ -20,7 +20,7 @@
   <PowerDraw>5</PowerDraw>
     <PowerDrawAtWarp>-5</PowerDrawAtWarp>
 
-  <NameIndex>64676</NameIndex>
+  <NameIndex>43328</NameIndex>
   <DescriptionIndex>64677</DescriptionIndex>
 
 

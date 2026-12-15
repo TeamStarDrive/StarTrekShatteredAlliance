@@ -5,7 +5,7 @@
   
   <!-- common traits shared by all ship modules -->
   <ModuleType>Engine</ModuleType>
-  <Name>Corsair Titan Engine</Name>
+  <Name>Cors Titan Engine</Name>
   <XSize>4</XSize>
   <YSize>4</YSize>
   <Restrictions>E</Restrictions>
@@ -23,7 +23,7 @@
   
   <PowerDraw>130</PowerDraw>
     <PowerDrawAtWarp>-130</PowerDrawAtWarp>
-  <NameIndex>64572</NameIndex>
+  <NameIndex>43265</NameIndex>
   <DescriptionIndex>64573</DescriptionIndex>
 
 

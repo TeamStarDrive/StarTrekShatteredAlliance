@@ -23,7 +23,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Orion Station Deflector Mk2</Name>
+  <Name>Ori Station Deflector Mk2</Name>
   <IconTexturePath>Modules/station_deflector_mk2</IconTexturePath>
   <Mass>12000</Mass>
   <HealthMax>99188</HealthMax>
@@ -33,7 +33,7 @@
   
   <PowerDraw>1600</PowerDraw>
 
-  <NameIndex>64376</NameIndex>
+  <NameIndex>43430</NameIndex>
   <DescriptionIndex>64377</DescriptionIndex>
 
   <!-- for shield items -->
@@ -44,6 +44,7 @@
   <ShieldRechargeCombatRate>1300</ShieldRechargeCombatRate>
   <ShieldEnergyResist>0.79</ShieldEnergyResist>
   <ShieldBeamResist>0.79</ShieldBeamResist>
+  <ShieldExplosiveResist>0.79</ShieldExplosiveResist>
   <ShieldKineticResist>0.77</ShieldKineticResist>
   <PlasmaResist>0.73</PlasmaResist>
   <Deflection>60</Deflection>

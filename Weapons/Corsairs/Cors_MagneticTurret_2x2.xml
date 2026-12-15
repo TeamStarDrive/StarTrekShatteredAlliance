@@ -27,7 +27,7 @@
   <FireCueName>sd_ground_ralyeh_01</FireCueName>
   <DieCue>sd_weapon_flakcannon_explode_01</DieCue>
   <!-- Projectile Information -->
-  <DamageAmount>450</DamageAmount>
+  <DamageAmount>900</DamageAmount>
   <MuzzleFlash>BallisticMuzzle</MuzzleFlash>
   <ProjectileSpeed>1800</ProjectileSpeed>
   <SalvoCount>2</SalvoCount>

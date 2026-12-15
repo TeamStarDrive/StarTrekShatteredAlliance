@@ -19,7 +19,7 @@
   <XSize>1</XSize>
   <YSize>2</YSize>
   <ModuleType>MainGun</ModuleType>
-  <Name>Corsair Blue Laser (1x2)</Name>
+  <Name>Cors Blue Laser (1x2)</Name>
   <Restrictions>IO</Restrictions>
   <UID>Cors_BlueLaser1x2</UID> 
   <Version>2</Version>
@@ -27,8 +27,8 @@
   <IconTexturePath>Modules/BlueLaser1x2</IconTexturePath>
 
 
-  <NameIndex>42024</NameIndex>
-  <DescriptionIndex>42025</DescriptionIndex>
+  <NameIndex>43024</NameIndex>
+  <DescriptionIndex>43025</DescriptionIndex>
 
 
   <!-- Mass and Health -->

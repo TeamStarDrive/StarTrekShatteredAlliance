@@ -6,7 +6,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Storage</ModuleType>
-  <Name>Draug Ordnance Storage</Name>
+  <Name>Drg Ordnance Storage</Name>
   <Restrictions>IO</Restrictions>
   <UID>Drg_OrdnanceLocker</UID>
   <Version>2</Version>
@@ -21,7 +21,7 @@
   <PowerDraw>0</PowerDraw>
 
 
-  <NameIndex>64686</NameIndex>
+  <NameIndex>43352</NameIndex>
   <DescriptionIndex>64687</DescriptionIndex>
 
 

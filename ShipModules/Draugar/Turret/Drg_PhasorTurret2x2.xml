@@ -13,13 +13,13 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Turret</ModuleType>
-  <Name>Draug Light Phasor Array</Name>
+  <Name>Drg Light Phasor Array</Name>
   <Restrictions>O</Restrictions>
 
   <IconTexturePath>Modules/phasorbeam_2x2</IconTexturePath>3
 
 
-  <NameIndex>64694</NameIndex>
+  <NameIndex>43362</NameIndex>
   <DescriptionIndex>64695</DescriptionIndex>
 
 

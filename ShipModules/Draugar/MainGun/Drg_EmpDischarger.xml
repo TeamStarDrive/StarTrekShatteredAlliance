@@ -13,13 +13,13 @@
   <XSize>1</XSize>
   <YSize>2</YSize>
   <ModuleType>MainGun</ModuleType>
-  <Name>Draug Ion Discharger (Small)</Name>
+  <Name>Drg EMP Discharger</Name>
   <Restrictions>IO</Restrictions>
 
   <IconTexturePath>Modules/EmpDischarger1x2</IconTexturePath>3
 
 
-  <NameIndex>64648</NameIndex>
+  <NameIndex>43336</NameIndex>
   <DescriptionIndex>64649</DescriptionIndex>
 
 

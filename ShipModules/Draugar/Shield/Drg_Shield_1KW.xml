@@ -11,7 +11,7 @@
   <ModuleType>Shield</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Draug Basic Shield (1 KW)</Name>
+  <Name>Drg Basic Shield (1 KW)</Name>
   <Restrictions>IO</Restrictions>
   <UID>Drg_Shield_1KW</UID> 
   <Version>2</Version>
@@ -25,7 +25,7 @@
   
   <PowerDraw>45</PowerDraw>
 
-  <NameIndex>64734</NameIndex>
+  <NameIndex>43348</NameIndex>
   <DescriptionIndex>64735</DescriptionIndex>
 
   <!-- for shield items -->
@@ -36,6 +36,7 @@
   <ShieldRechargeCombatRate>150</ShieldRechargeCombatRate>
   <ShieldEnergyResist>0.22</ShieldEnergyResist>
   <ShieldBeamResist>0.25</ShieldBeamResist>
+  <ShieldExplosiveResist>0.35</ShieldExplosiveResist>
   <ShieldKineticResist>-0.22</ShieldKineticResist>
     <Deflection>20</Deflection>
 </ShipModule>

@@ -12,7 +12,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>Command</ModuleType>
-  <Name>Draug Cockpit</Name>
+  <Name>Drg Cockpit</Name>
   <Restrictions>I</Restrictions>
   <UID>Drg_Cockpit</UID> 
   <Version>2</Version>
@@ -32,7 +32,7 @@
   <SensorRange>24000</SensorRange>
  <TargetTracking>2</TargetTracking>
 
-  <NameIndex>64628</NameIndex>
+  <NameIndex>43325</NameIndex>
   <DescriptionIndex>64629</DescriptionIndex>
 
   <MechanicalBoardingDefense>10</MechanicalBoardingDefense>

@@ -10,7 +10,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>PowerConduit</ModuleType>
-  <Name>Corsair Power Conduit</Name>
+  <Name>Cors Power Conduit</Name>
   <Restrictions>IOE</Restrictions>
   <UID>Cors_PowerConduit</UID> 
   <Version>2</Version>
@@ -26,7 +26,7 @@
   <PowerDraw>0</PowerDraw>
 
 
-  <NameIndex>64542</NameIndex>
+  <NameIndex>43282</NameIndex>
   <DescriptionIndex>64543</DescriptionIndex>
 
 

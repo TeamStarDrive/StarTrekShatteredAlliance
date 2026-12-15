@@ -9,7 +9,7 @@
   <ModuleType>Engine</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Corsair Frigate Engine</Name>
+  <Name>Cors Medium Engine</Name>
   <Restrictions>E</Restrictions>
   <UID>Cors_FrigateEngine</UID> 
   <Version>2</Version>
@@ -27,7 +27,7 @@
   <PowerDraw>35</PowerDraw>
     <PowerDrawAtWarp>-35</PowerDrawAtWarp>
 
-  <NameIndex>64468</NameIndex>
+  <NameIndex>43260</NameIndex>
   <DescriptionIndex>64469</DescriptionIndex>
 
 

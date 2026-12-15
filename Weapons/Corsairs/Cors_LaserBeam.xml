@@ -35,7 +35,7 @@
   <BeamTexture>beam_blue</BeamTexture>
   
   
-  <DamageAmount>15</DamageAmount>
+  <DamageAmount>30</DamageAmount>
   <EffectVsShields>0.90</EffectVsShields> 
   <BeamThickness>22</BeamThickness>
   <BeamPowerCostPerSecond>1202</BeamPowerCostPerSecond>

@@ -9,7 +9,7 @@
   <ModuleType>Drone</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Draug Repair Drone</Name>
+  <Name>Drg Repair Drone Launcher</Name>
   <Restrictions>IO</Restrictions>
   <UID>Drg_RepairDrone</UID> 
   <Version>2</Version>
@@ -22,7 +22,7 @@
 
   <PowerDraw>10</PowerDraw>
 
-  <NameIndex>64728</NameIndex>
+  <NameIndex>43326</NameIndex>
   <DescriptionIndex>64729</DescriptionIndex>
 
 

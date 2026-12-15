@@ -12,7 +12,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>PowerPlant</ModuleType>
-  <Name>Draug Fusion Reactor</Name>
+  <Name>Drg Fusion Reactor</Name>
   <Restrictions>I</Restrictions>
   <UID>Drg_Fusion_Reactor</UID> 
   <Version>2</Version>
@@ -28,7 +28,7 @@
   
   <PowerDraw>0</PowerDraw>
 
-  <NameIndex>64664</NameIndex>
+  <NameIndex>43341</NameIndex>
   <DescriptionIndex>64665</DescriptionIndex>
   <RepairDifficulty>3</RepairDifficulty>
 

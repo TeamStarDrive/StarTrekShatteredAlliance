@@ -9,14 +9,14 @@
     <XSize>3</XSize>
     <YSize>3</YSize>
     <ModuleType>Armor</ModuleType>
-    <Name>Orion Crystal Armour Mk2 (Large)</Name>
+    <Name>Ori Crystal Armor Mk2 Large</Name>
     <Restrictions>O</Restrictions>
     <UID>Ori_Crystal_Armor_Mk2_Large</UID> 
   <Version>2</Version>
 
     <TexturePath>Textures/transparent</TexturePath>
     <IconTexturePath>Modules/Crystal_Armor_Large</IconTexturePath>
-    <NameIndex>64248</NameIndex>
+    <NameIndex>43375</NameIndex>
     <DescriptionIndex>64249</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>72</Mass>

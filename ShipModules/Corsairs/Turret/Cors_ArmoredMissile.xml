@@ -17,7 +17,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Corsair Armoured Missile</Name>
+  <Name>Cors Armoured Missile</Name>
   <Restrictions>O</Restrictions>
   <UID>Cors_ArmoredMissile</UID> 
   <Version>2</Version>
@@ -31,8 +31,8 @@
   
   <PowerDraw>8</PowerDraw>
 
-  <NameIndex>42038</NameIndex>
-  <DescriptionIndex>42039</DescriptionIndex>
+  <NameIndex>43038</NameIndex>
+  <DescriptionIndex>43039</DescriptionIndex>
 
     <KineticResist>0.35</KineticResist>
     <BeamResist>0.35</BeamResist>  

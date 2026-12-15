@@ -10,7 +10,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>PowerConduit</ModuleType>
-  <Name>Draugar Power Conduit</Name>
+  <Name>Drg Power Conduit</Name>
   <Restrictions>IOE</Restrictions>
   <UID>Drg_PowerConduit</UID> 
   <Version>2</Version>
@@ -25,8 +25,8 @@
   <PowerDraw>0</PowerDraw>
 
 
-  <NameIndex>42070</NameIndex>
-  <DescriptionIndex>42071</DescriptionIndex>
+  <NameIndex>43070</NameIndex>
+  <DescriptionIndex>43071</DescriptionIndex>
 
 
 

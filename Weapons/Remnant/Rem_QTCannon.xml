@@ -34,10 +34,10 @@
   <ProjectileSpeed>1400</ProjectileSpeed>
   <ExplosionRadius>115</ExplosionRadius> <!-- This Projectile Explodes -->
   
-  <Light>Blue</Light>
-  <ProjectileTexturePath>Rem_qt_egg</ProjectileTexturePath>
-  <ModelPath>projTear</ModelPath>
-  <Scale>2.6</Scale>
+  <Light>Green</Light>
+  <ProjectileTexturePath>Rem_qt_torpedo</ProjectileTexturePath>
+  <ModelPath>projLong</ModelPath>
+  <Scale>1.3</Scale>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
   <WeaponType>Remnant Weapons</WeaponType>
@@ -45,6 +45,6 @@
   <WeaponDeathEffect></WeaponDeathEffect>
   <MuzzleFlash>EcannonMuzzle</MuzzleFlash>
 
-  <WeaponTrailEffect>TorpTrail</WeaponTrailEffect>
-  <TrailOffset>-32</TrailOffset>
+  <WeaponTrailEffect>RemnMissile</WeaponTrailEffect>
+  <TrailOffset>-95</TrailOffset>
 </Weapon>

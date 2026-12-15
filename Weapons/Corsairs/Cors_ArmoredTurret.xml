@@ -28,7 +28,7 @@
   <FireCueName>sd_weapon_Turretgun_001</FireCueName>
   <DieCue>sd_weapon_flakcannon_explode_01</DieCue>
   <!-- Projectile Information -->
-  <DamageAmount>408</DamageAmount>
+  <DamageAmount>816</DamageAmount>
   <MuzzleFlash>BallisticMuzzle</MuzzleFlash>
   <ProjectileSpeed>1800</ProjectileSpeed>
   

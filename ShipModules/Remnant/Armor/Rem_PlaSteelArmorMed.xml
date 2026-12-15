@@ -10,7 +10,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Armor</ModuleType>
-  <Name>Remnant Plasteel Armour (Medium)</Name>
+  <Name>Rem Plasteel Armour (Medium)</Name>
   <Restrictions>O</Restrictions>
   <UID>Rem_PlaSteelArmorMed</UID> 
   <Version>2</Version>
@@ -19,7 +19,7 @@
   <IconTexturePath>Modules/Plasteel_2x2</IconTexturePath>
 
 
-  <NameIndex>64924</NameIndex>
+  <NameIndex>43457</NameIndex>
   <DescriptionIndex>64925</DescriptionIndex>
 
 

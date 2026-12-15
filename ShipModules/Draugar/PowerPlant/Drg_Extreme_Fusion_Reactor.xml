@@ -9,7 +9,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>PowerPlant</ModuleType>
-  <Name>Draug Extreme Fusion Reactor</Name>
+  <Name>Drg Extreme Fusion Reactor</Name>
   <Restrictions>I</Restrictions>
   <UID>Drg_Extreme_Fusion_Reactor</UID> 
   <Version>2</Version>
@@ -25,7 +25,7 @@
   
   <PowerDraw>0</PowerDraw>
 
-  <NameIndex>64652</NameIndex>
+  <NameIndex>43340</NameIndex>
   <DescriptionIndex>64653</DescriptionIndex>
   <RepairDifficulty>4</RepairDifficulty>
 

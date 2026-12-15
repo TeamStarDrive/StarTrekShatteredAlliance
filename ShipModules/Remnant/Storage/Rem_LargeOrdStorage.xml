@@ -6,7 +6,7 @@
   <XSize>4</XSize>
   <YSize>4</YSize>
   <ModuleType>Storage</ModuleType>
-  <Name>Remnant Large Ordnance Storage</Name>
+  <Name>Rem Large Ordnance Storage</Name>
   <Restrictions>IO</Restrictions>
   <UID>Rem_LargeOrdStorage</UID> 
   <Version>2</Version>
@@ -20,8 +20,8 @@
   <PowerDraw>0</PowerDraw>
 
 
-  <NameIndex>42202</NameIndex>
-  <DescriptionIndex>42203</DescriptionIndex>
+  <NameIndex>43202</NameIndex>
+  <DescriptionIndex>43203</DescriptionIndex>
 
 
 

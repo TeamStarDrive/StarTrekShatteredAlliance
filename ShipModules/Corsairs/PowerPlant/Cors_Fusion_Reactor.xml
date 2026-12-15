@@ -12,7 +12,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>PowerPlant</ModuleType>
-  <Name>Corsair Fusion Reactor</Name>
+  <Name>Cors Fusion Reactor</Name>
   <Restrictions>I</Restrictions>
   <UID>Cors_Fusion_Reactor</UID> 
   <Version>2</Version>
@@ -28,7 +28,7 @@
   
   <PowerDraw>0</PowerDraw>
 
-  <NameIndex>64474</NameIndex>
+  <NameIndex>43284</NameIndex>
   <DescriptionIndex>64475</DescriptionIndex>
   <RepairDifficulty>3</RepairDifficulty>
 

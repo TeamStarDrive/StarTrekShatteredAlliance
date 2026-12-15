@@ -6,7 +6,7 @@
   <XSize>4</XSize>
   <YSize>4</YSize>
   <ModuleType>Storage</ModuleType>
-  <Name>Draug Large Fabricators</Name>
+  <Name>Drg Large Fabricators</Name>
   <Restrictions>I</Restrictions>
   <UID>Drg_LargeFabricator</UID> 
   <Version>2</Version>
@@ -21,7 +21,7 @@
   <PowerDraw>400</PowerDraw>
   <PowerDrawAtWarp>-100</PowerDrawAtWarp>
 
-  <NameIndex>64668</NameIndex>
+  <NameIndex>43351</NameIndex>
   <DescriptionIndex>64669</DescriptionIndex>
 
 

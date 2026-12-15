@@ -6,7 +6,7 @@
   <XSize>3</XSize>
   <YSize>2</YSize>
   <ModuleType>Storage</ModuleType>
-  <Name>Orion Ordnance Fabricator (3x2)</Name>
+  <Name>Ori torpedo replicator</Name>
   <Restrictions>I</Restrictions>
   <UID>Ori_TorpedoBay_3x2</UID> 
   <Version>2</Version>
@@ -24,7 +24,7 @@
 
 
 
-  <NameIndex>64332</NameIndex>
+  <NameIndex>43434</NameIndex>
   <DescriptionIndex>64333</DescriptionIndex>
 
 

@@ -7,7 +7,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>2</XSize>
   <YSize>3</YSize>
-  <Name>Draugar Disruptor Cannon Turret</Name>
+  <Name>Drg Disruptor Cannon Turret</Name>
   <Restrictions>IO</Restrictions>
   <UID>Drg_RemnantHV2x3</UID> 
   <Version>2</Version>
@@ -21,8 +21,8 @@
   <PowerDraw>10</PowerDraw>
 
 
-  <NameIndex>42096</NameIndex>
-  <DescriptionIndex>42097</DescriptionIndex>
+  <NameIndex>43096</NameIndex>
+  <DescriptionIndex>43097</DescriptionIndex>
 
 
 

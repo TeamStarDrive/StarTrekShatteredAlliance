@@ -3,6 +3,7 @@
   <Faction>1</Faction>
   <PortraitName>unknown</PortraitName>
   <DiplomacyDialogPath>Human</DiplomacyDialogPath>
+  <StartingShip>Draug-Fighter-Mk2</StartingShip>
   <Traits>
     <Name>Unknown</Name>
     <Singular>Unknown</Singular>

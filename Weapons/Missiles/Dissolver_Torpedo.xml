@@ -25,13 +25,13 @@
   <MirvWeapon>Dissolver_TorpedoMirv</MirvWeapon>
   <MirvSeparationDistance>2000</MirvSeparationDistance>  
   <HitPoints>125</HitPoints>
-  <FireDelay>40</FireDelay>
+  <FireDelay>23.44</FireDelay>
   <Range>7500</Range>
   <PowerRequiredToFire>0</PowerRequiredToFire>
   <OrdinanceRequiredToFire>144</OrdinanceRequiredToFire>
  
 <!-- Projectile stats -->
-  <DamageAmount>3000</DamageAmount>
+  <DamageAmount>60000</DamageAmount>
   <ProjectileSpeed>1050</ProjectileSpeed>
   <ExplosionRadius>32</ExplosionRadius> <!-- This projectile explodes -->
   <ProjectileRadius>15</ProjectileRadius>

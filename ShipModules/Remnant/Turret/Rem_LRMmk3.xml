@@ -11,7 +11,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>4</XSize>
   <YSize>4</YSize>
-  <Name>Remnant LRMmk3</Name>
+  <Name>Rem LRMmk3</Name>
   <Restrictions>O</Restrictions>
   <UID>Rem_LRMmk3</UID> 
   <Version>2</Version>
@@ -27,8 +27,8 @@
   
   <PowerDraw>10</PowerDraw>
 
-  <NameIndex>42230</NameIndex>
-  <DescriptionIndex>42231</DescriptionIndex>
+  <NameIndex>43230</NameIndex>
+  <DescriptionIndex>43231</DescriptionIndex>
 
   <!-- for shield items -->
   

@@ -11,7 +11,7 @@
   <ModuleType>Shield</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Corsair Basic Shield (1 KW)</Name>
+  <Name>Cors Basic Shield (1 KW)</Name>
   <Restrictions>IO</Restrictions>
   <UID>Cors_Shield_1KW</UID> 
   <Version>2</Version>
@@ -25,7 +25,7 @@
   
   <PowerDraw>45</PowerDraw>
 
-  <NameIndex>64564</NameIndex>
+  <NameIndex>43293</NameIndex>
   <DescriptionIndex>64565</DescriptionIndex>
 
   <!-- for shield items -->
@@ -36,6 +36,7 @@
   <ShieldRechargeCombatRate>150</ShieldRechargeCombatRate>
   <ShieldEnergyResist>0.22</ShieldEnergyResist>
   <ShieldBeamResist>0.25</ShieldBeamResist>
+  <ShieldExplosiveResist>0.35</ShieldExplosiveResist>
   <ShieldKineticResist>-0.22</ShieldKineticResist>
     <Deflection>20</Deflection>
 </ShipModule>

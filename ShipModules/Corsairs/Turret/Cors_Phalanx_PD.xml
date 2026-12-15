@@ -7,7 +7,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Corsair Flak Turret</Name>
+  <Name>Cors Phalanx PD</Name>
   <Restrictions>O</Restrictions>
   <UID>Cors_Phalanx_PD</UID> 
   <Version>2</Version>
@@ -22,7 +22,7 @@
   
   <PowerDraw>4</PowerDraw>
 
-  <NameIndex>64524</NameIndex>
+  <NameIndex>43313</NameIndex>
   <DescriptionIndex>64525</DescriptionIndex>
 
 

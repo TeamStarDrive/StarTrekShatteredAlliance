@@ -22,7 +22,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>Armor</ModuleType>
-  <Name>Orion Crystal Armour Mk2 (Small)</Name>
+  <Name>Ori Crystal Armor Mk2 Small</Name>
   <Restrictions>O</Restrictions>
   <UID>Ori_Crystal_Armor_Mk2_Small</UID> 
   <Version>2</Version>
@@ -31,7 +31,7 @@
   <IconTexturePath>Modules/Crystal_Armor_Small</IconTexturePath>
 
 
-  <NameIndex>64250</NameIndex>
+  <NameIndex>43376</NameIndex>
   <DescriptionIndex>64251</DescriptionIndex>
 
 

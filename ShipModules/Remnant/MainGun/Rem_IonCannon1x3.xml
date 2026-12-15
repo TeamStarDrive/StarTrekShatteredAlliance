@@ -10,7 +10,7 @@
   <XSize>1</XSize>
   <YSize>3</YSize>
   <ModuleType>MainGun</ModuleType>
-  <Name>Remnant Ion Cannon</Name>
+  <Name>Rem Ion Cannon</Name>
   <Restrictions>O</Restrictions>
   <UID>Rem_IonCannon1x3</UID> 
   <Version>2</Version>
@@ -18,7 +18,7 @@
   <IconTexturePath>Modules/IonCannon1x3</IconTexturePath>3
 
 
-  <NameIndex>64886</NameIndex>
+  <NameIndex>43470</NameIndex>
   <DescriptionIndex>64887</DescriptionIndex>
 
 

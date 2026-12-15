@@ -18,14 +18,15 @@
     <Outcome>
       <Chance>40</Chance>
       <TitleText>The Terran Empire Responds</TitleText>
-      <DescriptionText>The rift widens and ISS cruisers come through, weapons hot. They have a long memory for a Federation that never existed on their side.</DescriptionText>
+      <DescriptionText>The rift widens and ISS cruisers come through, weapons hot. They have a long memory for a Federation that never existed on their side. When the rift collapses behind them, our sensors keep everything it showed us. Research Quantum Mirror Theory to follow this lead up.</DescriptionText>
+      <SecretTechDiscovered>Quantum Mirror Theory</SecretTechDiscovered>
+      <ScienceBonus>0.02</ScienceBonus>
       <PirateShipsToSpawn>
         <string>Excelsior Class mk4</string>
         <string>Excelsior Class mk4</string>
         <string>Defiant mk4b</string>
       </PirateShipsToSpawn>
       <RemoveTrigger>true</RemoveTrigger>
-      <ReplaceWith>Mirror Rift</ReplaceWith>
       <Image>Encounters/st_22_Mirror_Rift.png</Image>
       <ConfirmText>Raise shields</ConfirmText>
     </Outcome>

@@ -21,7 +21,7 @@
   <ModuleType>Shield</ModuleType>
   <XSize>1</XSize>
   <YSize>2</YSize>
-  <Name>Orion Prototype Fighter Shield</Name>
+  <Name>Ori Prototype Fighter Shield</Name>
   <Restrictions>IO</Restrictions>
   <UID>Ori_prototype_fighter_shealds</UID> 
   <Version>2</Version>
@@ -35,7 +35,7 @@
   
   <PowerDraw>40</PowerDraw>
 
-  <NameIndex>64368</NameIndex>
+  <NameIndex>43427</NameIndex>
   <DescriptionIndex>64369</DescriptionIndex>
 
   <!-- for shield items -->
@@ -46,5 +46,6 @@
   <ShieldRadius>105</ShieldRadius>
   <ShieldEnergyResist>0.29</ShieldEnergyResist>
   <ShieldBeamResist>0.29</ShieldBeamResist>
-  <ShieldKineticResist>-0.5</ShieldKineticResist>
+  <ShieldExplosiveResist>0.35</ShieldExplosiveResist>
+  <ShieldKineticResist>0.4</ShieldKineticResist>
 </ShipModule>

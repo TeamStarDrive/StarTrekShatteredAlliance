@@ -4,7 +4,7 @@
   <Cost>1</Cost>
   <!-- common traits shared by all ship modules -->
   <ModuleType>Storage</ModuleType>
-  <Name>Orion Small Ordnance</Name>
+  <Name>Ori Small Ordnance</Name>
   <Restrictions>IO</Restrictions>
   <UID>Ori_OrdnanceLockerSmall</UID>
   <Version>2</Version>
@@ -18,7 +18,7 @@
   
   <PowerDraw>0</PowerDraw>
 
-  <NameIndex>64292</NameIndex>
+  <NameIndex>43432</NameIndex>
   <DescriptionIndex>64293</DescriptionIndex>
 
 

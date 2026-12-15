@@ -13,13 +13,13 @@
   <XSize>3</XSize>
   <YSize>6</YSize>
   <ModuleType>MainGun</ModuleType>
-  <Name>Orion Phasor Beam Mk5</Name>
+  <Name>Ori &gt;particalPhasor beam mk5</Name>
   <Restrictions>O</Restrictions>
 
   <IconTexturePath>Modules/particalPhasor_beam_mk5</IconTexturePath>3
 
 
-  <NameIndex>64364</NameIndex>
+  <NameIndex>43405</NameIndex>
   <DescriptionIndex>64365</DescriptionIndex>
 
 

@@ -9,15 +9,15 @@
     <XSize>3</XSize>
     <YSize>3</YSize>
     <ModuleType>Armor</ModuleType>
-    <Name>Corsair Ceramic Armour (Large)</Name>
+    <Name>Cors Ceramic Armour (Large)</Name>
     <Restrictions>O</Restrictions>
     <UID>Cors_Ceramic_Armor_Large</UID> 
   <Version>2</Version>
 
     <TexturePath>Textures/transparent</TexturePath>
     <IconTexturePath>Modules/Ceramic Armor Large</IconTexturePath>
-    <NameIndex>42006</NameIndex>
-    <DescriptionIndex>42007</DescriptionIndex>
+    <NameIndex>43006</NameIndex>
+    <DescriptionIndex>43007</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>54</Mass>
     <HealthMax>42120</HealthMax>

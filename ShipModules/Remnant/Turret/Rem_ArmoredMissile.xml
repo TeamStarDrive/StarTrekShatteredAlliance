@@ -17,7 +17,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Remnant Armoured Missile</Name>
+  <Name>Rem Armoured Missile</Name>
   <Restrictions>O</Restrictions>
   <UID>Rem_ArmoredMissile</UID> 
   <Version>2</Version>
@@ -31,8 +31,8 @@
   
   <PowerDraw>8</PowerDraw>
 
-  <NameIndex>42214</NameIndex>
-  <DescriptionIndex>42215</DescriptionIndex>
+  <NameIndex>43214</NameIndex>
+  <DescriptionIndex>43215</DescriptionIndex>
 
     <KineticResist>0.35</KineticResist>
     <BeamResist>0.35</BeamResist>  

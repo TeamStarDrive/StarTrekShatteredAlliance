@@ -14,7 +14,7 @@
   <ModuleType>Engine</ModuleType>
   <XSize>2</XSize>
   <YSize>1</YSize>
-  <Name>Draug Medium Engine</Name>
+  <Name>Drg Combat Thrusters</Name>
   <Restrictions>E</Restrictions>
   <UID>Drg_CombatEngine_2x1</UID> 
   <Version>2</Version>
@@ -32,7 +32,7 @@
   <PowerDraw>15</PowerDraw>
     <PowerDrawAtWarp>-25</PowerDrawAtWarp>
 
-  <NameIndex>64630</NameIndex>
+  <NameIndex>43327</NameIndex>
   <DescriptionIndex>64631</DescriptionIndex>
 
 

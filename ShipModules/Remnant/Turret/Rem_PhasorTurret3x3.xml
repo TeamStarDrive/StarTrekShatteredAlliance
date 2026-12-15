@@ -19,13 +19,13 @@
   <XSize>3</XSize>
   <YSize>3</YSize>
   <ModuleType>Turret</ModuleType>
-  <Name>Remnant Heavy Phasor Array</Name>
+  <Name>Rem Heavy Phasor Array</Name>
   <Restrictions>O</Restrictions>
 
   <IconTexturePath>Modules/Phasor3x3</IconTexturePath>
 
 
-  <NameIndex>64918</NameIndex>
+  <NameIndex>43485</NameIndex>
   <DescriptionIndex>64919</DescriptionIndex>
   <RepairDifficulty>4</RepairDifficulty>
 

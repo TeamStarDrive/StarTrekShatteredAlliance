@@ -10,14 +10,14 @@
   <XSize>3</XSize>
   <YSize>8</YSize>
   <ModuleType>MainGun</ModuleType>
-  <Name>Remnant Meson Array</Name>
+  <Name>Rem Meson Array</Name>
   <Restrictions>O</Restrictions>
 
   <IconTexturePath>Modules/beamcannon_3x8</IconTexturePath>3
   <TechLevel>4</TechLevel>
 
-  <NameIndex>42168</NameIndex>
-  <DescriptionIndex>42169</DescriptionIndex>
+  <NameIndex>43168</NameIndex>
+  <DescriptionIndex>43169</DescriptionIndex>
 
   <!-- Mass and Health -->
   <Mass>205</Mass>

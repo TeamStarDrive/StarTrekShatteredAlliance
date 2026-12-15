@@ -26,7 +26,7 @@
   <ModuleType>Engine</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Remnant Medium Engine</Name>
+  <Name>Rem Medium Engine</Name>
   <Restrictions>E</Restrictions>
   <UID>Rem_RemnantEngine2</UID> 
   <Version>2</Version>
@@ -43,8 +43,8 @@
   <PowerDrawAtWarp>-35</PowerDrawAtWarp>
   <SensorRange>80000</SensorRange>
 
-  <NameIndex>42146</NameIndex>
-  <DescriptionIndex>42147</DescriptionIndex>
+  <NameIndex>43146</NameIndex>
+  <DescriptionIndex>43147</DescriptionIndex>
 
 
   <!-- for shield items -->

@@ -8,7 +8,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Hangar</ModuleType>
-  <Name>Draug Ordnance Supply Bay</Name>
+  <Name>Drg Ordnance Supply Bay</Name>
   <Restrictions>O</Restrictions>
   <UID>Drg_OrdnanceSupplyBay</UID> 
   <Version>2</Version>
@@ -23,7 +23,7 @@
   <PowerDraw>5</PowerDraw>
 
 
-  <NameIndex>64690</NameIndex>
+  <NameIndex>43333</NameIndex>
   <DescriptionIndex>64691</DescriptionIndex>
 
 

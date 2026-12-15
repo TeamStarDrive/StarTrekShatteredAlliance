@@ -9,7 +9,7 @@
   <ModuleType>Sensors</ModuleType>
   <XSize>2</XSize>
   <YSize>1</YSize>
-  <Name>Corsair Sensor Array (1x2)</Name>
+  <Name>Cors Small Sensor</Name>
   <Restrictions>IO</Restrictions>
   <UID>Cors_Sensor1x2</UID> 
   <Version>2</Version>
@@ -24,7 +24,7 @@
 
   <SensorRange>70000</SensorRange>
 
-  <NameIndex>64560</NameIndex>
+  <NameIndex>43290</NameIndex>
   <DescriptionIndex>64561</DescriptionIndex>
 
   <TargetTracking>4</TargetTracking>

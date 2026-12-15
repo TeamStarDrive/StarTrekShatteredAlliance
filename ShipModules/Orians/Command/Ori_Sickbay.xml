@@ -10,7 +10,7 @@
   <XSize>3</XSize>
   <YSize>3</YSize>
   <ModuleType>Command</ModuleType>
-  <Name>Orion Sickbay</Name>
+  <Name>Ori Sickbay</Name>
   <Restrictions>I</Restrictions>
   <UID>Ori_Sickbay</UID> 
   <Version>2</Version>
@@ -22,8 +22,8 @@
   
   <PowerDraw>25</PowerDraw>
 
-  <NameIndex>42100</NameIndex>
-  <DescriptionIndex>42101</DescriptionIndex>
+  <NameIndex>43100</NameIndex>
+  <DescriptionIndex>43101</DescriptionIndex>
 
   <HealPerTurn>1</HealPerTurn>
 

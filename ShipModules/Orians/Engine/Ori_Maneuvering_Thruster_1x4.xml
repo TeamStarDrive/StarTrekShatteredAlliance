@@ -8,7 +8,7 @@
   <ModuleType>Engine</ModuleType>
   <Restrictions>OE</Restrictions>
   <UID>Ori_Maneuvering_Thruster_1x4</UID>
-  <Name>Orion Manoeuvring Thruster (1x4)</Name> 
+  <Name>Ori Titan Maneuvering Thruster</Name> 
   <Version>2</Version>
 
   <IconTexturePath>Modules/TurnThrust 1x4</IconTexturePath>
@@ -18,7 +18,7 @@
   <PowerDraw>40</PowerDraw>
     <PowerDrawAtWarp>-40</PowerDrawAtWarp>
 
-  <NameIndex>64280</NameIndex>
+  <NameIndex>43390</NameIndex>
   <DescriptionIndex>64281</DescriptionIndex>
 
 

@@ -8,15 +8,15 @@
     <XSize>2</XSize>
     <YSize>2</YSize>
     <ModuleType>Armor</ModuleType>
-    <Name>Remnant Crystal Armor Med</Name>
+    <Name>Rem Crystal Armor Med</Name>
     <Restrictions>O</Restrictions>
     <UID>Rem_Crystal_Armor_Med</UID> 
   <Version>2</Version>
 
     <TexturePath>Textures/transparent</TexturePath>
     <IconTexturePath>Modules/Crystal Armor Med</IconTexturePath>
-    <NameIndex>42128</NameIndex>
-    <DescriptionIndex>42129</DescriptionIndex>
+    <NameIndex>43128</NameIndex>
+    <DescriptionIndex>43129</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>32</Mass>
     <HealthMax>37000</HealthMax>

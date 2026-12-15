@@ -7,7 +7,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>3</XSize>
   <YSize>3</YSize>
-  <Name>Corsair Dual Disruptor Cannons</Name>
+  <Name>Cors Dual Disruptor Cannons</Name>
   <Restrictions>O</Restrictions>
   <UID>Cors_DisruptorTurret3x3</UID> 
   <Version>2</Version>
@@ -22,7 +22,7 @@
 
 
 
-  <NameIndex>64450</NameIndex>
+  <NameIndex>43302</NameIndex>
   <DescriptionIndex>64451</DescriptionIndex>
 
 

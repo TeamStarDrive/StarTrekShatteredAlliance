@@ -24,7 +24,7 @@
   <ExcludesFighters>true</ExcludesFighters>  
 
   <HitPoints>62</HitPoints>
-  <FireDelay>45</FireDelay>
+  <FireDelay>26.04</FireDelay>
   <Range>5500</Range>
   <PowerRequiredToFire>0</PowerRequiredToFire>
   <OrdinanceRequiredToFire>176</OrdinanceRequiredToFire>
@@ -33,7 +33,7 @@
   <TerminalPhaseSpeedMod>3</TerminalPhaseSpeedMod>  
   <DelayedIgnition>0.5</DelayedIgnition>  
 <!-- Projectile stats -->
-  <DamageAmount>13800</DamageAmount>
+  <DamageAmount>60000</DamageAmount>
   <ProjectileSpeed>1200</ProjectileSpeed>
   <ExplosionRadius>35</ExplosionRadius> <!-- This projectile explodes -->
   <SalvoCount>1</SalvoCount>

@@ -28,7 +28,7 @@
   <Version>2</Version>
 
   <Restrictions>O</Restrictions>
-  <Name>Corsair Assault Shuttle Bay</Name>
+  <Name>Cors Assault Shuttle Bay</Name>
   <IconTexturePath>Modules/AssaultShuttleBay</IconTexturePath>
   <Mass>80</Mass>
   <HealthMax>6900</HealthMax>
@@ -39,7 +39,7 @@
   <PowerDraw>10</PowerDraw>
 
 
-  <NameIndex>64534</NameIndex>
+  <NameIndex>43272</NameIndex>
   <DescriptionIndex>64535</DescriptionIndex>
 
 

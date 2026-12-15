@@ -22,7 +22,7 @@
   
   <!-- common traits shared by all ship modules -->
   <ModuleType>Engine</ModuleType>
-  <Name>Corsair Remnant Capital Engine</Name>
+  <Name>Cors Remnant Capital Engine</Name>
   <XSize>3</XSize>
   <YSize>3</YSize>
   <Restrictions>E</Restrictions>
@@ -40,7 +40,7 @@
     <PowerDrawAtWarp>-75</PowerDrawAtWarp>
 
 
-  <NameIndex>64550</NameIndex>
+  <NameIndex>43264</NameIndex>
   <DescriptionIndex>64551</DescriptionIndex>
 
   <!-- for shield items -->

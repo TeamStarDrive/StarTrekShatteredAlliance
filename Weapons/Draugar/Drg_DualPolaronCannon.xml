@@ -28,7 +28,7 @@
   <FireCueName>weak laser</FireCueName>
 
   <!-- Projectile Information -->
-  <DamageAmount>1600</DamageAmount>
+  <DamageAmount>3200</DamageAmount>
   <ProjectileSpeed>2300</ProjectileSpeed>
 
   

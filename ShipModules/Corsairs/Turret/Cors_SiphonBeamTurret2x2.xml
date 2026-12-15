@@ -11,13 +11,13 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Turret</ModuleType>
-  <Name>Corsair Siphon Beam Turret</Name>
+  <Name>Cors Siphon Beam Turret</Name>
   <Restrictions>O</Restrictions>
 
   <IconTexturePath>Modules/SiphonBeam2x2</IconTexturePath>3
 
 
-  <NameIndex>64568</NameIndex>
+  <NameIndex>43317</NameIndex>
   <DescriptionIndex>64569</DescriptionIndex>
 
 

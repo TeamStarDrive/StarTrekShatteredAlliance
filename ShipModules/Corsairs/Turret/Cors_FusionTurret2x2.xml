@@ -13,12 +13,12 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Turret</ModuleType>
-  <Name>Corsair Pulse Laser Turret (2x2)</Name>
+  <Name>Cors Pulse Laser Turret (2x2)</Name>
   <Restrictions>O</Restrictions>
 
   <IconTexturePath>Modules/fusionbeam_2x2</IconTexturePath>3
 
-  <NameIndex>64476</NameIndex>
+  <NameIndex>43306</NameIndex>
   <DescriptionIndex>64477</DescriptionIndex>
 
 

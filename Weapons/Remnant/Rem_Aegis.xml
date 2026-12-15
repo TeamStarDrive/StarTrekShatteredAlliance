@@ -28,7 +28,7 @@
 
   <FireCueName>sd_weapon_flame_start_01</FireCueName>
   <ToggleSoundName>sd_weapon_phasor_01</ToggleSoundName>
-  <BeamTexture>beam_yellow</BeamTexture>
+  <BeamTexture>Rem_lightning_beam_redgreen</BeamTexture>
   
   <!-- Projectile Information -->
   <DamageAmount>361.35</DamageAmount>

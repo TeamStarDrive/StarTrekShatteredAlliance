@@ -12,7 +12,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Corsair Adv Small Fuel Cell</Name>
+  <Name>Cors Adv Small Fuel Cell</Name>
   <IconTexturePath>Modules/Small_AdvancedCell</IconTexturePath>
   <Mass>1</Mass>
   <HealthMax>520</HealthMax>
@@ -23,8 +23,8 @@
   <PowerDraw>0</PowerDraw>
 
 
-  <NameIndex>42018</NameIndex>
-  <DescriptionIndex>42019</DescriptionIndex>
+  <NameIndex>43018</NameIndex>
+  <DescriptionIndex>43019</DescriptionIndex>
 
   <!-- for shield items -->
   

@@ -5,7 +5,7 @@
   
   <!-- common traits shared by all ship modules -->
   <ModuleType>Engine</ModuleType>
-  <Name>Orion Small Warp Engine</Name>
+  <Name>Ori Small Warp Engine</Name>
   <Restrictions>E</Restrictions>
   <UID>Ori_WarpEngine_1x1</UID> 
   <Version>2</Version>
@@ -20,7 +20,7 @@
   <PowerDraw>10</PowerDraw>
 
 
-  <NameIndex>64338</NameIndex>
+  <NameIndex>43392</NameIndex>
   <DescriptionIndex>64339</DescriptionIndex>
 
 

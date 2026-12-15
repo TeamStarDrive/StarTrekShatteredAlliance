@@ -8,14 +8,14 @@
     <XSize>2</XSize>
     <YSize>2</YSize>
     <ModuleType>Armor</ModuleType>
-    <Name>Orion Ceramic Armour (Medium)</Name>
+    <Name>Ori Ceramic Armour (Medium)</Name>
     <Restrictions>O</Restrictions>
     <UID>Ori_Ceramic_Armor_Med</UID> 
   <Version>2</Version>
 
     <TexturePath>Textures/transparent</TexturePath>
     <IconTexturePath>Modules/Ceramic Armor Med</IconTexturePath>
-    <NameIndex>64228</NameIndex>
+    <NameIndex>43368</NameIndex>
     <DescriptionIndex>64229</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>24</Mass>

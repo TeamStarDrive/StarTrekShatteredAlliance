@@ -9,7 +9,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>4</XSize>
   <YSize>4</YSize>
-  <Name>Orion Phased Cannon Mk3</Name>
+  <Name>Ori Phased Cannon Mk3</Name>
   <Restrictions>O</Restrictions>
   <UID>Ori_phased_cannon_mk3</UID>
   <IconTexturePath>Modules/phased_cannon_mk3</IconTexturePath>
@@ -20,7 +20,7 @@
   
   <PowerDraw>7</PowerDraw>
 
-  <NameIndex>64366</NameIndex>
+  <NameIndex>43448</NameIndex>
   <DescriptionIndex>64367</DescriptionIndex>
 
 

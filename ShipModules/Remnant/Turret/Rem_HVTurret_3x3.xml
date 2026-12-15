@@ -10,7 +10,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>3</XSize>
   <YSize>3</YSize>
-  <Name>Remnant HVTurret big</Name>
+  <Name>Rem HVTurret big</Name>
   <Restrictions>O</Restrictions>
   <UID>Rem_HVTurret_3x3</UID> 
   <Version>2</Version>
@@ -23,8 +23,8 @@
   
   <PowerDraw>14</PowerDraw>
 
-  <NameIndex>42228</NameIndex>
-  <DescriptionIndex>42229</DescriptionIndex>
+  <NameIndex>43228</NameIndex>
+  <DescriptionIndex>43229</DescriptionIndex>
 
 
 

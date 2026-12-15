@@ -24,7 +24,7 @@
   <ModuleType>Shield</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Orion Frigate Shield</Name>
+  <Name>Ori Frigate Shield</Name>
   <Restrictions>IO</Restrictions>
   <UID>Ori_frigate_shealds</UID> 
   <Version>2</Version>
@@ -38,7 +38,7 @@
   
   <PowerDraw>120</PowerDraw>
 
-  <NameIndex>64354</NameIndex>
+  <NameIndex>43426</NameIndex>
   <DescriptionIndex>64355</DescriptionIndex>
 
   <!-- for shield items -->
@@ -49,6 +49,7 @@
   <ShieldRechargeCombatRate>370</ShieldRechargeCombatRate>
   <ShieldEnergyResist>0.42</ShieldEnergyResist>
   <ShieldBeamResist>0.45</ShieldBeamResist>
-  <ShieldKineticResist>-0.22</ShieldKineticResist>
+  <ShieldExplosiveResist>0.45</ShieldExplosiveResist>
+  <ShieldKineticResist>0.4</ShieldKineticResist>
   <Deflection>100</Deflection>
 </ShipModule>

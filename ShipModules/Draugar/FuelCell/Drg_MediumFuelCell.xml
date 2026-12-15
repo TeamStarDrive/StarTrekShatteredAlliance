@@ -11,13 +11,13 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Draug Medium Fuel Cell</Name>
+  <Name>Drg Medium Fuel Cell</Name>
   <IconTexturePath>Modules/med_fuelcell</IconTexturePath>
   <Mass>4</Mass>
   <HealthMax>1600</HealthMax>
   <PowerDraw>0</PowerDraw>
 
-  <NameIndex>64680</NameIndex>
+  <NameIndex>43331</NameIndex>
   <DescriptionIndex>64681</DescriptionIndex>
 
 

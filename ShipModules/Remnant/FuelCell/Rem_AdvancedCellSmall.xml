@@ -12,7 +12,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Remnant Adv Small Fuel Cell</Name>
+  <Name>Rem Adv Small Fuel Cell</Name>
   <IconTexturePath>Modules/Small_AdvancedCell</IconTexturePath>
   <Mass>1</Mass>
   <HealthMax>520</HealthMax>
@@ -23,8 +23,8 @@
   <PowerDraw>0</PowerDraw>
 
 
-  <NameIndex>42154</NameIndex>
-  <DescriptionIndex>42155</DescriptionIndex>
+  <NameIndex>43154</NameIndex>
+  <DescriptionIndex>43155</DescriptionIndex>
 
   <!-- for shield items -->
   

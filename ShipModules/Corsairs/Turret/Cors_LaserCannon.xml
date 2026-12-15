@@ -9,7 +9,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>Turret</ModuleType>
-  <Name>Corsair PD Laser Cannon</Name>
+  <Name>Cors PD Laser Cannon</Name>
   <Restrictions>O</Restrictions>
   <UID>Cors_LaserCannon</UID> 
   <Version>2</Version>
@@ -19,7 +19,7 @@
   <IconTexturePath>Modules/laserCannon</IconTexturePath>3
 
 
-  <NameIndex>64492</NameIndex>
+  <NameIndex>43309</NameIndex>
   <DescriptionIndex>64493</DescriptionIndex>
 
 

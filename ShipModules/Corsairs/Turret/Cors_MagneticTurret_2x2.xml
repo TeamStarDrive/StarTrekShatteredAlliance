@@ -9,7 +9,7 @@
   <ModuleType>Turret</ModuleType>
   <XSize>2</XSize>
   <YSize>2</YSize>
-  <Name>Corsair Magnetic Turret (2x2)</Name>
+  <Name>Cors Maglev Turret</Name>
   <Restrictions>O</Restrictions>
   <UID>Cors_MagneticTurret_2x2</UID> 
   <Version>2</Version>
@@ -23,7 +23,7 @@
   
   <PowerDraw>6</PowerDraw>
 
-  <NameIndex>64500</NameIndex>
+  <NameIndex>43312</NameIndex>
   <DescriptionIndex>64501</DescriptionIndex>
 
 

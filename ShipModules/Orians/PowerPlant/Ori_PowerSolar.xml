@@ -10,7 +10,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>PowerPlant</ModuleType>
-  <Name>Orion Solar Panel</Name>
+  <Name>Ori Solar Panel</Name>
   <Restrictions>O</Restrictions>
   <UID>Ori_PowerSolar</UID> 
   <Version>2</Version>
@@ -25,8 +25,8 @@
   
   <PowerDraw>0</PowerDraw>
 
-  <NameIndex>42110</NameIndex>
-  <DescriptionIndex>42111</DescriptionIndex>
+  <NameIndex>43110</NameIndex>
+  <DescriptionIndex>43111</DescriptionIndex>
 
   <!-- for PowerPlant Items -->
   

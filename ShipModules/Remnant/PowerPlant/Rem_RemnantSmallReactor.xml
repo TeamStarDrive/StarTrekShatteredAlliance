@@ -10,7 +10,7 @@
   <XSize>1</XSize>
   <YSize>1</YSize>
   <ModuleType>PowerPlant</ModuleType>
-  <Name>Remnant Small Reactor</Name>
+  <Name>Rem Small Reactor</Name>
   <Restrictions>I</Restrictions>
   <UID>Rem_RemnantSmallReactor</UID> 
   <Version>2</Version>
@@ -25,8 +25,8 @@
   
   <PowerDraw>0</PowerDraw>
 
-  <NameIndex>42182</NameIndex>
-  <DescriptionIndex>42183</DescriptionIndex>
+  <NameIndex>43182</NameIndex>
+  <DescriptionIndex>43183</DescriptionIndex>
   <PowerRadius>2</PowerRadius>
 
   <!-- for shield items -->

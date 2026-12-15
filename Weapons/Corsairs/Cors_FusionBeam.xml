@@ -21,7 +21,7 @@
   <BeamTexture>beam_purple</BeamTexture>
   <EffectVsShields>0.90</EffectVsShields> 
   
-  <DamageAmount>25.5</DamageAmount>
+  <DamageAmount>51</DamageAmount>
   <BeamThickness>24</BeamThickness>
   <BeamPowerCostPerSecond>1504</BeamPowerCostPerSecond>
   <WeaponRotation>2</WeaponRotation>

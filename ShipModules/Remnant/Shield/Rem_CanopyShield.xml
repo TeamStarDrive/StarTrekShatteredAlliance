@@ -13,7 +13,7 @@
   <Version>2</Version>
 
   <Restrictions>IO</Restrictions>
-  <Name>Remnant Canopy Shield</Name>
+  <Name>Rem Canopy Shield</Name>
   <IconTexturePath>Modules/shield_3x6</IconTexturePath>
   <Mass>200</Mass>
   <HealthMax>80188</HealthMax>
@@ -23,7 +23,7 @@
   
   <PowerDraw>900</PowerDraw>
 
-  <NameIndex>64832</NameIndex>
+  <NameIndex>43480</NameIndex>
   <DescriptionIndex>64833</DescriptionIndex>
 
   <!-- for shield items -->
