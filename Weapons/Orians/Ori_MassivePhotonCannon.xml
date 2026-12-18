@@ -30,7 +30,7 @@
   <InFlightCue>sd_weapon_photon_flight_01</InFlightCue>
   
   <!-- Projectile Information -->
-  <DamageAmount>3500</DamageAmount>
+  <DamageAmount>5630</DamageAmount>
   <EMPDamage>50</EMPDamage>
   <ProjectileSpeed>2150</ProjectileSpeed>
   <SalvoCount>2</SalvoCount>

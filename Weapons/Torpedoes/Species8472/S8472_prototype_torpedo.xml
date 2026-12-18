@@ -20,13 +20,13 @@
   <ExcludesCorvettes>true</ExcludesCorvettes>  
   
   <UID>S8472_prototype_torpedo</UID>
-  <FireDelay>6</FireDelay>
+  <FireDelay>8</FireDelay>
   <Range>17000</Range>
   <PowerRequiredToFire>1900</PowerRequiredToFire>
   <OrdinanceRequiredToFire>15</OrdinanceRequiredToFire>
   <HitPoints>30</HitPoints>
-  <SalvoCount>6</SalvoCount>
-  <SalvoTimer>7</SalvoTimer>
+  <SalvoCount>4</SalvoCount>
+  <SalvoTimer>0.6</SalvoTimer>
   
   <!-- name of XACT audio cue to play on firing this weapon -->
   <FireCueName>sd_weapon_pulse_alt15_01</FireCueName>
@@ -34,20 +34,23 @@
  <!-- <ToggleSoundName>sd_weapon_vulcan_spinloop_01</ToggleSoundName> -->
 
   <!-- Projectile Information -->
-  <DamageAmount>45000</DamageAmount>
+  <DamageAmount>11250</DamageAmount>
   <ShieldPenChance>25</ShieldPenChance>
-  <Scale>4.0</Scale>
+  <Scale>0.72</Scale>
   <MuzzleFlash>Yes</MuzzleFlash>
-  <ProjectileSpeed>1500</ProjectileSpeed>
+  <ProjectileSpeed>3000</ProjectileSpeed>
   <ProjectileRadius>10</ProjectileRadius>
   <ExplosionRadius>100</ExplosionRadius> <!-- This projectile explodes -->
   <Animated>1</Animated>
-  <Frames>16</Frames>
-  <AnimationPath>s8472_torpedo_special/s8472_torpedo_special_cc_</AnimationPath>
+  <Frames>8</Frames>
+  <AnimationPath>s84_firetorp3hot/s84_firetorp3hot_cc_</AnimationPath>
   <LoopAnimation>1</LoopAnimation>      
-  <Light>Green</Light>
   <ProjectileTexturePath>projBall_01_green</ProjectileTexturePath>
   <ModelPath>projBall</ModelPath>
   <RotationRadsPerSecond>2</RotationRadsPerSecond>
-  <WeaponType>Photon Torpedoes</WeaponType>
+  <WeaponType>Energy Torpedo</WeaponType>
+  <MirvWeapon>S8472_FireDrone</MirvWeapon>
+  <MirvSeparationDistance>3500</MirvSeparationDistance>
+  <WeaponHitEffect>S8472_Impact_Big_Armor</WeaponHitEffect>
+  <WeaponShieldHitEffect>S8472_Impact_Big_Shield</WeaponShieldHitEffect>
 </Weapon>

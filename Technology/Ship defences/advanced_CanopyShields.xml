@@ -17,19 +17,11 @@
         <Type>Corsair</Type>
       </UnlockedMod>
       <UnlockedMod>
-        <ModuleUID>Ori_advanced_CanopyShields</ModuleUID>
-        <Type>Corsair</Type>
-      </UnlockedMod>
-      <UnlockedMod>
         <ModuleUID>advanced_CanopyShields</ModuleUID>
         <Type>Draug</Type>
       </UnlockedMod>
       <UnlockedMod>
         <ModuleUID>advanced_CanopyShields</ModuleUID>
-        <Type>Remnant</Type>
-      </UnlockedMod>
-      <UnlockedMod>
-        <ModuleUID>Rem_advanced_CanopyShields</ModuleUID>
         <Type>Remnant</Type>
       </UnlockedMod>
       <UnlockedMod>
@@ -75,6 +67,10 @@
     <UnlockedMod>
       <ModuleUID>S8472_advanced_CanopyShields</ModuleUID>
       <Type>Species8472</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_advanced_CanopyShields</ModuleUID>
+      <Type>Corsair</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

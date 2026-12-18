@@ -28,7 +28,7 @@
   <FireCueName>disruptor</FireCueName>
 
   <!-- Projectile Information -->
-  <DamageAmount>584</DamageAmount>
+  <DamageAmount>730</DamageAmount>
   <SalvoCount>3</SalvoCount>
   <SalvoTimer>0.6</SalvoTimer>
   <FireCone>1</FireCone>

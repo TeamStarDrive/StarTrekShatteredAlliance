@@ -22,10 +22,6 @@
       <Type>Corsair</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Ori_warpcore_2x2</ModuleUID>
-      <Type>Corsair</Type>
-    </UnlockedMod>
-    <UnlockedMod>
       <ModuleUID>warpcore_2x2</ModuleUID>
       <Type>Draug</Type>
     </UnlockedMod>
@@ -76,6 +72,10 @@
     <UnlockedMod>
       <ModuleUID>Bor_warpcore_2x2</ModuleUID>
       <Type>FreeBorg</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_warpcore_2x2</ModuleUID>
+      <Type>Corsair</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

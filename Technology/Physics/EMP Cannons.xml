@@ -12,31 +12,11 @@
       <ModuleUID>EMPTurret2x2</ModuleUID>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Rem_EMPTurret2x2</ModuleUID>
-      <Type>Remnant</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Drg_EMPTurret2x2</ModuleUID>
-      <Type>Draug</Type>
+      <ModuleUID>EMPTurret3x3</ModuleUID>
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>Ori_EMPTurret2x2</ModuleUID>
       <Type>Corsair</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Cors_EMPTurret2x2</ModuleUID>
-      <Type>Corsair</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>EMPTurret3x3</ModuleUID>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Rem_EMPTurret3x3</ModuleUID>
-      <Type>Remnant</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Drg_EMPTurret3x3</ModuleUID>
-      <Type>Draug</Type>
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>Ori_EMPTurret3x3</ModuleUID>

@@ -50,10 +50,6 @@
       <Type>Vulfen</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Ori_particalPhasor_beam_mk2</ModuleUID>
-      <Type>Corsair</Type>
-    </UnlockedMod>
-    <UnlockedMod>
       <ModuleUID>particalPhasor_beam_mk2</ModuleUID>
       <Type>Cordrazine</Type>
     </UnlockedMod>
@@ -71,6 +67,10 @@
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>PhasorBeam2x5</ModuleUID>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_particalPhasor_beam_mk2</ModuleUID>
+      <Type>Corsair</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

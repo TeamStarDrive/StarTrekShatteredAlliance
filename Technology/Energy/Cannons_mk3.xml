@@ -38,10 +38,6 @@
       <Type>Vulfen</Type>
     </UnlockedMod>
 	<UnlockedMod>
-	  <ModuleUID>Ori_phased_cannon_mk3</ModuleUID>
-	  <Type>Corsair</Type>
-	</UnlockedMod>
-	<UnlockedMod>
       <ModuleUID>phased_cannon_mk3</ModuleUID>
       <Type>Cordrazine</Type>
     </UnlockedMod>
@@ -60,6 +56,10 @@
     <UnlockedMod>
       <ModuleUID>S8472_DisruptorCannonMk3</ModuleUID>
       <Type>Species8472</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_phased_cannon_mk3</ModuleUID>
+      <Type>Corsair</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

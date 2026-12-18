@@ -21,27 +21,11 @@
       <Type>Corsair</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Cors_SteelArmorSmall</ModuleUID>
-      <Type>Corsair</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Ori_SteelArmorSmall</ModuleUID>
-      <Type>Corsair</Type>
-    </UnlockedMod>
-    <UnlockedMod>
       <ModuleUID>SteelArmorSmall</ModuleUID>
       <Type>Draug</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Drg_SteelArmorSmall</ModuleUID>
-      <Type>Draug</Type>
-    </UnlockedMod>
-    <UnlockedMod>
       <ModuleUID>SteelArmorSmall</ModuleUID>
-      <Type>Remnant</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Rem_SteelArmorSmall</ModuleUID>
       <Type>Remnant</Type>
     </UnlockedMod>
     <UnlockedMod>
@@ -94,10 +78,6 @@
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>SteelArmorMed</ModuleUID>
-      <Type>Draug</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Drg_SteelArmorMed</ModuleUID>
       <Type>Draug</Type>
     </UnlockedMod>
     <UnlockedMod>
@@ -211,6 +191,14 @@
     <UnlockedMod>
       <ModuleUID>S8472_SteelArmorLarge</ModuleUID>
       <Type>Species8472</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_SteelArmorSmall</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_Internal_Bulkhead</ModuleUID>
+      <Type>Corsair</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

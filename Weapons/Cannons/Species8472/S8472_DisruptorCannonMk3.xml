@@ -33,22 +33,23 @@
   
   <!-- Animation Information -->
   <Animated>1</Animated>
-  <Frames>4</Frames>
-  <AnimationPath>phc_s84/phc_s84_cc_</AnimationPath>
+  <Frames>8</Frames>
+  <AnimationPath>s84_fireglob3/s84_fireglob3_cc_</AnimationPath>
   <LoopAnimation>1</LoopAnimation>
   
   <!-- Projectile Information -->
   <DamageAmount>140</DamageAmount>
   <ProjectileSpeed>8000</ProjectileSpeed>
-  <Light>Green</Light>
-  <Scale>0.55</Scale>
+  <Scale>0.75</Scale>
   <DamageRadius>6</DamageRadius>
   <explodes>false</explodes>
   <ProjectileTexturePath>projTear_01_green</ProjectileTexturePath>
   <ModelPath>projTear</ModelPath>
   <WeaponEffectType>DisruptorCannon</WeaponEffectType>
-  <WeaponType>Energy Cannons</WeaponType>
+  <WeaponType>Phaser Cannons</WeaponType>
   <FireDelay>2</FireDelay>
   <EffectVsArmor>0.4</EffectVsArmor>
   <EffectVsShields>0.2</EffectVsShields>
+  <WeaponHitEffect>S8472_Impact_Small_Armor</WeaponHitEffect>
+  <WeaponShieldHitEffect>S8472_Impact_Small_Shield</WeaponShieldHitEffect>
 </Weapon>

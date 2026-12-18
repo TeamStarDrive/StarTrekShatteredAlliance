@@ -17,22 +17,14 @@
       <ModuleUID>Raider_Bay</ModuleUID>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Rem_Raider_Bay</ModuleUID>
-      <Type>Remnant</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Ori_Raider_Bay</ModuleUID>
-      <Type>Corsair</Type>
-    </UnlockedMod>
-    <UnlockedMod>
       <ModuleUID>EmpDischarger</ModuleUID>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Drg_EmpDischarger</ModuleUID>
-      <Type>Draug</Type>
+      <ModuleUID>Ori_EmpDischarger</ModuleUID>
+      <Type>Corsair</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Ori_EmpDischarger</ModuleUID>
+      <ModuleUID>Ori_Raider_Bay</ModuleUID>
       <Type>Corsair</Type>
     </UnlockedMod>
   </ModulesUnlocked>

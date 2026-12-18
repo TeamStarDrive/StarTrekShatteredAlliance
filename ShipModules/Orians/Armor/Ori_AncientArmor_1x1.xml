@@ -42,7 +42,7 @@
 
   <!-- Mass and Health -->
   <Mass>6</Mass>
-  <HealthMax>20200</HealthMax>
+  <HealthMax>14000</HealthMax>
   <RepairDifficulty>3</RepairDifficulty>
   <Deflection>60</Deflection>
   <ExplosiveResist>0.35</ExplosiveResist>

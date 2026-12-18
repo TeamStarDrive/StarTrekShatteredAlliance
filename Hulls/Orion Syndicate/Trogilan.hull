@@ -1,9 +1,9 @@
-Version=1
+﻿Version=1
 HullName=Orion Syndicate/Trogilan
-VisibleName=Orion Syndicate Trogilan
+VisibleName=Ori Advanced Frigate
 Role=frigate
 Style=Orion Syndicate
-Size=19,32
+Size=19,34
 MeshOffset=0,0
 IconPath=ShipIcons/Trogilan
 ModelPath=mod Model/orians/Orion_Trogilan
@@ -29,6 +29,8 @@ O  |O  |___|___|___|O  |O  |O  |IO |IO |IO |IO |O  |O  |___|___|___|O  |O
 O  |O  |O  |O  |O  |O  |O  |O  |IO |I  |I  |IO |O  |O  |O  |O  |O  |O  |O  
 O  |O  |O  |O  |O  |O  |O  |O  |IO |I  |I  |IO |O  |O  |O  |O  |O  |O  |O  
 O  |O  |O  |O  |O  |O  |O  |O  |IO |IC |I  |IO |O  |O  |O  |O  |O  |O  |O  
+___|O  |___|___|___|O  |O  |O  |IO |IO |IO |IO |O  |O  |___|___|___|O  |O  
+___|O  |___|___|___|O  |O  |O  |IO |IO |IO |IO |O  |O  |___|___|___|O  |O  
 ___|O  |___|___|___|O  |O  |O  |IO |IO |IO |IO |O  |O  |___|___|___|O  |O  
 ___|O  |___|___|___|O  |O  |O  |IO |IO |IO |IO |O  |O  |___|___|___|O  |O  
 ___|O  |___|___|___|___|O  |O  |O  |IO |IO |O  |O  |O  |___|___|___|O  |O  

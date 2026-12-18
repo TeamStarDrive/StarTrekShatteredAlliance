@@ -21,10 +21,6 @@
   	  <Type>Corsair</Type>
   	</UnlockedMod>
   	<UnlockedMod>
-  	  <ModuleUID>Ori_station_deflector_mk1</ModuleUID>
-  	  <Type>Corsair</Type>
-  	</UnlockedMod>
-  	<UnlockedMod>
   	  <ModuleUID>station_deflector_mk1</ModuleUID>
   	  <Type>Draug</Type>
   	</UnlockedMod>
@@ -76,6 +72,10 @@
   	  <ModuleUID>Bor_station_deflector_mk1</ModuleUID>
   	  <Type>FreeBorg</Type>
   	</UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_station_deflector_mk1</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />
   <BonusUnlocked />

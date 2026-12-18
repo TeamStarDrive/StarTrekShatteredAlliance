@@ -301,15 +301,12 @@
 - ParticleEffect: # Projectile Trail effect
   Name: BubbleTrail
   Emitters:
-    - Emitter: { Particle: RemnantBubble, Rate: 25 }
     - Emitter: { Particle: Remnglow, Rate: 4}
 
 - ParticleEffect: # Projectile Trail effect
   Name: RemnMissile
   Emitters:
     - Emitter: { Particle: RemnMissileFlare, Rate: 25}
-    - Emitter: { Particle: IonTrail, Rate: 120, ColorSource: EmpireColor }
-    - Emitter: { Particle: RemnantBubble, Rate: 25 }
 
 - ParticleEffect: # Projectile Trail effect
   Name: EcannonTrail
@@ -367,31 +364,25 @@
 - ParticleEffect: # Projectile Trail effect
   Name: BubbleProj
   Emitters:
-    - Emitter: { Particle: DarkMatterBubble, Rate: 40 }
-      Scale: 0.7
-    - Emitter: { Particle: DarkMatterGlow, Rate: 25, InheritSprayVelocity: 0 }
+    - Emitter: { Particle: MissileThrustFlare, Rate: 25, InheritSprayVelocity: 0 }
       Scale: 0.5
 
 - ParticleEffect: # Projectile Trail effect
   Name: CurveTrailProj
   Emitters:
-    - Emitter: { Particle: DarkMatterGlow, Rate: 30, InheritSprayVelocity: 0 }
+    - Emitter: { Particle: MissileThrustFlare, Rate: 30, InheritSprayVelocity: 0 }
       Scale: 0.6
-    - Emitter: { Particle: DarkMatterCurve, Rate: 40 }
-      Scale: 0.7
 
 - ParticleEffect: # Projectile Trail effect
-  Name: EmpProj   # lightning trail (changed by Mod fixes v11)
+  Name: EmpProj
   Emitters:
     - Emitter: { Particle: BlueProjectile, Rate: 60 }
       PositionIncrements: [-2, +2]
       LocalOffset: [1, 0]
-    - Emitter: { Particle: LightningSeg1, Rate: 20 }
-    - Emitter: { Particle: LightningSeg2, Rate: 20 }
-    - Emitter: { Particle: LightningSeg3, Rate: 20 }
-    - Emitter: { Particle: LightningCore, Rate: 120 }
-    - Emitter: { Particle: LightningForkBolt, Rate: 6 }
-    - Emitter: { Particle: LightningEmber, Rate: 35 }
+    - Emitter: { Particle: LightningBubble, Rate: 20 }
+      Scale: 2.3
+    - Emitter: { Particle: LBolt, Rate: 5 }
+      Scale: 1.3
 ###############################################################
 #!!!!!!!!!!!!! PARTICLE EFFECTS BELOW NOT USED!!!!!!!!!!!!!!!
 ################################################################
@@ -500,36 +491,145 @@
     - Emitter: { Particle: Lightning, Rate: 30 }
     - Emitter: { Particle: Flash, Rate: 10 }
 
-- ParticleEffect: # Projectile Trail effect (added by Mod fixes v10)
-  Name: RemnSparkTrail
+- ParticleEffect:
+  Name: S8472_Beam_Hit_Armor1
+  RandomizedSprayParticles: 3
+  RandomizedSpray: [ [-70,-70,-10], [70,70,10] ]
   Emitters:
-    - Emitter: { Particle: RemnSpark, Rate: 50 }
-    - Emitter: { Particle: RemnStream, Rate: 50 }
-      Scale: 0.6
-    - Emitter: { Particle: Remnglow, Rate: 4}
+    - Emitter: { Particle: S8472_WeldCore, Rate: 30, Scale: 0.60 }
+    - Emitter: { Particle: S8472_WeldGlow, Rate: 40, Scale: 0.60 }
+    - Emitter: { Particle: S8472_WeldSparks, Rate: 40, Scale: 0.60 }
 
-- ParticleEffect: # Projectile Trail effect (added by Mod fixes v12) - Remnant Disruptor main bolt
+- ParticleEffect:
+  Name: S8472_Beam_Hit_Shield1
+  RandomizedSprayParticles: 3
+  RandomizedSpray: [ [-60,-60,-10], [60,60,10] ]
+  Emitters:
+    - Emitter: { Particle: S8472_WeldCore, Rate: 20, Scale: 0.60 }
+    - Emitter: { Particle: S8472_WeldGlow, Rate: 50, Scale: 0.60 }
+
+- ParticleEffect:
+  Name: S8472_Beam_Hit_Armor2
+  RandomizedSprayParticles: 3
+  RandomizedSpray: [ [-70,-70,-10], [70,70,10] ]
+  Emitters:
+    - Emitter: { Particle: S8472_WeldCore, Rate: 30, Scale: 0.80 }
+    - Emitter: { Particle: S8472_WeldGlow, Rate: 40, Scale: 0.80 }
+    - Emitter: { Particle: S8472_WeldSparks, Rate: 40, Scale: 0.80 }
+
+- ParticleEffect:
+  Name: S8472_Beam_Hit_Shield2
+  RandomizedSprayParticles: 3
+  RandomizedSpray: [ [-60,-60,-10], [60,60,10] ]
+  Emitters:
+    - Emitter: { Particle: S8472_WeldCore, Rate: 20, Scale: 0.80 }
+    - Emitter: { Particle: S8472_WeldGlow, Rate: 50, Scale: 0.80 }
+
+- ParticleEffect:
+  Name: S8472_Beam_Hit_Armor3
+  RandomizedSprayParticles: 3
+  RandomizedSpray: [ [-70,-70,-10], [70,70,10] ]
+  Emitters:
+    - Emitter: { Particle: S8472_WeldCore, Rate: 30, Scale: 1.00 }
+    - Emitter: { Particle: S8472_WeldGlow, Rate: 40, Scale: 1.00 }
+    - Emitter: { Particle: S8472_WeldSparks, Rate: 40, Scale: 1.00 }
+
+- ParticleEffect:
+  Name: S8472_Beam_Hit_Shield3
+  RandomizedSprayParticles: 3
+  RandomizedSpray: [ [-60,-60,-10], [60,60,10] ]
+  Emitters:
+    - Emitter: { Particle: S8472_WeldCore, Rate: 20, Scale: 1.00 }
+    - Emitter: { Particle: S8472_WeldGlow, Rate: 50, Scale: 1.00 }
+
+- ParticleEffect:
+  Name: S8472_Beam_Hit_Armor4
+  RandomizedSprayParticles: 3
+  RandomizedSpray: [ [-70,-70,-10], [70,70,10] ]
+  Emitters:
+    - Emitter: { Particle: S8472_WeldCore, Rate: 30, Scale: 1.30 }
+    - Emitter: { Particle: S8472_WeldGlow, Rate: 40, Scale: 1.30 }
+    - Emitter: { Particle: S8472_WeldSparks, Rate: 40, Scale: 1.30 }
+
+- ParticleEffect:
+  Name: S8472_Beam_Hit_Shield4
+  RandomizedSprayParticles: 3
+  RandomizedSpray: [ [-60,-60,-10], [60,60,10] ]
+  Emitters:
+    - Emitter: { Particle: S8472_WeldCore, Rate: 20, Scale: 1.30 }
+    - Emitter: { Particle: S8472_WeldGlow, Rate: 50, Scale: 1.30 }
+
+- ParticleEffect:
+  Name: S8472_Impact_Small_Armor
+  RandomizedSprayParticles: 2
+  RandomizedSpray: [ [-80,-80,-10], [80,80,10] ]
+  Emitters:
+    - Emitter: { Particle: S8472_ImpactFlash, Rate: 16, Scale: 0.40 }
+    - Emitter: { Particle: S8472_ShockRing, Rate: 5, Scale: 0.40 }
+    - Emitter: { Particle: S8472_WeldCore, Rate: 20, Scale: 0.40 }
+    - Emitter: { Particle: S8472_WeldSparks, Rate: 40, Scale: 0.40 }
+
+- ParticleEffect:
+  Name: S8472_Impact_Small_Shield
+  RandomizedSprayParticles: 2
+  RandomizedSpray: [ [-60,-60,-10], [60,60,10] ]
+  Emitters:
+    - Emitter: { Particle: S8472_ImpactFlash, Rate: 16, Scale: 0.40 }
+    - Emitter: { Particle: S8472_ShockRing, Rate: 5, Scale: 0.40 }
+    - Emitter: { Particle: S8472_WeldGlow, Rate: 30, Scale: 0.40 }
+
+- ParticleEffect:
+  Name: S8472_Impact_Med_Armor
+  RandomizedSprayParticles: 2
+  RandomizedSpray: [ [-80,-80,-10], [80,80,10] ]
+  Emitters:
+    - Emitter: { Particle: S8472_ImpactFlash, Rate: 16, Scale: 0.75 }
+    - Emitter: { Particle: S8472_ShockRing, Rate: 5, Scale: 0.75 }
+    - Emitter: { Particle: S8472_WeldCore, Rate: 20, Scale: 0.75 }
+    - Emitter: { Particle: S8472_WeldSparks, Rate: 40, Scale: 0.75 }
+
+- ParticleEffect:
+  Name: S8472_Impact_Med_Shield
+  RandomizedSprayParticles: 2
+  RandomizedSpray: [ [-60,-60,-10], [60,60,10] ]
+  Emitters:
+    - Emitter: { Particle: S8472_ImpactFlash, Rate: 16, Scale: 0.75 }
+    - Emitter: { Particle: S8472_ShockRing, Rate: 5, Scale: 0.75 }
+    - Emitter: { Particle: S8472_WeldGlow, Rate: 30, Scale: 0.75 }
+
+- ParticleEffect:
+  Name: S8472_Impact_Big_Armor
+  RandomizedSprayParticles: 2
+  RandomizedSpray: [ [-80,-80,-10], [80,80,10] ]
+  Emitters:
+    - Emitter: { Particle: S8472_ImpactFlash, Rate: 16, Scale: 1.20 }
+    - Emitter: { Particle: S8472_ShockRing, Rate: 5, Scale: 1.20 }
+    - Emitter: { Particle: S8472_WeldCore, Rate: 20, Scale: 1.20 }
+    - Emitter: { Particle: S8472_WeldSparks, Rate: 40, Scale: 1.20 }
+
+- ParticleEffect:
+  Name: S8472_Impact_Big_Shield
+  RandomizedSprayParticles: 2
+  RandomizedSpray: [ [-60,-60,-10], [60,60,10] ]
+  Emitters:
+    - Emitter: { Particle: S8472_ImpactFlash, Rate: 16, Scale: 1.20 }
+    - Emitter: { Particle: S8472_ShockRing, Rate: 5, Scale: 1.20 }
+    - Emitter: { Particle: S8472_WeldGlow, Rate: 30, Scale: 1.20 }
+
+## Stand-in trail effects (the originals were lost when an earlier update replaced this file)
+- ParticleEffect: # Projectile Trail effect
   Name: LightningStrikeTrail
   Emitters:
-    - Emitter: { Particle: NeonSeg1, Rate: 30 }
-    - Emitter: { Particle: NeonSeg2, Rate: 30 }
-    - Emitter: { Particle: NeonSeg3, Rate: 30 }
-    - Emitter: { Particle: NeonCore, Rate: 120 }
-    - Emitter: { Particle: LStrikeFork, Rate: 4 }
-    - Emitter: { Particle: NeonGlow, Rate: 25 }
-    - Emitter: { Particle: LStrikeEmber, Rate: 15 }
+    - Emitter: { Particle: Lightning, Rate: 6, InheritMoveVelocity: 1 }
+    - Emitter: { Particle: LBolt, Rate: 4, InheritMoveVelocity: 1 }
 
-- ParticleEffect: # Projectile Trail effect (added by Mod fixes v12) - Remnant Lightning Fork shots
+- ParticleEffect: # Projectile Trail effect
   Name: LightningForkTrail
   Emitters:
-    - Emitter: { Particle: LStrikeSeg1, Rate: 18 }
-      Scale: 0.65
-    - Emitter: { Particle: LStrikeSeg2, Rate: 18 }
-      Scale: 0.65
-    - Emitter: { Particle: LStrikeSeg3, Rate: 18 }
-      Scale: 0.65
-    - Emitter: { Particle: LStrikeCore, Rate: 100 }
-      Scale: 0.65
-    - Emitter: { Particle: LStrikeGlow, Rate: 20 }
-      Scale: 0.65
-    - Emitter: { Particle: LStrikeEmber, Rate: 12 }
+    - Emitter: { Particle: LBolt, Rate: 5, InheritMoveVelocity: 1, Scale: 0.7 }
+    - Emitter: { Particle: Lightning, Rate: 3, InheritMoveVelocity: 1, Scale: 0.7 }
+
+- ParticleEffect: # Projectile Trail effect
+  Name: RemnSparkTrail
+  Emitters:
+    - Emitter: { Particle: Sparks, Rate: 20, InheritMoveVelocity: 1 }

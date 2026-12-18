@@ -16,10 +16,6 @@
       <ModuleUID>SubspaceSensors</ModuleUID>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Rem_SubspaceSensors</ModuleUID>
-      <Type>Remnant</Type>
-    </UnlockedMod>
-    <UnlockedMod>
       <ModuleUID>Ori_SubspaceSensors</ModuleUID>
       <Type>Corsair</Type>
     </UnlockedMod>

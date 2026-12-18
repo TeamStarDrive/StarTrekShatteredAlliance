@@ -1,0 +1,41 @@
+﻿Version=1
+Name=Ori Basic Fighter
+Hull=Orion Syndicate/Nial
+Role=fighter
+ModName=Star Trek
+Style=Orion Syndicate
+Size=6,10
+GridCenter=3,4
+DefaultCombatState=Artillery
+ShipCategory=Unclassified
+HangarDesignation=General
+IsShipyard=false
+IsOrbitalDefense=false
+IsCarrierOnly=false
+ModuleUIDs=Ori_Cockpit;Ori_small_antimatter_reactor;Ori_CompositeAlloys_Med;Ori_CompositeAlloys_Small;Ori_CombatEngine_2x1;Ori_advanced_fighter_sheaild;Ori_Sensor1x2;Ori_RemnantDrisruptor_2x2
+Modules=23
+# Maps module UIDs to Index, first UID has index 0
+# gridX,gridY;moduleUIDIndex;sizeX,sizeY;turretAngle;moduleRot;hangarShipUID
+0,0;3
+1,0;3
+4,0;3
+5,0;3
+0,1;3
+1,1;7;2,2
+3,1;7;2,2
+5,1;3
+0,2;3
+5,2;3
+1,3;5
+2,3;1
+3,3;1
+4,3;5
+1,4;3
+2,4;1
+3,4;0
+4,4;3
+2,5;3
+3,5;3
+2,6;2;2,2
+2,8;4;1,2;;2
+3,8;4;1,2;;2

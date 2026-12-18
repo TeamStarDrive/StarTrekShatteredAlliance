@@ -23,10 +23,6 @@
       <Type>Corsair</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Ori_station_phasor_beem_mk1</ModuleUID>
-      <Type>Corsair</Type>
-    </UnlockedMod>
-    <UnlockedMod>
       <ModuleUID>station_phasor_beem_mk1</ModuleUID>
       <Type>Draug</Type>
     </UnlockedMod>
@@ -77,6 +73,10 @@
     <UnlockedMod>
       <ModuleUID>Bor_station_phasor_beem_mk1</ModuleUID>
       <Type>FreeBorg</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_station_phasor_beem_mk1</ModuleUID>
+      <Type>Corsair</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

@@ -22,19 +22,11 @@
       <Type>Corsair</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Ori_warpcore_3x3</ModuleUID>
-      <Type>Corsair</Type>
-    </UnlockedMod>
-    <UnlockedMod>
       <ModuleUID>warpcore_3x3</ModuleUID>
       <Type>Draug</Type>
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>warpcore_3x3</ModuleUID>
-      <Type>Remnant</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Rem_warpcore_3x3</ModuleUID>
       <Type>Remnant</Type>
     </UnlockedMod>
     <UnlockedMod>
@@ -80,6 +72,10 @@
     <UnlockedMod>
       <ModuleUID>Bor_warpcore_3x3</ModuleUID>
       <Type>FreeBorg</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_warpcore_3x3</ModuleUID>
+      <Type>Corsair</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

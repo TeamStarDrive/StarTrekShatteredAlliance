@@ -21,19 +21,7 @@
       <Type>Corsair</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Cors_ArmoredShield4x4</ModuleUID>
-      <Type>Corsair</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Ori_ArmoredShield4x4</ModuleUID>
-      <Type>Corsair</Type>
-    </UnlockedMod>
-    <UnlockedMod>
       <ModuleUID>ArmoredShield4x4</ModuleUID>
-      <Type>Draug</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Drg_ArmoredShield4x4</ModuleUID>
       <Type>Draug</Type>
     </UnlockedMod>
     <UnlockedMod>
@@ -83,6 +71,10 @@
     <UnlockedMod>
       <ModuleUID>S8472_ArmoredShield4x4</ModuleUID>
       <Type>Species8472</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_ArmoredShield4x4</ModuleUID>
+      <Type>Corsair</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

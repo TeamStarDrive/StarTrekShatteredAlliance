@@ -15,6 +15,10 @@
     <UnlockedMod>
       <ModuleUID>Fusion Reactor</ModuleUID>
     </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_Fusion_Reactor</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />
   <BonusUnlocked />

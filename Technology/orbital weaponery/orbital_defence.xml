@@ -26,10 +26,6 @@
       <Type>Corsair</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Ori_orbital_weapons_platform</ModuleUID>
-      <Type>Corsair</Type>
-    </UnlockedMod>
-    <UnlockedMod>
       <ModuleUID>orbital_weapons_platform</ModuleUID>
       <Type>Draug</Type>
     </UnlockedMod>
@@ -80,6 +76,10 @@
     <UnlockedMod>
       <ModuleUID>Bor_orbital_weapons_platform</ModuleUID>
       <Type>FreeBorg</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_orbital_weapons_platform</ModuleUID>
+      <Type>Corsair</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

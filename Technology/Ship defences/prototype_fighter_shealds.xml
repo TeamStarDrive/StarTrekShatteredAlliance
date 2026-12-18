@@ -22,10 +22,6 @@
         <Type>Corsair</Type>
       </UnlockedMod>
       <UnlockedMod>
-        <ModuleUID>Ori_prototype_fighter_shealds</ModuleUID>
-        <Type>Corsair</Type>
-      </UnlockedMod>
-      <UnlockedMod>
         <ModuleUID>prototype_fighter_shealds</ModuleUID>
         <Type>Draug</Type>
       </UnlockedMod>
@@ -76,6 +72,10 @@
     <UnlockedMod>
       <ModuleUID>S8472_prototype_fighter_shealds</ModuleUID>
       <Type>Species8472</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_prototype_fighter_shealds</ModuleUID>
+      <Type>Corsair</Type>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

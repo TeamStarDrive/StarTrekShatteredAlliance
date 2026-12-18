@@ -22,10 +22,6 @@
       <ModuleUID>Ori_PhotonTurret3x3</ModuleUID>
       <Type>Corsair</Type>
     </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Cors_PhotonTurret3x3</ModuleUID>
-      <Type>Corsair</Type>
-    </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />
   <BonusUnlocked />

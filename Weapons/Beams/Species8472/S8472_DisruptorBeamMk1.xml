@@ -30,7 +30,7 @@
 
   <FireCueName>sd_weapon_flame_start_01</FireCueName>
   <ToggleSoundName>sd_weapon_phasor_01</ToggleSoundName>
-  <BeamTexture>s8472_acid</BeamTexture>
+  <BeamTexture>s8472_fire1</BeamTexture>
   
   <!-- Projectile Information -->
   <DamageAmount>16</DamageAmount>
@@ -41,9 +41,9 @@
  
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
-  <WeaponType>Spinal Beams</WeaponType>
-  <WeaponHitEffect>Beam_Hit_Armor</WeaponHitEffect>
-  <WeaponShieldHitEffect>Beam_Hit_Shield</WeaponShieldHitEffect>
+  <WeaponType>Energy Beam</WeaponType>
+  <WeaponHitEffect>S8472_Beam_Hit_Armor1</WeaponHitEffect>
+  <WeaponShieldHitEffect>S8472_Beam_Hit_Shield1</WeaponShieldHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>
 
 </Weapon>

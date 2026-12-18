@@ -20995,3 +20995,27 @@ Rem_RemnantHV2x3_ShortDesc:
 Rem_TractorBeamTurret2x2_ShortName:
  Id: 43487
  ENG: "Rem Tractor Beam Turret"
+Sandbox_Remnant_Modules_Name:
+ Id: 150001
+ ENG: "Remnant Modules (Sandbox)"
+Sandbox_Remnant_Modules_Desc:
+ Id: 150002
+ ENG: "Developer sandbox only. Unlocks every Remnant module and weapon so they show in the ship designer. It cannot be researched in a normal game."
+Sandbox_Corsairs_Modules_Name:
+ Id: 150003
+ ENG: "Corsair Modules (Sandbox)"
+Sandbox_Corsairs_Modules_Desc:
+ Id: 150004
+ ENG: "Developer sandbox only. Unlocks every Corsair module and weapon so they show in the ship designer. It cannot be researched in a normal game."
+Sandbox_Draugar_Modules_Name:
+ Id: 150005
+ ENG: "Draugar Modules (Sandbox)"
+Sandbox_Draugar_Modules_Desc:
+ Id: 150006
+ ENG: "Developer sandbox only. Unlocks every Draugar module and weapon so they show in the ship designer. It cannot be researched in a normal game."
+Sandbox_Orions_Modules_Name:
+ Id: 150007
+ ENG: "Orion Modules (Sandbox)"
+Sandbox_Orions_Modules_Desc:
+ Id: 150008
+ ENG: "Developer sandbox only. Unlocks every Orion module and weapon so they show in the ship designer. It cannot be researched in a normal game."

@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- Species 8472 prototype torpedo warhead: small guided fire drones that burst out sideways and swarm the target -->
+  <Tag_Kinetic>false</Tag_Kinetic>
+  <Tag_Energy>true</Tag_Energy>
+  <Tag_Guided>true</Tag_Guided>
+  <Tag_Missile>false</Tag_Missile>
+  <Tag_Plasma>false</Tag_Plasma>
+  <Tag_Beam>false</Tag_Beam>
+  <Tag_Intercept>true</Tag_Intercept>
+  <Tag_Bomb>false</Tag_Bomb>
+  <Tag_BioWeapon>false</Tag_BioWeapon>
+  <Tag_Drone>false</Tag_Drone>
+  <Tag_Torpedo>true</Tag_Torpedo>
+  <Tag_Cannon>false</Tag_Cannon>
+  <UID>S8472_FireDrone</UID>
+  <HitPoints>40</HitPoints>
+  <FireDelay>13</FireDelay>
+  <Range>6000</Range>
+  <PowerRequiredToFire>0</PowerRequiredToFire>
+  <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
+  <ProjectileCount>6</ProjectileCount>
+  <FireDispersionArc>110</FireDispersionArc>
+  <TerminalPhaseAttack>true</TerminalPhaseAttack>
+  <TerminalPhaseDistance>1500</TerminalPhaseDistance>
+  <TerminalPhaseSpeedMod>1.4</TerminalPhaseSpeedMod>
+  <DelayedIgnition>0.5</DelayedIgnition>
+  <DamageAmount>11250</DamageAmount>
+  <ProjectileSpeed>3600</ProjectileSpeed>
+  <ProjectileRadius>10</ProjectileRadius>
+  <RotationRadsPerSecond>4</RotationRadsPerSecond>
+  <CanCollideProjectiles>true</CanCollideProjectiles>
+  <Animated>1</Animated>
+  <Frames>8</Frames>
+  <AnimationPath>s84_fireglob1/s84_fireglob1_cc_</AnimationPath>
+  <LoopAnimation>1</LoopAnimation>
+  <Scale>0.7</Scale>
+  <ProjectileTexturePath>projBall_01_orange</ProjectileTexturePath>
+  <ModelPath>projBall</ModelPath>
+  <WeaponType>Energy Torpedo</WeaponType>
+  <WeaponHitEffect>S8472_Impact_Small_Armor</WeaponHitEffect>
+  <WeaponShieldHitEffect>S8472_Impact_Small_Shield</WeaponShieldHitEffect>
+  <FireCueName>sd_weapon_pulse_alt15_01</FireCueName>
+</Weapon>

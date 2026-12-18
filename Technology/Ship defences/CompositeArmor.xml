@@ -192,6 +192,18 @@
       <ModuleUID>S8472_CompositeAlloys_Large</ModuleUID>
       <Type>Species8472</Type>
     </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_CompositeAlloys_Large</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_CompositeAlloys_Med</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Ori_CompositeAlloys_Small</ModuleUID>
+      <Type>Corsair</Type>
+    </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />
   <BonusUnlocked />

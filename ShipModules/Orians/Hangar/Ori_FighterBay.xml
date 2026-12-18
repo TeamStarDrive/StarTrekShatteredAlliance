@@ -29,7 +29,7 @@
 
 
   <!-- for Hangar items -->
-  <MaximumHangarShipSize>46</MaximumHangarShipSize>
+  <MaximumHangarShipSize>120</MaximumHangarShipSize>
   <OrdinanceCapacity>100</OrdinanceCapacity>
   <PermittedHangarRoles>
     <string>fighter</string>

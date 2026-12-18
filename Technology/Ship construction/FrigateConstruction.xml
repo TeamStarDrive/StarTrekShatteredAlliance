@@ -19,19 +19,7 @@
       <ModuleUID>Bridge</ModuleUID>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Rem_Bridge</ModuleUID>
-      <Type>Remnant</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Drg_Bridge</ModuleUID>
-      <Type>Draug</Type>
-    </UnlockedMod>
-    <UnlockedMod>
       <ModuleUID>Ori_Bridge</ModuleUID>
-      <Type>Corsair</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Cors_Bridge</ModuleUID>
       <Type>Corsair</Type>
     </UnlockedMod>
   </ModulesUnlocked>

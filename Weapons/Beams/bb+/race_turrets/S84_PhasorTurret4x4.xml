@@ -18,7 +18,7 @@
 
   <FireCueName>sd_weapon_flame_start_01</FireCueName>
   <ToggleSoundName>sd_weapon_beam_fusion_med</ToggleSoundName>
-  <BeamTexture>s8472_acid</BeamTexture>
+  <BeamTexture>s8472_fire3</BeamTexture>
   
   <!-- Projectile Information -->
   <DamageAmount>116.25</DamageAmount>
@@ -26,9 +26,9 @@
   <BeamPowerCostPerSecond>12118</BeamPowerCostPerSecond>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
-  <WeaponType>Beam Turrets</WeaponType>
-  <WeaponHitEffect>Beam_Hit_Armor</WeaponHitEffect>
-  <WeaponShieldHitEffect>Beam_Hit_Shield</WeaponShieldHitEffect>
+  <WeaponType>Energy Beam</WeaponType>
+  <WeaponHitEffect>S8472_Beam_Hit_Armor3</WeaponHitEffect>
+  <WeaponShieldHitEffect>S8472_Beam_Hit_Shield3</WeaponShieldHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>
 
   <EffectVsShields>1.2</EffectVsShields>
