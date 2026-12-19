@@ -33,8 +33,8 @@
       <SecretTechDiscovered>Smuggling Interdiction</SecretTechDiscovered>
       <MoneyGranted>100</MoneyGranted>
       <TroopsToSpawn>
-        <string>Cardasian</string>
-        <string>Cardasian</string>
+        <string>Cardassia</string>
+        <string>Cardassia</string>
       </TroopsToSpawn>
       <RemoveTrigger>true</RemoveTrigger>
       <Image>Encounters/st_16_Smuggler_Cache.png</Image>

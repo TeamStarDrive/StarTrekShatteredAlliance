@@ -79,8 +79,8 @@
       <DescriptionText>The hidden cave holds two stolen frigates, without any pirate marks. Your troops bring them into orbit.</DescriptionText>
       <RemoveTrigger>true</RemoveTrigger>       
       <FriendlyShipsToSpawn>
-        <string>Gunboat Ballista Mk1</string>
-          <string>Gunboat Ballista Mk1</string>
+        <string>Terran-Fed-Centaur mk1</string>
+          <string>Terran-Fed-Centaur mk1</string>
       </FriendlyShipsToSpawn>
       <Image>Encounters/pirates1.png</Image>
       <ConfirmText>Stealing from the thieves</ConfirmText>

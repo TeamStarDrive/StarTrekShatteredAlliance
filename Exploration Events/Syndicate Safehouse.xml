@@ -24,8 +24,8 @@
         <string>Corsair-Mk2</string>
       </PirateShipsToSpawn>
       <TroopsToSpawn>
-        <string>Cardasian</string>
-        <string>Cardasian</string>
+        <string>Cardassia</string>
+        <string>Cardassia</string>
       </TroopsToSpawn>
       <RemoveTrigger>true</RemoveTrigger>
       <ReplaceWith>The Corsair Flagship</ReplaceWith>
