@@ -17,8 +17,8 @@
     </Ring>
     <Ring>
       <Planet>Vater Alpha</Planet>
-      <SpecialDescription>Vater Alpha is a temperate Earth-type world, ready for colonization.</SpecialDescription>
-      <WhichPlanet>24</WhichPlanet>
+      <SpecialDescription>Vater Alpha is a tundra world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>11</WhichPlanet>
     </Ring>
     <Ring>
       <Planet>Vater IV</Planet>
@@ -31,7 +31,7 @@
     </Ring>
     <Ring>
       <Planet>Vater V</Planet>
-      <WhichPlanet>17</WhichPlanet>
+      <WhichPlanet>21</WhichPlanet>
     </Ring>
     <Ring>
       <Planet>Vater VI</Planet>
@@ -40,6 +40,10 @@
     <Ring>
       <Planet>Vater VII</Planet>
       <WhichPlanet>24</WhichPlanet>
+    </Ring>
+    <Ring>
+      <Planet>Vater VIII</Planet>
+      <WhichPlanet>23</WhichPlanet>
     </Ring>
   </RingList>
 </SolarSystemData>

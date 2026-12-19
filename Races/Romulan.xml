@@ -74,6 +74,7 @@
     <R>0</R>
     <G>100</G>
     <B>50</B>
+    <EnvTerran>1.2</EnvTerran>
   <PersonalityTraitsWeights>
 	<string>Aggressive</string>
     <string>Ruthless</string>

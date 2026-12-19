@@ -3,7 +3,7 @@
   <RingList>
     <Ring>
       <Planet>Aranusia</Planet>
-      <WhichPlanet>27</WhichPlanet>
+      <WhichPlanet>11</WhichPlanet>
     </Ring>
 	<Ring>
       <Asteroids>Yes</Asteroids>
@@ -18,13 +18,13 @@
     </Ring>
     <Ring>
       <Planet>Romulan Alpha</Planet>
-      <SpecialDescription>Romulan Alpha is a temperate Earth-type world, ready for colonization.</SpecialDescription>
-      <WhichPlanet>24</WhichPlanet>
+      <SpecialDescription>Romulan Alpha is a steppe world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>18</WhichPlanet>
     </Ring>
     <Ring>
       <Planet>Romulan Beta</Planet>
-      <SpecialDescription>Romulan Beta is a temperate Earth-type world, ready for colonization.</SpecialDescription>
-      <WhichPlanet>24</WhichPlanet>
+      <SpecialDescription>Romulan Beta is a swamp world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>19</WhichPlanet>
     </Ring>
     <Ring>
       <Planet>Remus</Planet>
@@ -49,7 +49,7 @@
     </Ring>
 	<Ring>
       <Planet>Trijth</Planet>
-      <WhichPlanet>27</WhichPlanet>
+      <WhichPlanet>19</WhichPlanet>
     </Ring>
   </RingList>
 </SolarSystemData>

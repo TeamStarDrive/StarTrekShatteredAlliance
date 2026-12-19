@@ -17,13 +17,13 @@
     </Ring>
     <Ring>
       <Planet>47 Ursae Majoris Alpha</Planet>
-      <SpecialDescription>47 Ursae Majoris Alpha is a temperate Earth-type world, ready for colonization.</SpecialDescription>
-      <WhichPlanet>24</WhichPlanet>
+      <SpecialDescription>47 Ursae Majoris Alpha is a swamp world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>19</WhichPlanet>
     </Ring>
     <Ring>
       <Planet>47 Ursae Majoris Beta</Planet>
-      <SpecialDescription>47 Ursae Majoris Beta is a temperate Earth-type world, ready for colonization.</SpecialDescription>
-      <WhichPlanet>24</WhichPlanet>
+      <SpecialDescription>47 Ursae Majoris Beta is a desert world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>14</WhichPlanet>
     </Ring>
     <Ring>
       <Planet>Bear</Planet>

@@ -45,6 +45,8 @@
     <R>255</R>
     <G>230</G>
     <B>0</B>
+    <EnvTundra>1.2</EnvTundra>
+    <EnvDesert>0.5</EnvDesert>
   <PersonalityTraitsWeights>
 	<string>Aggressive</string>
 	<string>Aggressive</string>
@@ -84,7 +86,7 @@
 				<string>Skilled Engineers</string>		
 				<string>Ponderous</string>
 				<string>Efficient</string>
-				<string>Tundra Homeworld</string>
+				<string>Steppe Homeworld</string>
 				<string>Orbital Constructors</string>
 				<string>Research Collaborators</string>
 				<string>Collective Adaptation</string>

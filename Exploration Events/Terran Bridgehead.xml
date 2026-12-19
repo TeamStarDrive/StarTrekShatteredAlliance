@@ -9,7 +9,7 @@
       <MoneyGranted>200</MoneyGranted>
       <ScienceBonus>0.04</ScienceBonus>
       <FriendlyShipsToSpawn>
-        <string>Excelsior Class mk4</string>
+        <string>Constitution mk1</string>
       </FriendlyShipsToSpawn>
       <RemoveTrigger>true</RemoveTrigger>
       <ReplaceWith>Mirror Mirror</ReplaceWith>
@@ -22,7 +22,7 @@
       <DescriptionText>The outpost has been reinforced and its crew have been given orders. They will not take prisoners.</DescriptionText>
       <MoneyGranted>200</MoneyGranted>
       <PirateShipsToSpawn>
-        <string>Excelsior Class mk4</string>
+        <string>Constitution mk1</string>
       </PirateShipsToSpawn>
       <TroopsToSpawn>
         <string>Romulan</string>

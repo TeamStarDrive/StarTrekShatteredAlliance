@@ -5,11 +5,11 @@
     <Outcome>
       <Chance>60</Chance>
       <TitleText>We Take the Flagship</TitleText>
-      <DescriptionText>The Syndicate's flagship is ours, along with her escorts. Her captain tries to bargain, fails, and is released at the nearest port.</DescriptionText>
+      <DescriptionText>A Syndicate warship is ours, along with her escorts. Her captain tries to bargain, fails, and is released at the nearest port.</DescriptionText>
       <UnlockTech>Ancient Repulsor</UnlockTech>
       <MoneyGranted>800</MoneyGranted>
       <FriendlyShipsToSpawn>
-        <string>Corsair Flagship</string>
+        <string>Corsair</string>
         <string>Corsair-Mk3</string>
         <string>Corsair-Mk3</string>
       </FriendlyShipsToSpawn>

@@ -23,10 +23,10 @@
   <PowerDamage>179</PowerDamage>
   <DamageAmount>408.3</DamageAmount>
   <ProjectileSpeed>2000</ProjectileSpeed>
-  <ShieldPenChance>10</ShieldPenChance>
+  <ShieldPenChance>0</ShieldPenChance>
   <TroopDamageChance>7</TroopDamageChance>
-  <SiphonDamage>1600</SiphonDamage>
-  <EMPDamage>350</EMPDamage>
+  <SiphonDamage>400</SiphonDamage>
+  <EMPDamage>100</EMPDamage>
   
   <Scale>0.5</Scale>
   <Light>Purple</Light>

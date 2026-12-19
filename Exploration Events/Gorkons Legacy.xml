@@ -9,9 +9,9 @@
       <UnlockTech>Armor Piercing</UnlockTech>
       <MoneyGranted>400</MoneyGranted>
       <FriendlyShipsToSpawn>
-        <string>Vorcha Class mk4</string>
-        <string>BirdOfDeath mk4</string>
-        <string>BirdOfDeath mk4</string>
+        <string>Vorcha Class mk1</string>
+        <string>SuQ'Jagh mk1</string>
+        <string>SuQ'Jagh mk1</string>
       </FriendlyShipsToSpawn>
       <RemoveTrigger>true</RemoveTrigger>
       <Image>Encounters/4.png</Image>

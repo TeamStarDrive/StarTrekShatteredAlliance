@@ -78,13 +78,16 @@
     <R>95</R>
     <G>70</G>
     <B>10</B>
+    <EnvDesert>1.2</EnvDesert>
+    <EnvSwamp>0.5</EnvSwamp>
+    <EnvIce>0.5</EnvIce>
 	<TraitSets> <!-- The first trait set is what the player sees. Other sets are extra sets randomized for the AI -->
 		<TraitSet>
 			<TraitOptions>
 				<string>Watchful State</string>
 				<string>Militaristic</string>
 				<string>Industrious</string>
-				<string>Barren Homeworld</string>
+				<string>Steppe Homeworld</string>
 				<string>Industrialized Homeworld</string>
 				<string>Salvagers</string>
 				<string>Forced Labour</string>

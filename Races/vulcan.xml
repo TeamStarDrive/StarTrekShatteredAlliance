@@ -74,6 +74,10 @@
     <R>255</R>
     <G>120</G>
     <B>0</B>
+    <EnvBarren>1.2</EnvBarren>
+    <EnvIce>0.5</EnvIce>
+    <EnvOceanic>0.5</EnvOceanic>
+    <EnvSwamp>0.5</EnvSwamp>
 	<TraitSets> <!-- The first trait set is what the player sees. Other sets are extra sets randomized for the AI -->
 		<TraitSet>
 			<TraitOptions>

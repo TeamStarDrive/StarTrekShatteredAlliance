@@ -20,11 +20,11 @@
     <Outcome>
       <Chance>50</Chance>
       <TitleText>We Keep It Open</TitleText>
-      <DescriptionText>We keep the rift open one hour. A Terran dreadnought steps through and the crew defects to a man. The rift then closes by itself.</DescriptionText>
+      <DescriptionText>We keep the rift open one hour. A Terran warship steps through and the crew defects to a man. The rift then closes by itself.</DescriptionText>
       <UnlockTech>Remnant Metallurgy</UnlockTech>
       <MoneyGranted>300</MoneyGranted>
       <FriendlyShipsToSpawn>
-        <string>Excelsior Class mk6</string>
+        <string>Constitution mk1</string>
       </FriendlyShipsToSpawn>
       <RemoveTrigger>true</RemoveTrigger>
       <Image>Encounters/st_24_Mirror_Mirror.png</Image>

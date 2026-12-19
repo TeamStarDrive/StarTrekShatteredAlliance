@@ -10,7 +10,7 @@
       <ScienceBonus>0.08</ScienceBonus>
       <GrantArtifact>true</GrantArtifact>
       <FriendlyShipsToSpawn>
-        <string>Galaxy Class mk3a</string>
+        <string>Terran-Fed-Excelsior mk1</string>
       </FriendlyShipsToSpawn>
       <RemoveTrigger>true</RemoveTrigger>
       <Image>Encounters/st_33_Merely_a_Mortal.png</Image>

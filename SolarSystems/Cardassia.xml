@@ -17,8 +17,8 @@
     </Ring>
     <Ring>
       <Planet>Hutet</Planet>
-      <SpecialDescription>Hutet is a small M class planet ready for colonization.</SpecialDescription>
-      <WhichPlanet>18</WhichPlanet>  
+      <SpecialDescription>Hutet is a tundra world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>11</WhichPlanet>  
     </Ring>
     <Ring>
       <Planet>Cardassia Minor</Planet>
@@ -36,13 +36,13 @@
     </Ring>
     <Ring>
       <Planet>Cardassia Alpha</Planet>
-      <SpecialDescription>Cardassia Alpha is a temperate Earth-type world, ready for colonization.</SpecialDescription>
-      <WhichPlanet>24</WhichPlanet>
+      <SpecialDescription>Cardassia Alpha is a desert world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>14</WhichPlanet>
     </Ring>
     <Ring>
       <Planet>Cardassia Beta</Planet>
-      <SpecialDescription>Cardassia Beta is a temperate Earth-type world, ready for colonization.</SpecialDescription>
-      <WhichPlanet>24</WhichPlanet>
+      <SpecialDescription>Cardassia Beta is a tundra world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>11</WhichPlanet>
     </Ring>
     <Ring>
       <Asteroids>Yes</Asteroids>

@@ -1,653 +1,911 @@
 ﻿<DiplomacyDialog>
   <Dialogs>
-    <DialogLine>
-      <DialogType>First Contact</DialogType>
-      <Friendly>Greetings, SING. We are the Vulcans. We have observed your people with interest and are pleased that our paths have crossed. Live long and prosper.</Friendly>
-      <Neutral>We are the Vulcans, SING. Our records show that both sides often misjudge first contacts. We propose to proceed with logic and without haste.</Neutral>
-      <Hostile>We are the Vulcans, SING. We prefer peace, but we have taken note of your conduct and will judge you by it. Do not mistake our restraint for weakness.</Hostile>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Colonized Warning</DialogType>
-      <Friendly>SING, the system you have colonized lies within territory we have claimed. We ask you, as friends, to consider whether this action is wise.</Friendly>
-      <Neutral>Your colony is in space we have claimed. It is a matter that logic advises resolving before it becomes a conflict.</Neutral>
-      <Hostile>Your colony in our territory is a violation. Vulcan patience is considerable, but not infinite. The matter of the TARSYS system will not be forgotten.</Hostile>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Aggression Warning</DialogType>
-      <Friendly>Your attack on our ships is incomprehensible, SING. It benefits neither of our peoples. We ask that you stop before the situation escalates.</Friendly>
-      <Neutral>Your attacks on the Vulcans are illogical and will accomplish nothing. Cease, or we will respond.</Neutral>
-      <Hostile>PLURAL have chosen violence. The Vulcans do not seek war, but we will defend ourselves with complete determination.</Hostile>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Warning Ships</DialogType>
-      <Friendly>SING, your ships are in our space. We ask that you withdraw them. We would not wish this to become a difficulty between us.</Friendly>
-      <Neutral>SING, your ships are in our space. Withdraw them. We have been patient for quite some time.</Neutral>
-      <Hostile>SING, your ships are in our space and we will not accept the intrusion. Withdraw them, or we will take the appropriate measures.</Hostile>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Warning Ships then Colonized</DialogType>
-      <Friendly>This is unexpected, SING. We valued our friendship with PLURAL. And yet now you colonize our space. Cede TARSYS to us, or we must draw the logical conclusion.</Friendly>
-      <Neutral>As we feared, your incursions have become permanent. Your colonization of TARSYS is a grave offence.</Neutral>
-      <Hostile>Your actions have made your intentions clear, SING. We will respond accordingly. Prepare yourselves.</Hostile>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Warning Colonized then Ships</DialogType>
-      <Friendly>This is unexpected, SING. We valued our friendship with PLURAL. And yet you colonize our space and now bring warships. Cede TARSYS to us, or we must draw the logical conclusion.</Friendly>
-      <Neutral>As we feared, your colonization of TARSYS is a grave offence, and your fleet remaining there aggravates it further.</Neutral>
-      <Hostile>Your actions have made your intentions clear, SING. We will respond accordingly. Prepare yourselves.</Hostile>    </DialogLine>
-    <DialogLine>
-      <DialogType>Declare War</DialogType>
-      <misc1>SING, we have exhausted all peaceful avenues. With regret, we declare war. We will not be the ones to falter once it has begun.</misc1>
-      <misc2>War is a failure of reason and we do not undertake it lightly. But you have left us no logical alternative. We will defend what is ours with all the resources of Vulcan.</misc2>>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Dunno_Anybody</DialogType>
-      <Default>We have established contact with no species other than yours. We look forward with interest to meeting others.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Greeting</DialogType>
-      <Friendly>Greetings, SING. Live long and prosper. How may we help you?</Friendly>
-      <Neutral>Greetings, SING. State your purpose. We will consider it with care.</Neutral>
-      <Hostile>PLURAL wish to speak with us. Very well. Be brief.</Hostile>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Racial_Inquiry_1</DialogType>
-      <Default>What is the gesture you make with your hand?</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Racial_Response_1</DialogType>
-      <Default>It is the Vulcan salute. It accompanies the words: live long and prosper. It is a blessing and also an expression of the hope that all may flourish.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>AboutUS</DialogType>
-      <DL_Agg>We are Vulcans, SING. We have mastered our strength, not abandoned it,</DL_Agg>
-      <DL_Hon>We are Vulcans, SING. Our word, once given, is binding,</DL_Hon>
-      <DL_Pac>We are Vulcans, SING. We follow the teachings of Surak, which value peace,</DL_Pac>
-      <DL_Ruth>We are Vulcans, SING. We follow logic wherever it leads, without sentiment,</DL_Ruth>
-      <DL_Cunn>We are Vulcans, SING. We observe with care before we act,</DL_Cunn>
-      <DL_Xeno>We are Vulcans, SING. We welcome other species with curiosity,</DL_Xeno>
-      <DL_Exp>and we will explore the stars with patience and precision.</DL_Exp>
-      <DL_Tech>and through disciplined study we will seek knowledge, the foundation of peace.</DL_Tech>
-      <DL_Mil>and our fleets exist to preserve the peace, never for conquest.</DL_Mil>
-      <DL_Ind>and our industries produce what is necessary, with efficiency and without waste.</DL_Ind>
-      <DL_Gen>and we hold that diversity is the finest design of the universe: infinite diversity in infinite combinations.</DL_Gen>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_InsufficientTrust</DialogType>
-      <Default>We have no logical basis to trust PLURAL in such an agreement.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_AcceptGreatOffer_LowTrust</DialogType>
-      <Default>Your offer is generous enough to overcome our reservations. It is agreed.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_Reject_PoorOffer_LowTrust</DialogType>
-      <Default>Did you expect us to overlook such a poor offer? The answer is no.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_Reject_PoorOffer_EnoughTrust</DialogType>
-      <Default>We have granted you our trust and this offer does not honour it. Improve your terms and we will reconsider.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_Reject_NearRival</DialogType>
-      <Default>Your offer is illogical, SING. Another people lives in that system and we have no open borders with them. Accepting would lead to conflict. We decline.</Default>
-      <DL_Agg>We choose our own wars. Do not try to choose them for us.</DL_Agg>
-      <DL_Xeno>Aliens meddling at our borders. We knew you could not be trusted.</DL_Xeno>
-      <DL_Hon>Trying to set neighbours against each other is dishonourable. We expected better.</DL_Hon>
-      <DL_Pac>Did you wish to start a war between us and our neighbours? That angers us.</DL_Pac>
-      <DL_Ruth>A clever scheme, but we are the ones who set others against each other. Remember that.</DL_Ruth>
-      <DL_Cunn>We see the trap you laid. We will trust you far less from now on.</DL_Cunn>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_Reject_NearEnemy</DialogType>
-      <Default>Our enemies hold worlds in that system, SING. A world there could not be defended. Logic dictates that we decline.</Default>
-      <DL_Agg>When we want worlds there, we will take them from our enemies ourselves.</DL_Agg>
-      <DL_Xeno>We need no alien worlds to fight our war.</DL_Xeno>
-      <DL_Hon>We will not put your colonists in the middle of our war, but we thank you for the thought.</DL_Hon>
-      <DL_Pac>We hope to end that war, not to spread it. Thank you all the same.</DL_Pac>
-      <DL_Ruth>Their worlds will be ours very soon, by our own hand.</DL_Ruth>
-      <DL_Cunn>A world on the front line is a burden, not a prize. Perhaps another time.</DL_Cunn>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_Reject_Insulting</DialogType>
-      <Default>These terms are insulting, SING. We will not consider them.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_Accept_Fair</DialogType>
-      <Default>Then it is agreed.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_Accept_Good</DialogType>
-      <Default>Your terms are favourable. We accept them.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_Accept_Great</DialogType>
-      <Default>Your generous terms are accepted, SING.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_Accept_Gift</DialogType>
-      <Default>We accept your gift with gratitude, SING.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_Accept_Fair_Pleading</DialogType>
-      <Default>Your request has been noted. The terms are fair and so we accept.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_InsufficientFear</DialogType>
-      <Default>Threats are not an effective means of persuading Vulcans. Your demand is rejected.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_Accept_Fair_Threatening</DialogType>
-      <Default>The terms are acceptable and so we agree. We observe, however, that the threats were unnecessary.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_Accept_Bad_Threatening</DialogType>
-      <Default>Your terms are unfavourable and the manner in which you present them regrettable. But the alternative is worse. We agree.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>WarDeclared_FeelsBetrayed</DialogType>
-      <Default>You have broken your word, SING. Vulcans do not forget a broken promise. We will carry this war to its conclusion.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>WarDeclared_Generic</DialogType>
-      <Default>Very well. War is regrettable, SING, but we are prepared.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Greeting_AtWar</DialogType>
-      <Default>We are at war, SING. If you wish to end it, speak now. We will listen.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Declare War Defense</DialogType>
-      <Default>We would have preferred to avoid this, but your actions leave no logical alternative. We are now at war.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Declare War BC</DialogType>
-      <Default>We would have preferred to avoid this, but your actions leave no logical alternative. We are now at war.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Declare War BC TarSys</DialogType>
-      <Default>We would have preferred to avoid this, but your actions in TARSYS leave no logical alternative. We are now at war.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Offer NAPact</DialogType>
-      <Default>We propose a pact of non-aggression, SING. Our two peoples will prosper more in peace than in conflict.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>NAPact Accepted</DialogType>
-      <Default>A logical decision. PLURAL and the Vulcans will not make war on each other.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>NAPact Rejected</DialogType>
-      <Default>That is regrettable. We had hoped for a more rational response.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Offer Trade</DialogType>
-      <Default>Greetings, SING. We wish to trade with your people, for mutual benefit. Do you accept?</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Trade Accepted</DialogType>
-      <Default>Excellent. We will make the arrangements.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Trade Rejected</DialogType>
-      <Default>As you wish. We regret that you do not see the advantages.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>ComeAround_NAPACT</DialogType>
-      <Default>Have you reconsidered, SING? We still believe a non-aggression pact is the logical path.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>ComeAround_TRADE</DialogType>
-      <Default>You rejected our proposal and now you offer us our own terms. Fascinating. PLURAL are unpredictable.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Xeno Demand Tech</DialogType>
-      <Default>We suggest that you share with us the technology of TECH_DEMAND. It would benefit us both and ease relations between us.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Xeno Demand Tech Accepted</DialogType>
-      <Default>Thank you, SING. Your cooperation is appreciated and will be remembered.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Xeno Demand Tech Rejected</DialogType>
-      <Default>It is your decision, SING. We take note.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Insult Military</DialogType>
-      <Default>We have evaluated your fleet and consider it insufficient. We do not say this to offend: it is simply an observation.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Compliment Military</DialogType>
-      <Default>We have evaluated your fleet and consider it impressive. Your commanders have been efficient.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Compliment Military Better</DialogType>
-      <Default>Your fleet is in much better condition than before. We observe the improvement with approval.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Declare War Imperialism</DialogType>
-      <Default>Our patience is exhausted, SING. We will take your worlds and end your threat. It is the only logical course. Prepare yourselves.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Positive_Kulrathi</DialogType>
-      <Default>Their strength is considerable and their code of honour is consistent. We consider them worthy of respect.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Neutral_Kulrathi</DialogType>
-      <Default>The Kulrathi have not been a cause of particular concern to us.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_Kulrathi</DialogType>
-      <Default>The Kulrathi pursue conquest, and that makes them a danger to everyone.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Positive_Pollops</DialogType>
-      <Default>The Pollops are a fascinating species. We find their company agreeable.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Neutral_Pollops</DialogType>
-      <Default>The Pollops are curious, but we have little contact with them.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_Pollops</DialogType>
-      <Default>The Pollops have given us cause for concern. We are watching them.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Positive_Vulfen</DialogType>
-      <Default>The Vulfar are strong and direct. We often find them difficult to understand, but we respect them.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Neutral_Vulfen</DialogType>
-      <Default>We have little to say about the Vulfar.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_Vulfen</DialogType>
-      <Default>The Vulfar are aggressive and their actions are consistently illogical.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Positive_Terran</DialogType>
-      <Default>Humans are emotional and often illogical, but they have shown remarkable courage and potential. We find them... fascinating.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Neutral_Terran</DialogType>
-      <Default>We have observed humans, but we hold no firm opinion of them.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_Terran</DialogType>
-      <Default>Humans are impulsive and quick to act on emotion. That makes them a danger to themselves and to us.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Declare War Imperialism Break NA</DialogType>
-      <Default>Our non-aggression pact is no longer logical. Your actions have made it untenable. It is ended and we are at war.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Conquered_Player</DialogType>
-      <Default>Your fleets are defeated and your worlds are ours. The war is over. We regret that it was necessary and we will treat PLURAL with respect.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Offer Open Borders</DialogType>
-      <Default>We have been valuable partners, SING. We do not wish border disputes to damage our relationship. Let us sign an open borders treaty and set this matter aside.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Open Borders Accepted</DialogType>
-      <Default>A wise decision, SING. Our peoples will benefit.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Open Borders Rejected</DialogType>
-      <Default>That is regrettable. It would have been the logical course.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Invaded NA Pact</DialogType>
-      <Default>We did not expect this of you, SING. We believed you a people of your word. We were mistaken. Let it be war.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Invaded Start War</DialogType>
-      <Default>You land troops on TARSYS. It is an act of war and we will treat it as such.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Positive_Opteris</DialogType>
-      <Default>The Opteris are an intriguing life form. Their logic is almost equal to our own. We maintain good relations with them.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Neutral_Opteris</DialogType>
-      <Default>We hold no particular opinion of the Opteris.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_Opteris</DialogType>
-      <Default>The Opteris are a cause for concern. Their aims are not clear to us and that is disquieting.</Default>
-    </DialogLine>
-
-    <DialogLine>
-      <DialogType>Opinion_JustMetUs</DialogType>
-      <Default>We have only just met. It would be illogical to form a firm opinion so soon.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_NoProblems</DialogType>
-      <Default>We have no grievances against your people, SING. Relations between us are satisfactory.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Problems</DialogType>
-      <Default>We have several concerns about your conduct.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Problem_JustTerritorial</DialogType>
-      <Default>The principal concern is our competition for star systems.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Problem_Territorial</DialogType>
-      <Default>The principal concern is our competition for star systems.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Problem_AlsoMilitary</DialogType>
-      <Default>We are also concerned by the strength of your fleet and your intentions for it.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Problem_AlsoMilitaryWeak</DialogType>
-      <Default>Also, your fleet is weak. A people that cannot defend itself invites conflict.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Problem_MilitaryWeak</DialogType>
-      <Default>The principal concern is your military weakness. It makes you an unreliable partner and a tempting target.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Problem_PrimaryMilitary</DialogType>
-      <Default>The principal concern is the size of your fleet and your intentions for it.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Problem_AlliedWithEnemy</DialogType>
-      <Default>Your alliance with TAREMP, with whom we are in conflict, is disquieting.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Problem_AlsoAlliedWithEnemy</DialogType>
-      <Default>Also, your alliance with TAREMP, with whom we are in conflict, is disquieting.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_NothingMajor</DialogType>
-      <Default>At present we have no significant concerns about your people.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>AtWar_Winning</DialogType>
-      <Default>The outcome of this war is already evident, SING. It would be logical to end it before suffering further losses.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>AtWar_Losing</DialogType>
-      <Default>Your resistance is considerable, SING. What do you wish to say?</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>HelpUS_War</DialogType>
-      <Default>We request your help in our conflict against TAREMP. Together we would end it sooner and with fewer losses. What is your answer?</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>HelpUS_War_Yes</DialogType>
-      <Default>Thank you. Your help will shorten this conflict.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>HelpUS_War_No</DialogType>
-      <Default>That is disappointing. We will remember that you did not help us.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Positive_Draylok</DialogType>
-      <Default>The Draylok have given us no cause for concern. We consider them acceptable company.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Neutral_Draylok</DialogType>
-      <Default>We hold no firm opinion of the Draylok.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_Draylok</DialogType>
-      <Default>The Draylok have been uncooperative. Our assessment of them is not favourable.</Default>
-    </DialogLine>
-
-
-    <!-- Second Run Localization -->
-    <DialogLine>
-      <DialogType>OFFERPEACE_FAIR</DialogType>
-      <Default>This war benefits neither of our peoples. We offer a peace treaty.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OFFERPEACE_FAIR_WINNING</DialogType>
-      <Default>Although we have been successful in this conflict, it is not our purpose to prolong it unnecessarily. We offer a peace treaty.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OFFERPEACE_EVENLY_MATCHED</DialogType>
-      <Default>Our forces are evenly matched and continuing the war would only exhaust us both. We offer a treaty to end hostilities.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OFFERPEACE_PLEADING</DialogType>
-      <Default>We ask that you end this war. It is costing us dearly and we believe that continuing it will gain neither of us anything. Please, let us make peace.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OFFERPEACE_LOSINGBC</DialogType>
-      <Default>You have defended your claims strongly. We acknowledge it and offer a treaty to end hostilities.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OFFERPEACE_WINNINGBC</DialogType>
-      <Default>These border conflicts are an unnecessary distraction. We have achieved our objectives and are willing to end hostilities.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OFFERPEACE_REJECTED</DialogType>
-      <Default>That is regrettable. Peace was the logical course.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OFFERPEACE_ACCEPTED</DialogType>
-      <Default>A wise decision. We are at peace.</Default>
-    </DialogLine>
-
-    <DialogLine>
-      <DialogType>ACCEPT_OFFER_PEACE</DialogType>
-      <Default>Peace is preferable to war in every respect. We accept your offer.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>REJECT_OFFER_PEACE_POOROFFER</DialogType>
-      <Default>These terms are not acceptable. Accepting them does not serve our interests and you must know it. No.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>REJECT_OFFER_PEACE_UNWILLING_BC</DialogType>
-      <Default>Our claims remain unresolved. We will not abandon them without sufficient reason.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>ACCEPT_OFFER_PEACE_RELUCTANT</DialogType>
-      <Default>You have left us little choice, SING. The terms are acceptable. We agree.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>PROBLEM_RECENTWAR</DialogType>
-      <Default>Our recent war remains a cause for concern. Rebuilding trust will take time.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OFFER_ALLIANCE</DialogType>
-      <Default>The galaxy is a dangerous place, SING. Our friendship merits an alliance. It would benefit us both. What is your answer?</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>ALLIANCE_ACCEPTED</DialogType>
-      <Default>A logical decision. We look forward to our alliance.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>ALLIANCE_REJECTED</DialogType>
-      <Default>We find your decision difficult to understand.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OFFER_ALLIANCE_TOO_COMPLICATED</DialogType>
-      <Default>An alliance requires careful analysis. We do not wish other conditions to cloud our judgement. Offer us an alliance alone and we will consider it.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>TREATY_TOO_SOON_REJECT</DialogType>
-      <Default>It is too soon for that kind of treaty, SING. Trust is built over time. That is simply logical.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>AI_ALLIANCE_ACCEPT</DialogType>
-      <Default>Yes. We see the logic in this. Let us be allies.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>AI_ALLIANCE_REJECT</DialogType>
-      <Default>No, SING. We will not be your allies.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>REJECT_PEACE_RUTHLESS</DialogType>
-      <Default>You ask for peace after what you have done? Show us a reason to trust you. Until then, there will be none.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>ACCEPT_PEACE_COLDWAR</DialogType>
-      <Default>Peace, before blood has been spilled. It is the best outcome. We accept.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>HelpUS_War_No_BreakAlliance</DialogType>
-      <Default>Allies are expected to stand together, SING. You did not. The alliance is dissolved.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Stole Claim</DialogType>
-      <Default>You have settled on TARSYS, which we had claimed. It is a violation of our claim, SING.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Stole Claim 2</DialogType>
-      <Default>Again you have taken a system we had claimed. We wonder whether you desire conflict. We would prefer that you did not.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Stole Claim 3</DialogType>
-      <Default>Again you take something we claim. Our patience has limits, SING. Consider the consequences.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Claim System</DialogType>
-      <Friendly>We tell you as friends, SING: we have claimed the TARSYS system. We ask that you do not settle there.</Friendly>
-      <Neutral>We have claimed the TARSYS system. We ask that you keep away from it, SING.</Neutral>
-      <Hostile>Know that the Vulcans have claimed the TARSYS system. Settle there at your own risk.</Hostile>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Positive_Cordrazine</DialogType>
-      <Default>The Cordrazine are unusual, as are their companions. We find that we enjoy their company.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Neutral_Cordrazine</DialogType>
-      <Default>We hold no opinion of the Cordrazine.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_Cordrazine</DialogType>
-      <Default>The Cordrazine enslave other beings. This is incompatible with our principles and we regard them as an enemy.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Caught_Spying_1</DialogType>
-      <Default>PLURAL. You observe us in secret, taking what you have not asked for. It is regrettable.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Caught_Spying_2</DialogType>
-      <Default>We know you are spying on us, SING. Cease, or there will be consequences.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Caught_Spying_3</DialogType>
-      <Default>Your espionage has continued despite our warning. Our treaties with you are cancelled.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Killed_Spy_1</DialogType>
-      <Default>Your agent has been captured, SING. We would have preferred that you simply ask us.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Caught_Spying_Ally_1</DialogType>
-      <Default>Why do you spy on us, SING? We are allies. We will give you one chance to stop.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Caught_Spying_Ally_2</DialogType>
-      <Default>Your chance has passed and was not taken. Our alliance is dissolved.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Offer Open Borders Friends</DialogType>
-      <Default>Join us, SING. Let us open our borders to one another, in friendship. Do you agree?</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Open Borders Friends Rejected</DialogType>
-      <Default>As you wish. The offer remains open should you reconsider.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Federation_JustMet</DialogType>
-      <Default>No, impatient one. This is not an agreement we sign with just anyone.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Federation_NoAlliance</DialogType>
-      <Default>Friends... you ask much of us and we are not yet even formal allies. What you ask may one day be possible, but first we must build a foundation for that relationship.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Federation_AllianceTooYoung</DialogType>
-      <Default>Impatient as ever, I see. Let us first settle this new alliance... make sure there are no problems... and then we may speak of this proposal.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Federation_WeAreTooStrong</DialogType>
-      <Default>We do not see the logic in this for now. Our own strength is sufficient and the union would not yet be equal. Perhaps in time.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Federation_Accept</DialogType>
-      <Default>This is a significant day. After careful consideration, we join you. Peace and long life to our Federation.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Federation_Quest_DestroyEnemy</DialogType>
-      <Default>You ask much of us, SING. We will join you, but only if you first defeat our enemy, TAREMP. Show your commitment and we will join.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Federation_YouDidIt_KilledEnemy</DialogType>
-      <Default>TAREMP has been defeated. We will keep our word and join your Federation.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Federation_RelationsPoor</DialogType>
-      <Default>You should concentrate on improving relations between us and on addressing our concerns before proposing something so ambitious.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Federation_Quest_AllyFriend</DialogType>
-      <Default>We would join you, SING. But first you must show that you are a friend to our friends. Make an alliance with TAREMP and we will join your Federation.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Federation_YouDidIt_AllyFriend</DialogType>
-      <Default>You have done what we asked. TAREMP is now your ally and so we will join your Federation.</Default>
-    </DialogLine>
-
-    <DialogLine>
-      <DialogType>JoinWar_YouAreNotAtWar</DialogType>
-      <Default>Your enthusiasm for conflict is noted. However, Vulcans do not act as mercenaries. The answer is no.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>JoinWar_WeAreAtWar</DialogType>
-      <Default>We are already at war with TAREMP, SING.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>JoinWar_Allied_OK</DialogType>
-      <Default>As your allies we are obliged to heed your request. We will join the war.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>JoinWar_Allied_DECLINE</DialogType>
-      <Default>We cannot make war on TAREMP. They are also our friends and allies.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>JoinWar_Reject_PoorRelations</DialogType>
-      <Default>No, SING. Our relations do not support such a request. Please do not ask again.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>JoinWar_Reject_Pacifist</DialogType>
-      <Default>We do not approve of war except in self-defence.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>JoinWar_Reject_TooDangerous</DialogType>
-      <Default>No. They are too powerful. It would be illogical for us to agree.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>JoinWar_OK</DialogType>
-      <Default>Your analysis is correct. They are weak and vulnerable. Let us end this war quickly.</Default>
-    </DialogLine>
-<!-- Treaties With Low Trust -->
-    <DialogLine>
-      <DialogType>TRUST_LOW_ALLIANCE</DialogType>
-      <Default>The High Council fears you cannot be trusted as an ally, SING.</Default>
-    </DialogLine>              
-    <DialogLine>
-      <DialogType>TRUST_LOW_OPEN_BORDERS</DialogType>
-      <Default>The High Council has decided to revoke our open borders treaty, as we have doubts about the reliability of your empire.</Default>
-    </DialogLine>
-      <DialogLine>
+    <!--<RaceOpinion>-->
+	<DialogLine>
       <DialogType>Opinion_Positive_Ralyeh</DialogType>
-      <Default>The Ralyeh are solemn and thoughtful. We find their company agreeable.</Default>
+      <Default>The Ralyeh pose no difficulty for us. Their peaceful conduct is logical and appreciated.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Neutral_Ralyeh</DialogType>
-      <Default>We have had little contact with the Ralyeh and hold no firm opinion of them.</Default>
+      <Default>We have no particular interest in the Ralyeh.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Negative_Ralyeh</DialogType>
-      <Default>The Ralyeh dwell on death to excess. Their outlook troubles us and we keep our distance.</Default>
+      <Default>The Ralyeh have preyed upon the defenseless, which is both unethical and illogical. Vulcan will not tolerate it.</Default>
     </DialogLine>
+	<DialogLine>
+      <DialogType>Opinion_Positive_Draylok</DialogType>
+      <Default>Their capacity to change form is fascinating. We find it a worthy subject of study.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Draylok</DialogType>
+      <Default>No comment is warranted at this time.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Draylok</DialogType>
+      <Default>Their conduct is unacceptable. This is the only logical conclusion.</Default>
+    </DialogLine>
+	<DialogLine>
+      <DialogType>Opinion_Positive_Opteris</DialogType>
+      <Default>The Opteris are disciplined warriors, and Vulcan respects discipline.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Opteris</DialogType>
+      <Default>The Opteris are of little concern to us.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Opteris</DialogType>
+      <Default>The Opteris' mechanized aggression is a threat to regional stability. It must be addressed.</Default>
+    </DialogLine>
+	<DialogLine>
+      <DialogType>Opinion_Positive_Terran</DialogType>
+      <Default>Humans are an illogical species, yet remarkably resilient. Since first contact, they have proven reliable friends, and our peoples have achieved much together.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Terran</DialogType>
+      <Default>Humans are emotional and unpredictable. Beyond this observation, we hold no opinion.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Terran</DialogType>
+      <Default>Humans have repeatedly disregarded Vulcan counsel, with predictable consequences. We find this regrettable.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Pollops</DialogType>
+      <Default>The Pollops are a musical people, and their songs are most pleasing. Vulcan finds them agreeable.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Pollops</DialogType>
+      <Default>We do not yet know the Pollops well. Vulcan prefers to gather data before forming conclusions.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Pollops</DialogType>
+      <Default>The Pollops have refused every reasonable proposal. This leaves no logical alternative but to defend our worlds.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Kulrathi</DialogType>
+      <Default>The Kulrathi are strong and intelligent. Vulcan finds an association with them logical.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Kulrathi</DialogType>
+      <Default>We are aware of the Kulrathi, but our data is insufficient. Judgment is reserved.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Kulrathi</DialogType>
+      <Default>The Kulrathi assume themselves the superior predator. This assumption is incorrect, and Vulcan will not be intimidated.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Cordrazine</DialogType>
+      <Default>The Cordrazine are strong, and Vulcan respects strength guided by reason.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Cordrazine</DialogType>
+      <Default>We have insufficient data regarding the Cordrazine.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Cordrazine</DialogType>
+      <Default>The Cordrazine's treatment of the Owlwoks is unethical. Vulcan cannot condone it.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Klingon</DialogType>
+      <Default>The Klingons are valuable allies. Their emotional nature is considerable, but their honor is consistent, and therefore logical.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Klingon</DialogType>
+      <Default>The Klingon Empire is volatile. Vulcan neither trusts nor distrusts it.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Klingon</DialogType>
+      <Default>The Klingon Empire is governed by emotion and aggression. Its warlike conduct is illogical and endangers all parties.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Romulan</DialogType>
+      <Default>The Romulans are our distant kin. Reunification, while improbable, is a worthy goal, and we welcome their overtures.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Romulan</DialogType>
+      <Default>The Romulans departed Vulcan long ago, rejecting the teachings of Surak. We observe them with interest.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Romulan</DialogType>
+      <Default>The Romulan Star Empire abandoned the teachings of Surak and embraced emotion and deceit. Their conduct is a stain upon our shared origin.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Vulcan</DialogType>
+      <Default>Fellow Vulcans share our devotion to logic. Cooperation between us is the most efficient course.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_vulcan</DialogType>
+      <Default>Fellow Vulcans share our devotion to logic. Cooperation between us is the most efficient course.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Vulcan</DialogType>
+      <Default>Another Vulcan government may reach different conclusions through logic. This is acceptable.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_vulcan</DialogType>
+      <Default>Another Vulcan government may reach different conclusions through logic. This is acceptable.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Vulcan</DialogType>
+      <Default>Any Vulcan who abandons logic for emotion or ambition has abandoned the path of Surak. This is regrettable.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_vulcan</DialogType>
+      <Default>Any Vulcan who abandons logic for emotion or ambition has abandoned the path of Surak. This is regrettable.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Cardassian</DialogType>
+      <Default>The Cardassian Union has taken logical steps toward peace. Vulcan finds this commendable.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Cardassian</DialogType>
+      <Default>Relations with the Cardassian Union are cautious. Vulcan awaits evidence of lasting change.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Cardassian</DialogType>
+      <Default>The Cardassian Union's occupation and oppression of Bajor was unjustifiable. Vulcan will not overlook it.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Species8472</DialogType>
+      <Default>Species 8472 has demonstrated a capacity for communication. Peaceful coexistence is the logical objective.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Species8472</DialogType>
+      <Default>Species 8472 originates in fluidic space, and our data is limited. Further observation is advisable.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Species8472</DialogType>
+      <Default>The bio-ships of Species 8472 have destroyed entire fleets. The threat is considerable, and Vulcan will respond with all necessary force.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Dominion</DialogType>
+      <Default>The Dominion has shown a willingness to negotiate. A lasting peace is the logical outcome.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_dominion</DialogType>
+      <Default>The Dominion has shown a willingness to negotiate. A lasting peace is the logical outcome.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Dominion</DialogType>
+      <Default>The Dominion remains a distant power in the Gamma Quadrant. Vulcan observes, and calculates.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_dominion</DialogType>
+      <Default>The Dominion remains a distant power in the Gamma Quadrant. Vulcan observes, and calculates.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Dominion</DialogType>
+      <Default>The Dominion imposes order through fear and engineered servitude. This is unethical and, in the long term, unsustainable.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_dominion</DialogType>
+      <Default>The Dominion imposes order through fear and engineered servitude. This is unethical and, in the long term, unsustainable.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Borg</DialogType>
+      <Default>Those who have been freed from the Collective have proven valuable. Their regained individuality deserves our support.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_FreeBorg</DialogType>
+      <Default>Those who have been freed from the Collective have proven valuable. Their regained individuality deserves our support.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Borg</DialogType>
+      <Default>The Borg are a force beyond our current understanding. Vulcan advises caution and distance.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_FreeBorg</DialogType>
+      <Default>The Borg are a force beyond our current understanding. Vulcan advises caution and distance.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Borg</DialogType>
+      <Default>The Borg assimilate by force. Their claim that resistance is futile is incorrect, and Vulcan will resist.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_FreeBorg</DialogType>
+      <Default>The Borg assimilate by force. Their claim that resistance is futile is incorrect, and Vulcan will resist.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_StarFleet</DialogType>
+      <Default>Starfleet embodies ideals that Vulcan helped to found. Its officers are a credit to the Federation, and we are honored to serve alongside them.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_fed</DialogType>
+      <Default>Starfleet embodies ideals that Vulcan helped to found. Its officers are a credit to the Federation, and we are honored to serve alongside them.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_StarFleet</DialogType>
+      <Default>Starfleet is an organization of considerable capability, though the emotional impulsiveness of its officers occasionally compromises efficiency. Vulcan holds no strong opinion.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_fed</DialogType>
+      <Default>Starfleet is an organization of considerable capability, though the emotional impulsiveness of its officers occasionally compromises efficiency. Vulcan holds no strong opinion.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_StarFleet</DialogType>
+      <Default>Starfleet's willingness to act on emotion rather than logic has endangered both its crews and its mission. Vulcan finds this deeply concerning.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_fed</DialogType>
+      <Default>Starfleet's willingness to act on emotion rather than logic has endangered both its crews and its mission. Vulcan finds this deeply concerning.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Federation</DialogType>
+      <Default>Vulcan helped to found the Federation. Its principles are our principles.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Federation</DialogType>
+      <Default>The Federation is a diverse union. Vulcan observes how its members conduct themselves.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Federation</DialogType>
+      <Default>A Federation that abandons the principle of IDIC has ceased to be a Federation. This is regrettable.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Cardassia</DialogType>
+      <Default>The Cardassian Union has taken logical steps toward peace. Vulcan finds this commendable.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Cardassia</DialogType>
+      <Default>Relations with the Cardassian Union are cautious. Vulcan awaits evidence of lasting change.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Cardassia</DialogType>
+      <Default>The Cardassian Union's occupation and oppression of Bajor was unjustifiable. Vulcan will not overlook it.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Vulfen</DialogType>
+      <Default>We sometimes question how the Vulfar are even capable of spaceflight. But they are strong and fierce and we like them. </Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Vulfen</DialogType>
+      <Default>We do not think much on the Vulfar.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Vulfen</DialogType>
+      <Default>Those dogs are not fit to live.</Default>
+    </DialogLine>
+	<!--</RaceOpinion>-->
+    <!--<NAPactoffer>-->
+	<DialogLine>
+      <DialogType>Offer NAPact</DialogType>
+      <Default>It is logical that our peoples pledge never to attack one another. Vulcan proposes a Non-Aggression Treaty.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>NAPact Accepted</DialogType>
+      <Default>An acceptable outcome. This is the logical decision.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>NAPact Rejected</DialogType>
+      <Default>Your refusal is regrettable. The offer remains available should you reconsider.</Default>
+    </DialogLine>
+	<DialogLine>
+      <DialogType>ComeAround_NAPACT</DialogType>
+      <Default>You declined a treaty and now you seek one, PLURAL. Fascinating. Vulcan will consider it, though we would like an explanation.</Default>
+    </DialogLine>
+	<DialogLine>
+      <DialogType>Invaded NA Pact</DialogType>
+      <Default>A treaty existed, and you violated it. This is unacceptable. Vulcan will respond.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Invaded Start War</DialogType>
+      <Default>TARSYS is Vulcan territory, and we will defend it. A state of war now exists.</Default>
+    </DialogLine>
+	<!--</NAPactoffer>-->
+    <!--<DeclareWar>-->
+	<DialogLine>
+      <DialogType>Declare War</DialogType>
+      <misc1>Diplomacy has failed. Vulcan is now at war with you, and your aggression will be halted.</misc1>
+      <misc2>Withdraw your forces now, and bloodshed may still be avoided.</misc2>
+    </DialogLine>
+	<DialogLine>
+      <DialogType>WarDeclared_Generic</DialogType>
+      <Default>This outcome was predictable, PLURAL. If war is your choice, Vulcan will answer it.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Greeting_AtWar</DialogType>
+      <Default>A state of war exists. If you have something to say, state it concisely.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Declare War Defense</DialogType>
+      <Default>You sent your ships to attack us, and now our fleet will meet yours. Vulcan will defend itself.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Declare War Defense BrokenNA</DialogType>
+      <Default>We entered this treaty in good faith, and you violated it. The responsibility for this war is yours.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Declare War BC</DialogType>
+      <Default>PLURAL, you were told not to enter our territory. Your continued incursion leaves war as the only logical response.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Declare War BC TarSys</DialogType>
+      <Default>PLURAL, you persist in the TARSYS system, which is Vulcan territory. This leaves no alternative. War.</Default>
+    </DialogLine>
+	<DialogLine>
+      <DialogType>Declare War Imperialism</DialogType>
+      <Default>Your expansion is a danger to regional stability, SING. Vulcan will act to protect those in your path.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Declare War Imperialism Break NA</DialogType>
+      <Default>We honored this treaty, but your conduct renders it void. War is now the logical course.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Conquered_Player</DialogType>
+      <Default>The conflict has ended, SING. Vulcan will ensure that your people are treated with dignity and care.</Default>
+    </DialogLine>
+	<!--</DeclareWar>-->
+    <!--<Trade>-->
+	 <DialogLine>
+      <DialogType>Offer Trade</DialogType>
+      <Default>Vulcan produces goods of exceptional quality. Trade between our peoples would be mutually beneficial. We propose a trade treaty.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Trade Accepted</DialogType>
+      <Default>Excellent. This is a logical arrangement.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Trade Rejected</DialogType>
+      <Default>Your refusal is illogical. Trade would benefit the PLURAL as well.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>ComeAround_TRADE</DialogType>
+      <Default>You earlier declined to trade with Vulcan, and now you reconsider. Is there a reason for this change?</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Xeno Demand Tech</DialogType>
+      <Default>Vulcan requests TECH_DEMAND as a gesture of goodwill. It would strengthen relations between our peoples.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Xeno Demand Tech Accepted</DialogType>
+      <Default>Your generosity is noted. Thank you.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Xeno Demand Tech Rejected</DialogType>
+      <Default>Understood. We had anticipated a more cooperative response, but we accept your decision.</Default>
+    </DialogLine>
+	<DialogLine>
+      <DialogType>OfferResponse_InsufficientTrust</DialogType>
+      <Default>Not at this time. Trust must first be established.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_AcceptGreatOffer_LowTrust</DialogType>
+      <Default>This offer is considerably generous, given our limited trust. We accept, and anticipate a stronger relationship.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Reject_PoorOffer_LowTrust</DialogType>
+      <Default>No. We do not yet know one another well, and this offer is inequitable. Perhaps terms that serve us both can be found.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Reject_PoorOffer_EnoughTrust</DialogType>
+      <Default>We are not as easily persuaded as you may assume. A better offer is required.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Reject_NearRival</DialogType>
+      <Default>Another power holds territory in that system, and we have no open borders agreement with them. Accepting that world would likely lead to conflict with them. This is illogical. No, SING.</Default>
+      <DL_Agg>Vulcan determines its own conflicts. You do not.</DL_Agg>
+      <DL_Xeno>We would rather not become involved in the affairs of another people on your suggestion.</DL_Xeno>
+      <DL_Hon>This would force a quarrel for which we have no cause. That would be dishonorable.</DL_Hon>
+      <DL_Pac>You propose that we make an enemy of our neighbors. Vulcan prefers peace, and declines.</DL_Pac>
+      <DL_Ruth>The attempt is transparent. It has been noted, and it will be remembered.</DL_Ruth>
+      <DL_Cunn>The trap in this offer is apparent. Our assessment of your trustworthiness has decreased.</DL_Cunn>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Reject_NearEnemy</DialogType>
+      <Default>Our adversaries hold that system. A world there would be among the first attacked. It is not logical to accept. No, SING.</Default>
+      <DL_Agg>Any world to be taken from our enemies, Vulcan will take itself.</DL_Agg>
+      <DL_Xeno>We require no outside assistance in this conflict.</DL_Xeno>
+      <DL_Hon>We cannot ask your people to live in a war zone on our behalf. We thank you nonetheless.</DL_Hon>
+      <DL_Pac>We seek to end this war, not extend it. We thank you nonetheless.</DL_Pac>
+      <DL_Ruth>Those worlds will fall to us in time regardless.</DL_Ruth>
+      <DL_Cunn>A world on the front line is a liability, not an asset.</DL_Cunn>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Reject_Insulting</DialogType>
+      <Default>No. That offer is an insult.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Accept_Fair</DialogType>
+      <Default>Yes. Both parties will benefit from this arrangement. It is agreed.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Accept_Good</DialogType>
+      <Default>Yes. This arrangement is to our mutual advantage. It is agreed, with appreciation.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Accept_Great</DialogType>
+      <Default>This exceeds our expectations, PLURAL. We accept, and we thank you.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Accept_Gift</DialogType>
+      <Default>A gift is most generous. Vulcan will remember it.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Accept_Fair_Pleading</DialogType>
+      <Default>We can accept this, given the circumstances, but we anticipate more balanced terms in the future.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_InsufficientFear</DialogType>
+      <Default>Vulcan does not yield to threats.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Accept_Fair_Threatening</DialogType>
+      <Default>Very well. We will comply, under protest.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Accept_Bad_Threatening</DialogType>
+      <Default>Then take it. Be aware that Vulcan will remember how it was obtained.</Default>
+    </DialogLine>
+	<!--</Trade>-->
+	<!--<PlayerOpinion>-->
+	<DialogLine>
+      <DialogType>Opinion_JustMetUs</DialogType>
+      <Default>We have only recently made your acquaintance. Vulcan has no concerns regarding the PLURAL at present.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_NoProblems</DialogType>
+      <Default>Vulcan thinks highly of the PLURAL. You have treated us with respect, which is logical.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Problems</DialogType>
+      <Default>Vulcan has certain concerns regarding the PLURAL.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Problem_JustTerritorial</DialogType>
+      <Default>You have settled worlds that our people intended to claim.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Problem_Territorial</DialogType>
+      <Default>You have settled worlds that our people intended to claim.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Problem_AlsoMilitary</DialogType>
+      <Default>The size of your fleet is cause for concern.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Problem_AlsoMilitaryWeak</DialogType>
+      <Default>Your fleet is insufficient to protect your people. Vulcan is concerned for your security.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Problem_MilitaryWeak</DialogType>
+      <Default>Your fleet is insufficient to protect your people. Vulcan is concerned for your security.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Problem_PrimaryMilitary</DialogType>
+      <Default>The size of your fleet is cause for concern.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Problem_AlliedWithEnemy</DialogType>
+      <Default>You are allied with TAREMP, which is cause for concern.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Problem_AlsoAlliedWithEnemy</DialogType>
+      <Default>You are allied with TAREMP, which is cause for concern.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_NothingMajor</DialogType>
+      <Default>We have no significant concerns regarding you.</Default>
+    </DialogLine>
+	<!--</PlayerOpinion>-->
+	<!--<War>-->
+	<DialogLine>
+      <DialogType>HelpUS_War_No_BreakAlliance</DialogType>
+      <Default>We are bound by an alliance. If you will not stand with us in this war, the alliance is, logically, void.</Default>
+    </DialogLine>
+	<DialogLine>
+      <DialogType>PROBLEM_RECENTWAR</DialogType>
+      <Default>Our recent war with you has made Vulcan cautious.</Default>
+    </DialogLine>
+	<DialogLine>
+      <DialogType>AtWar_Winning</DialogType>
+      <Default>Your position is untenable, SING. Surrender is the logical course. Speak, if you wish to end this.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>AtWar_Losing</DialogType>
+      <Default>We are listening. State your terms.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>HelpUS_War</DialogType>
+      <Default>Vulcan requests your assistance. It is logical that we oppose TAREMP together.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>HelpUS_War_Yes</DialogType>
+      <Default>Thank you. Together we shall oppose TAREMP.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>HelpUS_War_No</DialogType>
+      <Default>This is disappointing, PLURAL. We had anticipated your support.</Default>    
+    </DialogLine>
+	<DialogLine>
+      <DialogType>WarDeclared_FeelsBetrayed</DialogType>
+      <Default>It is illogical for the PLURAL to make a pact merely to break it. Vulcan has been betrayed. A state of war now exists.</Default>
+    </DialogLine>
+	<DialogLine>
+      <DialogType>JoinWar_YouAreNotAtWar</DialogType>
+      <Default>You are not at war with TAREMP, PLURAL. There is no logical reason for us to fight on your behalf.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>JoinWar_WeAreAtWar</DialogType>
+      <Default>Vulcan is already at war with TAREMP.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>JoinWar_Allied_OK</DialogType>
+      <Default>Vulcan honors its alliances. TAREMP will answer for this.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>JoinWar_Allied_DECLINE</DialogType>
+      <Default>We are bound by treaty to TAREMP. We cannot join you. I regret it.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>JoinWar_Reject_PoorRelations</DialogType>
+      <Default>Relations between us are strained, PLURAL. Without trust, we cannot commit to a war against TAREMP.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>JoinWar_Reject_Pacifist</DialogType>
+      <Default>Vulcan has long pursued peace through logic. We will not take part in an offensive war against TAREMP.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>JoinWar_Reject_TooDangerous</DialogType>
+      <Default>TAREMP appears formidable. It is not logical for Vulcan to commit to a war against them.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>JoinWar_OK</DialogType>
+      <Default>Very well. Vulcan will oppose TAREMP alongside you.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>CUTTING_DEALS_WITH_ENEMY</DialogType>
+      <Default>You have made agreements with our enemies. This is not the conduct of a loyal friend.</Default>
+      <DL_Agg>We are no longer friends.</DL_Agg>
+      <DL_Ruth>This is a serious error. We are severing relations with the PLURAL, and you should proceed with caution.</DL_Ruth>
+      <DL_Xeno>This is a breach of trust, and we regard it as hostile.</DL_Xeno>
+      <DL_Cunn>Perhaps this was a misunderstanding. In future, befriend our friends, not our enemies.</DL_Cunn>
+      <DL_Pac>We are severing relations with the PLURAL. You have chosen a side, and you will bear the consequences.</DL_Pac>
+      <DL_Hon>We are displeased. The arrangement has been noted.</DL_Hon>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>TRIED_CUTTING_DEALS_WITH_ENEMY</DialogType>
+      <Default>You attempted to make agreements with our enemies, believing we would not discover it. That belief was incorrect.</Default>
+      <DL_Agg>We are no longer friends.</DL_Agg>
+      <DL_Ruth>This is a serious error. We are severing relations with the PLURAL, and you should proceed with caution.</DL_Ruth>
+      <DL_Xeno>This is a breach of trust, and we regard it as hostile.</DL_Xeno>
+      <DL_Cunn>Perhaps this was a misunderstanding. In future, befriend our friends, not our enemies.</DL_Cunn>
+      <DL_Pac>We are severing relations with the PLURAL. You have chosen a side, and you will bear the consequences.</DL_Pac>
+      <DL_Hon>We are displeased. The arrangement has been noted.</DL_Hon>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>SURRENDER</DialogType>
+      <Default>Further resistance is illogical. We surrender, and ask that our people be treated with dignity.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFER_MERGE</DialogType>
+      <Default>Our circumstances are dire. It is logical for us to join with you rather than face destruction.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFER_MERGE_ACCEPTED</DialogType>
+      <Default>Thank you. We place ourselves in your care, and we will serve faithfully.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFER_MERGE_REJECTED</DialogType>
+      <Default>Understood. We shall continue alone.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>PLAYER_ALLIED_WAR_CONTRIBUTION_WARNING</DialogType>
+      <DL_Agg>You cannot expect Vulcan to fight alone. Join us in this war, or accept the consequences.</DL_Agg>
+      <DL_Ruth>You must contribute more to our war, SING. We will not ask again.</DL_Ruth>
+      <DL_Xeno>We anticipated greater involvement from you in our joint war, SING.</DL_Xeno>
+      <DL_Cunn>We are not fighting as one force. You are holding back, and we have observed it.</DL_Cunn>
+      <DL_Pac>We require a larger contribution to the war we share. We would prefer not to raise this again.</DL_Pac>
+      <DL_Hon>We are allies. Allies fight together. You are not carrying your share, SING.</DL_Hon>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>PLAYER_ALLIED_WAR_CONTRIBUTION_ACTION</DialogType>
+      <DL_Agg>You have left us to fight alone. The alliance is ended, and we will act accordingly.</DL_Agg>
+      <DL_Ruth>You have not contributed to our joint war. The alliance is over.</DL_Ruth>
+      <DL_Xeno>We are no longer your allies, SING. Allies fight together.</DL_Xeno>
+      <DL_Cunn>Did you believe we would not notice your absence from the fight? The alliance is over.</DL_Cunn>
+      <DL_Pac>We will not fight your wars for you, SING.</DL_Pac>
+      <DL_Hon>You have dishonored our alliance through your absence from battle, PLURAL.</DL_Hon>
+    </DialogLine>
+	<!--</War>-->
+	<!--<Warning>-->
+	<DialogLine>
+      <DialogType>Colonized Warning</DialogType>
+      <Friendly>Friend, your colonization of the TARSYS system is considered by many on Vulcan to be an act of provocation. We ask that you respect our borders.</Friendly>
+      <Neutral>SING, your settlement of the TARSYS system is a serious matter. Vulcan advises you to reconsider.</Neutral>
+      <Hostile>Why do the PLURAL settle in TARSYS? This system is under Vulcan protection, and we will not permit it to be taken.</Hostile>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Aggression Warning</DialogType>
+      <Friendly>You have attacked our ships when friendship was anticipated. Vulcan requests an explanation.</Friendly>
+      <Neutral>You have fired upon a Vulcan vessel, SING. Do not mistake our restraint for weakness. Consider this a warning.</Neutral>
+      <Hostile>This aggression against Vulcan is unacceptable, PLURAL. We are prepared to respond.</Hostile>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Warning Ships</DialogType>
+      <Friendly>Your ships have remained near our borders for an extended period. We value your friendship, but we ask that you maintain a distance.</Friendly>
+      <Neutral>Your ships in our space are straining the patience of our border patrols, PLURAL. Withdraw at once.</Neutral>
+      <Hostile>Your ships in our space leave Vulcan no choice but to treat them as a threat, PLURAL. Withdraw immediately, or we will act.</Hostile>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Warning Ships then Colonized</DialogType>
+      <Friendly>We asked you to leave our space, as we wish to remain friends. Now you have settled TARSYS within our borders. We are deeply concerned.</Friendly>
+      <Neutral>The TARSYS system is not for the PLURAL. You entered our space with your ships and now you take our planets. Vulcan will not overlook this.</Neutral>
+      <Hostile>Your ships violated our borders after we told you to stay away. Now you settle TARSYS, and Vulcan prepares for war.</Hostile>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Warning Colonized then Ships</DialogType>
+      <Friendly>You challenged us at TARSYS and we remained patient, yet now your ships are in our space. Our patience is diminishing.</Friendly>
+      <Neutral>First you took TARSYS from us, and now your ships fill our space. Vulcan's patience is nearly exhausted.</Neutral>
+      <Hostile>First you settled TARSYS, and now your ships threaten our space beyond tolerance. Vulcan will respond accordingly.</Hostile>
+    </DialogLine>
+	<!--</Warning>-->
+	<!--<Federation>-->
+	<DialogLine>
+      <DialogType>Federation_JustMet</DialogType>
+      <Default>The proposal is noted. However, we have only recently met. A union of this nature requires established trust.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_NoAlliance</DialogType>
+      <Default>Your proposal has merit, but there is a logical sequence to such matters. We have not yet stood together against a common threat. After that, the matter may be discussed.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_AllianceTooYoung</DialogType>
+      <Default>We are allied, which is favorable, but our association is too recent. Time is required. Perhaps in the future, but not now.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_WeAreTooStrong</DialogType>
+      <Default>Vulcan's strength lies in its principles, not in the size of its fleet. We see no logical reason to alter our course.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_WeAreNotWeak</DialogType>
+      <Default>Vulcan is capable of governing itself. Subordination is unnecessary.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_Accept</DialogType>
+      <Default>You wish to join the Federation? This is logical. We agree. From this point forward, the PLURAL and Vulcan stand together.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_Quest_DestroyEnemy</DialogType>
+      <Default>To join the Federation, you must demonstrate commitment to its principles. The threat TAREMP poses to the peace must be ended. Then we may proceed.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_YouDidIt_KilledEnemy</DialogType>
+      <Default>TAREMP no longer threatens the peace. You have proven your commitment, and we welcome you into the Federation.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_RelationsPoor</DialogType>
+      <Default>You propose that we join the Federation? We do not yet trust you.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_Quest_AllyFriend</DialogType>
+      <Default>Vulcan is willing to join you, but you must first establish an alliance with our friends, TAREMP. Gain their trust, and we will join you.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_YouDidIt_AllyFriend</DialogType>
+      <Default>You have befriended our friends, which reflects well upon you. Vulcan is prepared to join you.</Default>
+    </DialogLine>
+	<!--</Federation>-->
+	<!--<SPY>-->
+	<DialogLine>
+      <DialogType>Caught_Spying_1</DialogType>
+      <Default>We have discovered your espionage against Vulcan. It constitutes a breach of trust. If you wish to know about us, you need only ask.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Caught_Spying_2</DialogType>
+      <Default>Espionage will not yield you an advantage. Vulcan will not tolerate another attempt.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Caught_Spying_3</DialogType>
+      <Default>We are aware of what is occurring. It is logical to prepare... for war. (Treaties Canceled)</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Killed_Spy_1</DialogType>
+      <Default>Espionage will not yield you an advantage. The agent you sent is no longer a concern. Consider this a warning.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Caught_Spying_Ally_1</DialogType>
+      <Default>Allies are expected to trust one another, not spy upon each other. This is illogical.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Caught_Spying_Ally_2</DialogType>
+      <Default>We are aware of what is occurring. It is logical to prepare... for war. (Treaties Canceled)</Default>
+    </DialogLine>
+	<!--</SPY>-->
+    <!--<ALL-PEACE>-->
+	<DialogLine>
+      <DialogType>OFFERPEACE_FAIR</DialogType>
+      <Default>Vulcan believes this war has continued long enough. Shall we make peace?</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFERPEACE_FAIR_WINNING</DialogType>
+      <Default>We are prevailing in this war, but Vulcan prefers to end it rather than prolong it. Will you make peace with us?</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFERPEACE_EVENLY_MATCHED</DialogType>
+      <Default>Neither fleet is gaining ground. It is logical to stop before further lives are lost.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFERPEACE_PLEADING</DialogType>
+      <Default>You hold the advantage. Vulcan will make peace if you will.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFERPEACE_LOSINGBC</DialogType>
+      <Default>Keep your planets, and let there be peace. For now.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFERPEACE_WINNINGBC</DialogType>
+      <Default>Vulcan holds your planets. Sign this treaty and the war will end, and your people will be treated fairly.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFERPEACE_REJECTED</DialogType>
+      <Default>Very well. If peace is not your preference, we will continue.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFERPEACE_ACCEPTED</DialogType>
+      <Default>Thank you. Peace is the more logical course.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>ACCEPT_OFFER_PEACE</DialogType>
+      <Default>This is a reasonable proposal. We accept peace.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>REJECT_OFFER_PEACE_POOROFFER</DialogType>
+      <Default>These terms are not acceptable.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>REJECT_OFFER_PEACE_UNWILLING_BC</DialogType>
+      <Default>You still hold worlds that belong to us. Peace is not possible until they are returned.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>REJECT_OFFER_PEACE_ALLIED_WITH_ENEMY</DialogType>
+      <Default>No. You are allied with our enemies. Peace under these conditions is illogical.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>ACCEPT_OFFER_PEACE_RELUCTANT</DialogType>
+      <Default>We will accept this peace, though not without reservations.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFER_ALLIANCE</DialogType>
+      <Default>Vulcan and the PLURAL have grown close. It is logical to consider a formal alliance.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>ALLIANCE_ACCEPTED</DialogType>
+      <Default>Excellent. This is advantageous for both our peoples.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>ALLIANCE_REJECTED</DialogType>
+      <Default>Then our relationship is not as we assessed. We will reflect upon this.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFER_ALLIANCE_TOO_COMPLICATED</DialogType>
+      <Default>This is unnecessarily complicated. If you desire an alliance, simply propose one.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>AI_ALLIANCE_ACCEPT</DialogType>
+      <Default>An alliance? Agreed. We accept.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>AI_ALLIANCE_REJECT</DialogType>
+      <Default>An alliance? Our relationship has not yet reached that level.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>TREATY_TOO_SOON_REJECT</DialogType>
+      <Default>A treaty is premature. Return at a later time.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>AI_ALLIANCE_REJECT_ALLIED_WITH_ENEMY</DialogType>
+      <Default>You seek our friendship while allied with our adversary. This is inconsistent. We decline.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>REJECT_PEACE_RUTHLESS</DialogType>
+      <Default>No. The conditions for peace have not yet been met.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>ACCEPT_PEACE_COLDWAR</DialogType>
+      <Default>Little blood has been shed on either side, PLURAL, and it is logical to end this before that changes. We accept peace.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>TRUST_LOW_ALLIANCE</DialogType>
+      <Default>The alliance is ended.</Default>
+    </DialogLine>
+	<!--</ALL-PEACE>-->
+    <!--<STOLECLAIM>-->
+	<DialogLine>
+      <DialogType>Claim System</DialogType>
+      <Friendly>The TARSYS system is claimed by Vulcan. We trust you will respect our claim.</Friendly>
+      <Neutral>The TARSYS system is claimed by Vulcan.</Neutral>
+      <Hostile>The TARSYS system is claimed by Vulcan. Do not test our resolve, PLURAL.</Hostile>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Stole Claim</DialogType>
+      <Default>Vulcan is troubled. TARSYS was claimed by us, and you had no right to take it.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Stole Claim 2</DialogType>
+      <Default>You have crossed us twice, PLURAL. Vulcan's patience is finite.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Stole Claim 3</DialogType>
+      <Default>You were warned. Vulcan will now respond with the force the situation requires.</Default>
+    </DialogLine>
+	<!--</STOLECLAIM>-->
+    <!--<OPENBORDERS>--> 
+    <DialogLine>
+      <DialogType>Offer Open Borders</DialogType>
+      <Default>The PLURAL have treated us well. There is no logical reason to keep our peoples apart. Vulcan High Command offers you an Open Borders treaty.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Open Borders Accepted</DialogType>
+      <Default>Excellent. Both our peoples will benefit.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Open Borders Rejected</DialogType>
+      <Default>Regrettable, PLURAL. The offer will remain, though not indefinitely.</Default>
+    </DialogLine>
+	<DialogLine>
+      <DialogType>Offer Open Borders Friends</DialogType>
+      <Default>As friends, Vulcan High Command proposes an Open Borders treaty.</Default>
+    </DialogLine>
+	<DialogLine>
+	  <DialogType>Offer Open Borders Friends Accepted</DialogType>
+	  <Default>Excellent. The High Command will be satisfied with this arrangement.</Default>
+	</DialogLine>
+    <DialogLine>
+      <DialogType>Open Borders Friends Rejected</DialogType>
+      <Default>Curious. You, SING, are particularly cautious in these matters...</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>TRUST_LOW_OPEN_BORDERS</DialogType>
+      <Default>SING, we no longer trust you with an Open Borders agreement.</Default>
+    </DialogLine>
+	<!--</OPENBORDERS>-->
+    <!--<CONTACT>--> 
+	<DialogLine>
+	  <DialogType>First Contact</DialogType>
+      <Friendly>We are Vulcan. We come in peace.</Friendly>
+      <Neutral>We are Vulcan. State your intentions.</Neutral>
+      <Hostile>We are Vulcan. We had hoped for a peaceful first meeting. If you intend us harm, we are prepared to defend ourselves.</Hostile>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Greeting</DialogType>
+      <Friendly>Live long and prosper. We are glad of your communication.</Friendly>
+      <Neutral>Greetings. State your business, and we shall determine what can be done.</Neutral>
+      <Hostile>State your business, and choose your words with care.</Hostile>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Dunno_Anybody</DialogType>
+      <Default>Vulcan has charted much of the galaxy, but we have not encountered everyone.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>AboutUS</DialogType>
+      <DL_Xeno>You wish to know about Vulcans? Then know this: we welcome diversity in all its forms. Infinite diversity in infinite combinations.</DL_Xeno>
+      <DL_Agg>You wish to know about Vulcans? We prefer logic to violence, but we are capable of both. If you intend us harm, you should reconsider.</DL_Agg>
+      <DL_Ruth>You wish to know about Vulcans? We follow the teachings of Surak. We allow nothing to stand in the way of logic and order. We intend to see reason prevail across the galaxy.</DL_Ruth>
+      <DL_Exp>You wish to know about Vulcans? There are many worlds beyond our borders that have yet to be explored. It is logical that we explore them.</DL_Exp>
+      <DL_Mil>You wish to know about Vulcans? The strength of Vulcan lies in its fleet, which is disciplined, precise and unhindered by emotion.</DL_Mil>
+      <DL_Ind>You wish to know about Vulcans? You will find that we are more capable than we appear. Discipline and logic give us strength, in peace and in battle.</DL_Ind>
+      <DL_Gen>You wish to know about Vulcans? The greatest civilizations are both wise and strong. We are Vulcan. Live long and prosper.</DL_Gen>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Racial_Inquiry_1</DialogType>
+      <Default>Your crew appears most formidable.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Racial_Response_1</DialogType>
+      <Default>And so does yours. That is what I would say, if it were true, but...</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Insult Military</DialogType>
+      <Default>Forgive my candor, PLURAL, but your defenses appear inadequate. Where is your fleet? Vulcan is concerned for your security.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Compliment Military</DialogType>
+      <Default>Impressive. Your position is strong, and your fleet is nearly the equal of ours.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Compliment Military Better</DialogType>
+      <Default>Well done. You have fielded a fleet that rivals even the best of the Vulcan Defense Force.</Default>
+    </DialogLine>
+    <!--</CONTACT>-->
   </Dialogs>
 </DiplomacyDialog>

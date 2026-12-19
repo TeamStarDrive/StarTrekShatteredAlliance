@@ -1,658 +1,911 @@
 ﻿<DiplomacyDialog>
   <Dialogs>
-  <DialogLine>
-      <DialogType>TREATY_TOO_SOON_REJECT</DialogType>
-      <Default>It is too soon for that kind of treaty.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>First Contact</DialogType>
-      <Friendly>We are the Romulan Star Empire, SING. We have observed your people with some interest. Perhaps there is a future in which we are not strangers.</Friendly>
-      <Neutral>We are the Romulan Star Empire. We know of you, SING. Remember that we also know everything you do.</Neutral>
-      <Hostile>This is the Romulan Star Empire. You are near our borders, SING. Be careful how you proceed.</Hostile>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Colonized Warning</DialogType>
-      <Friendly>SING, we remind you, as friends, that the TARSYS system lies within the Empire's sphere. Your colony there is a poor idea.</Friendly>
-      <Neutral>Your colony lies within the Empire's sphere of interest. The Senate does not approve. Withdraw it.</Neutral>
-      <Hostile>You have planted a colony in Romulan space. Did you imagine we would not notice? You will regret it.</Hostile>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Aggression Warning</DialogType>
-      <Friendly>Your ships fired on ours. We assume it was a mistake, SING. Another such mistake would be unwise.</Friendly>
-      <Neutral>You attack the Empire's ships. We do not forget such things. Do not repeat it.</Neutral>
-      <Hostile>You have attacked Romulan ships. The Praetor has taken note and the Empire will respond in due course.</Hostile>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Warning Ships</DialogType>
-      <Friendly>SING, your ships are in Romulan space. We would be grateful if you withdrew them before it becomes a difficulty.</Friendly>
-      <Neutral>Your ships are in Romulan space, SING. Withdraw them.</Neutral>
-      <Hostile>Your ships are in Romulan space, SING. Withdraw them at once. Our warbirds will not ask twice.</Hostile>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Warning Ships then Colonized</DialogType>
-      <Friendly>You were asked to stay out of our space and now you have colonized it. We are disappointed, SING. Our patience is running out.</Friendly>
-      <Neutral>You ignored our warning and colonized TARSYS. It was a mistake, SING. We will not overlook it.</Neutral>
-      <Hostile>You enter our space, colonize TARSYS and believe we will do nothing? That is a mistake.</Hostile>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Warning Colonized then Ships</DialogType>
-      <Friendly>You colonized in our space and now your ships gather there. We are disappointed, SING. Our patience is running out.</Friendly>
-      <Neutral>You colonize TARSYS and now your ships remain there. We will not overlook it, SING.</Neutral>
-      <Hostile>You colonized TARSYS and now you guard it with warships. Did you imagine we would do nothing? That is a mistake.</Hostile>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Declare War</DialogType>
-      <misc1>SING, the Senate has spoken. The Romulan Star Empire is at war with you. Your fleets will be destroyed and your worlds will fall under the Empire.</misc1>
-      <misc2>You have mistaken our patience for weakness. The warbirds are on their way. Expect no mercy.</misc2>>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Dunno_Anybody</DialogType>
-      <Default>Are there others besides your people? Perhaps. We have not met them yet, but the Tal Shiar will find out.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Greeting</DialogType>
-      <Friendly>Greetings, SING. It is always pleasant to hear from a friend of the Empire. What do you wish?</Friendly>
-      <Neutral>State your business, SING. The Empire's time is valuable.</Neutral>
-      <Hostile>PLURAL. What do you want? Be brief.</Hostile>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Racial_Inquiry_1</DialogType>
-      <Default>Your ears are not like those of Vulcans, and yet you resemble them. Are you related?</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Racial_Response_1</DialogType>
-      <Default>We are of the same blood, though we do not speak of it with pride. Our ancestors left Vulcan long ago because they refused to give up their passions. We have never regretted it.</Default>
-    </DialogLine>
-
-    <DialogLine>
-      <DialogType>OfferResponse_InsufficientTrust</DialogType>
-      <Default>We do not trust you enough to accept this, SING. In the Empire, trust is earned slowly.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_AcceptGreatOffer_LowTrust</DialogType>
-      <Default>We have little reason to trust you, but the offer is too generous to refuse. The Empire accepts.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_Reject_PoorOffer_LowTrust</DialogType>
-      <Default>You take us for fools, SING? We will not accept so poor an offer from someone we do not trust.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_Reject_PoorOffer_EnoughTrust</DialogType>
-      <Default>We are willing to trade, SING, but this offer is not worthy of the Empire. Improve it.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_Reject_NearRival</DialogType>
-      <Default>Clever, SING, but not clever enough. Another power holds worlds in that system and we have no open borders with them. The Romulan Star Empire will not be drawn into a war it did not choose.</Default>
-      <DL_Agg>We choose our own wars. Do not try to choose them for us.</DL_Agg>
-      <DL_Xeno>Aliens meddling at our borders. We knew you could not be trusted.</DL_Xeno>
-      <DL_Hon>Trying to set neighbours against each other is dishonourable. We expected better.</DL_Hon>
-      <DL_Pac>You want to start a war between us and our neighbours? That angers us.</DL_Pac>
-      <DL_Ruth>A clever scheme, but we are the ones who set others against each other. Remember that.</DL_Ruth>
-      <DL_Cunn>We see the trap you laid. We will trust you far less from now on.</DL_Cunn>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_Reject_NearEnemy</DialogType>
-      <Default>Our enemies hold worlds in that system, SING. The Romulan Star Empire does not accept positions it cannot hold.</Default>
-      <DL_Agg>When we want worlds there, we will take them from our enemies ourselves.</DL_Agg>
-      <DL_Xeno>We need no alien worlds to fight our war.</DL_Xeno>
-      <DL_Hon>We will not put your colonists in the middle of our war, but we thank you for the thought.</DL_Hon>
-      <DL_Pac>We hope to end that war, not to spread it. Thank you all the same.</DL_Pac>
-      <DL_Ruth>Their worlds will be ours very soon, by our own hand.</DL_Ruth>
-      <DL_Cunn>A world on the front line is a burden, not a prize. Perhaps another time.</DL_Cunn>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_Reject_Insulting</DialogType>
-      <Default>This offer is an insult to the Empire. We will remember it.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_Accept_Fair</DialogType>
-      <Default>The terms are acceptable. The Empire agrees.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_Accept_Good</DialogType>
-      <Default>A good offer. The Empire accepts.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_Accept_Great</DialogType>
-      <Default>You are generous, SING. We accept. The Senate will be pleased.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_Accept_Gift</DialogType>
-      <Default>A gift. The Empire accepts it and will remember who gave it.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_Accept_Fair_Pleading</DialogType>
-      <Default>You ask with humility, and so we agree. Do not make a habit of it.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_InsufficientFear</DialogType>
-      <Default>You threaten the Empire with those few ships? Empty threats will not move us, SING.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_Accept_Fair_Threatening</DialogType>
-      <Default>We accept the terms, SING, but not the manner in which you ask. We will remember it.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OfferResponse_Accept_Bad_Threatening</DialogType>
-      <Default>It is a bad deal, forced on us by threats. We accept, for now. Do not mistake it for submission.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>WarDeclared_FeelsBetrayed</DialogType>
-      <Default>Treachery! You swore a non-aggression pact and you have broken it. The Empire will have its revenge, SING, in full.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>WarDeclared_Generic</DialogType>
-      <Default>So it is war. The Empire has been preparing for this. You have not.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Greeting_AtWar</DialogType>
-      <Default>We are at war, SING. If you have come to surrender, speak. If not, we have nothing to discuss.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Declare War Defense</DialogType>
-      <Default>The Senate has decided that PLURAL are a danger to the Empire. We are now at war.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Declare War BC</DialogType>
-      <Default>We warned you about your incursions into our space. The Senate has decided. We are now at war.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Declare War BC TarSys</DialogType>
-      <Default>We warned you about your incursion into TARSYS. The Senate has decided. We are now at war.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Offer NAPact</DialogType>
-      <Default>The Empire proposes a pact of non-aggression, SING. It would suit us both to leave each other in peace.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>NAPact Accepted</DialogType>
-      <Default>A wise decision. The Empire and PLURAL will not make war on each other.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>NAPact Rejected</DialogType>
-      <Default>A pity. The Empire had expected better sense.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Offer Trade</DialogType>
-      <Default>The Empire is willing to trade with PLURAL, SING. It would be of mutual benefit. Do you agree?</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Trade Accepted</DialogType>
-      <Default>Good. The Empire will arrange it.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Trade Rejected</DialogType>
-      <Default>As you wish. It is your loss, SING.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>ComeAround_NAPACT</DialogType>
-      <Default>You refused a pact and now you reconsider? How interesting.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>ComeAround_TRADE</DialogType>
-      <Default>You refused our trade and now you want it? The Empire does not like to be toyed with.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Xeno Demand Tech</DialogType>
-      <Default>The Empire would like the technology of TECH_DEMAND, SING. It would be wise to hand it over.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Xeno Demand Tech Accepted</DialogType>
-      <Default>You are wiser than you looked, SING. The Empire will remember it.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Xeno Demand Tech Rejected</DialogType>
-      <Default>You refuse the Empire. That was unwise. We will remember it.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Insult Military</DialogType>
-      <Default>We have studied your fleets, SING. They are not impressive. The Empire's warbirds would defeat them with ease.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Compliment Military</DialogType>
-      <Default>Your fleet is impressive, SING. The Empire respects strength.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Compliment Military Better</DialogType>
-      <Default>Your fleet has improved greatly. The Empire has noticed.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Declare War Imperialism</DialogType>
-      <Default>The Empire needs room to grow, SING. Your worlds will serve. The warbirds draw near.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Positive_Kulrathi</DialogType>
-      <Default>The Kulrathi are fierce and proud. The Empire respects them.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Neutral_Kulrathi</DialogType>
-      <Default>The Kulrathi do not concern us for now.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_Kulrathi</DialogType>
-      <Default>The Kulrathi are brutes. The Empire has no patience with them.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Positive_Pollops</DialogType>
-      <Default>The Pollops are harmless and the Empire has no complaint against them.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Neutral_Pollops</DialogType>
-      <Default>The Pollops are of no importance.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_Pollops</DialogType>
-      <Default>The Pollops are a nuisance. They will be dealt with, in due course.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Positive_Vulfen</DialogType>
-      <Default>The Vulfar are fierce warriors and the Empire holds some respect for them.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Neutral_Vulfen</DialogType>
-      <Default>The Vulfar are of no particular interest to the Empire.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_Vulfen</DialogType>
-      <Default>The Vulfar are savages. The Empire has no use for them.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Positive_Terran</DialogType>
-      <Default>Humans are bold and the Empire respects boldness. We find them useful.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Neutral_Terran</DialogType>
-      <Default>Humans do not interest us greatly.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_Terran</DialogType>
-      <Default>Humans are meddlesome and trust too easily. They will learn what that costs.</Default>
-    </DialogLine>
-    <DialogLine>
+    <!--<RaceOpinion>-->
+	<DialogLine>
       <DialogType>Opinion_Positive_Ralyeh</DialogType>
-      <Default>The Ralyeh keep to themselves and trouble no one. The Empire finds that agreeable.</Default>
+      <Default>The Ralyeh pose no threat to the Empire. Their quiet conduct is, for now, welcome.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Neutral_Ralyeh</DialogType>
-      <Default>We know little of the Ralyeh. They are no cause for concern.</Default>
+      <Default>We have insufficient information to form a useful assessment of the Ralyeh. We will observe.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Negative_Ralyeh</DialogType>
-      <Default>The Ralyeh are tedious fanatics, always talking of death. The Empire has no patience with them.</Default>
+      <Default>The Ralyeh have grown bold at the Empire's expense. Such insolence is noted, and will be addressed in time.</Default>
+    </DialogLine>
+	<DialogLine>
+      <DialogType>Opinion_Positive_Draylok</DialogType>
+      <Default>The Draylok's capacity to alter their form is noteworthy. The Tal Shiar would find such an ability of great interest.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Declare War Imperialism Break NA</DialogType>
-      <Default>The Senate has decided that our pact no longer serves the Empire. It is ended and we are at war.</Default>
+      <DialogType>Opinion_Neutral_Draylok</DialogType>
+      <Default>We have no particular assessment of the Draylok at this time.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Conquered_Player</DialogType>
-      <Default>Your fleets are destroyed and your worlds are ours. The war is over, SING. Now you may learn what it means to serve the Empire.</Default>
+      <DialogType>Opinion_Negative_Draylok</DialogType>
+      <Default>Their shape-changing makes them impossible to trust. The Tal Shiar will be watching them closely.</Default>
+    </DialogLine>
+	<DialogLine>
+      <DialogType>Opinion_Positive_Opteris</DialogType>
+      <Default>The Opteris demonstrate discipline and martial capability. We acknowledge those qualities.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Offer Open Borders</DialogType>
-      <Default>You have proven useful to the Empire, SING. We would open our borders to you and so put an end to these disputes.</Default>
+      <DialogType>Opinion_Neutral_Opteris</DialogType>
+      <Default>The Opteris have not yet given us reason to devote significant attention to them.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Open Borders Accepted</DialogType>
-      <Default>A prudent decision. The Senate will be pleased.</Default>
+      <DialogType>Opinion_Negative_Opteris</DialogType>
+      <Default>The Opteris' mechanized aggression is a threat to the Empire's frontiers. It will be answered.</Default>
+    </DialogLine>
+	<DialogLine>
+      <DialogType>Opinion_Positive_Terran</DialogType>
+      <Default>Humans are adaptable and occasionally useful. Their diplomats can be surprisingly agreeable, when properly managed.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Open Borders Rejected</DialogType>
-      <Default>Regrettable. The Empire will remember that you refused.</Default>
+      <DialogType>Opinion_Neutral_Terran</DialogType>
+      <Default>Humans are impulsive, sentimental, and remarkably certain of their own importance. We have reached no final judgment.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Invaded NA Pact</DialogType>
-      <Default>You violate our pact by landing troops on our world. The Empire thought better of you. No matter. Let it be war.</Default>
+      <DialogType>Opinion_Negative_Terran</DialogType>
+      <Default>Human interference has become tiresome. Their tendency to mistake confidence for wisdom is particularly irritating.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Invaded Start War</DialogType>
-      <Default>You land troops on TARSYS. It is an act of war. The Empire will respond.</Default>
-    </DialogLine>
-
-  <DialogLine>
-    <DialogType>Opinion_Positive_Opteris</DialogType>
-    <Default>The Opteris are efficient and orderly. The Empire admires such machines.</Default>
-  </DialogLine>
-  <DialogLine>
-    <DialogType>Opinion_Neutral_Opteris</DialogType>
-    <Default>The Opteris are of no particular interest to us.</Default>
-  </DialogLine>
-  <DialogLine>
-    <DialogType>Opinion_Negative_Opteris</DialogType>
-    <Default>The Opteris serve no one. That is dangerous and the Empire dislikes it.</Default>
-  </DialogLine>
-  <DialogLine>
-    <DialogType>Claim System</DialogType>
-    <Friendly>We tell you as friends, SING: the Empire has claimed the TARSYS system. Keep away.</Friendly>
-    <Neutral>The Empire has claimed the TARSYS system. Keep away, SING.</Neutral>
-    <Hostile>Know this: the Romulan Star Empire has claimed the TARSYS system. Settle there at your own risk.</Hostile>
-  </DialogLine>
-  <DialogLine>
-    <DialogType>Stole Claim</DialogType>
-    <Default>You have taken TARSYS, which the Empire had claimed. This will not be forgotten.</Default>
-  </DialogLine>
-  <DialogLine>
-    <DialogType>Opinion_JustMetUs</DialogType>
-    <Default>We have only just met, SING. The Empire reserves its judgement.</Default>
-  </DialogLine>
-  <DialogLine>
-    <DialogType>Opinion_NoProblems</DialogType>
-    <Default>The Empire has no complaints about you, SING. Relations between us are acceptable.</Default>
-  </DialogLine>
-  <DialogLine>
-    <DialogType>Opinion_Problems</DialogType>
-    <Default>The Empire has several complaints about you, SING.</Default>
-  </DialogLine>
-  <DialogLine>
-    <DialogType>Problem_JustTerritorial</DialogType>
-    <Default>The main issue is our competition for star systems.</Default>
-  </DialogLine>
-  <DialogLine>
-    <DialogType>Problem_Territorial</DialogType>
-    <Default>The main issue is our competition for star systems.</Default>
-  </DialogLine>
-  <DialogLine>
-    <DialogType>Problem_AlsoMilitary</DialogType>
-    <Default>We are also concerned about the size of your fleet and what you intend to do with it.</Default>
-  </DialogLine>
-  <DialogLine>
-    <DialogType>Problem_AlsoMilitaryWeak</DialogType>
-    <Default>Also, your fleet is weak. The Empire does not respect weakness.</Default>
-  </DialogLine>
-  <DialogLine>
-    <DialogType>Problem_MilitaryWeak</DialogType>
-    <Default>The main issue is your weakness. The Empire has no use for those who cannot defend themselves.</Default>
-  </DialogLine>
-  <DialogLine>
-    <DialogType>Problem_PrimaryMilitary</DialogType>
-    <Default>The main issue is the size of your fleet and what you intend to do with it.</Default>
-  </DialogLine>
-  <DialogLine>
-    <DialogType>Problem_AlliedWithEnemy</DialogType>
-    <Default>Your alliance with TAREMP, an enemy of the Empire, is a problem.</Default>
-  </DialogLine>
-  <DialogLine>
-    <DialogType>Problem_AlsoAlliedWithEnemy</DialogType>
-    <Default>Also, your alliance with TAREMP, an enemy of the Empire, is a problem.</Default>
-  </DialogLine>
-  <DialogLine>
-    <DialogType>Opinion_NothingMajor</DialogType>
-    <Default>We have no serious complaints. See that it stays that way.</Default>
-  </DialogLine>
-  <DialogLine>
-    <DialogType>AtWar_Winning</DialogType>
-    <Default>The outcome is no longer in doubt, SING. Surrender and the Empire may be merciful.</Default>
-  </DialogLine>
-  <DialogLine>
-    <DialogType>AtWar_Losing</DialogType>
-    <Default>You resist more than we expected, SING. What do you want?</Default>
-  </DialogLine>
-  <DialogLine>
-    <DialogType>HelpUS_War</DialogType>
-    <Default>The Empire asks you to join us against TAREMP. It would be wise to accept. What is your answer?</Default>
-  </DialogLine>
-  <DialogLine>
-    <DialogType>HelpUS_War_Yes</DialogType>
-    <Default>A wise choice. The Empire will remember it.</Default>
-  </DialogLine>
-  <DialogLine>
-    <DialogType>HelpUS_War_No</DialogType>
-    <Default>You refuse the Empire? Remember it, SING. We will.</Default>
-  </DialogLine>
-
-
-
-    <!--  Second Run Localization Efforts -->
-
-    <DialogLine>
-      <DialogType>Declare War Defense BrokenNA</DialogType>
-      <Default>You have broken our pact, SING. The Empire does not forgive treachery. We are at war.</Default>
-    </DialogLine>
-
-    <DialogLine>
-      <DialogType>OFFERPEACE_FAIR</DialogType>
-      <Default>This war has served its purpose. The Empire offers you a peace treaty.</Default>
+      <DialogType>Opinion_Positive_Pollops</DialogType>
+      <Default>The Pollops possess a curious culture and a talent for music. Their peaceful disposition may prove advantageous.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>OFFERPEACE_FAIR_WINNING</DialogType>
-      <Default>The Empire is winning, but is willing to be merciful. We offer you a peace treaty.</Default>
+      <DialogType>Opinion_Neutral_Pollops</DialogType>
+      <Default>We know too little of the Pollops to make a considered judgment. Further observation is warranted.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>OFFERPEACE_EVENLY_MATCHED</DialogType>
-      <Default>You have fought well, SING. Neither of us gains from this. The Empire offers a treaty to end the war.</Default>
+      <DialogType>Opinion_Negative_Pollops</DialogType>
+      <Default>The Pollops' refusal to understand the realities of power is an obstacle. Their worlds would be better administered by a more capable authority.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>OFFERPEACE_PLEADING</DialogType>
-      <Default>The Empire... asks that this war end. It is costing us more than we expected. Please, let us have peace.</Default>
+      <DialogType>Opinion_Positive_Kulrathi</DialogType>
+      <Default>The Kulrathi have demonstrated strength and intelligence. The Empire recognizes a worthy counterpart when it encounters one.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>OFFERPEACE_WINNINGBC</DialogType>
-      <Default>These border disputes are beneath the Empire. We have won this round and are willing to end the fighting.</Default>
+      <DialogType>Opinion_Neutral_Kulrathi</DialogType>
+      <Default>Our knowledge of the Kulrathi remains incomplete. We shall reserve judgment until their intentions are clearer.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>OFFERPEACE_LOSINGBC</DialogType>
-      <Default>You have defended your claims well. The Empire offers a treaty to end hostilities.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OFFERPEACE_REJECTED</DialogType>
-      <Default>Very well. Peace was merely a courtesy.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OFFERPEACE_ACCEPTED</DialogType>
-      <Default>A wise decision. The Empire is at peace with you.</Default>
-    </DialogLine>
-
-    <DialogLine>
-      <DialogType>ACCEPT_OFFER_PEACE</DialogType>
-      <Default>The Senate accepts. There will be peace between us.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>REJECT_OFFER_PEACE_POOROFFER</DialogType>
-      <Default>You take the Empire for fools? These terms are unacceptable. No.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>REJECT_OFFER_PEACE_UNWILLING_BC</DialogType>
-      <Default>The Empire's claims are unresolved. We will not abandon them without good reason.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>ACCEPT_OFFER_PEACE_RELUCTANT</DialogType>
-      <Default>You have forced our hand, SING. Very well. The Empire agrees.</Default>
-    </DialogLine>
-
-    <DialogLine>
-      <DialogType>PROBLEM_RECENTWAR</DialogType>
-      <Default>That you survived the war we declared on you is a continuing irritation.</Default>
-    </DialogLine>
-
-    <DialogLine>
-      <DialogType>OFFER_ALLIANCE</DialogType>
-      <Default>The galaxy is dangerous, SING. The Empire proposes an alliance. It would be unwise to refuse.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>ALLIANCE_ACCEPTED</DialogType>
-      <Default>A wise decision. The Empire welcomes the alliance.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>ALLIANCE_REJECTED</DialogType>
-      <Default>You refuse? How foolish. The Empire will remember it.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>OFFER_ALLIANCE_TOO_COMPLICATED</DialogType>
-      <Default>An alliance is a delicate matter, SING. Offer us an alliance alone, without these other conditions, and we will consider it.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>AI_ALLIANCE_ACCEPT</DialogType>
-      <Default>Yes. The Senate sees the wisdom in it. Let us be allies.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>AI_ALLIANCE_REJECT</DialogType>
-      <Default>No, SING. The Empire will not be your ally.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>REJECT_PEACE_RUTHLESS</DialogType>
-      <Default>Peace? After what you have done? Give the Empire a reason to forget it, and then ask again.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>ACCEPT_PEACE_COLDWAR</DialogType>
-      <Default>A peace before any real fighting. The Empire agrees. It spares us the trouble.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>HelpUS_War_No_BreakAlliance</DialogType>
-      <Default>Allies are supposed to stand together, SING. You did not. Our alliance is over.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Stole Claim 2</DialogType>
-      <Default>You have taken another system that was ours. The Senate begins to wonder whether you want war.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Stole Claim 3</DialogType>
-      <Default>Again you take what the Empire claimed. Our patience is not infinite, SING.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>AboutUS</DialogType>
-      <DL_Agg>You ask about the Empire, SING? We take what we need and do not apologise for it,</DL_Agg>
-      <DL_Hon>You ask about the Empire, SING? We are governed by honour, though from outside you may not see it,</DL_Hon>
-      <DL_Pac>You ask about the Empire, SING? We do not want war without cause, though we are always ready for it,</DL_Pac>
-      <DL_Ruth>You ask about the Empire, SING? We do what is necessary and do not apologise,</DL_Ruth>
-      <DL_Xeno>You ask about the Empire, SING? We have never found other peoples especially trustworthy,</DL_Xeno>
-      <DL_Cunn>You ask about the Empire, SING? We have learned that patience and secrecy win more than any fleet,</DL_Cunn>
-      <DL_Exp>and the Empire will spread among the stars, as is its destiny.</DL_Exp>
-      <DL_Tech>and our scientists work in secret, for knowledge is a weapon.</DL_Tech>
-      <DL_Mil>and our warbirds are the finest ships in the quadrant. Let whoever doubts it find out.</DL_Mil>
-      <DL_Ind>and our shipyards never rest, for the Empire's enemies are many.</DL_Ind>
-      <DL_Gen>and the Empire believes that strength must be balanced with cunning.</DL_Gen>
+      <DialogType>Opinion_Negative_Kulrathi</DialogType>
+      <Default>The Kulrathi have mistaken ambition for strength. Their error may yet prove costly.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Positive_Cordrazine</DialogType>
-      <Default>The Cordrazine are vain but harmless, and sometimes amusing. The Empire has no quarrel with them.</Default>
+      <Default>The Cordrazine are formidable. Their capabilities deserve respect, though respect is not the same as trust.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Neutral_Cordrazine</DialogType>
-      <Default>The Cordrazine are of no importance to the Empire.</Default>
+      <Default>We have had limited dealings with the Cordrazine. For now, they remain an unknown quantity.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Negative_Cordrazine</DialogType>
-      <Default>The Cordrazine are slavers, and arrogant besides. The Empire will not forget it.</Default>
-    </DialogLine>
-    
-    <DialogLine>
-      <DialogType>Caught_Spying_1</DialogType>
-      <Default>PLURAL. Crawling in the shadows, stealing secrets. You are not the first, nor the best.</Default>
+      <Default>The Cordrazine squander their resources on the Owlwoks. Such waste is intolerable, and the Empire could put those resources to far better use.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Caught_Spying_2</DialogType>
-      <Default>We know you are spying on us, SING. The Tal Shiar sees everything. Stop, or you will regret it.</Default>
+      <DialogType>Opinion_Positive_Klingon</DialogType>
+      <Default>The Klingons understand the value of strength and the necessity of resolve. Their warriors may be crude, but their courage is not in question.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Caught_Spying_3</DialogType>
-      <Default>Your spying has gone too far. The Senate will tolerate no more. Our treaties are cancelled.</Default>
+      <DialogType>Opinion_Neutral_Klingon</DialogType>
+      <Default>The Klingon Empire remains a volatile power. We shall judge its intentions by its actions, not its boasts.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Killed_Spy_1</DialogType>
-      <Default>Your agent has been eliminated, SING. Do not send another.</Default>
+      <DialogType>Opinion_Negative_Klingon</DialogType>
+      <Default>The Klingons mistake aggression for strategy and honor for wisdom. Their constant appetite for conflict threatens the stability of the quadrant.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Spy_Success_Caught</DialogType>
-      <Default>Your agents have been captured again, SING. The Tal Shiar is not amused.</Default>
+      <DialogType>Opinion_Positive_Romulan</DialogType>
+      <Default>A fellow Romulan power understands the burdens of our heritage and the demands of survival. Unity, when guided by sound judgment, can make our people formidable.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Caught_Spying_Ally_1</DialogType>
-      <Default>Why do you spy on us, SING? We are allies. The Senate will give you one chance to stop.</Default>
+      <DialogType>Opinion_Neutral_Romulan</DialogType>
+      <Default>Other Romulan factions share our history, but not necessarily our interests. Their claims of loyalty must be weighed against their actions.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Caught_Spying_Ally_2</DialogType>
-      <Default>You wasted your chance. Our alliance is over.</Default>
+      <DialogType>Opinion_Negative_Romulan</DialogType>
+      <Default>Those who weaken the Romulan people through division or reckless ambition are a disgrace to our heritage. No rival faction is entitled to the Empire's trust.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Offer Open Borders Friends</DialogType>
-      <Default>Come, SING. Let us open our borders to each other, as friends. Do you agree?</Default>
+      <DialogType>Opinion_Positive_Vulcan</DialogType>
+      <Default>The Vulcans value discipline, patience, and reason. These qualities are familiar to us, even if their rigid doctrines often obscure practical necessity.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Open Borders Friends Rejected</DialogType>
-      <Default>As you wish. But the Empire's borders do not stay open for long.</Default>
+      <DialogType>Opinion_Positive_vulcan</DialogType>
+      <Default>The Vulcans value discipline, patience, and reason. These qualities are familiar to us, even if their rigid doctrines often obscure practical necessity.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Federation_JustMet</DialogType>
-      <Default>You ask the Empire to join you? We have only just met. The answer is no.</Default>
+      <DialogType>Opinion_Neutral_Vulcan</DialogType>
+      <Default>The Vulcans remain an influential and calculating people. We will observe their conduct before deciding whether cooperation serves the Empire.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Federation_NoAlliance</DialogType>
-      <Default>We are friends, SING, but not allies. Prove your worth and perhaps we will speak of it later.</Default>
+      <DialogType>Opinion_Neutral_vulcan</DialogType>
+      <Default>The Vulcans remain an influential and calculating people. We will observe their conduct before deciding whether cooperation serves the Empire.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Federation_AllianceTooYoung</DialogType>
-      <Default>You are hasty. Our alliance is young. Give it time and perhaps we will consider it.</Default>
+      <DialogType>Opinion_Negative_Vulcan</DialogType>
+      <Default>Vulcan logic is too often a convenient disguise for arrogance and political manipulation. Their history with our people has not been forgotten.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Federation_WeAreTooStrong</DialogType>
-      <Default>Why would the Empire join a union with those who are weaker than itself? We would only carry you. The answer is no.</Default>
+      <DialogType>Opinion_Negative_vulcan</DialogType>
+      <Default>Vulcan logic is too often a convenient disguise for arrogance and political manipulation. Their history with our people has not been forgotten.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Federation_Accept</DialogType>
-      <Default>The Senate has debated and agrees. The Romulan Star Empire will join your Federation and guide it.</Default>
+      <DialogType>Opinion_Positive_Cardassian</DialogType>
+      <Default>The Cardassians are pragmatic, resilient, and skilled in the necessities of statecraft. Their ambitions make them useful partners when interests align.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Federation_Quest_DestroyEnemy</DialogType>
-      <Default>You ask much, SING. We will join you only if you first destroy our enemy, TAREMP. Prove your strength.</Default>
+      <DialogType>Opinion_Neutral_Cardassian</DialogType>
+      <Default>The Cardassian Union is a capable but unpredictable power. We shall reserve judgment until its current ambitions become clear.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Federation_YouDidIt_KilledEnemy</DialogType>
-      <Default>TAREMP is defeated. The Empire keeps its word and joins your Federation.</Default>
+      <DialogType>Opinion_Negative_Cardassian</DialogType>
+      <Default>The Cardassians' appetite for control and their disregard for the consequences of their actions make them dangerous neighbors. Their promises are worth little without leverage.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Federation_RelationsPoor</DialogType>
-      <Default>Perhaps you should improve relations between us before making such grand proposals.</Default>
+      <DialogType>Opinion_Positive_Species8472</DialogType>
+      <Default>Species 8472 possesses extraordinary capabilities. Their strength is undeniable, and any power capable of such feats merits the Empire's attention.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Federation_Quest_AllyFriend</DialogType>
-      <Default>We would join you, SING, if you first prove yourself a friend to our friends. Make an alliance with TAREMP and the Empire will join your Federation.</Default>
+      <DialogType>Opinion_Neutral_Species8472</DialogType>
+      <Default>Little can be concluded about Species 8472. Their motives and methods remain poorly understood; caution is the only sensible course.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Federation_YouDidIt_AllyFriend</DialogType>
-      <Default>You have done what we asked. TAREMP is now your ally and so the Empire joins your Federation.</Default>
+      <DialogType>Opinion_Negative_Species8472</DialogType>
+      <Default>Species 8472 represents a grave danger to the balance of power. Their hostility and immense capabilities leave little room for diplomatic error.</Default>
     </DialogLine>
-
-
     <DialogLine>
+      <DialogType>Opinion_Positive_Dominion</DialogType>
+      <Default>The Dominion is a power worth understanding. Its strength is real, and the Empire has found that even an adversary of such caliber can be a useful partner.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_dominion</DialogType>
+      <Default>The Dominion is a power worth understanding. Its strength is real, and the Empire has found that even an adversary of such caliber can be a useful partner.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Dominion</DialogType>
+      <Default>The Dominion's intentions are difficult to separate from its ambitions. The Empire will remain cautious, and the Tal Shiar will remain attentive.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_dominion</DialogType>
+      <Default>The Dominion's intentions are difficult to separate from its ambitions. The Empire will remain cautious, and the Tal Shiar will remain attentive.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Dominion</DialogType>
+      <Default>The Founders sought to infiltrate and divide the powers of the quadrant, the Empire included. The Senate does not forgive such attempts, and the Tal Shiar will not be deceived twice.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_dominion</DialogType>
+      <Default>The Founders sought to infiltrate and divide the powers of the quadrant, the Empire included. The Senate does not forgive such attempts, and the Tal Shiar will not be deceived twice.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Borg</DialogType>
+      <Default>The Borg possess an immense collective intelligence and formidable technology. Their capabilities are worthy of study, though proximity to them carries obvious risks.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_FreeBorg</DialogType>
+      <Default>The Borg possess an immense collective intelligence and formidable technology. Their capabilities are worthy of study, though proximity to them carries obvious risks.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Borg</DialogType>
+      <Default>The Borg are difficult to assess by conventional political standards. We will monitor their movements and avoid unnecessary engagement.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_FreeBorg</DialogType>
+      <Default>The Borg are difficult to assess by conventional political standards. We will monitor their movements and avoid unnecessary engagement.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Borg</DialogType>
+      <Default>The Borg are an existential threat to every independent civilization. Their pursuit of assimilation cannot be negotiated with; they must be resisted.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_FreeBorg</DialogType>
+      <Default>The Borg are an existential threat to every independent civilization. Their pursuit of assimilation cannot be negotiated with; they must be resisted.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_StarFleet</DialogType>
+      <Default>Starfleet possesses capable officers and considerable resources. Its commitment to exploration can create opportunities, though its idealism must never be mistaken for weakness.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_fed</DialogType>
+      <Default>Starfleet possesses capable officers and considerable resources. Its commitment to exploration can create opportunities, though its idealism must never be mistaken for weakness.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_StarFleet</DialogType>
+      <Default>Starfleet's intentions are difficult to separate from the Federation's broader ambitions. We will maintain a cautious and measured relationship.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_fed</DialogType>
+      <Default>Starfleet's intentions are difficult to separate from the Federation's broader ambitions. We will maintain a cautious and measured relationship.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_StarFleet</DialogType>
+      <Default>Starfleet's interference in matters beyond its jurisdiction is intolerable. Its officers presume that moral certainty grants them authority over others.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_fed</DialogType>
+      <Default>Starfleet's interference in matters beyond its jurisdiction is intolerable. Its officers presume that moral certainty grants them authority over others.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Federation</DialogType>
+      <Default>The Federation is a useful counterweight to our rivals. The Empire can appreciate that.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Federation</DialogType>
+      <Default>The Federation is a loose union of many peoples. The Senate observes.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Federation</DialogType>
+      <Default>The Federation preaches virtue while it meddles in the affairs of others. The Senate will not be lectured.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Cardassia</DialogType>
+      <Default>The Cardassians are pragmatic, resilient, and skilled in the necessities of statecraft. Their ambitions make them useful partners when interests align.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Cardassia</DialogType>
+      <Default>The Cardassian Union is a capable but unpredictable power. We shall reserve judgment until its current ambitions become clear.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Cardassia</DialogType>
+      <Default>The Cardassians' appetite for control and their disregard for the consequences of their actions make them dangerous neighbors. Their promises are worth little without leverage.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Vulfen</DialogType>
+      <Default>We like them because they are straightfoward, if a little delusional.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Vulfen</DialogType>
+      <Default>We have nothing to say about these Vulfar.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Vulfen</DialogType>
+      <Default>A blight on the galaxy, SING. One which we intend to cure.</Default>
+    </DialogLine>
+	<!--</RaceOpinion>-->
+    <!--<NAPactoffer>-->
+	<DialogLine>
+      <DialogType>Offer NAPact</DialogType>
+      <Default>A non-aggression pact would serve both our interests. Present your assurances, and the Senate will consider the matter.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>NAPact Accepted</DialogType>
+      <Default>An agreement that preserves stability is acceptable. The Empire will honor its terms, so long as you do the same.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>NAPact Rejected</DialogType>
+      <Default>Your refusal is noted. Do not assume that our willingness to negotiate will remain indefinitely.</Default>
+    </DialogLine>
+	<DialogLine>
+      <DialogType>ComeAround_NAPACT</DialogType>
+      <Default>PLURAL, your position has changed. We will entertain this renewed proposal, though we do not overlook your earlier refusal.</Default>
+    </DialogLine>
+	<DialogLine>
+      <DialogType>Invaded NA Pact</DialogType>
+      <Default>You violated an agreement freely entered into. The Empire considers this a grave breach. There will be consequences.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Invaded Start War</DialogType>
+      <Default>TARSYS is within our sphere of interest. Your incursion has made conflict unavoidable.</Default>
+    </DialogLine>
+	<!--</NAPactoffer>-->
+    <!--<DeclareWar>-->
+	<DialogLine>
+      <DialogType>Declare War</DialogType>
+      <misc1>The Senate's patience is exhausted. Your lands will soon fall under Imperial rule!</misc1>
+      <misc2>Flee if you must. The Empire is patient, and it will find you.</misc2>
+    </DialogLine>
+	<DialogLine>
+      <DialogType>WarDeclared_Generic</DialogType>
+      <Default>Your forces have crossed a line the Empire cannot ignore, PLURAL. The Senate has authorized war. You will learn the cost of this decision.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Greeting_AtWar</DialogType>
+      <Default>Do not mistake our willingness to speak for hesitation. State your purpose quickly.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Declare War Defense</DialogType>
+      <Default>You have committed your forces against us. You will now discover the full measure of the Imperial Fleet.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Declare War Defense BrokenNA</DialogType>
+      <Default>The agreement was never a substitute for vigilance. The Senate has authorized a state of war.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Declare War BC</DialogType>
+      <Default>You entered territory we regard as vital despite our explicit warning, PLURAL. You have left us no diplomatic alternative.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Declare War BC TarSys</DialogType>
+      <Default>Your presence in the TARSYS system is an intolerable challenge to Imperial interests, PLURAL. The matter will be settled by force.</Default>
+    </DialogLine>
+	<DialogLine>
+      <DialogType>Declare War Imperialism</DialogType>
+      <Default>Your weakness has become an invitation, SING. The Empire will bring your worlds under its protection, whether you consent or not.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Declare War Imperialism Break NA</DialogType>
+      <Default>PLURAL, you believed a treaty would restrain the Empire. That miscalculation ends now. Our forces are already moving.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Conquered_Player</DialogType>
+      <Default>Your resistance has ended, SING. The Empire will determine the future of the PLURAL's former territories. Remember that defiance has a price.</Default>
+    </DialogLine>
+	<!--</DeclareWar>-->
+    <!--<Trade>-->
+	 <DialogLine>
+      <DialogType>Offer Trade</DialogType>
+      <Default>The Empire offers goods of exceptional quality. A trade agreement would be mutually advantageous, if you understand the value of the opportunity.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Trade Accepted</DialogType>
+      <Default>The terms are acceptable. The arrangement will proceed. You may return to your duties.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Trade Rejected</DialogType>
+      <Default>Your refusal is disappointing, though hardly surprising, PLURAL. Perhaps you do not yet understand what is being offered.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>ComeAround_TRADE</DialogType>
+      <Default>You declined our earlier proposal and now seek to reopen negotiations. Explain what has changed, PLURAL.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Xeno Demand Tech</DialogType>
+      <Default>Transfer TECH_DEMAND to the Empire. Consider it a reasonable contribution to the preservation of our relationship.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Xeno Demand Tech Accepted</DialogType>
+      <Default>A prudent decision. You may yet prove capable of recognizing an advantageous arrangement.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Xeno Demand Tech Rejected</DialogType>
+      <Default>Your refusal is noted. Do not mistake our restraint for an absence of options.</Default>
+    </DialogLine>
+	<DialogLine>
+      <DialogType>OfferResponse_InsufficientTrust</DialogType>
+      <Default>No. The Empire does not extend such trust to those it barely knows.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_AcceptGreatOffer_LowTrust</DialogType>
+      <Default>An unexpectedly favorable offer, PLURAL. We accept. Do not assume that this degree of generosity will be reciprocated.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Reject_PoorOffer_LowTrust</DialogType>
+      <Default>This proposal reveals either a profound misunderstanding of value or a deliberate attempt to test us. We advise against the latter.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Reject_PoorOffer_EnoughTrust</DialogType>
+      <Default>You are capable of better terms. Revise your offer, and perhaps we can reach an agreement.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Reject_NearRival</DialogType>
+      <Default>Another power holds territory in that system, and the Empire has no open borders agreement with them. Accepting that world would bring us into conflict with them. No, SING.</Default>
+      <DL_Agg>The Empire chooses its own confrontations, not you.</DL_Agg>
+      <DL_Xeno>A foreign trick. We suspected as much. The Empire will not be drawn in.</DL_Xeno>
+      <DL_Hon>There is no honor in this maneuver. The Empire will not be manipulated into a quarrel.</DL_Hon>
+      <DL_Pac>You wish us to fight our neighbors? The Senate would prefer to avoid it.</DL_Pac>
+      <DL_Ruth>A crude maneuver. We have seen it, and we will remember it.</DL_Ruth>
+      <DL_Cunn>We recognize a trap when we see one. Our trust in you has diminished.</DL_Cunn>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Reject_NearEnemy</DialogType>
+      <Default>Our enemies hold that system. A world there would be attacked first. No, SING.</Default>
+      <DL_Agg>The Empire takes enemy worlds itself.</DL_Agg>
+      <DL_Xeno>We need no foreign assistance in our war.</DL_Xeno>
+      <DL_Hon>Your colonists should not live in our war. We thank you regardless.</DL_Hon>
+      <DL_Pac>We want the war ended, not widened. We thank you regardless.</DL_Pac>
+      <DL_Ruth>Enemy worlds will be ours regardless.</DL_Ruth>
+      <DL_Cunn>A world on the front line is a liability, not an asset.</DL_Cunn>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Reject_Insulting</DialogType>
+      <Default>An insulting proposal. The Empire will not be treated with such contempt.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Accept_Fair</DialogType>
+      <Default>The exchange is equitable. The Empire accepts these terms.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Accept_Good</DialogType>
+      <Default>Your offer is sound. We accept, and expect the agreement to be honored.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Accept_Great</DialogType>
+      <Default>You have offered more than the circumstances require, PLURAL. We accept, naturally. Your generosity will be remembered.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Accept_Gift</DialogType>
+      <Default>A gift, freely offered. We accept it as a sign of your good judgment.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Accept_Fair_Pleading</DialogType>
+      <Default>We will accept these concessions for the present. Do not mistake necessity for satisfaction; a future proposal should be more substantial.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_InsufficientFear</DialogType>
+      <Default>Your threats carry little weight. If you believe you can take what you demand, you are welcome to attempt it.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Accept_Fair_Threatening</DialogType>
+      <Default>Very well. We will accept these terms. Let us not prolong a matter that should already be settled.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OfferResponse_Accept_Bad_Threatening</DialogType>
+      <Default>Your terms are poor, but your threat is noted. Take your offer and leave us to consider the implications.</Default>
+    </DialogLine>
+	<!--</Trade>-->
+	<!--<PlayerOpinion>-->
+	<DialogLine>
+      <DialogType>Opinion_JustMetUs</DialogType>
+      <Default>An introduction is unnecessary, but protocol requires that we hear you. We have no present grievance with the PLURAL.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_NoProblems</DialogType>
+      <Default>The PLURAL have thus far conducted themselves with acceptable discretion. We see no reason to alter the current arrangement.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Problems</DialogType>
+      <Default>Our assessment of the PLURAL is deteriorating. Do not presume that our silence indicates approval.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Problem_JustTerritorial</DialogType>
+      <Default>You have occupied worlds that fall within the Empire's strategic interests. Withdraw, or prepare to defend your acquisitions.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Problem_Territorial</DialogType>
+      <Default>Your continued expansion into territories claimed by the Empire is unacceptable. You will reconsider your position.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Problem_AlsoMilitary</DialogType>
+      <Default>Your fleet has grown beyond what regional stability can comfortably accommodate. We require an explanation.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Problem_AlsoMilitaryWeak</DialogType>
+      <Default>Your fleet is conspicuously weak. It would be unwise to mistake our restraint for vulnerability.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Problem_MilitaryWeak</DialogType>
+      <Default>Your military weakness is evident. The Empire will take it into account when assessing the balance of power.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Problem_PrimaryMilitary</DialogType>
+      <Default>Your fleet is now a matter of concern to the Senate. We will not permit a rival power to threaten our security.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Problem_AlliedWithEnemy</DialogType>
+      <Default>You have aligned yourself with TAREMP. Such a choice calls your judgment, and your intentions, into question.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Problem_AlsoAlliedWithEnemy</DialogType>
+      <Default>Your association with TAREMP is increasingly difficult to overlook. Reconsider the company you keep.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_NothingMajor</DialogType>
+      <Default>There is no major dispute between us at present. Let us ensure that it remains so.</Default>
+    </DialogLine>
+	<!--</PlayerOpinion>-->
+	<!--<War>-->
+	<DialogLine>
+      <DialogType>HelpUS_War_No_BreakAlliance</DialogType>
+      <Default>Our alliance is not a decorative arrangement, PLURAL. If you refuse to support us when required, its value is questionable.</Default>
+    </DialogLine>
+	<DialogLine>
+      <DialogType>PROBLEM_RECENTWAR</DialogType>
+      <Default>Your survival after our previous conflict is an inconvenience. We will not repeat past assumptions.</Default>
+    </DialogLine>
+	<DialogLine>
+      <DialogType>AtWar_Winning</DialogType>
+      <Default>You may flee, SING. It will not alter the strategic outcome. Speak while you still have the opportunity.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>AtWar_Losing</DialogType>
+      <Default>Your position is stronger than anticipated. State your terms; we are listening.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>HelpUS_War</DialogType>
+      <Default>TAREMP threatens our interests. Join us in removing that threat, and both our governments may benefit.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>HelpUS_War_Yes</DialogType>
+      <Default>Your decision is strategically sound. The Empire will remember that you acted when it mattered.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>HelpUS_War_No</DialogType>
+      <Default>Your refusal has been recorded, PLURAL. We will revise our assessment of your reliability.</Default>    
+    </DialogLine>
+	<DialogLine>
+      <DialogType>WarDeclared_FeelsBetrayed</DialogType>
+      <Default>You entered into an agreement and then violated it, PLURAL. Such duplicity is unacceptable, even by the standards of interstellar politics. War is declared.</Default>
+    </DialogLine>
+	<DialogLine>
       <DialogType>JoinWar_YouAreNotAtWar</DialogType>
-      <Default>You ask the Empire to start a war on your behalf? We are not mercenaries. The answer is no.</Default>
+      <Default>Why should the Empire commit its forces on your behalf, PLURAL, when you are not even at war with TAREMP? Return when your request has substance.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>JoinWar_WeAreAtWar</DialogType>
-      <Default>The Empire is already at war with TAREMP, SING.</Default>
+      <Default>We are already engaged in hostilities with TAREMP, PLURAL. Your request is redundant.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>JoinWar_Allied_OK</DialogType>
-      <Default>As your ally, we are obliged to heed your request. The warbirds will join the war.</Default>
+      <Default>Our commitments to our allies are not lightly set aside. TAREMP will face the consequences of its actions.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>JoinWar_Allied_DECLINE</DialogType>
-      <Default>We cannot make war on TAREMP. They are also friends and allies of the Empire.</Default>
+      <Default>We cannot join you against TAREMP. Our existing obligations take precedence, and the Empire does not abandon its agreements casually.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>JoinWar_Reject_PoorRelations</DialogType>
-      <Default>No, SING. Our relations do not support such a request. Do not ask again.</Default>
+      <Default>Why should we expend Imperial resources to rescue the PLURAL? Resolve your own diplomatic failures. We may reconsider when TAREMP has finished with you.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>JoinWar_Reject_Pacifist</DialogType>
-      <Default>The Empire does not make war without good cause.</Default>
+      <Default>The Empire will not enter this conflict with TAREMP. Our strategic interests do not require it, and we will not be drawn into a needless war.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>JoinWar_Reject_TooDangerous</DialogType>
-      <Default>No. They are too strong. The Senate would not approve.</Default>
+      <Default>TAREMP's strength makes intervention inadvisable at this time. Prudence is not weakness.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>JoinWar_OK</DialogType>
-      <Default>Agreed. They are weak and vulnerable. Let the warbirds finish them.</Default>
+      <Default>The Empire will join the conflict against TAREMP. Ensure that your forces are prepared to coordinate with ours.</Default>
     </DialogLine>
-<!-- Treaties With Low Trust -->
+    <DialogLine>
+      <DialogType>CUTTING_DEALS_WITH_ENEMY</DialogType>
+      <Default>You are not loyal to the Empire. You made agreements with our enemies.</Default>
+      <DL_Agg>We are no longer friends.</DL_Agg>
+      <DL_Ruth>Fools! We are cutting off the PLURAL. The Empire will remember this.</DL_Ruth>
+      <DL_Xeno>You have betrayed us. Expect consequences.</DL_Xeno>
+      <DL_Cunn>You are naive. Next time, befriend our friends, not our enemies.</DL_Cunn>
+      <DL_Pac>We are cutting off the PLURAL. Beware, or you will become our prey.</DL_Pac>
+      <DL_Hon>We do not like this. The Tal Shiar will remember it.</DL_Hon>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>TRIED_CUTTING_DEALS_WITH_ENEMY</DialogType>
+      <Default>You tried to make agreements with our enemies. Did you think the Tal Shiar would not find out?</Default>
+      <DL_Agg>We are no longer friends.</DL_Agg>
+      <DL_Ruth>Fools! We are cutting off the PLURAL. The Empire will remember this.</DL_Ruth>
+      <DL_Xeno>You have betrayed us. Expect consequences.</DL_Xeno>
+      <DL_Cunn>You are naive. Next time, befriend our friends, not our enemies.</DL_Cunn>
+      <DL_Pac>We are cutting off the PLURAL. Beware, or you will become our prey.</DL_Pac>
+      <DL_Hon>We do not like this. The Tal Shiar will remember it.</DL_Hon>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>SURRENDER</DialogType>
+      <Default>The Senate acknowledges the strategic reality. The Empire surrenders, and asks that our people be spared.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFER_MERGE</DialogType>
+      <Default>We are being hunted. The Empire would sooner join with you than be destroyed.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFER_MERGE_ACCEPTED</DialogType>
+      <Default>The Empire is now yours to command. We shall serve.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFER_MERGE_REJECTED</DialogType>
+      <Default>So be it. The Empire will continue alone, and it will not forget.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>PLAYER_ALLIED_WAR_CONTRIBUTION_WARNING</DialogType>
+      <DL_Agg>You expect the Empire to fight alone? Join us in this war, or answer for it.</DL_Agg>
+      <DL_Ruth>Fight harder in our war, SING.</DL_Ruth>
+      <DL_Xeno>We expect to see you fight in our joint war, SING.</DL_Xeno>
+      <DL_Cunn>We are not fighting together. You are hiding, and we have noticed.</DL_Cunn>
+      <DL_Pac>We need you to fight in our joint war. We do not like this.</DL_Pac>
+      <DL_Hon>We are allies. We must fight together. You are resting too much, SING.</DL_Hon>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>PLAYER_ALLIED_WAR_CONTRIBUTION_ACTION</DialogType>
+      <DL_Agg>You do not fight, so the Empire will now fight you!</DL_Agg>
+      <DL_Ruth>You are weak, and you do not fight in our joint war. Unfortunate.</DL_Ruth>
+      <DL_Xeno>We are not your friends anymore. Friends fight together.</DL_Xeno>
+      <DL_Cunn>Did you think the Senate would not notice you leaving us to do the fighting? It is over.</DL_Cunn>
+      <DL_Pac>We will not fight your wars for you, SING.</DL_Pac>
+      <DL_Hon>You dishonor us with your absence from battle, PLURAL.</DL_Hon>
+    </DialogLine>
+	<!--</War>-->
+	<!--<Warning>-->
+	<DialogLine>
+      <DialogType>Colonized Warning</DialogType>
+      <Friendly>Friend, your colonization of the TARSYS system is viewed by many in the Senate as an act of provocation. We ask that you respect our borders.</Friendly>
+      <Neutral>SING, your settlement of the TARSYS system is... inadvisable. For you.</Neutral>
+      <Hostile>Why does this lesser power settle in TARSYS? This system lies within the Empire's sphere!</Hostile>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Aggression Warning</DialogType>
+      <Friendly>You have destroyed our ships when we expected cooperation. The Senate is disappointed.</Friendly>
+      <Neutral>You attack a lone Imperial vessel and forget the Fleet behind it, SING. Be careful.</Neutral>
+      <Hostile>PLURAL... this aggression will not stand. The Empire will answer.</Hostile>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Warning Ships</DialogType>
+      <Friendly>Why do your ships linger so long near our borders? We value our relationship, but we ask that you withdraw.</Friendly>
+      <Neutral>Your ships in our space provoke our border commanders, PLURAL. Withdraw now.</Neutral>
+      <Hostile>Your ships in our space are an insult to the Empire, PLURAL. Withdraw now, or be destroyed.</Hostile>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Warning Ships then Colonized</DialogType>
+      <Friendly>We asked you to leave our space, as we wished to remain on good terms. Then you settled TARSYS within our borders. The Senate is displeased.</Friendly>
+      <Neutral>The TARSYS system is not for the PLURAL! You enter our space with your ships, and now you take our planets!</Neutral>
+      <Hostile>Your ships violated our borders after we told you to stay away! Now you settle TARSYS, and the Empire prepares for war!</Hostile>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Warning Colonized then Ships</DialogType>
+      <Friendly>You challenged us at TARSYS and we remained patient, yet now your ships are in our space. Our patience is wearing thin.</Friendly>
+      <Neutral>First you took TARSYS from us, and now your ships fill our space.</Neutral>
+      <Hostile>First you settled TARSYS, and now your ships threaten our space beyond tolerance! Prepare yourselves!</Hostile>
+    </DialogLine>
+	<!--</Warning>-->
+	<!--<Federation>-->
+	<DialogLine>
+      <DialogType>Federation_JustMet</DialogType>
+      <Default>Your proposal is premature. The Empire does not enter political unions with powers it has only just encountered.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_NoAlliance</DialogType>
+      <Default>An alliance requires more than polite declarations. Demonstrate that our interests are aligned through meaningful cooperation, and the Senate may reconsider.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_AllianceTooYoung</DialogType>
+      <Default>Our partnership is still young. Time and shared action will establish whether it deserves a more permanent form. Do not press the matter.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_WeAreTooStrong</DialogType>
+      <Default>Your power is not sufficient to dictate terms to the Romulan Star Empire. We will decide our own course.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_WeAreNotWeak</DialogType>
+      <Default>The Empire is strong enough to govern itself.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_Accept</DialogType>
+      <Default>The Senate accepts your proposal, PLURAL. Let this alliance serve the interests of both our governments, and remember that the Empire expects loyalty.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_Quest_DestroyEnemy</DialogType>
+      <Default>Prove your value to the Empire. Remove TAREMP as a threat, and the Senate will have cause to consider your request.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_YouDidIt_KilledEnemy</DialogType>
+      <Default>TAREMP's defeat demonstrates your usefulness as an ally. The Empire will now enter your Federation, subject to the terms already understood.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_RelationsPoor</DialogType>
+      <Default>Your relations with the Empire are inadequate. An alliance under present circumstances would be politically indefensible.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_Quest_AllyFriend</DialogType>
+      <Default>We will consider joining you once you have secured an alliance with our associate, TAREMP. Demonstrate that you can maintain the relationships you propose.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Federation_YouDidIt_AllyFriend</DialogType>
+      <Default>You have secured the confidence of our associate. The Senate recognizes the diplomatic achievement. We will join you.</Default>
+    </DialogLine>
+	<!--</Federation>-->
+	<!--<SPY>-->
+	<DialogLine>
+      <DialogType>Caught_Spying_1</DialogType>
+      <Default>You believed your intelligence operatives could penetrate Imperial security. They have been discovered. The Tal Shiar will not overlook this insult.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Caught_Spying_2</DialogType>
+      <Default>Your agents have been detected. Consider this a formal warning: another such intrusion will carry consequences you will not control.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Caught_Spying_3</DialogType>
+      <Default>We are aware of your activities. The Empire will take whatever measures are necessary to protect its security. Prepare for war. (Treaties Canceled)</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Killed_Spy_1</DialogType>
+      <Default>Your operative has been neutralized. Let this serve as a reminder that Imperial intelligence is not easily deceived.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Caught_Spying_Ally_1</DialogType>
+      <Default>An ally is expected to respect the confidence placed in it. Your espionage is a serious breach of trust. Explain yourself.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Caught_Spying_Ally_2</DialogType>
+      <Default>We have confirmed your intelligence operation. The Senate regards this as an act of betrayal. Prepare for war. (Treaties Canceled)</Default>
+    </DialogLine>
+	<!--</SPY>-->
+    <!--<ALL-PEACE>-->
+	<DialogLine>
+      <DialogType>OFFERPEACE_FAIR</DialogType>
+      <Default>The Empire is prepared to conclude this conflict under acceptable terms. Submit a proposal for peace.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFERPEACE_FAIR_WINNING</DialogType>
+      <Default>Our forces hold the advantage, yet continued war is not always the most efficient course. The Senate authorizes negotiations. Make your offer.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFERPEACE_EVENLY_MATCHED</DialogType>
+      <Default>Neither side has achieved a decisive advantage. Further losses serve no useful purpose. Let us negotiate an end to hostilities.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFERPEACE_PLEADING</DialogType>
+      <Default>Your forces have gained the upper hand. We are prepared to discuss peace, provided the terms are not humiliating.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFERPEACE_LOSINGBC</DialogType>
+      <Default>We will retain our remaining holdings. In exchange, hostilities will cease. This is a practical proposal, not a concession of principle.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFERPEACE_WINNINGBC</DialogType>
+      <Default>Your territories are in our hands. Sign the treaty, and the Empire will consider the conflict concluded.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFERPEACE_REJECTED</DialogType>
+      <Default>Your refusal is noted. We will continue operations until a more sensible position is reached.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFERPEACE_ACCEPTED</DialogType>
+      <Default>The Empire accepts the cessation of hostilities. Ensure that your government understands the obligations it has undertaken.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>ACCEPT_OFFER_PEACE</DialogType>
+      <Default>The terms are acceptable. Let the treaty be recorded and the fleets stand down.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>REJECT_OFFER_PEACE_POOROFFER</DialogType>
+      <Default>Your proposal is unacceptable. We will not negotiate from a position that compromises Imperial interests.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>REJECT_OFFER_PEACE_UNWILLING_BC</DialogType>
+      <Default>You continue to hold territory the Empire requires. There can be no peace while that matter remains unresolved.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>REJECT_OFFER_PEACE_ALLIED_WITH_ENEMY</DialogType>
+      <Default>No. You are allied with our enemies. There will be no peace.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>ACCEPT_OFFER_PEACE_RELUCTANT</DialogType>
+      <Default>We will accept this settlement, though the Senate will not regard it as a favorable outcome. Do not mistake compromise for forgiveness.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFER_ALLIANCE</DialogType>
+      <Default>The Empire and the PLURAL have sufficient common interests to justify a formal alliance. We propose that we make the arrangement official.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>ALLIANCE_ACCEPTED</DialogType>
+      <Default>The Senate approves. Let our governments proceed with the understanding that mutual advantage requires mutual reliability.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>ALLIANCE_REJECTED</DialogType>
+      <Default>Then we have misjudged the relationship between us. The Senate will reconsider its assessment of you.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>OFFER_ALLIANCE_TOO_COMPLICATED</DialogType>
+      <Default>Your proposal is needlessly convoluted. If you desire an alliance, state it plainly.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>AI_ALLIANCE_ACCEPT</DialogType>
+      <Default>The Empire accepts your offer of alliance. We expect the relationship to be conducted with discretion and fidelity.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>AI_ALLIANCE_REJECT</DialogType>
+      <Default>You presume a friendship that has not been earned. The Empire has no intention of entering an alliance with you.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>TREATY_TOO_SOON_REJECT</DialogType>
+      <Default>A treaty at this stage is premature. Return in the future.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>AI_ALLIANCE_REJECT_ALLIED_WITH_ENEMY</DialogType>
+      <Default>You seek our friendship while allied with our enemy. No.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>REJECT_PEACE_RUTHLESS</DialogType>
+      <Default>No. The Empire has no interest in peace while this matter remains unresolved. Hostilities will continue.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>ACCEPT_PEACE_COLDWAR</DialogType>
+      <Default>Neither side has suffered losses sufficient to justify further escalation, PLURAL. The Empire accepts peace, provided both parties honor the agreement.</Default>
+    </DialogLine>
     <DialogLine>
       <DialogType>TRUST_LOW_ALLIANCE</DialogType>
-      <Default>The Council fears you cannot be trusted as an ally, SING.</Default>
-    </DialogLine>              
+      <Default>The alliance is over.</Default>
+    </DialogLine>
+	<!--</ALL-PEACE>-->
+    <!--<STOLECLAIM>-->
+	<DialogLine>
+      <DialogType>Claim System</DialogType>
+      <Friendly>The TARSYS system is claimed by the Romulan Star Empire. We trust you will respect that claim.</Friendly>
+      <Neutral>The TARSYS system is claimed by the Romulan Star Empire.</Neutral>
+      <Hostile>The TARSYS system is claimed by the Romulan Star Empire. Do not test the Empire's patience, PLURAL.</Hostile>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Stole Claim</DialogType>
+      <Default>You have disregarded our claim to TARSYS. The Senate will regard this as a deliberate provocation.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Stole Claim 2</DialogType>
+      <Default>You have now challenged the Empire's claim twice, PLURAL. A third offense will leave no room for diplomatic resolution.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Stole Claim 3</DialogType>
+      <Default>We warned you. The next response will not be a diplomatic note.</Default>
+    </DialogLine>
+	<!--</STOLECLAIM>-->
+    <!--<OPENBORDERS>--> 
+    <DialogLine>
+      <DialogType>Offer Open Borders</DialogType>
+      <Default>The Empire is prepared to grant the PLURAL passage through designated space. Do not mistake this accommodation for unrestricted access or an abandonment of our security protocols.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Open Borders Accepted</DialogType>
+      <Default>The agreement is accepted. Our authorities will coordinate the necessary access arrangements.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Open Borders Rejected</DialogType>
+      <Default>Your refusal is noted, PLURAL. The Empire will remember that you declined a reasonable accommodation.</Default>
+    </DialogLine>
+	<DialogLine>
+      <DialogType>Offer Open Borders Friends</DialogType>
+      <Default>The Senate has authorized us to propose an open-borders arrangement. We believe controlled access may serve both our interests.</Default>
+    </DialogLine>
+	<DialogLine>
+	  <DialogType>Offer Open Borders Friends Accepted</DialogType>
+	  <Default>Your acceptance is appreciated. The Senate will oversee implementation and ensure that Imperial security is maintained.</Default>
+	</DialogLine>
+    <DialogLine>
+      <DialogType>Open Borders Friends Rejected</DialogType>
+      <Default>Your caution is understood, SING. We had hoped for a more cooperative response, but the matter is closed for now.</Default>
+    </DialogLine>
     <DialogLine>
       <DialogType>TRUST_LOW_OPEN_BORDERS</DialogType>
-      <Default>The Council has decided to revoke our open borders treaty, as we have trust problems with your empire.</Default>
+      <Default>SING, we no longer trust you with an Open Borders treaty.</Default>
     </DialogLine>
+	<!--</OPENBORDERS>-->
+    <!--<CONTACT>--> 
+	<DialogLine>
+	  <DialogType>First Contact</DialogType>
+      <Friendly>We are the Romulan Star Empire. You are welcome to speak.</Friendly>
+      <Neutral>We are the Romulan Star Empire. State your purpose.</Neutral>
+      <Hostile>We are the Romulan Star Empire. We were unaware the galaxy contained such... creatures... as yourselves. The Empire will soon address the matter.</Hostile>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Greeting</DialogType>
+      <Friendly>Greetings. The Empire acknowledges your presence.</Friendly>
+      <Neutral>A visitor approaches the Empire. State your purpose.</Neutral>
+      <Hostile>Speak, and choose your words carefully. The Empire's patience is not unlimited.</Hostile>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Dunno_Anybody</DialogType>
+      <Default>The Empire is vast, and the galaxy contains more powers than even our intelligence services have catalogued. That will not remain true for long.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>AboutUS</DialogType>
+      <DL_Xeno>You wish to know about Romulans? Then know this: we observe, we wait, and we prevail.</DL_Xeno>
+      <DL_Agg>You wish to know about Romulans? We are a people of patience and resolve. If you do not fear us, you should.</DL_Agg>
+      <DL_Ruth>You wish to know about Romulans? We serve the Empire. We let nothing stand in our way. We mean to see the Romulan Star Empire rise above all rivals.</DL_Ruth>
+      <DL_Exp>You wish to know about Romulans? There are many worlds beyond the Empire's borders. We intend to change that.</DL_Exp>
+      <DL_Mil>You wish to know about Romulans? The pride of the Empire is its fleet. Each Warbird is a blade held to the throat of our enemies.</DL_Mil>
+      <DL_Ind>You wish to know about Romulans? You will learn that the Empire is far stronger than we appear. Patience and discipline are our greatest weapons.</DL_Ind>
+      <DL_Gen>You wish to know about Romulans? The greatest empires are both wise and patient, subtle and strong. We... are the Romulan Star Empire.</DL_Gen>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Racial_Inquiry_1</DialogType>
+      <Default>Your crew appears capable. We shall see whether its discipline matches its presentation.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Racial_Response_1</DialogType>
+      <Default>Your crew is equally impressive. I would say that our standards are comparable, though the evidence remains incomplete.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Insult Military</DialogType>
+      <Default>Your military posture is inadequate, PLURAL. The Empire could overcome your defenses with little difficulty, should the Senate authorize such action.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Compliment Military</DialogType>
+      <Default>Your fleet is formidable. The Empire respects a credible military presence, though we will continue to monitor your capabilities.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Compliment Military Better</DialogType>
+      <Default>An impressive force. You have assembled a fleet worthy of serious consideration. Do not assume that this places you beyond the Empire's reach.</Default>
+    </DialogLine>
+    <!--</CONTACT>-->
   </Dialogs>
 </DiplomacyDialog>

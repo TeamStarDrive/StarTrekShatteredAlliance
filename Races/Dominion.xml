@@ -76,6 +76,7 @@
     <R>135</R>
     <G>40</G>
     <B>220</B>
+    <EnvTerran>1.2</EnvTerran>
 	<TraitSets> <!-- The first trait set is what the player sees. Other sets are extra sets randomized for the AI -->
 		<TraitSet>
 			<TraitOptions>

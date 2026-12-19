@@ -15,17 +15,17 @@
     </Ring>
     <Ring>
       <Planet>Vulcan Alpha</Planet>
-      <SpecialDescription>Vulcan Alpha is a temperate Earth-type world, ready for colonization.</SpecialDescription>
-      <WhichPlanet>24</WhichPlanet>
+      <SpecialDescription>Vulcan Alpha is a swamp world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>19</WhichPlanet>
     </Ring>
     <Ring>
       <Planet>Vulcan Beta</Planet>
       <SpecialDescription>Vulcan Beta is a temperate Earth-type world, ready for colonization.</SpecialDescription>
-      <WhichPlanet>24</WhichPlanet>
+      <WhichPlanet>25</WhichPlanet>
     </Ring>
 	<Ring>
       <Planet>Vega</Planet>
-      <WhichPlanet>30</WhichPlanet>
+      <WhichPlanet>18</WhichPlanet>
 	  <HasRings>Yes</HasRings>
     </Ring>
     <Ring>
@@ -39,6 +39,11 @@
 	<Ring>
       <Planet>Delta</Planet>
       <WhichPlanet>17</WhichPlanet>
+    </Ring>
+    <Ring>
+      <Planet>Vulcan Gamma</Planet>
+      <WhichPlanet>10</WhichPlanet>
+      <planetScale>3</planetScale>
     </Ring>
   </RingList>
 </SolarSystemData>

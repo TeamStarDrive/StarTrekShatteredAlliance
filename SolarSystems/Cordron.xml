@@ -30,17 +30,17 @@
     </Ring>
     <Ring>
       <Planet>Cordron Alpha</Planet>
-      <SpecialDescription>Cordron Alpha is a temperate Earth-type world, ready for colonization.</SpecialDescription>
-      <WhichPlanet>24</WhichPlanet>
+      <SpecialDescription>Cordron Alpha is a swamp world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>19</WhichPlanet>
     </Ring>
     <Ring>
       <Planet>Cordron Beta</Planet>
-      <SpecialDescription>Cordron Beta is a temperate Earth-type world, ready for colonization.</SpecialDescription>
-      <WhichPlanet>24</WhichPlanet>
+      <SpecialDescription>Cordron Beta is a desert world, ready for colonization.</SpecialDescription>
+      <WhichPlanet>14</WhichPlanet>
     </Ring>
     <Ring>
       <Planet>Cordron VII</Planet>
-      <WhichPlanet>8</WhichPlanet>
+      <WhichPlanet>18</WhichPlanet>
       <HasRings>Yes</HasRings>
     </Ring>
     <Ring>
