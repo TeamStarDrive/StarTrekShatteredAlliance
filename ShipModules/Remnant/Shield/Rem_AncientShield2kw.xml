@@ -27,8 +27,8 @@
   <ShieldRechargeRate>517.5</ShieldRechargeRate>
   <ShieldRadius>100</ShieldRadius>
   <ShieldRechargeCombatRate>678</ShieldRechargeCombatRate>
-  <ShieldEnergyResist>0.85</ShieldEnergyResist>
-  <ShieldBeamResist>0.85</ShieldBeamResist>
+  <ShieldEnergyResist>0.65</ShieldEnergyResist>
+  <ShieldBeamResist>0.65</ShieldBeamResist>
   <ShieldMissileResist>0.5</ShieldMissileResist>
   <ShieldDeflection>90</ShieldDeflection>
       <ShieldKineticResist>0.6</ShieldKineticResist>
