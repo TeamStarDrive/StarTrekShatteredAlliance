@@ -38,11 +38,11 @@ alowen them to colonize and expand.....</SpecialDescription>
     </Ring>
     <Ring>
       <Planet>the node</Planet>
-      <WhichPlanet>17</WhichPlanet>
+      <WhichPlanet>12</WhichPlanet>
     </Ring>
     <Ring>
       <Planet>The Crucible</Planet>
-      <WhichPlanet>22</WhichPlanet>
+      <WhichPlanet>44</WhichPlanet>
       <Asteroids>Yes</Asteroids>
     </Ring>
     <Ring>
@@ -53,6 +53,10 @@ alowen them to colonize and expand.....</SpecialDescription>
       <Asteroids>Yes</Asteroids>
       <HasRings>Yes</HasRings>
       <MaxPop>19</MaxPop>
+    </Ring>
+    <Ring>
+      <Planet>Fluidic Gamma</Planet>
+      <WhichPlanet>23</WhichPlanet>
     </Ring>
   </RingList>
 </SolarSystemData>

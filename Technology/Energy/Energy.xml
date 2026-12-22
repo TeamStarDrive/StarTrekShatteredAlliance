@@ -46,6 +46,18 @@
       <ModuleUID>Ori_NuclearReactorSmall</ModuleUID>
       <Type>Corsair</Type>
     </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>ChainArc_mk1</ModuleUID>
+      <Type>ALL</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>ChainArc_mk2</ModuleUID>
+      <Type>ALL</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>ChainArc_mk3</ModuleUID>
+      <Type>ALL</Type>
+    </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />
   <BonusUnlocked />

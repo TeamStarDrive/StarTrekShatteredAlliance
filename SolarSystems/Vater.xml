@@ -22,16 +22,16 @@
     </Ring>
     <Ring>
       <Planet>Vater IV</Planet>
-      <WhichPlanet>25</WhichPlanet>
+      <WhichPlanet>15</WhichPlanet>
       <HasRings>Yes</HasRings>
-	  <MaxPopDefined>35.0</MaxPopDefined>
+	  <MaxPopDefined>20.0</MaxPopDefined>
     </Ring>
     <Ring>
       <Asteroids>Yes</Asteroids>
     </Ring>
     <Ring>
       <Planet>Vater V</Planet>
-      <WhichPlanet>21</WhichPlanet>
+      <WhichPlanet>26</WhichPlanet>
     </Ring>
     <Ring>
       <Planet>Vater VI</Planet>

@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- Chain lightning weapon (test). Modelled on the Phasor spinal beams of the same size. -->
+  <Tag_Beam>true</Tag_Beam>
+
+  <UID>ChainArc_mk2</UID>
+  <IsBeam>true</IsBeam>
+  <FireDelay>7.2</FireDelay>
+  <Range>8000</Range>
+  <PowerRequiredToFire>70</PowerRequiredToFire>
+  <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
+  <BeamDuration>1.0</BeamDuration>
+  <ExcludesFighters>false</ExcludesFighters>
+  <ExcludesCorvettes>false</ExcludesCorvettes>
+  <ToggleSoundName>sd_weapon_beam_fusion_med</ToggleSoundName>
+
+  <!-- Projectile Information -->
+  <BeamTexture>Rem_lightning_beam_full_cyan</BeamTexture>
+  <EffectVsArmor>1.3</EffectVsArmor>
+  <DamageAmount>240</DamageAmount>
+  <BeamThickness>65</BeamThickness>
+  <BeamPowerCostPerSecond>550</BeamPowerCostPerSecond>
+  <ShieldPenChance>0.2</ShieldPenChance>
+  <WeaponRotation>2</WeaponRotation>
+
+  <!-- Chain lightning -->
+  <ChainLightning>true</ChainLightning>
+  <ChainPulses>4</ChainPulses>
+  <ChainPulseInterval>0.25</ChainPulseInterval>
+  <ChainsPerPulse>2</ChainsPerPulse>
+  <ChainJumps>3</ChainJumps>
+  <ChainFalloff>25</ChainFalloff>
+  <ChainJumpRange>1400</ChainJumpRange>
+  <ChainColor>215,240,255</ChainColor>
+
+  <!-- Designer group -->
+  <WeaponType>Spinal Beams</WeaponType>
+  <WeaponHitEffect>Beam_Hit_Armor</WeaponHitEffect>
+  <WeaponShieldHitEffect>Beam_Hit_Shield</WeaponShieldHitEffect>
+  <WeaponDeathEffect></WeaponDeathEffect>
+</Weapon>

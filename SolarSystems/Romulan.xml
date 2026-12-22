@@ -3,7 +3,7 @@
   <RingList>
     <Ring>
       <Planet>Aranusia</Planet>
-      <WhichPlanet>11</WhichPlanet>
+      <WhichPlanet>9</WhichPlanet>
     </Ring>
 	<Ring>
       <Asteroids>Yes</Asteroids>
@@ -49,7 +49,7 @@
     </Ring>
 	<Ring>
       <Planet>Trijth</Planet>
-      <WhichPlanet>19</WhichPlanet>
+      <WhichPlanet>10</WhichPlanet>
     </Ring>
   </RingList>
 </SolarSystemData>

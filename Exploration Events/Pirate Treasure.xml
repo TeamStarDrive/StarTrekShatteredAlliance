@@ -31,7 +31,7 @@
       <DescriptionText>Before your troops enter the hidden cave, your scanners detect a powerful Orion flagship warping in. The pirates have come back for their treasure.</DescriptionText>
       <RemoveTrigger>true</RemoveTrigger>
       <PirateShipsToSpawn>
-          <string>Corsair Flagship</string>
+          <string>Corsair-Mk3</string>
       </PirateShipsToSpawn>
       <Image>Encounters/pirates3.png</Image>
       <ConfirmText>Again the pirates</ConfirmText>

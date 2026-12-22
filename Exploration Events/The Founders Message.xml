@@ -25,7 +25,7 @@
       <UnlockTech>Black matter weaponry</UnlockTech>
       <MoneyGranted>700</MoneyGranted>
       <PirateShipsToSpawn>
-        <string>Chimera Class mK8</string>
+          <string>Chimera Class mk3</string>
       </PirateShipsToSpawn>
       <RemoveTrigger>true</RemoveTrigger>
       <Image>Encounters/st_21_The_Founders_Message.png</Image>

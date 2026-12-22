@@ -11,7 +11,7 @@
       <ScienceBonus>0.05</ScienceBonus>
       <GrantArtifact>true</GrantArtifact>
       <FriendlyShipsToSpawn>
-        <string>Defiant mk6</string>
+          <string>Defiant mk3a</string>
       </FriendlyShipsToSpawn>
       <RemoveTrigger>true</RemoveTrigger>
       <Image>Encounters/st_24_Mirror_Mirror.png</Image>

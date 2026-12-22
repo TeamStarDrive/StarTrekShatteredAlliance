@@ -21,8 +21,8 @@
       <DescriptionText>The depot was a trap. Dominion warships arrive in orbit within the hour, and a team of Jem'Hadar are already in the corridors.</DescriptionText>
       <MoneyGranted>200</MoneyGranted>
       <PirateShipsToSpawn>
-        <string>Dominator mk6</string>
-        <string>Dominator mk6</string>
+          <string>Dominator MK2</string>
+          <string>Dominator MK2</string>
       </PirateShipsToSpawn>
       <TroopsToSpawn>
         <string>dominion</string>

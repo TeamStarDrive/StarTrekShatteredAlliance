@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <UID>ChainArc_mk1</UID>
+  <Version>2</Version>
+  <OffPowerMod>0.35</OffPowerMod>
+  <Cost>100</Cost>
+  <TechLevel>2</TechLevel>
+
+  <XSize>1</XSize>
+  <YSize>3</YSize>
+  <ModuleType>MainGun</ModuleType>
+  <Name>ChainArc_mk1</Name>
+  <Restrictions>O</Restrictions>
+
+  <IconTexturePath>Modules/ChainArc_mk1</IconTexturePath>
+
+  <NameIndex>65330</NameIndex>
+  <DescriptionIndex>65331</DescriptionIndex>
+
+  <Mass>8</Mass>
+  <HealthMax>10120</HealthMax>
+  <PowerDraw>5</PowerDraw>
+
+  <WeaponType>ChainArc_mk1</WeaponType>
+  <FieldOfFire>15</FieldOfFire>
+
+  <Description>Fires a burst of tetryon pulses. Each pulse arcs from the first ship it hits to other ships close by, losing strength with every jump.</Description>
+
+</ShipModule>

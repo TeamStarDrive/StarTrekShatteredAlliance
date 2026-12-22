@@ -21019,3 +21019,21 @@ Sandbox_Orions_Modules_Name:
 Sandbox_Orions_Modules_Desc:
  Id: 150008
  ENG: "Developer sandbox only. Unlocks every Orion module and weapon so they show in the ship designer. It cannot be researched in a normal game."
+BB_Module_ChainArc_mk1_Name:
+ Id: 65330
+ ENG: "Tetryon Arc Projector Mk I"
+BB_Module_ChainArc_mk1_Desc:
+ Id: 65331
+ ENG: "Fires a burst of tetryon pulses. Each pulse arcs from the first ship it hits to other ships close by, losing strength with every jump."
+BB_Module_ChainArc_mk2_Name:
+ Id: 65332
+ ENG: "Tetryon Arc Projector Mk II"
+BB_Module_ChainArc_mk2_Desc:
+ Id: 65333
+ ENG: "A stronger arc projector. Each pulse sends two arcs from the first ship hit, and each arc can jump to three more ships."
+BB_Module_ChainArc_mk3_Name:
+ Id: 65334
+ ENG: "Tetryon Arc Projector Mk III"
+BB_Module_ChainArc_mk3_Desc:
+ Id: 65335
+ ENG: "The heaviest arc projector. Five pulses, three arcs per pulse, and each arc reaches further and loses less strength per jump."

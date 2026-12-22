@@ -25,7 +25,7 @@
     </Ring>
 	<Ring>
       <Planet>Vega</Planet>
-      <WhichPlanet>18</WhichPlanet>
+      <WhichPlanet>12</WhichPlanet>
 	  <HasRings>Yes</HasRings>
     </Ring>
     <Ring>
@@ -38,12 +38,16 @@
     </Ring>
 	<Ring>
       <Planet>Delta</Planet>
-      <WhichPlanet>17</WhichPlanet>
+      <WhichPlanet>44</WhichPlanet>
     </Ring>
     <Ring>
       <Planet>Vulcan Gamma</Planet>
       <WhichPlanet>10</WhichPlanet>
       <planetScale>3</planetScale>
+    </Ring>
+    <Ring>
+      <Planet>Vulcan Delta</Planet>
+      <WhichPlanet>26</WhichPlanet>
     </Ring>
   </RingList>
 </SolarSystemData>

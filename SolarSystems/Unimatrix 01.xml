@@ -15,7 +15,7 @@
       <HomePlanet>true</HomePlanet>
       <Station>Yes</Station>
 	  <HasRings>Yes</HasRings>
-	  <MaxPopDefined>35.0</MaxPopDefined>
+	  <MaxPopDefined>20.0</MaxPopDefined>
     </Ring>
     <Ring>
       <Planet>Unimatrix 01 Alpha</Planet>
@@ -37,7 +37,7 @@
     </Ring>
 	<Ring>
       <Planet>Five of Seven</Planet>
-      <WhichPlanet>11</WhichPlanet>
+      <WhichPlanet>23</WhichPlanet>
     </Ring>
 	<Ring>
       <Planet>Six of Seven</Planet>
@@ -48,7 +48,7 @@
     </Ring>
 	<Ring>
       <Planet>Seven of Seven</Planet>
-      <WhichPlanet>17</WhichPlanet>
+      <WhichPlanet>15</WhichPlanet>
     </Ring>
   </RingList>
 </SolarSystemData>

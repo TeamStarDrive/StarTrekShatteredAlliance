@@ -10,7 +10,7 @@
       <ScienceBonus>0.08</ScienceBonus>
       <GrantArtifact>true</GrantArtifact>
       <FriendlyShipsToSpawn>
-        <string>Terran-Fed-Excelsior mk1</string>
+          <string>Constitution mk3</string>
       </FriendlyShipsToSpawn>
       <RemoveTrigger>true</RemoveTrigger>
       <Image>Encounters/st_33_Merely_a_Mortal.png</Image>
@@ -23,8 +23,8 @@
       <UnlockTech>Owlwok Freedom</UnlockTech>
       <MoneyGranted>1000</MoneyGranted>
       <FriendlyShipsToSpawn>
-        <string>Intrepid mk4</string>
-        <string>Intrepid mk4</string>
+          <string>Constitution mk3</string>
+          <string>centaur mk3</string>
       </FriendlyShipsToSpawn>
       <RemoveTrigger>true</RemoveTrigger>
       <Image>Encounters/st_33_Merely_a_Mortal.png</Image>

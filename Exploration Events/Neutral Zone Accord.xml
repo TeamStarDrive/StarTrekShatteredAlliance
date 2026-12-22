@@ -11,8 +11,8 @@
       <ScienceBonus>0.05</ScienceBonus>
       <GrantArtifact>true</GrantArtifact>
       <FriendlyShipsToSpawn>
-        <string>Defiant mk6</string>
-        <string>Defiant mk6</string>
+          <string>Defiant mk3a</string>
+          <string>Defiant mk3a</string>
       </FriendlyShipsToSpawn>
       <RemoveTrigger>true</RemoveTrigger>
       <Image>Encounters/st_03_Neutral_Zone_Accord.png</Image>
@@ -26,7 +26,7 @@
       <MoneyGranted>250</MoneyGranted>
       <ScienceBonus>0.03</ScienceBonus>
       <FriendlyShipsToSpawn>
-        <string>Defiant mk5</string>
+          <string>Defiant mk3a</string>
       </FriendlyShipsToSpawn>
       <RemoveTrigger>true</RemoveTrigger>
       <Image>Encounters/st_03_Neutral_Zone_Accord.png</Image>

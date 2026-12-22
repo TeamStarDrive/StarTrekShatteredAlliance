@@ -9,9 +9,9 @@
       <UnlockTech>Armor Piercing</UnlockTech>
       <MoneyGranted>400</MoneyGranted>
       <FriendlyShipsToSpawn>
-        <string>Vorcha Class mk1</string>
-        <string>SuQ'Jagh mk1</string>
-        <string>SuQ'Jagh mk1</string>
+          <string>Kvek mk1</string>
+          <string>D4Predator mk3</string>
+          <string>D4Predator mk3</string>
       </FriendlyShipsToSpawn>
       <RemoveTrigger>true</RemoveTrigger>
       <Image>Encounters/4.png</Image>

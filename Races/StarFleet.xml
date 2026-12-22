@@ -15,7 +15,7 @@
   <DefaultSupplyShuttle>Terran-Supply</DefaultSupplyShuttle>
   <DefaultResearchStation>Basic Research Station</DefaultResearchStation>
   <DefaultMiningShip>fed-miningship-mk1</DefaultMiningShip>
-  <DefaultMiningStation>Basic Mining Station</DefaultMiningStation>
+  <DefaultMiningStation>fedaration basic mining station</DefaultMiningStation>
   <DefaultSalvageShip>StarFleet salvage ship</DefaultSalvageShip>
   <ThrustColor0R>95</ThrustColor0R>
   <ThrustColor0G>158</ThrustColor0G>

@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <UID>ChainArc_mk3</UID>
+  <Version>2</Version>
+  <OffPowerMod>0.35</OffPowerMod>
+  <Cost>120</Cost>
+  <TechLevel>4</TechLevel>
+
+  <XSize>3</XSize>
+  <YSize>4</YSize>
+  <ModuleType>MainGun</ModuleType>
+  <Name>ChainArc_mk3</Name>
+  <Restrictions>O</Restrictions>
+
+  <IconTexturePath>Modules/ChainArc_mk3</IconTexturePath>
+
+  <NameIndex>65334</NameIndex>
+  <DescriptionIndex>65335</DescriptionIndex>
+
+  <Mass>23</Mass>
+  <HealthMax>20120</HealthMax>
+  <PowerDraw>10</PowerDraw>
+
+  <WeaponType>ChainArc_mk3</WeaponType>
+  <FieldOfFire>45</FieldOfFire>
+
+  <Description>The heaviest arc projector. Five pulses, three arcs per pulse, and each arc reaches further and loses less strength per jump.</Description>
+
+</ShipModule>

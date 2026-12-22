@@ -34,5 +34,21 @@
       <WhichPlanet>23</WhichPlanet>
 	  <HasRings>Yes</HasRings>
     </Ring>
+    <Ring>
+      <Planet>Klinzhai Gamma</Planet>
+      <WhichPlanet>10</WhichPlanet>
+    </Ring>
+    <Ring>
+      <Planet>Klinzhai Delta</Planet>
+      <WhichPlanet>44</WhichPlanet>
+    </Ring>
+    <Ring>
+      <Planet>Klinzhai Epsilon</Planet>
+      <WhichPlanet>20</WhichPlanet>
+    </Ring>
+    <Ring>
+      <Planet>Klinzhai Zeta</Planet>
+      <WhichPlanet>26</WhichPlanet>
+    </Ring>
   </RingList>
 </SolarSystemData>

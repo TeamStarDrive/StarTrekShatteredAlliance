@@ -41,11 +41,18 @@
     </Ring>
     <Ring>
       <Planet>Cardassia Beta</Planet>
-      <SpecialDescription>Cardassia Beta is a tundra world, ready for colonization.</SpecialDescription>
-      <WhichPlanet>11</WhichPlanet>
+<WhichPlanet>6</WhichPlanet>
     </Ring>
     <Ring>
       <Asteroids>Yes</Asteroids>
+    </Ring>
+    <Ring>
+      <Planet>Cardassia Gamma</Planet>
+      <WhichPlanet>44</WhichPlanet>
+    </Ring>
+    <Ring>
+      <Planet>Cardassia Delta</Planet>
+      <WhichPlanet>20</WhichPlanet>
     </Ring>
   </RingList>
 </SolarSystemData>

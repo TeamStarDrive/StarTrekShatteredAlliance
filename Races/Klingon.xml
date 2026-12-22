@@ -15,7 +15,7 @@
   <DefaultSupplyShuttle>Terran-Supply</DefaultSupplyShuttle>
   <DefaultResearchStation>Basic Research Station</DefaultResearchStation>
   <DefaultMiningShip>basic mining ship mk1</DefaultMiningShip>
-  <DefaultMiningStation>Basic Mining Station</DefaultMiningStation>
+  <DefaultMiningStation>Klingon basic mining station</DefaultMiningStation>
   <DefaultSalvageShip>Klingon salvage ship</DefaultSalvageShip>
   <ThrustColor0R>95</ThrustColor0R>
   <ThrustColor0G>158</ThrustColor0G>
@@ -92,7 +92,6 @@
     <R>225</R>
     <G>0</G>
     <B>30</B>
-    <EnvTerran>1.2</EnvTerran>
 	<TraitSets> <!-- The first trait set is what the player sees. Other sets are extra sets randomized for the AI -->
 		<TraitSet>
 			<TraitOptions>
