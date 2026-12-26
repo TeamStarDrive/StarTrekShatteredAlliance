@@ -1,0 +1,38 @@
+﻿<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <DroneModule>false</DroneModule>
+  <FighterModule>false</FighterModule>
+  <CorvetteModule>false</CorvetteModule>
+  <FrigateModule>false</FrigateModule>
+  <DestroyerModule>false</DestroyerModule>
+  <CruiserModule>false</CruiserModule>
+  <BattleshipModule>false</BattleshipModule>
+  <CapitalModule>false</CapitalModule>
+  <FreighterModule>false</FreighterModule>
+  <PlatformModule>true</PlatformModule>
+  <StationModule>false</StationModule>
+
+  <Cost>200</Cost>
+  <TechLevel>4</TechLevel>
+  <XSize>5</XSize>
+  <YSize>5</YSize>
+  <ModuleType>Special</ModuleType>
+  <Name>Security Office</Name>
+  <Restrictions>I</Restrictions>
+  <UID>Stn_SecurityOffice</UID>
+  <Version>2</Version>
+
+  <IconTexturePath>Modules/Stn_SecurityOffice</IconTexturePath>
+  <Mass>650</Mass>
+  <HealthMax>3125</HealthMax>
+  <RepairDifficulty>2</RepairDifficulty>
+
+  <PowerDraw>500</PowerDraw>
+  <TroopCapacity>4</TroopCapacity>
+  <TroopsSupplied>4</TroopsSupplied>
+  <MechanicalBoardingDefense>25</MechanicalBoardingDefense>
+  <NameIndex>65420</NameIndex>
+  <DescriptionIndex>65421</DescriptionIndex>
+  <Description>The security chief's office, holding cells and a duty roster of armed officers. Adds a few troops to repel boarders and makes boarding the station a little harder. Fits on platforms only.</Description>
+</ShipModule>

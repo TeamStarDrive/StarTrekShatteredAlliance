@@ -1,0 +1,40 @@
+﻿<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <DroneModule>false</DroneModule>
+  <FighterModule>false</FighterModule>
+  <CorvetteModule>false</CorvetteModule>
+  <FrigateModule>false</FrigateModule>
+  <DestroyerModule>false</DestroyerModule>
+  <CruiserModule>false</CruiserModule>
+  <BattleshipModule>false</BattleshipModule>
+  <CapitalModule>false</CapitalModule>
+  <FreighterModule>false</FreighterModule>
+  <PlatformModule>true</PlatformModule>
+  <StationModule>false</StationModule>
+
+  <Cost>240</Cost>
+  <TechLevel>4</TechLevel>
+  <XSize>5</XSize>
+  <YSize>5</YSize>
+  <ModuleType>Transporter</ModuleType>
+  <Name>Transporter Room</Name>
+  <Restrictions>I</Restrictions>
+  <UID>Stn_TransporterRoom</UID>
+  <Version>2</Version>
+
+  <IconTexturePath>Modules/Stn_TransporterRoom</IconTexturePath>
+  <Mass>650</Mass>
+  <HealthMax>3125</HealthMax>
+  <RepairDifficulty>2</RepairDifficulty>
+
+  <PowerDraw>650</PowerDraw>
+  <TransporterTimerConstant>20.0</TransporterTimerConstant>
+  <TransporterRange>20000.0</TransporterRange>
+  <TransporterPower>2000.0</TransporterPower>
+  <TransporterOrdnance>40.0</TransporterOrdnance>
+  <TransporterTroopLanding>3</TransporterTroopLanding>
+  <NameIndex>65422</NameIndex>
+  <DescriptionIndex>65423</DescriptionIndex>
+  <Description>Transporter pads for beaming security teams to wherever they are needed. Lets the station land a few troops by transporter. Fits on platforms only.</Description>
+</ShipModule>

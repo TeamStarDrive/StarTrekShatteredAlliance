@@ -1,7 +1,7 @@
 Version=1
 HullName=Species8472/S8472_MediumPlatform
 VisibleName=Brood Platform
-Role=platform
+Role=station
 Style=Species8472
 Size=26,26
 MeshOffset=0,0

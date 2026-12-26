@@ -1,7 +1,7 @@
 ﻿Version=1
 Name=S8472 Brood Platform mk1
 Hull=Species8472/S8472_MediumPlatform
-Role=platform
+Role=station
 ModName=Star Trek
 Style=Species8472
 Size=26,26

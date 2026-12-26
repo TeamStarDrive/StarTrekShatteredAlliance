@@ -1,0 +1,39 @@
+﻿<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <DroneModule>false</DroneModule>
+  <FighterModule>false</FighterModule>
+  <CorvetteModule>false</CorvetteModule>
+  <FrigateModule>false</FrigateModule>
+  <DestroyerModule>false</DestroyerModule>
+  <CruiserModule>false</CruiserModule>
+  <BattleshipModule>false</BattleshipModule>
+  <CapitalModule>false</CapitalModule>
+  <FreighterModule>false</FreighterModule>
+  <PlatformModule>true</PlatformModule>
+  <StationModule>false</StationModule>
+
+  <Cost>700</Cost>
+  <TechLevel>4</TechLevel>
+  <XSize>6</XSize>
+  <YSize>6</YSize>
+  <ModuleType>Special</ModuleType>
+  <Name>Habitat Core</Name>
+  <Restrictions>I</Restrictions>
+  <UID>Stn_HabitatCore</UID>
+  <Version>2</Version>
+
+  <IconTexturePath>Modules/Stn_HabitatCore</IconTexturePath>
+  <Mass>1000</Mass>
+  <HealthMax>5500</HealthMax>
+  <RepairDifficulty>2</RepairDifficulty>
+
+  <PowerDraw>1400</PowerDraw>
+  <MaxPopIncrease>200</MaxPopIncrease>
+  <PlusFlatFoodAmount>0.2</PlusFlatFoodAmount>
+  <Income>3.5</Income>
+  <PlusFlatResearchAmount>0.2</PlusFlatResearchAmount>
+  <NameIndex>65374</NameIndex>
+  <DescriptionIndex>65375</DescriptionIndex>
+  <Description>A whole city district in orbit. Raises the most people the planet can hold and adds food, credits and research every turn. Fits on platforms only.</Description>
+</ShipModule>

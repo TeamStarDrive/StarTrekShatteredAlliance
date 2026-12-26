@@ -2,9 +2,9 @@ Version=1
 HullName=vulcan/Vul_OrbitalHabitat
 VisibleName=Vulcan Habitat Ring
 Description=A Vulcan orbital habitat: a lit ring joined by struts to a tall park dome. Calm and orderly, it houses a large population in orbit.
-Role=station
+Role=platform
 Style=vulcan
-Size=18,18
+Size=24,24
 MeshOffset=0,0
 IconPath=ShipIcons/Vul_OrbitalHabitat.png
 ModelPath=mod Model/vulcan/Vul_OrbitalHabitat
@@ -14,21 +14,27 @@ IsOrbitalDefense=false
 IsOrbitalHabitat=true
 #Thruster PosX,PosY,PosZ,Scale
 Slots
-___|___|___|___|___|___|___|IO |IO |IO |IO |___|___|___|___|___|___|___
-___|___|___|___|IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |___|___|___|___
-___|___|___|IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |___|___|___
-___|___|IO |IO |IO |IO |IO |I  |I  |I  |I  |IO |IO |IO |IO |IO |___|___
-___|IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO |___
-___|IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO |___
-___|IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO |___
-IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO 
-IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO 
-IO |IO |IO |I  |I  |I  |I  |I  |I  |IOC|I  |I  |I  |I  |I  |IO |IO |IO 
-IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO 
-___|IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO |___
-___|IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO |___
-___|IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO |___
-___|___|IO |IO |IO |IO |IO |I  |I  |I  |I  |IO |IO |IO |IO |IO |___|___
-___|___|___|IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |___|___|___
-___|___|___|___|IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |___|___|___|___
-___|___|___|___|___|___|___|IO |IO |IO |IO |___|___|___|___|___|___|___
+___|___|___|___|___|___|___|___|___|___|O  |O  |O  |O  |O  |___|___|___|___|___|___|___|___|___
+___|___|___|___|___|___|___|O  |O  |O  |O  |I  |I  |I  |O  |O  |O  |___|___|___|___|___|___|___
+___|___|___|___|___|O  |O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |O  |___|___|___|___|___
+___|___|___|___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___|___|___
+___|___|___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___|___
+___|___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___
+___|___|O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___
+___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |___
+___|O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |___
+___|O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  
+O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  
+O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  
+O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IOC|I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  
+O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  
+O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  
+___|O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |___
+___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |___
+___|___|O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___
+___|___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___
+___|___|___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___|___
+___|___|___|___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___|___|___
+___|___|___|___|___|O  |O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___|___|___|___
+___|___|___|___|___|___|___|O  |O  |O  |I  |I  |I  |I  |O  |O  |O  |O  |___|___|___|___|___|___
+___|___|___|___|___|___|___|___|___|O  |O  |O  |O  |O  |O  |___|___|___|___|___|___|___|___|___

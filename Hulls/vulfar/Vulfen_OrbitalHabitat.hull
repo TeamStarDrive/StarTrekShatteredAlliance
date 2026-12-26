@@ -1,0 +1,40 @@
+Version=1
+HullName=Vulfen/Vulfen_OrbitalHabitat
+VisibleName=Vulfar Habitat Ring
+Description=A Vulfar orbital habitat: a broad ring around an old station hull, whose whole length is roofed in glass over a long park. It houses a large population above a world.
+Role=platform
+Style=Vulfen
+Size=24,24
+MeshOffset=0,0
+IconPath=ShipIcons/Vulfen_OrbitalHabitat.png
+ModelPath=mod Model/vulfar/Vulfen_OrbitalHabitat
+Animated=false
+IsShipyard=false
+IsOrbitalDefense=false
+IsOrbitalHabitat=true
+#Thruster PosX,PosY,PosZ,Scale
+Slots
+___|___|___|___|___|___|___|___|___|___|O  |O  |O  |O  |O  |___|___|___|___|___|___|___|___|___
+___|___|___|___|___|___|___|O  |O  |O  |O  |I  |I  |I  |O  |O  |O  |___|___|___|___|___|___|___
+___|___|___|___|___|O  |O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |O  |___|___|___|___|___
+___|___|___|___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___|___|___
+___|___|___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___|___
+___|___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___
+___|___|O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |___|___
+___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___
+___|O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |___
+O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  
+O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  
+O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  
+O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IOC|I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  
+O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  
+O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  
+___|O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |___
+___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |___
+___|___|O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___
+___|___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___
+___|___|___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___|___
+___|___|___|___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___|___|___
+___|___|___|___|___|O  |O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___|___|___|___
+___|___|___|___|___|___|___|O  |O  |O  |I  |I  |I  |I  |O  |O  |O  |O  |___|___|___|___|___|___
+___|___|___|___|___|___|___|___|___|O  |O  |O  |O  |O  |O  |___|___|___|___|___|___|___|___|___

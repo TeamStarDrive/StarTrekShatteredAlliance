@@ -2,9 +2,9 @@ Version=1
 HullName=Klingon/Kling_OrbitalHabitat
 VisibleName=Klingon Habitat Ring
 Description=A Klingon orbital habitat, a heavy armoured ring around a central park dome. Built to house a large population in orbit and, like everything Klingon, to be hard to break.
-Role=station
+Role=platform
 Style=Klingon
-Size=16,16
+Size=24,24
 MeshOffset=0,0
 IconPath=ShipIcons/Kling_OrbitalHabitat.png
 ModelPath=mod Model/Klingon/Kling_OrbitalHabitat
@@ -14,19 +14,27 @@ IsOrbitalDefense=false
 IsOrbitalHabitat=true
 #Thruster PosX,PosY,PosZ,Scale
 Slots
-___|___|___|___|___|IO |IO |IO |IO |IO |IO |___|___|___|___|___
-___|___|___|IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |___|___|___
-___|___|IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |___|___
-___|IO |IO |IO |IO |I  |I  |I  |I  |I  |I  |IO |IO |IO |IO |___
-___|IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO |___
-IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO 
-IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO 
-IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO 
-IO |IO |IO |I  |I  |I  |I  |I  |IOC|I  |I  |I  |I  |IO |IO |IO 
-IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO 
-IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO 
-___|IO |IO |IO |I  |I  |I  |I  |I  |I  |I  |I  |IO |IO |IO |___
-___|IO |IO |IO |IO |I  |I  |I  |I  |I  |I  |IO |IO |IO |IO |___
-___|___|IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |___|___
-___|___|___|IO |IO |IO |IO |IO |IO |IO |IO |IO |IO |___|___|___
-___|___|___|___|___|IO |IO |IO |IO |IO |IO |___|___|___|___|___
+___|___|___|___|___|___|___|___|___|___|O  |O  |O  |O  |O  |___|___|___|___|___|___|___|___|___
+___|___|___|___|___|___|___|O  |O  |O  |O  |I  |I  |I  |O  |O  |O  |___|___|___|___|___|___|___
+___|___|___|___|___|O  |O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |O  |___|___|___|___|___
+___|___|___|___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___|___|___
+___|___|___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___|___
+___|___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___
+___|___|O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___
+___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |___
+___|O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |___
+___|O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  
+O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  
+O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  
+O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IOC|I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  
+O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  
+O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  
+___|O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |___
+___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |___
+___|___|O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___
+___|___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___
+___|___|___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___|___
+___|___|___|___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___|___|___
+___|___|___|___|___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___|___|___|___
+___|___|___|___|___|___|O  |O  |O  |O  |I  |I  |I  |I  |O  |O  |O  |O  |___|___|___|___|___|___
+___|___|___|___|___|___|___|___|___|O  |O  |O  |O  |O  |O  |___|___|___|___|___|___|___|___|___

@@ -1,0 +1,36 @@
+﻿<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <DroneModule>false</DroneModule>
+  <FighterModule>false</FighterModule>
+  <CorvetteModule>false</CorvetteModule>
+  <FrigateModule>false</FrigateModule>
+  <DestroyerModule>false</DestroyerModule>
+  <CruiserModule>false</CruiserModule>
+  <BattleshipModule>false</BattleshipModule>
+  <CapitalModule>false</CapitalModule>
+  <FreighterModule>false</FreighterModule>
+  <PlatformModule>true</PlatformModule>
+  <StationModule>false</StationModule>
+
+  <Cost>200</Cost>
+  <TechLevel>4</TechLevel>
+  <XSize>5</XSize>
+  <YSize>5</YSize>
+  <ModuleType>Special</ModuleType>
+  <Name>Residential Deck</Name>
+  <Restrictions>I</Restrictions>
+  <UID>Stn_ResidentialDeck</UID>
+  <Version>2</Version>
+
+  <IconTexturePath>Modules/Stn_ResidentialDeck</IconTexturePath>
+  <Mass>650</Mass>
+  <HealthMax>3125</HealthMax>
+  <RepairDifficulty>2</RepairDifficulty>
+
+  <PowerDraw>700</PowerDraw>
+  <MaxPopIncrease>125</MaxPopIncrease>
+  <NameIndex>65382</NameIndex>
+  <DescriptionIndex>65383</DescriptionIndex>
+  <Description>A whole residential deck of family apartments, like those on the Deep Space Nine habitat ring. Raises the most people the planet can hold. Fits on platforms only.</Description>
+</ShipModule>

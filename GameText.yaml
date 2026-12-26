@@ -21037,3 +21037,216 @@ BB_Module_ChainArc_mk3_Name:
 BB_Module_ChainArc_mk3_Desc:
  Id: 65335
  ENG: "The heaviest arc projector. Five pulses, three arcs per pulse, and each arc reaches further and loses less strength per jump."
+BB_Tech_HabitatExpansion_Name:
+ Id: 65350
+ ENG: "Habitat Expansion"
+BB_Tech_HabitatExpansion_Desc:
+ Id: 65351
+ ENG: "Larger habitat quarters let an orbital habitat house far more people for the planet below."
+BB_Tech_ReplicatorSystems_Name:
+ Id: 65352
+ ENG: "Replicator Systems"
+BB_Tech_ReplicatorSystems_Desc:
+ Id: 65353
+ ENG: "Food replicators on a habitat station feed the colony below without a single farm."
+BB_Tech_RecreationFacilities_Name:
+ Id: 65354
+ ENG: "Recreation Facilities"
+BB_Tech_RecreationFacilities_Desc:
+ Id: 65355
+ ENG: "Holodecks and leisure parks on a habitat keep the colony happy and its credits flowing."
+BB_Tech_HabitatLaboratories_Name:
+ Id: 65356
+ ENG: "Habitat Laboratories"
+BB_Tech_HabitatLaboratories_Desc:
+ Id: 65357
+ ENG: "Research annexes on a habitat give the colony below a steady stream of science."
+BB_Tech_HabitatArcologies_Name:
+ Id: 65360
+ ENG: "Habitat Arcologies"
+BB_Tech_HabitatArcologies_Desc:
+ Id: 65361
+ ENG: "Self-contained city blocks with their own farms. Unlocks the Habitat Arcology module, which houses people and grows food."
+BB_Tech_HabitatEntertainment_Name:
+ Id: 65362
+ ENG: "Entertainment Decks"
+BB_Tech_HabitatEntertainment_Desc:
+ Id: 65363
+ ENG: "Pleasure decks built into the housing. Unlocks the Entertainment Deck module, which houses people and earns credits."
+BB_Tech_HabitatResearchCenters_Name:
+ Id: 65364
+ ENG: "Research Habitats"
+BB_Tech_HabitatResearchCenters_Desc:
+ Id: 65365
+ ENG: "Laboratories woven through the housing. Unlocks the Research Habitat module, which houses people and produces science."
+BB_Tech_HabitatMegastructure_Name:
+ Id: 65366
+ ENG: "Habitat Megastructure"
+BB_Tech_HabitatMegastructure_Desc:
+ Id: 65367
+ ENG: "A whole city district in orbit. Unlocks the Habitat Core, a huge module that houses people and produces food, credits and research."
+BB_Module_Arcology_Name:
+ Id: 65368
+ ENG: "Habitat Arcology (Large)"
+BB_Module_Arcology_Desc:
+ Id: 65369
+ ENG: "Housing blocks with their own farms. Raises the most people the planet can hold and adds food every turn. Fits on stations only."
+BB_Module_EntertainmentDeck_Name:
+ Id: 65370
+ ENG: "Entertainment Deck (Large)"
+BB_Module_EntertainmentDeck_Desc:
+ Id: 65371
+ ENG: "Housing above a pleasure deck that residents pay to enjoy. Raises the most people the planet can hold and adds credits every turn. Fits on stations only."
+BB_Module_ResearchHabitat_Name:
+ Id: 65372
+ ENG: "Research Habitat (Large)"
+BB_Module_ResearchHabitat_Desc:
+ Id: 65373
+ ENG: "Housing built around working laboratories. Raises the most people the planet can hold and adds research every turn. Fits on stations only."
+BB_Module_HabitatCore_Name:
+ Id: 65374
+ ENG: "Habitat Core (Huge)"
+BB_Module_HabitatCore_Desc:
+ Id: 65375
+ ENG: "A whole city district in orbit. Raises the most people the planet can hold and adds food, credits and research every turn. Fits on stations only."
+BB_Tech_OrbitalHabitats_Desc2:
+ Id: 65376
+ ENG: "Habitats built in orbit. Unlocks the orbital habitat hulls and the Habitat Quarters module, so a station can house people for the planet below."
+BB_Module_CrewQuarters_Name:
+ Id: 65380
+ ENG: "Crew Quarters"
+BB_Module_CrewQuarters_Desc:
+ Id: 65381
+ ENG: "Crew quarters of the kind found on any starship, stacked into a habitat. Raises the most people the planet can hold. Fits on platforms only."
+BB_Module_ResidentialDeck_Name:
+ Id: 65382
+ ENG: "Residential Deck"
+BB_Module_ResidentialDeck_Desc:
+ Id: 65383
+ ENG: "A whole residential deck of family apartments, like those on the Deep Space Nine habitat ring. Raises the most people the planet can hold. Fits on platforms only."
+BB_Module_Sickbay_Name:
+ Id: 65384
+ ENG: "Sickbay"
+BB_Module_Sickbay_Desc:
+ Id: 65385
+ ENG: "A sickbay with biobeds and a surgical ward, where the station doctors look after everyone aboard. Raises the most people the planet can hold. Fits on platforms only."
+BB_Module_Promenade_Name:
+ Id: 65386
+ ENG: "Promenade"
+BB_Module_Promenade_Desc:
+ Id: 65387
+ ENG: "A Deep Space Nine style promenade of shops, cafes and meeting places, with homes above. Raises the most people the planet can hold and adds credits every turn. Fits on platforms only."
+BB_Module_HydroponicsBay_Name:
+ Id: 65388
+ ENG: "Hydroponics Bay"
+BB_Module_HydroponicsBay_Desc:
+ Id: 65389
+ ENG: "Racks of crops under grow lamps, the way starships grow fresh food. Adds food every turn. Fits on platforms only."
+BB_Module_Replimat_Name:
+ Id: 65390
+ ENG: "Replimat"
+BB_Module_Replimat_Desc:
+ Id: 65391
+ ENG: "A replimat, where replicators serve a meal to anyone who walks in. Adds food every turn. Fits on platforms only."
+BB_Module_Arboretum_Name:
+ Id: 65392
+ ENG: "Arboretum"
+BB_Module_Arboretum_Desc:
+ Id: 65393
+ ENG: "A garden dome of trees, streams and orchards, like the arboretums on Federation starbases. Raises the most people the planet can hold and adds food every turn. Fits on platforms only."
+BB_Module_TenForward_Name:
+ Id: 65394
+ ENG: "Ten Forward"
+BB_Module_TenForward_Desc:
+ Id: 65395
+ ENG: "A lounge with a long bar and a wall of windows on the stars, where crews relax and spend their pay. Adds credits every turn. Fits on platforms only."
+BB_Module_DaboCasino_Name:
+ Id: 65396
+ ENG: "Dabo Casino"
+BB_Module_DaboCasino_Desc:
+ Id: 65397
+ ENG: "A dabo hall of wheels and gaming tables where the house always wins. Adds credits every turn. Fits on platforms only."
+BB_Module_EmbassyRow_Name:
+ Id: 65398
+ ENG: "Embassy Row"
+BB_Module_EmbassyRow_Desc:
+ Id: 65399
+ ENG: "Embassies and trade missions side by side, where diplomats do business. Adds credits from trade and diplomacy. Fits on platforms only."
+BB_Module_AstrometricsLab_Name:
+ Id: 65400
+ ENG: "Astrometrics Lab"
+BB_Module_AstrometricsLab_Desc:
+ Id: 65401
+ ENG: "A lab that maps stars, nebulae and anomalies in fine detail. Adds research every turn. Fits on platforms only."
+BB_Module_XenobiologyLab_Name:
+ Id: 65402
+ ENG: "Xenobiology Lab"
+BB_Module_XenobiologyLab_Desc:
+ Id: 65403
+ ENG: "A sealed lab for studying alien life, whose cultured samples also feed the station. Adds research every turn. Fits on platforms only."
+BB_Module_StellarCartography_Name:
+ Id: 65404
+ ENG: "Stellar Cartography"
+BB_Module_StellarCartography_Desc:
+ Id: 65405
+ ENG: "A spherical chamber with a star map on every wall, charting whole sectors. Adds research every turn. Fits on platforms only."
+BB_Tech_HabitatSecurity_Name:
+ Id: 65410
+ ENG: "Station Security"
+BB_Tech_HabitatSecurity_Desc:
+ Id: 65411
+ ENG: "Security offices and transporter rooms. Unlocks the Security Office, Armory, Damage Control and Transporter Room modules."
+BB_Tech_OrbitalCustoms_Name:
+ Id: 65412
+ ENG: "Orbital Customs"
+BB_Tech_OrbitalCustoms_Desc:
+ Id: 65413
+ ENG: "A customs service for every ship that visits. Unlocks the Customs Office and Cargo Inspection Bay modules."
+BB_Module_SecurityOffice_Name:
+ Id: 65420
+ ENG: "Security Office"
+BB_Module_SecurityOffice_Desc:
+ Id: 65421
+ ENG: "The security chief's office, holding cells and a duty roster of armed officers. Adds a few troops to repel boarders and makes boarding the station a little harder. Fits on platforms only."
+BB_Module_TransporterRoom_Name:
+ Id: 65422
+ ENG: "Transporter Room"
+BB_Module_TransporterRoom_Desc:
+ Id: 65423
+ ENG: "Transporter pads for beaming security teams to wherever they are needed. Lets the station land a few troops by transporter. Fits on platforms only."
+BB_Module_Armory_Name:
+ Id: 65424
+ ENG: "Armory"
+BB_Module_Armory_Desc:
+ Id: 65425
+ ENG: "Racks of phasers, rifles and spare power cells behind a locked door, for the security officers to draw in an emergency. Adds a couple of troops and makes boarding the station harder. Fits on platforms only."
+BB_Module_CustomsOffice_Name:
+ Id: 65426
+ ENG: "Customs Office"
+BB_Module_CustomsOffice_Desc:
+ Id: 65427
+ ENG: "Every ship in orbit is stopped, scanned and stamped here before it may trade with the world below. Adds credits every turn from duties and fees. Fits on platforms only."
+BB_Module_CargoInspectionBay_Name:
+ Id: 65428
+ ENG: "Cargo Inspection Bay"
+BB_Module_CargoInspectionBay_Desc:
+ Id: 65429
+ ENG: "A scanning bay where cargo is opened, checked and taxed, and the odd crate of food is confiscated. Adds credits every turn. Fits on platforms only."
+BB_Module_DamageControl_Name:
+ Id: 65430
+ ENG: "Damage Control"
+BB_Module_DamageControl_Desc:
+ Id: 65431
+ ENG: "Damage control teams on standby with spare parts and bulkhead seals. Makes the station repair itself faster. Fits on platforms only."
+BB_Module_Holodeck_Name:
+ Id: 65432
+ ENG: "Holodeck Complex"
+BB_Module_Holodeck_Desc:
+ Id: 65433
+ ENG: "A holodeck where programs turn a bare room into a beach, a ballpark or a bar on old Earth, and crews pay to step inside. Adds credits every turn. Fits on platforms only."
+BB_Module_Holodeck_Small_Name:
+ Id: 65434
+ ENG: "Holodeck"
+BB_Module_Holodeck_Large_Name:
+ Id: 65435
+ ENG: "Holodeck Suite"

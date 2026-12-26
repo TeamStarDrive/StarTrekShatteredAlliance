@@ -1,0 +1,36 @@
+﻿<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <DroneModule>false</DroneModule>
+  <FighterModule>false</FighterModule>
+  <CorvetteModule>false</CorvetteModule>
+  <FrigateModule>false</FrigateModule>
+  <DestroyerModule>false</DestroyerModule>
+  <CruiserModule>false</CruiserModule>
+  <BattleshipModule>false</BattleshipModule>
+  <CapitalModule>false</CapitalModule>
+  <FreighterModule>false</FreighterModule>
+  <PlatformModule>true</PlatformModule>
+  <StationModule>false</StationModule>
+
+  <Cost>100</Cost>
+  <TechLevel>4</TechLevel>
+  <XSize>2</XSize>
+  <YSize>4</YSize>
+  <ModuleType>Special</ModuleType>
+  <Name>Research Annex (Small)</Name>
+  <Restrictions>I</Restrictions>
+  <UID>Stn_ResearchAnnex_Small</UID>
+  <Version>2</Version>
+
+  <IconTexturePath>Modules/Stn_ResearchAnnex_Small</IconTexturePath>
+  <Mass>200</Mass>
+  <HealthMax>1000</HealthMax>
+  <RepairDifficulty>2</RepairDifficulty>
+
+  <PowerDraw>200</PowerDraw>
+  <PlusFlatResearchAmount>0.025</PlusFlatResearchAmount>
+  <NameIndex>65316</NameIndex>
+  <DescriptionIndex>65317</DescriptionIndex>
+  <Description>Laboratories that work for the world below. Adds research every turn. Fits on stations only.</Description>
+</ShipModule>
