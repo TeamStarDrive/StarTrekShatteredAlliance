@@ -8,55 +8,14 @@
   <DescriptionIndex>65355</DescriptionIndex>
   <LeadsTo>
     <LeadsToTech>
-      <UID>HabitatEntertainment</UID>
+      <UID>HoloProgramming</UID>
+    </LeadsToTech>
+    <LeadsToTech>
+      <UID>HabitatParks</UID>
     </LeadsToTech>
   </LeadsTo>
   <ModulesUnlocked>
     <UnlockedMod>
-      <ModuleUID>Stn_Holodeck_Large</ModuleUID>
-      <Type>fed</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Stn_Holodeck_Large</ModuleUID>
-      <Type>Klingon</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Stn_Holodeck_Large</ModuleUID>
-      <Type>Romulan</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Stn_Holodeck_Large</ModuleUID>
-      <Type>Cardassia</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Stn_Holodeck_Large</ModuleUID>
-      <Type>dominion</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Stn_Holodeck_Large</ModuleUID>
-      <Type>vulcan</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Stn_Holodeck_Large</ModuleUID>
-      <Type>FreeBorg</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Stn_Holodeck_Large</ModuleUID>
-      <Type>Species8472</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Stn_Holodeck_Large</ModuleUID>
-      <Type>Terran</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Stn_Holodeck_Large</ModuleUID>
-      <Type>Vulfen</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Stn_Holodeck_Large</ModuleUID>
-      <Type>Cordrazine</Type>
-    </UnlockedMod>
-    <UnlockedMod>
       <ModuleUID>Stn_LeisurePark_Small</ModuleUID>
       <Type>fed</Type>
     </UnlockedMod>
@@ -101,47 +60,47 @@
       <Type>Cordrazine</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_LeisurePark_Large</ModuleUID>
+      <ModuleUID>Stn_HabitatPark</ModuleUID>
       <Type>fed</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_LeisurePark_Large</ModuleUID>
+      <ModuleUID>Stn_HabitatPark</ModuleUID>
       <Type>Klingon</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_LeisurePark_Large</ModuleUID>
+      <ModuleUID>Stn_HabitatPark</ModuleUID>
       <Type>Romulan</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_LeisurePark_Large</ModuleUID>
+      <ModuleUID>Stn_HabitatPark</ModuleUID>
       <Type>Cardassia</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_LeisurePark_Large</ModuleUID>
+      <ModuleUID>Stn_HabitatPark</ModuleUID>
       <Type>dominion</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_LeisurePark_Large</ModuleUID>
+      <ModuleUID>Stn_HabitatPark</ModuleUID>
       <Type>vulcan</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_LeisurePark_Large</ModuleUID>
+      <ModuleUID>Stn_HabitatPark</ModuleUID>
       <Type>FreeBorg</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_LeisurePark_Large</ModuleUID>
+      <ModuleUID>Stn_HabitatPark</ModuleUID>
       <Type>Species8472</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_LeisurePark_Large</ModuleUID>
+      <ModuleUID>Stn_HabitatPark</ModuleUID>
       <Type>Terran</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_LeisurePark_Large</ModuleUID>
+      <ModuleUID>Stn_HabitatPark</ModuleUID>
       <Type>Vulfen</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_LeisurePark_Large</ModuleUID>
+      <ModuleUID>Stn_HabitatPark</ModuleUID>
       <Type>Cordrazine</Type>
     </UnlockedMod>
   </ModulesUnlocked>

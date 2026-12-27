@@ -7,7 +7,7 @@
   <UID>Fed_station_phasor_beem_mk2</UID>
   <IsBeam>true</IsBeam>
   <FireDelay>2</FireDelay>
-  <Range>17300</Range>
+  <Range>14705</Range>
   <PowerRequiredToFire>500</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
   <BeamDuration>5</BeamDuration>

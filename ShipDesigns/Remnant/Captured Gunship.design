@@ -14,7 +14,7 @@ IsShipyard=false
 IsOrbitalDefense=false
 IsCarrierOnly=false
 # Maps module UIDs to Index, first UID has index 0
-ModuleUIDs=Rem_SteelArmorSmall;Rem_Sensor1x2;Rem_DarkMatterCannon_1x2;Rem_AncientShield2kw;Rem_RemnantSmallReactor;Rem_AncientReactorMed;Rem_Cockpit;Rem_RemnantEngine2
+ModuleUIDs=Rem_SteelArmorSmall;Rem_Sensor1x2;Rem_DarkMatterCannon_1x2;Rem_AncientShield2kw;Rem_RemnantSmallReactor;Rem_AncientReactorMed;Rem_Cockpit;Rem_RemnantEngine2;Rem_ArcGuard_1x2
 Modules=27
 # gridX,gridY;moduleUIDIndex;sizeX,sizeY;turretAngle;moduleRot;hangarShipUID
 3,0;0
@@ -26,9 +26,9 @@ Modules=27
 6,1;0
 0,2;0
 1,2;2;1,2
-2,2;2;1,2
+2,2;8;1,2
 3,2;3;2,2
-5,2;2;1,2
+5,2;8;1,2
 6,2;2;1,2
 7,2;0
 0,3;0

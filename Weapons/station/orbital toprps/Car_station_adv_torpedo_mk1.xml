@@ -22,7 +22,7 @@
   
   <UID>Car_station_adv_torpedo_mk1</UID>
   <FireDelay>12</FireDelay>
-  <Range>22500</Range>
+  <Range>19125</Range>
   <PowerRequiredToFire>24000</PowerRequiredToFire>
   <OrdinanceRequiredToFire>200</OrdinanceRequiredToFire>
   <HitPoints>525</HitPoints>  
@@ -36,7 +36,7 @@
   <DamageAmount>1653372</DamageAmount>
   <Scale>3</Scale>
   <MuzzleFlash>Yes</MuzzleFlash>
-  <ProjectileSpeed>2100</ProjectileSpeed>
+  <ProjectileSpeed>1517</ProjectileSpeed>
   <ProjectileRadius>10</ProjectileRadius>
   <ExplosionRadius>100</ExplosionRadius> <!-- This projectile explodes -->
   <Animated>1</Animated>

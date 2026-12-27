@@ -19,22 +19,35 @@
 
   <UID>Rem_Aegis</UID>
   <IsBeam>true</IsBeam>
-  <FireDelay>13.6</FireDelay>
+  <FireDelay>14</FireDelay>
   <Range>14000</Range>
   <PowerRequiredToFire>0</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <BeamDuration>3</BeamDuration>
+  <BeamDuration>12.15</BeamDuration>
   <!-- name of XACT audio cue to play on firing this weapon -->
 
   <FireCueName>sd_weapon_flame_start_01</FireCueName>
   <ToggleSoundName>sd_weapon_phasor_01</ToggleSoundName>
-  <BeamTexture>Rem_lightning_beam_redgreen</BeamTexture>
+  <BeamTexture>Rem_lightning_beam_full_purple</BeamTexture>
   
   <!-- Projectile Information -->
-  <DamageAmount>361.35</DamageAmount>
-  <BeamThickness>140</BeamThickness>
+  <DamageAmount>2800</DamageAmount>
+  <BeamThickness>260</BeamThickness>
+
+  <ShieldPenChance>50</ShieldPenChance>
+  <WeaponRotation>0.4</WeaponRotation>
+  <!-- Chain lightning: splits into 3 arms per pulse and jumps between ships -->
+  <ChainLightning>true</ChainLightning>
+  <ChainGrowTime>3</ChainGrowTime>
+  <ChainPulses>12</ChainPulses>
+  <ChainPulseInterval>0.7</ChainPulseInterval>
+  <ChainsPerPulse>3</ChainsPerPulse>
+  <ChainJumps>5</ChainJumps>
+  <ChainFalloff>10</ChainFalloff>
+  <ChainJumpRange>3000</ChainJumpRange>
+  <ChainColor>190,90,255</ChainColor>
   <BeamPowerCostPerSecond>7500</BeamPowerCostPerSecond>
-  <EffectVsArmor>1.35</EffectVsArmor>
+  <EffectVsArmor>1.5</EffectVsArmor>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
   <WeaponType>Remnant Weapons</WeaponType>

@@ -20,7 +20,7 @@
   <Tag_Cannon>true</Tag_Cannon>
   
   <UID>Car_orbital_cannons_mk3</UID>
-  <Range>8100</Range>
+  <Range>6885</Range>
   <PowerRequiredToFire>1920</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
   <SalvoCount>2</SalvoCount>

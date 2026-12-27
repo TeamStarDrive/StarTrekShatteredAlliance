@@ -9,7 +9,7 @@
   <Range>8000</Range>
   <PowerRequiredToFire>70</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <BeamDuration>1.0</BeamDuration>
+  <BeamDuration>1.95</BeamDuration>
   <ExcludesFighters>false</ExcludesFighters>
   <ExcludesCorvettes>false</ExcludesCorvettes>
   <ToggleSoundName>sd_weapon_beam_fusion_med</ToggleSoundName>

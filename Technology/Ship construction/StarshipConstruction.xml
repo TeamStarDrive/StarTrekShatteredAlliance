@@ -13,13 +13,13 @@
       <UID>Corvettes</UID>
     </LeadsToTech>
     <LeadsToTech>
-      <UID>Spaceport</UID>
-    </LeadsToTech>
-    <LeadsToTech>
       <UID>WarpTheory</UID>
     </LeadsToTech>
     <LeadsToTech>
       <UID>Fleet Supply</UID>
+    </LeadsToTech>
+    <LeadsToTech>
+      <UID>MediumFreighters</UID>
     </LeadsToTech>
   </LeadsTo>
   <ModulesUnlocked>

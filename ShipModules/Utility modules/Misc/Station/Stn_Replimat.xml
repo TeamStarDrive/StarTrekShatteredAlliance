@@ -29,8 +29,8 @@
   <RepairDifficulty>2</RepairDifficulty>
 
   <PowerDraw>700</PowerDraw>
-  <PlusFlatFoodAmount>0.09</PlusFlatFoodAmount>
+  <PlusFlatFoodAmount>0.1</PlusFlatFoodAmount>
   <NameIndex>65390</NameIndex>
-  <DescriptionIndex>65391</DescriptionIndex>
-  <Description>A replimat, where replicators serve a meal to anyone who walks in. Adds food every turn. Fits on platforms only.</Description>
+  <DescriptionIndex>65126</DescriptionIndex>
+  <Description>A replimat, where replicators serve a meal to anyone who walks in. Gives +0.1 food per turn. Fits on platforms only.</Description>
 </ShipModule>

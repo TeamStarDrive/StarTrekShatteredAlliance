@@ -7,7 +7,7 @@
   <UID>Rom_station_phasor_beem_mk3</UID>
   <IsBeam>true</IsBeam>
   <FireDelay>2</FireDelay>
-  <Range>18300</Range>
+  <Range>15555</Range>
   <PowerRequiredToFire>1000</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
   <BeamDuration>5</BeamDuration>

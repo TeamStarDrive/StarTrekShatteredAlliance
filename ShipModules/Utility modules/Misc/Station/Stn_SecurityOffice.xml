@@ -33,6 +33,6 @@
   <TroopsSupplied>4</TroopsSupplied>
   <MechanicalBoardingDefense>25</MechanicalBoardingDefense>
   <NameIndex>65420</NameIndex>
-  <DescriptionIndex>65421</DescriptionIndex>
-  <Description>The security chief's office, holding cells and a duty roster of armed officers. Adds a few troops to repel boarders and makes boarding the station a little harder. Fits on platforms only.</Description>
+  <DescriptionIndex>65130</DescriptionIndex>
+  <Description>The security chief's office, holding cells and armed officers. Gives +4 troops and +25 boarding defence. Fits on platforms only.</Description>
 </ShipModule>

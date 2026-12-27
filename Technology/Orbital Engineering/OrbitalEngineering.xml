@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema">
+  <Version>2</Version>
+  <UID>OrbitalEngineering</UID>
+  <TechnologyType>General</TechnologyType>
+  <Cost>50</Cost>
+  <RootNode>12</RootNode>
+  <NameIndex>65468</NameIndex>
+  <DescriptionIndex>65469</DescriptionIndex>
+  <IconPath>icons_techroot_orbital</IconPath>
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>Spaceport</UID>
+    </LeadsToTech>
+  </LeadsTo>
+  <ModulesUnlocked />
+  <BuildingsUnlocked />
+  <BonusUnlocked />
+  <TroopsUnlocked />
+  <HullsUnlocked />
+</Technology>

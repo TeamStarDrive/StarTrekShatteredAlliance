@@ -3,7 +3,7 @@
   <Tag_Energy>true</Tag_Energy>
   <Tag_Cannon>true</Tag_Cannon>
   <UID>IG_UVPulseLaser_Ground</UID>
-  <Range>64000</Range>
+  <Range>48000</Range>
   <PowerRequiredToFire>0</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
   <SalvoCount>5</SalvoCount>
@@ -16,7 +16,7 @@
   <Frames>4</Frames>
   <AnimationPath>ig_blaster_magenta/ig_blaster_magenta_cc_</AnimationPath>
   <LoopAnimation>1</LoopAnimation>
-  <DamageAmount>3075</DamageAmount>
+  <DamageAmount>6150</DamageAmount>
   <ProjectileSpeed>6500</ProjectileSpeed>
   <Light>Red</Light>
   <Scale>6.0</Scale>
@@ -26,5 +26,5 @@
   <ModelPath>projTear</ModelPath>
   <WeaponEffectType>DisruptorCannon</WeaponEffectType>
   <WeaponType>IG Weapons</WeaponType>
-  <FireDelay>1.2</FireDelay>
+  <FireDelay>2.4</FireDelay>
 </Weapon>

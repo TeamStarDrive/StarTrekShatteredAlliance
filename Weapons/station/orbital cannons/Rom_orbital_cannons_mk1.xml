@@ -20,7 +20,7 @@
   <Tag_Cannon>true</Tag_Cannon>
   
   <UID>Rom_orbital_cannons_mk1</UID>
-  <Range>8000</Range>
+  <Range>6800</Range>
   <PowerRequiredToFire>3000</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
   <SalvoCount>1</SalvoCount>

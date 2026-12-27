@@ -32,6 +32,6 @@
   <PlusFlatFoodAmount>0.15</PlusFlatFoodAmount>
   <MaxPopIncrease>225</MaxPopIncrease>
   <NameIndex>65392</NameIndex>
-  <DescriptionIndex>65393</DescriptionIndex>
-  <Description>A garden dome of trees, streams and orchards, like the arboretums on Federation starbases. Raises the most people the planet can hold and adds food every turn. Fits on platforms only.</Description>
+  <DescriptionIndex>65105</DescriptionIndex>
+  <Description>A garden dome of trees, streams and orchards. Gives +225 million max population and +0.15 food per turn. Fits on platforms only.</Description>
 </ShipModule>

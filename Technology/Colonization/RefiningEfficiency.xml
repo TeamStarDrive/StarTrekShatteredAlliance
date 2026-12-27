@@ -9,7 +9,11 @@
   <MaxLevel>5</MaxLevel>
   <NameIndex>4927</NameIndex>
   <DescriptionIndex>4928</DescriptionIndex>
-  <LeadsTo />
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>AdvancedProcessing</UID>
+    </LeadsToTech>
+  </LeadsTo>
   <ModulesUnlocked />
   <BuildingsUnlocked />
   <BonusUnlocked>

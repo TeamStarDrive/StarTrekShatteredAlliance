@@ -21250,3 +21250,1005 @@ BB_Module_Holodeck_Small_Name:
 BB_Module_Holodeck_Large_Name:
  Id: 65435
  ENG: "Holodeck Suite"
+BB_Tech_HabitatResidences_Name:
+ Id: 65440
+ ENG: "Habitat Residences"
+BB_Tech_HabitatResidences_Desc:
+ Id: 65441
+ ENG: "Planning for larger residential decks and medical bays on orbital habitats."
+BB_Tech_AdvancedReplicators_Name:
+ Id: 65442
+ ENG: "Advanced Replicators"
+BB_Tech_AdvancedReplicators_Desc:
+ Id: 65443
+ ENG: "Bigger food replicators and public dining halls for orbital habitats."
+BB_Tech_HoloProgramming_Name:
+ Id: 65444
+ ENG: "Holo-Programming"
+BB_Tech_HoloProgramming_Desc:
+ Id: 65445
+ ENG: "Holographic programs and parks that fill larger recreation spaces on orbital habitats."
+BB_Tech_HabitatSciences_Name:
+ Id: 65446
+ ENG: "Habitat Sciences"
+BB_Tech_HabitatSciences_Desc:
+ Id: 65447
+ ENG: "Specialised science labs for orbital habitats, from sensor arrays to alien biology."
+BB_Tech_EmergencySystems_Name:
+ Id: 65448
+ ENG: "Emergency Systems"
+BB_Tech_EmergencySystems_Desc:
+ Id: 65449
+ ENG: "Damage control crews and emergency transport for orbital habitats."
+BB_Tech_HabitatCommerce_Name:
+ Id: 65450
+ ENG: "Habitat Commerce"
+BB_Tech_HabitatCommerce_Desc:
+ Id: 65451
+ ENG: "Casinos, embassies and trade halls that turn a habitat into a hub of commerce."
+BB_Tech_HabitatEngineering_Name:
+ Id: 65452
+ ENG: "Habitat Engineering"
+BB_Tech_HabitatEngineering_Desc:
+ Id: 65453
+ ENG: "Everything about building and running habitats in orbit. Research this to open the habitat techs."
+BB_Tech_ResearchStations_Name:
+ Id: 65454
+ ENG: "Research Stations"
+BB_Tech_ResearchStations_Desc:
+ Id: 65455
+ ENG: "Stations that study the stars. Unlocks the Research Array module."
+BB_Tech_AdvancedResearchStations_Name:
+ Id: 65456
+ ENG: "Advanced Research Stations"
+BB_Tech_AdvancedResearchStations_Desc:
+ Id: 65457
+ ENG: "Bigger laboratories in orbit. Unlocks the Research Lab module."
+BB_Tech_HabitatGardens_Name:
+ Id: 65458
+ ENG: "Habitat Gardens"
+BB_Tech_HabitatGardens_Desc:
+ Id: 65459
+ ENG: "Green space and living labs. Unlocks the Arboretum module for housing and food, the Leisure Park (Large) module for credits and the Xenobiology Lab module for research."
+BB_Tech_HabitatFreight_Name:
+ Id: 65460
+ ENG: "Freight Inspection"
+BB_Tech_HabitatFreight_Desc:
+ Id: 65461
+ ENG: "Checking every cargo hold. Unlocks the Cargo Inspection Bay module, which earns credits."
+BB_Tech_HabitatPromenade_Name:
+ Id: 65462
+ ENG: "Promenade Design"
+BB_Tech_HabitatPromenade_Desc:
+ Id: 65463
+ ENG: "Shops and walkways. Unlocks the Promenade module for housing and credits."
+BB_Tech_HabitatObservatories_Name:
+ Id: 65464
+ ENG: "Habitat Observatories"
+BB_Tech_HabitatObservatories_Desc:
+ Id: 65465
+ ENG: "Mapping the whole sky. Unlocks the Stellar Cartography module, which adds the most research."
+BB_Tech_HabitatDiplomacy_Name:
+ Id: 65466
+ ENG: "Diplomatic Quarters"
+BB_Tech_HabitatDiplomacy_Desc:
+ Id: 65467
+ ENG: "Diplomats come to stay. Unlocks the Embassy Row module, which earns credits."
+BB_Tech_OrbitalEngineering_Name:
+ Id: 65468
+ ENG: "Orbital Engineering"
+BB_Tech_OrbitalEngineering_Desc:
+ Id: 65469
+ ENG: "Space ports, shipyards, stations and habitats. Everything built in orbit starts here."
+BB_Tech_HabitatMedical_Name:
+ Id: 65470
+ ENG: "Medical Facilities"
+BB_Tech_HabitatMedical_Desc:
+ Id: 65471
+ ENG: "Care for the crew. Unlocks the Sickbay module."
+BB_Tech_HabitatLifeSupport_Name:
+ Id: 65472
+ ENG: "Life Support Systems"
+BB_Tech_HabitatLifeSupport_Desc:
+ Id: 65473
+ ENG: "Air, water and food for the habitat. Unlocks the Hydroponics Bay module, which grows food."
+BB_Tech_HabitatParks_Name:
+ Id: 65474
+ ENG: "Leisure Parks"
+BB_Tech_HabitatParks_Desc:
+ Id: 65475
+ ENG: "Parks for the whole habitat. Unlocks the Leisure Park (Large) module, which earns credits."
+BB_Module_Stn_HabitatQuarters_Small_Name:
+ Id: 65300
+ ENG: "Habitat Quarters (Small)"
+BB_Module_Stn_HabitatQuarters_Small_Desc:
+ Id: 65301
+ ENG: "Living quarters for a station habitat. Raises the most people the planet can hold. Fits on platforms only."
+BB_Module_Stn_HabitatQuarters_Large_Name:
+ Id: 65302
+ ENG: "Habitat Quarters (Large)"
+BB_Module_Stn_HabitatQuarters_Large_Desc:
+ Id: 65303
+ ENG: "Living quarters for a station habitat. Raises the most people the planet can hold. Fits on platforms only."
+BB_Module_Stn_FoodReplicator_Small_Name:
+ Id: 65304
+ ENG: "Food Replicator (Small)"
+BB_Module_Stn_FoodReplicator_Small_Desc:
+ Id: 65305
+ ENG: "Replicator banks that turn raw matter into meals for the planet below. Adds food every turn. Fits on platforms only."
+BB_Module_Stn_FoodReplicator_Large_Name:
+ Id: 65306
+ ENG: "Food Replicator (Large)"
+BB_Module_Stn_FoodReplicator_Large_Desc:
+ Id: 65307
+ ENG: "Replicator banks that turn raw matter into meals for the planet below. Adds food every turn. Fits on platforms only."
+BB_Module_Stn_Holodeck_Small_Desc:
+ Id: 65309
+ ENG: "Holodecks that residents pay to use. Adds credits every turn. Fits on platforms only."
+BB_Module_Stn_Holodeck_Large_Desc:
+ Id: 65311
+ ENG: "Holodecks that residents pay to use. Adds credits every turn. Fits on platforms only."
+BB_Module_Stn_LeisurePark_Small_Name:
+ Id: 65312
+ ENG: "Leisure Park (Small)"
+BB_Module_Stn_LeisurePark_Small_Desc:
+ Id: 65313
+ ENG: "A park and promenade where visitors spend freely. Adds credits every turn. Fits on platforms only."
+BB_Module_Stn_LeisurePark_Large_Name:
+ Id: 65314
+ ENG: "Leisure Park (Large)"
+BB_Module_Stn_LeisurePark_Large_Desc:
+ Id: 65315
+ ENG: "A park and promenade where visitors spend freely. Adds credits every turn. Fits on platforms only."
+BB_Module_Stn_ResearchAnnex_Small_Name:
+ Id: 65316
+ ENG: "Research Annex (Small)"
+BB_Module_Stn_ResearchAnnex_Small_Desc:
+ Id: 65317
+ ENG: "Laboratories that work for the world below. Adds research every turn. Fits on platforms only."
+BB_Module_Stn_ResearchAnnex_Large_Name:
+ Id: 65318
+ ENG: "Research Annex (Large)"
+BB_Module_Stn_ResearchAnnex_Large_Desc:
+ Id: 65319
+ ENG: "Laboratories that work for the world below. Adds research every turn. Fits on platforms only."
+BB_Tech_HabitatLifeSciences_Name:
+ Id: 65476
+ ENG: "Habitat Life Sciences"
+BB_Tech_HabitatLifeSciences_Desc:
+ Id: 65477
+ ENG: "Growing food and studying alien life. Unlocks the Hydroponics Bay module for food and the Xenobiology Lab module for research."
+BB_Tech_OrbitalResourceStrategy_Name:
+ Id: 65478
+ ENG: "Orbital Resource Strategy"
+BB_Tech_OrbitalResourceStrategy_Desc:
+ Id: 65479
+ ENG: "Plans for working the resources of space. Unlocks the Processing Unit for mining and opens the way to mining and research stations."
+CreditsPerTurn:
+ Id: 4369
+ ENG: "Credits"
+ResearchPerTurnModule:
+ Id: 4417
+ ENG: "Research"
+BB_Module_Arboretum_Desc2:
+ Id: 65480
+ ENG: "A garden dome of trees, streams and orchards, like the arboretums on Federation starbases. Gives +225 million max population and +0.15 food per turn. Fits on platforms only."
+BB_Module_Armory_Desc2:
+ Id: 65481
+ ENG: "Racks of phasers, rifles and spare power cells behind a locked door, for the security officers to draw in an emergency. Gives +6 troops and +40 boarding defence. Fits on platforms only."
+BB_Module_AstrometricsLab_Desc2:
+ Id: 65482
+ ENG: "A lab that maps stars, nebulae and anomalies in fine detail. Gives +0.1 research per turn. Fits on platforms only."
+BB_Module_CargoInspectionBay_Desc2:
+ Id: 65483
+ ENG: "A scanning bay where cargo is opened, checked and taxed, and the odd crate of food is confiscated. Gives +2.9 credits per turn and +20 boarding defence. Fits on platforms only."
+BB_Module_CrewQuarters_Desc2:
+ Id: 65484
+ ENG: "Crew quarters of the kind found on any starship, stacked into a habitat. Gives +36 million max population. Fits on platforms only."
+BB_Module_CustomsOffice_Desc2:
+ Id: 65485
+ ENG: "Every ship in orbit is stopped, scanned and stamped here before it may trade with the world below. Gives +2.6 credits per turn and +20 boarding defence. Fits on platforms only."
+BB_Module_DaboCasino_Desc2:
+ Id: 65486
+ ENG: "A dabo hall of wheels and gaming tables where the house always wins. Gives +4.5 credits per turn. Fits on platforms only."
+BB_Module_DamageControl_Desc2:
+ Id: 65487
+ ENG: "Damage control teams on standby with spare parts and bulkhead seals. Gives 30 health regeneration and +600 repair rate. Fits on platforms only."
+BB_Module_EmbassyRow_Desc2:
+ Id: 65488
+ ENG: "Embassies and trade missions side by side, where diplomats do business. Gives +4.6 credits per turn. Fits on platforms only."
+BB_Module_Stn_FoodReplicator_Large_Desc2:
+ Id: 65489
+ ENG: "Replicator banks that turn raw matter into meals for the planet below. Gives +0.055 food per turn. Fits on platforms only."
+BB_Module_Stn_FoodReplicator_Small_Desc2:
+ Id: 65490
+ ENG: "Replicator banks that turn raw matter into meals for the planet below. Gives +0.025 food per turn. Fits on platforms only."
+BB_Module_HabitatCore_Desc2:
+ Id: 65491
+ ENG: "A whole city district in orbit. Gives +200 million max population, +0.2 food per turn, +3.5 credits per turn and +0.2 research per turn. Fits on platforms only."
+BB_Module_Stn_HabitatQuarters_Large_Desc2:
+ Id: 65492
+ ENG: "Living quarters for a station habitat. Gives +80 million max population. Fits on platforms only."
+BB_Module_Stn_HabitatQuarters_Small_Desc2:
+ Id: 65493
+ ENG: "Living quarters for a station habitat. Gives +36 million max population. Fits on platforms only."
+BB_Module_Holodeck_Desc2:
+ Id: 65494
+ ENG: "A holodeck where programs turn a bare room into a beach, a ballpark or a bar on old Earth, and crews pay to step inside. Gives +3 credits per turn. Fits on platforms only."
+BB_Module_Stn_Holodeck_Large_Desc2:
+ Id: 65495
+ ENG: "Holodecks that residents pay to use. Gives +1.7 credits per turn. Fits on platforms only."
+BB_Module_Stn_Holodeck_Small_Desc2:
+ Id: 65496
+ ENG: "Holodecks that residents pay to use. Gives +0.75 credits per turn. Fits on platforms only."
+BB_Module_HydroponicsBay_Desc2:
+ Id: 65497
+ ENG: "Racks of crops under grow lamps, the way starships grow fresh food. Gives +0.09 food per turn. Fits on platforms only."
+BB_Module_Stn_LeisurePark_Large_Desc2:
+ Id: 65498
+ ENG: "A park and promenade where visitors spend freely. Gives +1.8 credits per turn. Fits on platforms only."
+BB_Module_Stn_LeisurePark_Small_Desc2:
+ Id: 65499
+ ENG: "A park and promenade where visitors spend freely. Gives +0.8 credits per turn. Fits on platforms only."
+BB_Module_Promenade_Desc2:
+ Id: 65500
+ ENG: "A Deep Space Nine style promenade of shops, cafes and meeting places, with homes above. Gives +100 million max population and +3.5 credits per turn. Fits on platforms only."
+BB_Module_Replimat_Desc2:
+ Id: 65501
+ ENG: "A replimat, where replicators serve a meal to anyone who walks in. Gives +0.1 food per turn. Fits on platforms only."
+BB_Module_Stn_ResearchAnnex_Large_Desc2:
+ Id: 65502
+ ENG: "Laboratories that work for the world below. Gives +0.055 research per turn. Fits on platforms only."
+BB_Module_Stn_ResearchAnnex_Small_Desc2:
+ Id: 65503
+ ENG: "Laboratories that work for the world below. Gives +0.025 research per turn. Fits on platforms only."
+BB_Module_ResidentialDeck_Desc2:
+ Id: 65504
+ ENG: "A whole residential deck of family apartments, like those on the Deep Space Nine habitat ring. Gives +140 million max population. Fits on platforms only."
+BB_Module_SecurityOffice_Desc2:
+ Id: 65505
+ ENG: "The security chief's office, holding cells and a duty roster of armed officers. Gives +4 troops and +25 boarding defence. Fits on platforms only."
+BB_Module_Sickbay_Desc2:
+ Id: 65506
+ ENG: "A sickbay with biobeds and a surgical ward, where the station doctors look after everyone aboard. Gives +50 million max population and heals 2 troops per turn. Fits on platforms only."
+BB_Module_StellarCartography_Desc2:
+ Id: 65507
+ ENG: "A spherical chamber with a star map on every wall, charting whole sectors. Gives +0.15 research per turn. Fits on platforms only."
+BB_Module_TenForward_Desc2:
+ Id: 65508
+ ENG: "A lounge with a long bar and a wall of windows on the stars, where crews relax and spend their pay. Gives +1.5 credits per turn. Fits on platforms only."
+BB_Module_XenobiologyLab_Desc2:
+ Id: 65509
+ ENG: "A sealed lab for studying alien life, whose cultured samples also feed the station. Gives +0.09 research per turn. Fits on platforms only."
+BLD_Commerce_Desc2:
+ Id: 65510
+ ENG: "A trading floor run by the best profit-makers in the quadrant. Effects: +6 credits per turn; +0.25 credits per colonist; +50% tax income."
+BLD_Commerce_Short2:
+ Id: 65511
+ ENG: "Ferengi: +6 credits per turn, +0.25 credits per colonist, +50% tax income."
+BLD_GenesisDevice_Desc2:
+ Id: 65512
+ ENG: "A Genesis wave reshapes the whole world, one step every turn, to suit its owners. The raw power scars the planet. Scrap it once the work is done. Effects: -1.5 billion max population; 20 terraform points per turn."
+BLD_GenesisDevice_Short2:
+ Id: 65513
+ ENG: "Terraform: -1.5 billion max population, 20 terraform points per turn."
+BLD_ImprovedGenesisDevice_Desc2:
+ Id: 65514
+ ENG: "The refined Genesis wave, tamed after the first tests. It remakes a world just as fast without harming its people. Effects: 20 terraform points per turn."
+BLD_ImprovedGenesisDevice_Short2:
+ Id: 65515
+ ENG: "Terraform: 20 terraform points per turn."
+BLD_AgriRep_Desc2:
+ Id: 65516
+ ENG: "Industrial-scale replicators break down waste and rebuild it as rich soil. Effects: +0.7 max fertility."
+BLD_AgriRep_Short2:
+ Id: 65517
+ ENG: "Farming: +0.7 max fertility."
+BLD_DomRep_Desc2:
+ Id: 65518
+ ENG: "Household replicators turn raw matter into meals. Effects: +0.75 food per colonist, times fertility."
+BLD_DomRep_Short2:
+ Id: 65519
+ ENG: "Food: +0.75 food/colonist x fertility."
+PD_CruiserLaunchPad_Desc2:
+ Id: 65520
+ ENG: "A heavy landing and servicing pad for cruisers. They stay on station and join the planet's defence when it is attacked. Effects: holds 3 cruisers; soft attack 25, hard attack 25; combat strength 15; defence 20."
+PD_CruiserLaunchPad_Short2:
+ Id: 65521
+ ENG: "Defence: holds 3 cruisers, attack 25, defence 20."
+IG_IonGun_Turret_Desc2:
+ Id: 65522
+ ENG: "A fixed Ion Gun battery. Its beam burns through armour at three times the damage of the ship mount. Effects: soft attack 90, hard attack 45; combat strength 22; defence 20."
+IG_IonGun_Turret_Short2:
+ Id: 65523
+ ENG: "Turret: soft attack 90, hard attack 45, defence 20."
+IG_MesonGun_Turret_Desc2:
+ Id: 65524
+ ENG: "The Meson Gun on a planetary mount, throwing bursts of micro-singularities at three times the ship weapon's damage. Effects: soft attack 130, hard attack 70; combat strength 30; defence 20."
+IG_MesonGun_Turret_Short2:
+ Id: 65525
+ ENG: "Turret: soft attack 130, hard attack 70, defence 20."
+IG_NeutronGun_Turret_Desc2:
+ Id: 65526
+ ENG: "A ground Neutron Gun. A long, heavy beam with three times the damage of the ship version. Effects: soft attack 100, hard attack 50; combat strength 24; defence 20."
+IG_NeutronGun_Turret_Short2:
+ Id: 65527
+ ENG: "Turret: soft attack 100, hard attack 50, defence 20."
+IG_PlasmaGun_Turret_Desc2:
+ Id: 65528
+ ENG: "A Plasma Gun emplacement. Its green beam strips ships down at three times the ship weapon's damage. Effects: soft attack 110, hard attack 55; combat strength 26; defence 20."
+IG_PlasmaGun_Turret_Short2:
+ Id: 65529
+ ENG: "Turret: soft attack 110, hard attack 55, defence 20."
+IG_PulseLaser_Turret_Desc2:
+ Id: 65530
+ ENG: "A Pulse Laser turret on a ground mount. The same bolt as the ship weapon, with three times the punch. Effects: soft attack 60, hard attack 30; combat strength 16; defence 20."
+IG_PulseLaser_Turret_Short2:
+ Id: 65531
+ ENG: "Turret: soft attack 60, hard attack 30, defence 20."
+IG_UVLaser_Turret_Desc2:
+ Id: 65532
+ ENG: "A UV Laser turret bolted to the ground. Longer reach than the Pulse Laser, and three times the ship version's damage. Effects: soft attack 70, hard attack 35; combat strength 18; defence 20."
+IG_UVLaser_Turret_Short2:
+ Id: 65533
+ ENG: "Turret: soft attack 70, hard attack 35, defence 20."
+IG_UVPulseLaser_Turret_Desc2:
+ Id: 65534
+ ENG: "The ground version of the biggest laser mount the Imperium builds. Rapid UV bolts at three times the ship weapon's damage. Effects: soft attack 80, hard attack 40; combat strength 20; defence 20."
+IG_UVPulseLaser_Turret_Short2:
+ Id: 65535
+ ENG: "Turret: soft attack 80, hard attack 40, defence 20."
+BLD_IntelligenceAgency_Desc2:
+ Id: 65536
+ ENG: "A hidden office that watches the whole region, and informants bring in a little income. Effects: +2 credits per turn; +120,000 sensor range."
+BLD_IntelligenceAgency_Short2:
+ Id: 65537
+ ENG: "Spies: +2 credits per turn, +120k sensor range."
+PD_DeflectorGrid_Desc2:
+ Id: 65538
+ ENG: "A ring of deflector emitters wrapped around the whole planet, stronger than the Planetary Shield. Effects: +1500 planetary shield; combat strength 40; injures invaders by 4."
+PD_DeflectorGrid_Short2:
+ Id: 65539
+ ENG: "Shield: +1500 planetary shield, injures invaders by 4."
+BLD_IndRep_Desc2:
+ Id: 65540
+ ENG: "Large replicator banks produce parts and materials on demand. Effects: +1.15 production per colonist, times mineral richness."
+BLD_IndRep_Short2:
+ Id: 65541
+ ENG: "Industry: +1.15 prod/colonist x richness."
+BLD_BioShipNursery_Desc2:
+ Id: 65542
+ ENG: "Living ships heal in the nursery, and the growth vats give the planet some food. Effects: +4 food per turn; ship repair 100."
+BLD_BioShipNursery_Short2:
+ Id: 65543
+ ENG: "Species 8472: +4 food per turn, ship repair 100."
+BLD_MaintenanceAlcove_Desc2:
+ Id: 65544
+ ENG: "Drones plug in and regenerate, and the alcove adds a flat boost to production. Effects: +5 production per turn; ship repair 120."
+BLD_MaintenanceAlcove_Short2:
+ Id: 65545
+ ENG: "Borg: +5 production per turn, ship repair 120."
+BLD_DaystromInstitute_Desc2:
+ Id: 65546
+ ENG: "Federation minds from every field work side by side. Effects: +0.4 research per colonist; +0.8 research per turn."
+BLD_DaystromInstitute_Short2:
+ Id: 65547
+ ENG: "Federation: +0.4 research per colonist, +0.8 research per turn."
+BLD_KetracelRefinery_Desc2:
+ Id: 65548
+ ENG: "A tireless refinery fed by every worker on the planet. Effects: +0.4 production per colonist, times mineral richness; +10 production per turn."
+BLD_KetracelRefinery_Short2:
+ Id: 65549
+ ENG: "Dominion: +0.4 prod/colonist x richness, +10 production per turn."
+BLD_WarriorAcademy_Desc2:
+ Id: 65550
+ ENG: "Hardened warriors defend the planet to the last and injure invading troops badly. Effects: +3 production per turn; combat strength 80; defence 60; injures invaders by 3."
+BLD_WarriorAcademy_Short2:
+ Id: 65551
+ ENG: "Klingon: +3 prod, strength 80, defence 60, injures invaders 3."
+BLD_ObsidianOrder_Desc2:
+ Id: 65552
+ ENG: "Informants in every street make the planet pay more. Effects: +3 credits per turn; +0.1 credits per colonist; +30% tax income; +200,000 sensor range."
+BLD_ObsidianOrder_Short2:
+ Id: 65553
+ ENG: "Cardassian: +3 credits, +0.1/colonist, +30% tax, +200k sensors."
+BLD_StarfleetAcademy_Desc2:
+ Id: 65554
+ ENG: "Cadets and instructors keep a drydock busy. Effects: +0.5 research per turn; ship repair 100."
+BLD_StarfleetAcademy_Short2:
+ Id: 65555
+ ENG: "Federation: +0.5 research per turn, ship repair 100."
+BLD_TalShiarPost_Desc2:
+ Id: 65556
+ ENG: "Hidden receivers see far beyond the border, and stolen data feeds the labs. Effects: +0.8 research per turn; +250,000 sensor range."
+BLD_TalShiarPost_Short2:
+ Id: 65557
+ ENG: "Romulan: +0.8 research per turn, +250k sensor range."
+BLD_VulcanScienceAcademy_Desc2:
+ Id: 65558
+ ENG: "Every colonist is schooled in logic. Effects: +0.55 research per colonist; +0.2 research per turn."
+BLD_VulcanScienceAcademy_Short2:
+ Id: 65559
+ ENG: "Vulcan: +0.55 research per colonist, +0.2 research per turn."
+BLD_HolographicArchive_Desc2:
+ Id: 65560
+ ENG: "A vast library of light that every researcher can walk through. Effects: +0.15 research per colonist; +0.5 research per turn."
+BLD_HolographicArchive_Short2:
+ Id: 65561
+ ENG: "Research: +0.15 research per colonist, +0.5 research per turn."
+BB_Module_Arboretum_Desc3:
+ Id: 65562
+ ENG: "A garden dome of trees, streams and orchards. Gives +225 million max population and +0.15 food per turn. Fits on platforms only."
+BB_Module_Armory_Desc3:
+ Id: 65563
+ ENG: "Racks of phasers and rifles for the security officers to draw in an emergency. Gives +6 troops and +40 boarding defence. Fits on platforms only."
+BB_Module_AstrometricsLab_Desc3:
+ Id: 65564
+ ENG: "A lab that maps stars, nebulae and anomalies in fine detail. Gives +0.1 research per turn. Fits on platforms only."
+BB_Module_CargoInspectionBay_Desc3:
+ Id: 65565
+ ENG: "A scanning bay where cargo is opened, checked and taxed. Gives +2.9 credits per turn and +20 boarding defence. Fits on platforms only."
+BB_Module_CrewQuarters_Desc3:
+ Id: 65566
+ ENG: "Crew quarters of the kind found on any starship, stacked into a habitat. Gives +36 million max population. Fits on platforms only."
+BB_Module_CustomsOffice_Desc3:
+ Id: 65567
+ ENG: "Every ship in orbit is stopped, scanned and stamped here before it may trade. Gives +2.6 credits per turn and +20 boarding defence. Fits on platforms only."
+BB_Module_DaboCasino_Desc3:
+ Id: 65568
+ ENG: "A dabo hall of wheels and gaming tables where the house always wins. Gives +4.5 credits per turn. Fits on platforms only."
+BB_Module_DamageControl_Desc3:
+ Id: 65569
+ ENG: "Damage control teams on standby with spare parts. Gives 30 health regeneration and +600 repair rate. Fits on platforms only."
+BB_Module_EmbassyRow_Desc3:
+ Id: 65570
+ ENG: "Embassies and trade missions side by side, where diplomats do business. Gives +4.6 credits per turn. Fits on platforms only."
+BB_Module_Stn_FoodReplicator_Large_Desc3:
+ Id: 65571
+ ENG: "Replicator banks that turn raw matter into meals for the planet below. Gives +0.055 food per turn. Fits on platforms only."
+BB_Module_Stn_FoodReplicator_Small_Desc3:
+ Id: 65572
+ ENG: "Replicator banks that turn raw matter into meals for the planet below. Gives +0.025 food per turn. Fits on platforms only."
+BB_Module_HabitatCore_Desc3:
+ Id: 65573
+ ENG: "A whole city district in orbit. Gives +200 million max population, +0.2 food per turn, +3.5 credits per turn and +0.2 research per turn. Fits on platforms only."
+BB_Module_Stn_HabitatQuarters_Large_Desc3:
+ Id: 65574
+ ENG: "Living quarters for a station habitat. Gives +80 million max population. Fits on platforms only."
+BB_Module_Stn_HabitatQuarters_Small_Desc3:
+ Id: 65575
+ ENG: "Living quarters for a station habitat. Gives +36 million max population. Fits on platforms only."
+BB_Module_Holodeck_Desc3:
+ Id: 65576
+ ENG: "Programs turn a bare room into a beach, a ballpark or a bar, and crews pay to step in. Gives +3 credits per turn. Fits on platforms only."
+BB_Module_Stn_Holodeck_Large_Desc3:
+ Id: 65577
+ ENG: "Holodecks that residents pay to use. Gives +1.7 credits per turn. Fits on platforms only."
+BB_Module_Stn_Holodeck_Small_Desc3:
+ Id: 65578
+ ENG: "Holodecks that residents pay to use. Gives +0.75 credits per turn. Fits on platforms only."
+BB_Module_HydroponicsBay_Desc3:
+ Id: 65579
+ ENG: "Racks of crops under grow lamps, the way starships grow fresh food. Gives +0.09 food per turn. Fits on platforms only."
+BB_Module_Stn_LeisurePark_Large_Desc3:
+ Id: 65580
+ ENG: "A park and promenade where visitors spend freely. Gives +1.8 credits per turn. Fits on platforms only."
+BB_Module_Stn_LeisurePark_Small_Desc3:
+ Id: 65581
+ ENG: "A park and promenade where visitors spend freely. Gives +0.8 credits per turn. Fits on platforms only."
+BB_Module_Promenade_Desc3:
+ Id: 65582
+ ENG: "A Deep Space Nine style promenade of shops and cafes, with homes above. Gives +100 million max population and +3.5 credits per turn. Fits on platforms only."
+BB_Module_Replimat_Desc3:
+ Id: 65583
+ ENG: "A replimat, where replicators serve a meal to anyone who walks in. Gives +0.1 food per turn. Fits on platforms only."
+BB_Module_Stn_ResearchAnnex_Large_Desc3:
+ Id: 65584
+ ENG: "Laboratories that work for the world below. Gives +0.055 research per turn. Fits on platforms only."
+BB_Module_Stn_ResearchAnnex_Small_Desc3:
+ Id: 65585
+ ENG: "Laboratories that work for the world below. Gives +0.025 research per turn. Fits on platforms only."
+BB_Module_ResidentialDeck_Desc3:
+ Id: 65586
+ ENG: "A whole deck of family apartments, like the Deep Space Nine habitat ring. Gives +140 million max population. Fits on platforms only."
+BB_Module_SecurityOffice_Desc3:
+ Id: 65587
+ ENG: "The security chief's office, holding cells and armed officers. Gives +4 troops and +25 boarding defence. Fits on platforms only."
+BB_Module_Sickbay_Desc3:
+ Id: 65588
+ ENG: "A sickbay with biobeds and a surgical ward for everyone aboard. Gives +50 million max population and heals 2 troops per turn. Fits on platforms only."
+BB_Module_StellarCartography_Desc3:
+ Id: 65589
+ ENG: "A spherical chamber with a star map on every wall, charting whole sectors. Gives +0.15 research per turn. Fits on platforms only."
+BB_Module_TenForward_Desc3:
+ Id: 65590
+ ENG: "A lounge with a long bar and windows on the stars, where crews spend their pay. Gives +1.5 credits per turn. Fits on platforms only."
+BB_Module_XenobiologyLab_Desc3:
+ Id: 65591
+ ENG: "A sealed lab for studying alien life, whose cultured samples also feed the station. Gives +0.09 research per turn. Fits on platforms only."
+BB_Module_Arboretum_Desc4:
+ Id: 65105
+ ENG: "A garden dome of trees, streams and orchards. Gives +225 million max population and +0.15 food per turn. Fits on platforms only."
+BB_Module_Armory_Desc4:
+ Id: 65106
+ ENG: "Racks of phasers and rifles for the security officers to draw in an emergency. Gives +6 troops and +40 boarding defence. Fits on platforms only."
+BB_Module_AstrometricsLab_Desc4:
+ Id: 65107
+ ENG: "A lab that maps stars, nebulae and anomalies in fine detail. Gives +0.1 research per turn. Fits on platforms only."
+BB_Module_CargoInspectionBay_Desc4:
+ Id: 65108
+ ENG: "A scanning bay where cargo is opened, checked and taxed. Gives +2.9 credits per turn and +20 boarding defence. Fits on platforms only."
+BB_Module_CrewQuarters_Desc4:
+ Id: 65109
+ ENG: "Crew quarters of the kind found on any starship, stacked into a habitat. Gives +36 million max population. Fits on platforms only."
+BB_Module_CustomsOffice_Desc4:
+ Id: 65110
+ ENG: "Every ship in orbit is stopped, scanned and stamped here before it may trade. Gives +2.6 credits per turn and +20 boarding defence. Fits on platforms only."
+BB_Module_DaboCasino_Desc4:
+ Id: 65111
+ ENG: "A dabo hall of wheels and gaming tables where the house always wins. Gives +4.5 credits per turn. Fits on platforms only."
+BB_Module_DamageControl_Desc4:
+ Id: 65112
+ ENG: "Damage control teams on standby with spare parts. Gives 30 health regeneration and +600 repair rate. Fits on platforms only."
+BB_Module_EmbassyRow_Desc4:
+ Id: 65113
+ ENG: "Embassies and trade missions side by side, where diplomats do business. Gives +4.6 credits per turn. Fits on platforms only."
+BB_Module_Stn_FoodReplicator_Large_Desc4:
+ Id: 65114
+ ENG: "Replicator banks that turn raw matter into meals for the planet below. Gives +0.055 food per turn. Fits on platforms only."
+BB_Module_Stn_FoodReplicator_Small_Desc4:
+ Id: 65115
+ ENG: "Replicator banks that turn raw matter into meals for the planet below. Gives +0.025 food per turn. Fits on platforms only."
+BB_Module_HabitatCore_Desc4:
+ Id: 65116
+ ENG: "A whole city district in orbit. Gives +200 million max population, +0.2 food per turn, +3.5 credits per turn and +0.2 research per turn. Fits on platforms only."
+BB_Module_Stn_HabitatQuarters_Large_Desc4:
+ Id: 65117
+ ENG: "Living quarters for a station habitat. Gives +80 million max population. Fits on platforms only."
+BB_Module_Stn_HabitatQuarters_Small_Desc4:
+ Id: 65118
+ ENG: "Living quarters for a station habitat. Gives +36 million max population. Fits on platforms only."
+BB_Module_Holodeck_Desc4:
+ Id: 65119
+ ENG: "Programs turn a bare room into a beach, a ballpark or a bar, and crews pay to step in. Gives +3 credits per turn. Fits on platforms only."
+BB_Module_Stn_Holodeck_Large_Desc4:
+ Id: 65120
+ ENG: "Holodecks that residents pay to use. Gives +1.7 credits per turn. Fits on platforms only."
+BB_Module_Stn_Holodeck_Small_Desc4:
+ Id: 65121
+ ENG: "Holodecks that residents pay to use. Gives +0.75 credits per turn. Fits on platforms only."
+BB_Module_HydroponicsBay_Desc4:
+ Id: 65122
+ ENG: "Racks of crops under grow lamps, the way starships grow fresh food. Gives +0.09 food per turn. Fits on platforms only."
+BB_Module_Stn_LeisurePark_Large_Desc4:
+ Id: 65123
+ ENG: "A park and promenade where visitors spend freely. Gives +1.8 credits per turn. Fits on platforms only."
+BB_Module_Stn_LeisurePark_Small_Desc4:
+ Id: 65124
+ ENG: "A park and promenade where visitors spend freely. Gives +0.8 credits per turn. Fits on platforms only."
+BB_Module_Promenade_Desc4:
+ Id: 65125
+ ENG: "A Deep Space Nine style promenade of shops and cafes, with homes above. Gives +100 million max population and +3.5 credits per turn. Fits on platforms only."
+BB_Module_Replimat_Desc4:
+ Id: 65126
+ ENG: "A replimat, where replicators serve a meal to anyone who walks in. Gives +0.1 food per turn. Fits on platforms only."
+BB_Module_Stn_ResearchAnnex_Large_Desc4:
+ Id: 65127
+ ENG: "Laboratories that work for the world below. Gives +0.055 research per turn. Fits on platforms only."
+BB_Module_Stn_ResearchAnnex_Small_Desc4:
+ Id: 65128
+ ENG: "Laboratories that work for the world below. Gives +0.025 research per turn. Fits on platforms only."
+BB_Module_ResidentialDeck_Desc4:
+ Id: 65129
+ ENG: "A whole deck of family apartments, like the Deep Space Nine habitat ring. Gives +140 million max population. Fits on platforms only."
+BB_Module_SecurityOffice_Desc4:
+ Id: 65130
+ ENG: "The security chief's office, holding cells and armed officers. Gives +4 troops and +25 boarding defence. Fits on platforms only."
+BB_Module_Sickbay_Desc4:
+ Id: 65131
+ ENG: "A sickbay with biobeds and a surgical ward for everyone aboard. Gives +50 million max population and heals 2 troops per turn. Fits on platforms only."
+BB_Module_StellarCartography_Desc4:
+ Id: 65132
+ ENG: "A spherical chamber with a star map on every wall, charting whole sectors. Gives +0.15 research per turn. Fits on platforms only."
+BB_Module_TenForward_Desc4:
+ Id: 65133
+ ENG: "A lounge with a long bar and windows on the stars, where crews spend their pay. Gives +1.5 credits per turn. Fits on platforms only."
+BB_Module_XenobiologyLab_Desc4:
+ Id: 65134
+ ENG: "A sealed lab for studying alien life, whose cultured samples also feed the station. Gives +0.09 research per turn. Fits on platforms only."
+BLD_Commerce_Desc3:
+ Id: 65135
+ ENG: "A trading floor run by the best profit-makers in the quadrant. Effects: +6 credits per turn; +0.25 credits per colonist; +50% tax income."
+BLD_Commerce_Short3:
+ Id: 65136
+ ENG: "Ferengi: +6 credits per turn, +0.25 credits per colonist, +50% tax income."
+BLD_GenesisDevice_Desc3:
+ Id: 65137
+ ENG: "A Genesis wave reshapes the whole world, one step every turn, to suit its owners. The raw power scars the planet. Scrap it once the work is done. Effects: -1.5 billion max population; 20 terraform points per turn."
+BLD_GenesisDevice_Short3:
+ Id: 65138
+ ENG: "Terraform: -1.5 billion max population, 20 terraform points per turn."
+BLD_ImprovedGenesisDevice_Desc3:
+ Id: 65139
+ ENG: "The refined Genesis wave, tamed after the first tests. It remakes a world just as fast without harming its people. Effects: 20 terraform points per turn."
+BLD_ImprovedGenesisDevice_Short3:
+ Id: 65140
+ ENG: "Terraform: 20 terraform points per turn."
+BLD_AgriRep_Desc3:
+ Id: 65141
+ ENG: "Industrial-scale replicators break down waste and rebuild it as rich soil. Effects: +0.7 max fertility."
+BLD_AgriRep_Short3:
+ Id: 65142
+ ENG: "Farming: +0.7 max fertility."
+BLD_DomRep_Desc3:
+ Id: 65143
+ ENG: "Household replicators turn raw matter into meals. Effects: +0.75 food per colonist, times fertility."
+BLD_DomRep_Short3:
+ Id: 65144
+ ENG: "Food: +0.75 food/colonist x fertility."
+PD_CruiserLaunchPad_Desc3:
+ Id: 65145
+ ENG: "A heavy landing and servicing pad for cruisers. They stay on station and join the planet's defence when it is attacked. Effects: holds 3 cruisers; soft attack 25, hard attack 25; combat strength 15; defence 20."
+PD_CruiserLaunchPad_Short3:
+ Id: 65146
+ ENG: "Defence: holds 3 cruisers, attack 25, defence 20."
+IG_IonGun_Turret_Desc3:
+ Id: 65147
+ ENG: "A fixed Ion Gun battery. Its beam burns through armour at three times the damage of the ship mount. Effects: soft attack 90, hard attack 45; combat strength 22; defence 20."
+IG_IonGun_Turret_Short3:
+ Id: 65148
+ ENG: "Turret: soft attack 90, hard attack 45, defence 20."
+IG_MesonGun_Turret_Desc3:
+ Id: 65149
+ ENG: "The Meson Gun on a planetary mount, throwing bursts of micro-singularities at three times the ship weapon's damage. Effects: soft attack 130, hard attack 70; combat strength 30; defence 20."
+IG_MesonGun_Turret_Short3:
+ Id: 65150
+ ENG: "Turret: soft attack 130, hard attack 70, defence 20."
+IG_NeutronGun_Turret_Desc3:
+ Id: 65151
+ ENG: "A ground Neutron Gun. A long, heavy beam with three times the damage of the ship version. Effects: soft attack 100, hard attack 50; combat strength 24; defence 20."
+IG_NeutronGun_Turret_Short3:
+ Id: 65152
+ ENG: "Turret: soft attack 100, hard attack 50, defence 20."
+IG_PlasmaGun_Turret_Desc3:
+ Id: 65153
+ ENG: "A Plasma Gun emplacement. Its green beam strips ships down at three times the ship weapon's damage. Effects: soft attack 110, hard attack 55; combat strength 26; defence 20."
+IG_PlasmaGun_Turret_Short3:
+ Id: 65154
+ ENG: "Turret: soft attack 110, hard attack 55, defence 20."
+IG_PulseLaser_Turret_Desc3:
+ Id: 65155
+ ENG: "A Pulse Laser turret on a ground mount. The same bolt as the ship weapon, with three times the punch. Effects: soft attack 60, hard attack 30; combat strength 16; defence 20."
+IG_PulseLaser_Turret_Short3:
+ Id: 65156
+ ENG: "Turret: soft attack 60, hard attack 30, defence 20."
+IG_UVLaser_Turret_Desc3:
+ Id: 65157
+ ENG: "A UV Laser turret bolted to the ground. Longer reach than the Pulse Laser, and three times the ship version's damage. Effects: soft attack 70, hard attack 35; combat strength 18; defence 20."
+IG_UVLaser_Turret_Short3:
+ Id: 65158
+ ENG: "Turret: soft attack 70, hard attack 35, defence 20."
+IG_UVPulseLaser_Turret_Desc3:
+ Id: 65159
+ ENG: "The ground version of the biggest laser mount the Imperium builds. Rapid UV bolts at three times the ship weapon's damage. Effects: soft attack 80, hard attack 40; combat strength 20; defence 20."
+IG_UVPulseLaser_Turret_Short3:
+ Id: 65160
+ ENG: "Turret: soft attack 80, hard attack 40, defence 20."
+BLD_IntelligenceAgency_Desc3:
+ Id: 65161
+ ENG: "A hidden office that watches the whole region, and informants bring in a little income. Effects: +2 credits per turn; +120,000 sensor range."
+BLD_IntelligenceAgency_Short3:
+ Id: 65162
+ ENG: "Spies: +2 credits per turn, +120k sensor range."
+PD_DeflectorGrid_Desc3:
+ Id: 65163
+ ENG: "A ring of deflector emitters wrapped around the whole planet, stronger than the Planetary Shield. Effects: +1500 planetary shield; combat strength 40; injures invaders by 4."
+PD_DeflectorGrid_Short3:
+ Id: 65164
+ ENG: "Shield: +1500 planetary shield, injures invaders by 4."
+BLD_IndRep_Desc3:
+ Id: 65165
+ ENG: "Large replicator banks produce parts and materials on demand. Effects: +1.15 production per colonist, times mineral richness."
+BLD_IndRep_Short3:
+ Id: 65166
+ ENG: "Industry: +1.15 prod/colonist x richness."
+BLD_BioShipNursery_Desc3:
+ Id: 65167
+ ENG: "Living ships heal in the nursery, and the growth vats give the planet some food. Effects: +4 food per turn; ship repair 100."
+BLD_BioShipNursery_Short3:
+ Id: 65168
+ ENG: "Species 8472: +4 food per turn, ship repair 100."
+BLD_MaintenanceAlcove_Desc3:
+ Id: 65169
+ ENG: "Drones plug in and regenerate, and the alcove adds a flat boost to production. Effects: +5 production per turn; ship repair 120."
+BLD_MaintenanceAlcove_Short3:
+ Id: 65170
+ ENG: "Borg: +5 production per turn, ship repair 120."
+BLD_DaystromInstitute_Desc3:
+ Id: 65171
+ ENG: "Federation minds from every field work side by side. Effects: +0.4 research per colonist; +0.8 research per turn."
+BLD_DaystromInstitute_Short3:
+ Id: 65172
+ ENG: "Federation: +0.4 research per colonist, +0.8 research per turn."
+BLD_KetracelRefinery_Desc3:
+ Id: 65173
+ ENG: "A tireless refinery fed by every worker on the planet. Effects: +0.4 production per colonist, times mineral richness; +10 production per turn."
+BLD_KetracelRefinery_Short3:
+ Id: 65174
+ ENG: "Dominion: +0.4 prod/colonist x richness, +10 production per turn."
+BLD_WarriorAcademy_Desc3:
+ Id: 65175
+ ENG: "Hardened warriors defend the planet to the last and injure invading troops badly. Effects: +3 production per turn; combat strength 80; defence 60; injures invaders by 3."
+BLD_WarriorAcademy_Short3:
+ Id: 65176
+ ENG: "Klingon: +3 prod, strength 80, defence 60, injures invaders 3."
+BLD_ObsidianOrder_Desc3:
+ Id: 65177
+ ENG: "Informants in every street make the planet pay more. Effects: +3 credits per turn; +0.1 credits per colonist; +30% tax income; +200,000 sensor range."
+BLD_ObsidianOrder_Short3:
+ Id: 65178
+ ENG: "Cardassian: +3 credits, +0.1/colonist, +30% tax, +200k sensors."
+BLD_StarfleetAcademy_Desc3:
+ Id: 65179
+ ENG: "Cadets and instructors keep a drydock busy. Effects: +0.5 research per turn; ship repair 100."
+BLD_StarfleetAcademy_Short3:
+ Id: 65180
+ ENG: "Federation: +0.5 research per turn, ship repair 100."
+BLD_TalShiarPost_Desc3:
+ Id: 65181
+ ENG: "Hidden receivers see far beyond the border, and stolen data feeds the labs. Effects: +0.8 research per turn; +250,000 sensor range."
+BLD_TalShiarPost_Short3:
+ Id: 65182
+ ENG: "Romulan: +0.8 research per turn, +250k sensor range."
+BLD_VulcanScienceAcademy_Desc3:
+ Id: 65183
+ ENG: "Every colonist is schooled in logic. Effects: +0.55 research per colonist; +0.2 research per turn."
+BLD_VulcanScienceAcademy_Short3:
+ Id: 65184
+ ENG: "Vulcan: +0.55 research per colonist, +0.2 research per turn."
+BLD_HolographicArchive_Desc3:
+ Id: 65185
+ ENG: "A vast library of light that every researcher can walk through. Effects: +0.15 research per colonist; +0.5 research per turn."
+BLD_HolographicArchive_Short3:
+ Id: 65186
+ ENG: "Research: +0.15 research per colonist, +0.5 research per turn."
+BB_Tech_AdvancedProcessing_Name:
+ Id: 65187
+ ENG: "Advanced Processing"
+BB_Tech_AdvancedProcessing_Desc:
+ Id: 65188
+ ENG: "Better ore processors for the mining bays. Unlocks the Advanced Processing Unit."
+BB_Tech_DeepSpaceMining_Name:
+ Id: 65189
+ ENG: "Deep Space Mining"
+BB_Tech_DeepSpaceMining_Desc:
+ Id: 65190
+ ENG: "Compact bays that serve more mining ships. Unlocks the Deep Space Mining Bay."
+BB_Module_AdvancedProcessingUnit_Name:
+ Id: 65191
+ ENG: "Advanced Processing Unit"
+BB_Module_AdvancedProcessingUnit_Desc:
+ Id: 65192
+ ENG: "A refinery bay with twin ore processors, built for mining ships working rich asteroid fields. Gives +4 refining, twice the Processing Unit. Fits on platforms and stations."
+BB_Module_DeepSpaceMiningBay_Name:
+ Id: 65193
+ ENG: "Deep Space Mining Bay"
+BB_Module_DeepSpaceMiningBay_Desc:
+ Id: 65194
+ ENG: "A compact docking bay that serves mining ships in half the space. Gives +1.5 refining in a 4x4 slot, better per slot than the Processing Unit. Fits on platforms and stations."
+BB_Tech_Starbases_Name:
+ Id: 65195
+ ENG: "Starbases"
+BB_Tech_Starbases_Desc:
+ Id: 65196
+ ENG: "The largest stations each race can build, with room for the heaviest weapons and shipyards. Unlocks each race's Starbase hull."
+BB_Module_DeepSpaceMiningBay_Desc2:
+ Id: 65197
+ ENG: "A compact docking bay that keeps mining ships flying. Gives +0.5 refining, launches mining ships three times faster than the Processing Unit and stores +100 ordnance for them. Fits on platforms and stations."
+BB_Tech_DeepSpaceMining_Desc2:
+ Id: 65198
+ ENG: "Compact bays that launch mining ships faster. Unlocks the Deep Space Mining Bay."
+BB_Module_DeepSpaceMiningBay_Desc2:
+ Id: 65197
+ ENG: "A compact docking bay that keeps mining ships flying. Gives +0.5 refining, launches mining ships three times faster than the Processing Unit and stores +100 ordnance for them. Fits on platforms and stations."
+BB_Tech_DeepSpaceMining_Desc2:
+ Id: 65198
+ ENG: "Compact bays that launch mining ships faster. Unlocks the Deep Space Mining Bay."
+BB_Module_Rem_ChainSwarm_Name:
+ Id: 65200
+ ENG: "Rem Swarm Arc"
+BB_Module_Rem_ChainSwarm_Desc:
+ Id: 65201
+ ENG: "Light lightning that leaps through up to 6 more targets. Hits only fighters and corvettes."
+BB_Module_Rem_ChainHeavy_Name:
+ Id: 65202
+ ENG: "Rem Storm Array"
+BB_Module_Rem_ChainHeavy_Desc:
+ Id: 65203
+ ENG: "Heavy thick lightning for big ships. Arcs once to a second ship nearby. Does not hit fighters."
+BB_Module_Rem_ChainStorm_Name:
+ Id: 65204
+ ENG: "Rem Storm Turret"
+BB_Module_Rem_ChainStorm_Desc:
+ Id: 65205
+ ENG: "Smaller turret version of the Storm Array. Thick lightning that arcs once to a second ship. Does not hit fighters."
+BB_Module_Rem_ChainStorm2x3_Name:
+ Id: 65206
+ ENG: "Rem Light Storm Turret"
+BB_Module_Rem_ChainStorm2x3_Desc:
+ Id: 65207
+ ENG: "Narrow turret version of the Storm Turret. Thick lightning that arcs once to a second ship. Does not hit fighters."
+BB_Module_Rem_ChainSwarm_Desc2:
+ Id: 65208
+ ENG: "Light lightning that leaps through up to 10 more targets. Hits only fighters and corvettes."
+BB_Module_Rem_ChainHeavy_Desc2:
+ Id: 65209
+ ENG: "Heavy thick lightning for big ships. Arcs through up to 4 more ships nearby. Does not hit fighters."
+BB_Module_Rem_ChainStorm_Desc2:
+ Id: 65210
+ ENG: "Smaller turret version of the Storm Array. Thick lightning that arcs through up to 4 more ships. Does not hit fighters."
+BB_Module_Rem_ChainStorm2x3_Desc2:
+ Id: 65211
+ ENG: "Narrow turret version of the Storm Turret. Thick lightning that arcs through up to 4 more ships. Does not hit fighters."
+BB_Module_Rem_FireBeam2x2_Name:
+ Id: 65212
+ ENG: "Rem Green Fire Array"
+BB_Module_Rem_FireBeam2x2_Desc:
+ Id: 65213
+ ENG: "Beam of green fire. Hits any ship at medium range."
+BB_Module_Rem_AegisStorm_Name:
+ Id: 65214
+ ENG: "Rem Aegis Storm"
+BB_Module_Rem_AegisStorm_Desc:
+ Id: 65215
+ ENG: "The Remnants' most powerful weapon. Huge purple lightning that stays on for 6 seconds, splits and jumps up to 6 times between ships. One or two strikes destroy most ships."
+BB_Module_Rem_AegisStorm_Desc2:
+ Id: 65216
+ ENG: "Remnant's most powerful weapon. Purple lightning that sweeps slowly onto its target, stays on 10 seconds, splits and jumps between ships."
+BB_Tech_RemnantSwarmArcs_Name:
+ Id: 65217
+ ENG: "Remnant Swarm Arcs"
+BB_Tech_RemnantSwarmArcs_Desc:
+ Id: 65218
+ ENG: "Unlocks the Rem Swarm Arc: chain lightning, 180 damage per hit, leaps through up to 10 more fighters or corvettes."
+BB_Tech_RemnantStormTurrets_Name:
+ Id: 65219
+ ENG: "Remnant Storm Turrets"
+BB_Tech_RemnantStormTurrets_Desc:
+ Id: 65220
+ ENG: "Unlocks the Rem Storm Turret and Light Storm Turret: chain lightning, 400 damage per hit, leaps through 4 more ships."
+BB_Tech_RemnantStormArrays_Name:
+ Id: 65221
+ ENG: "Remnant Storm Arrays"
+BB_Tech_RemnantStormArrays_Desc:
+ Id: 65222
+ ENG: "Unlocks the Rem Storm Array: chain lightning, 700 damage per hit at long range, leaps through 4 more ships. Hits no fighters."
+BB_Tech_RemnantEngines_Name:
+ Id: 65223
+ ENG: "Remnant Engines"
+BB_Tech_RemnantEngines_Desc:
+ Id: 65224
+ ENG: "Unlocks the Remnant Medium Engine (37,000 thrust) and Capital Engine (108,000 thrust)."
+BB_Tech_RemnantTitanEngine_Name:
+ Id: 65225
+ ENG: "Remnant Titan Engine"
+BB_Tech_RemnantTitanEngine_Desc:
+ Id: 65226
+ ENG: "Unlocks the Remnant Titan Engine, 4x4 with 992,000 thrust."
+BB_Tech_RemnantShields_Name:
+ Id: 65227
+ ENG: "Remnant Shields"
+BB_Tech_RemnantShields_Desc:
+ Id: 65228
+ ENG: "Unlocks the Ancient Shield 3x3: 764,750 shield power, recharging 3,335 a second."
+BB_Tech_RemnantDisruptors_Name:
+ Id: 65229
+ ENG: "Remnant Disruptors"
+BB_Tech_RemnantDisruptors_Desc:
+ Id: 65230
+ ENG: "Unlocks the 2x2 Disruptor Cannon Turret: 3 shots of 292 damage, range 6,500."
+BB_Tech_RemnantDisruptorTurrets_Name:
+ Id: 65231
+ ENG: "Remnant Disruptor Turrets"
+BB_Tech_RemnantDisruptorTurrets_Desc:
+ Id: 65232
+ ENG: "Unlocks the 2x3 Disruptor Cannon Turret: 5 shots of 5,400 damage, range 9,400."
+BB_Tech_RemnantOrdnance_Name:
+ Id: 65233
+ ENG: "Remnant Ordnance"
+BB_Tech_RemnantOrdnance_Desc:
+ Id: 65234
+ ENG: "Unlocks the Cluster Missile and the Hellstorm launcher (4,200 damage, range 9,000)."
+BB_Module_Rem_ChainSwarm_Desc3:
+ Id: 65235
+ ENG: "Light lightning that leaps through up to 8 more targets. Hits only fighters and corvettes."
+BB_Tech_RemnantSwarmArcs_Desc2:
+ Id: 65236
+ ENG: "Unlocks the Rem Swarm Arc: chain lightning, 180 damage per hit, leaps through up to 8 more fighters or corvettes."
+BB_Module_Rem_BlueFireBeam_Name:
+ Id: 65237
+ ENG: "Rem Blue Fire Beam"
+BB_Module_Rem_BlueFireBeam_Desc:
+ Id: 65238
+ ENG: "Small zigzag beam of blue fire. 840 damage a second for 3 seconds out of every 5. Range 6,500. Hits frigates and up, not fighters or corvettes."
+BB_Module_Rem_BlueFireBeam_Desc2:
+ Id: 65239
+ ENG: "Small crackling arc of blue fire that re-strikes 5 times a second for about 2.4 seconds, 840 damage a second. Range 6,500. Hits frigates and up, not fighters or corvettes."
+BB_Module_Rem_BlueFireBeam_Desc3:
+ Id: 65240
+ ENG: "Small blue fire arc that grows out to its target, then pulses 12 times for 200 damage each, 2,400 a shot. Range 6,500. Hits frigates and up, not fighters or corvettes."
+BB_Module_Rem_DarkArc_Name:
+ Id: 65241
+ ENG: "Rem Dark Arc"
+BB_Module_Rem_DarkArc_Desc:
+ Id: 65242
+ ENG: "Low-power dark blue lightning that crawls out to its target, then pulses 12 times for 200 damage each, 2,400 a shot. Range 6,500. Hits frigates and up, not fighters or corvettes."
+BB_Module_Rem_DarkArcFast_Name:
+ Id: 65243
+ ENG: "Rem Dark Arc (Fighter)"
+BB_Module_Rem_DarkArcFast_Desc:
+ Id: 65244
+ ENG: "Quick dark blue lightning for fighters. It reaches its target in half a second, then pulses 8 times for 200 damage each, 1,600 a shot. Range 6,500. Not for fighters or corvettes."
+BB_Module_Rem_SwarmLauncher_Name:
+ Id: 65245
+ ENG: "Rem Swarm Launcher"
+BB_Module_Rem_SwarmLauncher_Desc:
+ Id: 65246
+ ENG: "Fires a volley of 12 red guided drones, 135 damage each, 1,620 a volley, every 8 seconds. Range 12,000. Hits frigates and up, not fighters or corvettes."
+BB_Module_Rem_DarkArc_Desc2:
+ Id: 65248
+ ENG: "Low-power dark blue lightning that crawls out to its target, then pulses 12 times for 2,000 damage each, 24,000 a shot. Range 6,500. Hits frigates and up, not fighters or corvettes."
+BB_Module_Rem_DarkArcFast_Desc2:
+ Id: 65250
+ ENG: "Quick dark blue lightning for fighters. It reaches its target in half a second, then pulses 8 times for 2,000 damage each, 16,000 a shot. Range 6,500. Not for fighters or corvettes."
+BB_Module_Rem_ArcGuard_Name:
+ Id: 65251
+ ENG: "Rem Arc Guard"
+BB_Module_Rem_ArcGuard_Desc:
+ Id: 65252
+ ENG: "Small, fast lightning point defence. Zaps incoming torpedoes and missiles out to 4,500, firing every 0.4 seconds. Does not hit ships."
+BB_Module_Rem_HeavyArcGuard_Name:
+ Id: 65253
+ ENG: "Rem Heavy Arc Guard"
+BB_Module_Rem_HeavyArcGuard_Desc:
+ Id: 65254
+ ENG: "Thick purple lightning point defence. Zaps incoming torpedoes and missiles out to 6,000, firing every 0.3 seconds. Stronger than the Arc Guard. Does not hit ships."
+BB_Module_Rem_ArcGuardSmall_Name:
+ Id: 65255
+ ENG: "Rem Arc Guard (Small)"
+BB_Module_Rem_ArcGuardSmall_Desc:
+ Id: 65256
+ ENG: "Tiny lightning point defence. Zaps incoming torpedoes and missiles within 2,000, firing every 0.3 seconds. Does not hit ships."
+BB_Module_Rem_ArcGuard_Desc2:
+ Id: 65257
+ ENG: "Small lightning point defence. Zaps incoming torpedoes and missiles within 2,500, firing every 0.4 seconds. Does not hit ships."
+BB_Module_Rem_HeavyArcGuard_Desc2:
+ Id: 65258
+ ENG: "Heavier lightning point defence. Zaps incoming torpedoes and missiles within 4,000, firing every 0.3 seconds, harder than the smaller guards. Does not hit ships."
+BB_Module_Rem_ArcGuardSmall_Desc2:
+ Id: 65259
+ ENG: "Tiny lightning point defence, range 2,000. Burns through a light Mk1 torpedo in about 1.2 seconds, so some get past. Does not hit ships."
+BB_Module_Rem_ArcGuard_Desc3:
+ Id: 65260
+ ENG: "Small lightning point defence, range 2,500. Burns through a light Mk1 torpedo in about 0.6 seconds, so some get past. Does not hit ships."
+BB_Module_Rem_HeavyArcGuard_Desc3:
+ Id: 65261
+ ENG: "Heavier lightning point defence, range 4,000. Burns through a light Mk1 torpedo in about 0.3 seconds, a heavy one in 1 to 1.5. Does not hit ships."
+BB_Module_Rem_DarkArc_Desc3:
+ Id: 65262
+ ENG: "Dark blue lightning that crawls out, then pulses 12 times for 2,000 each, 24,000 a shot, triple against shields. Range 6,500. Frigates and up."
+BB_Module_Rem_DarkArcFast_Desc3:
+ Id: 65263
+ ENG: "Quick dark blue lightning for fighters. Reaches its target in half a second, then pulses 8 times for 2,000, 16,000 a shot, triple against shields. Range 6,500."
+BB_Module_HabitatBunks_Name:
+ Id: 65264
+ ENG: "Habitat Bunks"
+BB_Module_HabitatBunks_Desc:
+ Id: 65265
+ ENG: "Cramped bunk rooms in a small 2x2 block. Adds +0.1 to the most people the planet can hold. Fits on platforms only."
+BB_Module_HabitatPark_Name:
+ Id: 65266
+ ENG: "Habitat Park"
+BB_Module_HabitatPark_Desc:
+ Id: 65267
+ ENG: "A small green park under a dome. Adds +0.4 credits and +0.05 food every turn. Fits on platforms only."

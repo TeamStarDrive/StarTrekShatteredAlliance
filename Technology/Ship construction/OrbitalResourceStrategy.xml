@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema">
+  <Version>2</Version>
+  <UID>OrbitalResourceStrategy</UID>
+  <TechnologyType>Economic</TechnologyType>
+  <Cost>700</Cost>
+  <NameIndex>65478</NameIndex>
+  <DescriptionIndex>65479</DescriptionIndex>
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>MiningSpeed</UID>
+    </LeadsToTech>
+    <LeadsToTech>
+      <UID>RefiningEfficiency</UID>
+    </LeadsToTech>
+    <LeadsToTech>
+      <UID>ResearchStations</UID>
+    </LeadsToTech>
+  </LeadsTo>
+  <ModulesUnlocked>
+    <UnlockedMod>
+      <ModuleUID>ProcessingUnit</ModuleUID>
+    </UnlockedMod>
+  </ModulesUnlocked>
+  <BuildingsUnlocked />
+  <BonusUnlocked />
+  <TroopsUnlocked />
+  <HullsUnlocked />
+</Technology>

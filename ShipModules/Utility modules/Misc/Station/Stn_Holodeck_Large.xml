@@ -29,8 +29,8 @@
   <RepairDifficulty>2</RepairDifficulty>
 
   <PowerDraw>420</PowerDraw>
-  <Income>1.6</Income>
+  <Income>1.7</Income>
   <NameIndex>65435</NameIndex>
-  <DescriptionIndex>65311</DescriptionIndex>
-  <Description>Holodecks that residents pay to use. Adds credits every turn. Fits on stations only.</Description>
+  <DescriptionIndex>65120</DescriptionIndex>
+  <Description>Holodecks that residents pay to use. Gives +1.7 credits per turn. Fits on platforms only.</Description>
 </ShipModule>

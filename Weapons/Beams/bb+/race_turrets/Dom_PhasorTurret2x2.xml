@@ -23,7 +23,7 @@
   <UID>Dom_PhasorTurret2x2</UID>
   <IsBeam>true</IsBeam>
   <FireDelay>2.25</FireDelay>
-  <Range>4800</Range>
+  <Range>4080</Range>
   <PowerRequiredToFire>0</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
   <BeamDuration>0.25</BeamDuration>

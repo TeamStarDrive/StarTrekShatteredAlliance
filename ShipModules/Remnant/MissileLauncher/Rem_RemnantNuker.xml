@@ -9,7 +9,7 @@
     <XSize>2</XSize>
     <YSize>2</YSize>
     <ModuleType>MissileLauncher</ModuleType>
-    <Name>Rem Nuker</Name>
+    <Name>Rem Swarm Launcher</Name>
     <Restrictions>O</Restrictions>
     <UID>Rem_RemnantNuker</UID> 
   <Version>2</Version>
@@ -23,8 +23,8 @@
     
     <PowerDraw>10</PowerDraw>
 
-    <NameIndex>43172</NameIndex>
-    <DescriptionIndex>43173</DescriptionIndex>
+    <NameIndex>65245</NameIndex>
+    <DescriptionIndex>65246</DescriptionIndex>
     <!-- for PowerPlant Items -->
     
     <PowerFlowMax>0</PowerFlowMax>

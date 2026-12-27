@@ -31,6 +31,6 @@
   <PowerDraw>1100</PowerDraw>
   <PlusFlatResearchAmount>0.15</PlusFlatResearchAmount>
   <NameIndex>65404</NameIndex>
-  <DescriptionIndex>65405</DescriptionIndex>
-  <Description>A spherical chamber with a star map on every wall, charting whole sectors. Adds research every turn. Fits on platforms only.</Description>
+  <DescriptionIndex>65132</DescriptionIndex>
+  <Description>A spherical chamber with a star map on every wall, charting whole sectors. Gives +0.15 research per turn. Fits on platforms only.</Description>
 </ShipModule>

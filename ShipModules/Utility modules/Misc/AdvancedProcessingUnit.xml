@@ -1,0 +1,26 @@
+﻿<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <PlatformModule>true</PlatformModule>
+  <StationModule>true</StationModule>
+  <Cost>380</Cost>
+  <TechLevel>5</TechLevel>
+  <XSize>6</XSize>
+  <YSize>6</YSize>
+  <ModuleType>Special</ModuleType>
+  <Name>Advanced Processing Unit</Name>
+  <Restrictions>I</Restrictions>
+  <UID>AdvancedProcessingUnit</UID>
+  <Version>2</Version>
+  <IconTexturePath>Modules/AdvancedProcessingUnit</IconTexturePath>
+  <Mass>250</Mass>
+  <HealthMax>4500</HealthMax>
+  <RepairDifficulty>2</RepairDifficulty>
+  <PowerDraw>1700</PowerDraw>
+  <Refining>4</Refining>
+  <OrdinanceCapacity>80</OrdinanceCapacity>
+  <NameIndex>65191</NameIndex>
+  <DescriptionIndex>65192</DescriptionIndex>
+  <HangarShipUID>Doesnt Matter</HangarShipUID>
+  <HangarTimerConstant>30</HangarTimerConstant>
+  <Description>A refinery bay with twin ore processors, built for mining ships working rich asteroid fields. Gives +4 refining, twice the Processing Unit. Fits on platforms and stations.</Description>
+</ShipModule>

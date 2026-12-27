@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema">
+  <Version>2</Version>
+  <UID>Starbases</UID>
+  <TechnologyType>ShipHull</TechnologyType>
+  <Cost>3500</Cost>
+  <NameIndex>65195</NameIndex>
+  <DescriptionIndex>65196</DescriptionIndex>
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>Borg_Matrix_Station</UID>
+    </LeadsToTech>
+  </LeadsTo>
+  <ModulesUnlocked />
+  <BuildingsUnlocked />
+  <BonusUnlocked />
+  <TroopsUnlocked />
+  <HullsUnlocked>
+    <UnlockedHull>
+      <Name>vulcan/Vul_StarBase</Name>
+      <ShipType>vulcan</ShipType>
+    </UnlockedHull>
+    <UnlockedHull>
+      <Name>dominion/Dom_StarBase</Name>
+      <ShipType>dominion</ShipType>
+    </UnlockedHull>
+    <UnlockedHull>
+      <Name>Cardassia/Car_StarBase</Name>
+      <ShipType>Cardassia</ShipType>
+    </UnlockedHull>
+    <UnlockedHull>
+      <Name>Klingon/klingon Star Base</Name>
+      <ShipType>Klingon</ShipType>
+    </UnlockedHull>
+    <UnlockedHull>
+      <Name>Romulan/Rom_StarBase</Name>
+      <ShipType>Romulan</ShipType>
+    </UnlockedHull>
+    <UnlockedHull>
+      <Name>Cordrazine/Cordrazine_Station</Name>
+      <ShipType>Cordrazine</ShipType>
+    </UnlockedHull>
+    <UnlockedHull>
+      <Name>Terran/Terran_Station</Name>
+      <ShipType>Terran</ShipType>
+    </UnlockedHull>
+    <UnlockedHull>
+      <Name>Terran/Fed_StarBase</Name>
+      <ShipType>fed</ShipType>
+    </UnlockedHull>
+    <UnlockedHull>
+      <Name>Vulfen/Vulfen_Station</Name>
+      <ShipType>Vulfen</ShipType>
+    </UnlockedHull>
+    <UnlockedHull>
+      <Name>Species8472/S8472_LargeStarbase</Name>
+      <ShipType>Species8472</ShipType>
+    </UnlockedHull>
+  </HullsUnlocked>
+</Technology>

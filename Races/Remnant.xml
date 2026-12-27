@@ -6,6 +6,12 @@
   <StartingScout>Xeno Fighter</StartingScout>
   <BaseShipLevel>3</BaseShipLevel>
 
+  <ThrustColor0R>200</ThrustColor0R>
+  <ThrustColor0G>20</ThrustColor0G>
+  <ThrustColor0B>10</ThrustColor0B>
+  <ThrustColor1R>255</ThrustColor1R>
+  <ThrustColor1G>90</ThrustColor1G>
+  <ThrustColor1B>60</ThrustColor1B>
   <IsRemnantFaction>true</IsRemnantFaction>
   <StartingShip>Xeno Fighter</StartingShip>
   <RemnantFighter>Xeno Fighter</RemnantFighter>

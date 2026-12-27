@@ -21,7 +21,7 @@
 
 
   <UID>Klingon_cloaked_torpedo</UID>
-  <Range>17000</Range>
+  <Range>14450</Range>
   <PowerRequiredToFire>2600</PowerRequiredToFire>
   <OrdinanceRequiredToFire>400</OrdinanceRequiredToFire>
   <RotationRadsPerSecond>2</RotationRadsPerSecond>
@@ -35,7 +35,7 @@
   <!-- Projectile Information -->
   <DamageAmount>44000</DamageAmount>
   <MuzzleFlash>Yes</MuzzleFlash>
-  <ProjectileSpeed>5200</ProjectileSpeed>
+  <ProjectileSpeed>3757</ProjectileSpeed>
 
   <!-- Animation Information -->
   <Light>Red</Light>

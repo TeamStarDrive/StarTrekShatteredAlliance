@@ -31,6 +31,6 @@
   <PowerDraw>750</PowerDraw>
   <Income>1.5</Income>
   <NameIndex>65394</NameIndex>
-  <DescriptionIndex>65395</DescriptionIndex>
-  <Description>A lounge with a long bar and a wall of windows on the stars, where crews relax and spend their pay. Adds credits every turn. Fits on platforms only.</Description>
+  <DescriptionIndex>65133</DescriptionIndex>
+  <Description>A lounge with a long bar and windows on the stars, where crews spend their pay. Gives +1.5 credits per turn. Fits on platforms only.</Description>
 </ShipModule>

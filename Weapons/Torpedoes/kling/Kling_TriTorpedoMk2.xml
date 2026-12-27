@@ -20,7 +20,7 @@
   <ExcludesCorvettes>true</ExcludesCorvettes>
   
   <UID>Kling_TriTorpedoMk2</UID>
-  <Range>15000</Range>
+  <Range>12750</Range>
   <PowerRequiredToFire>1200</PowerRequiredToFire>
   <OrdinanceRequiredToFire>100</OrdinanceRequiredToFire>
   <RotationRadsPerSecond>2</RotationRadsPerSecond>
@@ -41,7 +41,7 @@
   <DamageAmount>33500</DamageAmount>
   <Scale>3.2</Scale>
   <MuzzleFlash>Yes</MuzzleFlash>
-  <ProjectileSpeed>2900</ProjectileSpeed>
+  <ProjectileSpeed>2095</ProjectileSpeed>
   <DamageRadius>50</DamageRadius>
   <explodes>true</explodes>
   <Light>Red</Light>

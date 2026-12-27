@@ -31,6 +31,6 @@
   <PowerDraw>480</PowerDraw>
   <PlusFlatResearchAmount>0.055</PlusFlatResearchAmount>
   <NameIndex>65318</NameIndex>
-  <DescriptionIndex>65319</DescriptionIndex>
-  <Description>Laboratories that work for the world below. Adds research every turn. Fits on stations only.</Description>
+  <DescriptionIndex>65127</DescriptionIndex>
+  <Description>Laboratories that work for the world below. Gives +0.055 research per turn. Fits on platforms only.</Description>
 </ShipModule>

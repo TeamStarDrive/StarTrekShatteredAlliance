@@ -29,8 +29,8 @@
   <RepairDifficulty>2</RepairDifficulty>
 
   <PowerDraw>750</PowerDraw>
-  <PlusFlatResearchAmount>0.09</PlusFlatResearchAmount>
+  <PlusFlatResearchAmount>0.1</PlusFlatResearchAmount>
   <NameIndex>65400</NameIndex>
-  <DescriptionIndex>65401</DescriptionIndex>
-  <Description>A lab that maps stars, nebulae and anomalies in fine detail. Adds research every turn. Fits on platforms only.</Description>
+  <DescriptionIndex>65107</DescriptionIndex>
+  <Description>A lab that maps stars, nebulae and anomalies in fine detail. Gives +0.1 research per turn. Fits on platforms only.</Description>
 </ShipModule>

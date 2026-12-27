@@ -32,6 +32,6 @@
   <MaxPopIncrease>100</MaxPopIncrease>
   <Income>3.5</Income>
   <NameIndex>65386</NameIndex>
-  <DescriptionIndex>65387</DescriptionIndex>
-  <Description>A Deep Space Nine style promenade of shops, cafes and meeting places, with homes above. Raises the most people the planet can hold and adds credits every turn. Fits on platforms only.</Description>
+  <DescriptionIndex>65125</DescriptionIndex>
+  <Description>A Deep Space Nine style promenade of shops and cafes, with homes above. Gives +100 million max population and +3.5 credits per turn. Fits on platforms only.</Description>
 </ShipModule>

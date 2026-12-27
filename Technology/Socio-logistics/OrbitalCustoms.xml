@@ -7,6 +7,14 @@
   <NameIndex>65412</NameIndex>
   <DescriptionIndex>65413</DescriptionIndex>
   <LeadsTo />
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>HabitatCommerce</UID>
+    </LeadsToTech>
+    <LeadsToTech>
+      <UID>HabitatFreight</UID>
+    </LeadsToTech>
+  </LeadsTo>
   <ModulesUnlocked>
     <UnlockedMod>
       <ModuleUID>Stn_CustomsOffice</ModuleUID>
@@ -53,47 +61,47 @@
       <Type>Cordrazine</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_CargoInspectionBay</ModuleUID>
+      <ModuleUID>Stn_Armory</ModuleUID>
       <Type>fed</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_CargoInspectionBay</ModuleUID>
+      <ModuleUID>Stn_Armory</ModuleUID>
       <Type>Klingon</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_CargoInspectionBay</ModuleUID>
+      <ModuleUID>Stn_Armory</ModuleUID>
       <Type>Romulan</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_CargoInspectionBay</ModuleUID>
+      <ModuleUID>Stn_Armory</ModuleUID>
       <Type>Cardassia</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_CargoInspectionBay</ModuleUID>
+      <ModuleUID>Stn_Armory</ModuleUID>
       <Type>dominion</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_CargoInspectionBay</ModuleUID>
+      <ModuleUID>Stn_Armory</ModuleUID>
       <Type>vulcan</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_CargoInspectionBay</ModuleUID>
+      <ModuleUID>Stn_Armory</ModuleUID>
       <Type>FreeBorg</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_CargoInspectionBay</ModuleUID>
+      <ModuleUID>Stn_Armory</ModuleUID>
       <Type>Species8472</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_CargoInspectionBay</ModuleUID>
+      <ModuleUID>Stn_Armory</ModuleUID>
       <Type>Terran</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_CargoInspectionBay</ModuleUID>
+      <ModuleUID>Stn_Armory</ModuleUID>
       <Type>Vulfen</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_CargoInspectionBay</ModuleUID>
+      <ModuleUID>Stn_Armory</ModuleUID>
       <Type>Cordrazine</Type>
     </UnlockedMod>
   </ModulesUnlocked>

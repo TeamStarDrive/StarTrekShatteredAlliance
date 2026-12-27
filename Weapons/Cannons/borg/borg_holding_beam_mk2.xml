@@ -7,7 +7,7 @@
   <UID>borg_holding_beam_mk2</UID>
   <IsBeam>true</IsBeam>
   <FireDelay>7</FireDelay>
-  <Range>6000</Range>
+  <Range>5100</Range>
   <PowerRequiredToFire>70</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
   <BeamDuration>2</BeamDuration>

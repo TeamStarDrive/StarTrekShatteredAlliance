@@ -7,7 +7,7 @@
   <UID>Car_DisruptorBeamMk2</UID>
   <IsBeam>true</IsBeam>
   <FireDelay>2</FireDelay>
-  <Range>7500</Range>
+  <Range>6375</Range>
   <PowerRequiredToFire>70</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
   <BeamDuration>1.5</BeamDuration>

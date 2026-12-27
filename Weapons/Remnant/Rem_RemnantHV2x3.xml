@@ -48,8 +48,8 @@
   <WeaponTrailEffect>RemnSparkTrail</WeaponTrailEffect>
   <MuzzleFlash>EcannonMuzzle</MuzzleFlash>
 
-  <ExcludesCapitals>true</ExcludesCapitals>
-  <ExcludesStations>true</ExcludesStations>
+  <ExcludesCapitals>false</ExcludesCapitals>
+  <ExcludesStations>false</ExcludesStations>
   <ExcludesFighters>false</ExcludesFighters>
   <ExcludesCorvettes>false</ExcludesCorvettes>
   <ExplosionRadius>48</ExplosionRadius>

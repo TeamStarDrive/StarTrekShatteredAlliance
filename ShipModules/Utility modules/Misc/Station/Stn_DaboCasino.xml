@@ -31,6 +31,6 @@
   <PowerDraw>1100</PowerDraw>
   <Income>4.5</Income>
   <NameIndex>65396</NameIndex>
-  <DescriptionIndex>65397</DescriptionIndex>
-  <Description>A dabo hall of wheels and gaming tables where the house always wins. Adds credits every turn. Fits on platforms only.</Description>
+  <DescriptionIndex>65111</DescriptionIndex>
+  <Description>A dabo hall of wheels and gaming tables where the house always wins. Gives +4.5 credits per turn. Fits on platforms only.</Description>
 </ShipModule>

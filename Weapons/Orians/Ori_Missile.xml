@@ -33,7 +33,7 @@
   <!-- Projectile Information -->
   <DamageAmount>2625</DamageAmount>
   <RotationRadsPerSecond>1</RotationRadsPerSecond>
-  <ProjectileSpeed>1100</ProjectileSpeed>
+  <ProjectileSpeed>795</ProjectileSpeed>
   <ExplosionRadius>32</ExplosionRadius> <!-- This Projectile Explodes -->
   
   <HitPoints>9</HitPoints>

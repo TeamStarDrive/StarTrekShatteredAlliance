@@ -9,7 +9,7 @@
   <Range>6000</Range>
   <PowerRequiredToFire>50</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <BeamDuration>1.0</BeamDuration>
+  <BeamDuration>1.8</BeamDuration>
   <ExcludesFighters>false</ExcludesFighters>
   <ExcludesCorvettes>false</ExcludesCorvettes>
   <ToggleSoundName>sd_weapon_phasor_01</ToggleSoundName>

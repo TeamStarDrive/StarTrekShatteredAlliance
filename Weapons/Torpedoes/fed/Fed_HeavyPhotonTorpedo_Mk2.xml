@@ -21,10 +21,10 @@
   
   <UID>Fed_HeavyPhotonTorpedo_Mk2</UID>
   <FireDelay>8</FireDelay>
-  <Range>11000</Range>
+  <Range>9350</Range>
   <PowerRequiredToFire>4000</PowerRequiredToFire>
   <OrdinanceRequiredToFire>20</OrdinanceRequiredToFire>
-  <HitPoints>30</HitPoints>
+  <HitPoints>120</HitPoints>
   <SalvoCount>2</SalvoCount>
   <SalvoTimer>7</SalvoTimer>
  
@@ -38,7 +38,7 @@
   <DamageAmount>90000</DamageAmount>
   <Scale>3.0</Scale>
   <MuzzleFlash>Yes</MuzzleFlash>
-  <ProjectileSpeed>1700</ProjectileSpeed>
+  <ProjectileSpeed>1228</ProjectileSpeed>
   <ProjectileRadius>10</ProjectileRadius>
   <ExplosionRadius>150</ExplosionRadius> <!-- This projectile explodes -->
   <Animated>1</Animated>

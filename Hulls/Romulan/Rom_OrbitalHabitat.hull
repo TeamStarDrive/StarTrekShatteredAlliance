@@ -20,8 +20,8 @@ ___|___|___|___|___|O  |O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |O  |___|
 ___|___|___|___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___|___|___
 ___|___|___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___|___
 ___|___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___
-___|___|O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___
-___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |___
+___|___|O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |___|___
+___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___
 ___|O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |___
 O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  
 O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  
@@ -30,11 +30,11 @@ O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |IOC|I  |I  |I  |I  |I  |I  |I  |
 O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  
 O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  
 ___|O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |___
-___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |___
-___|___|O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___
+___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___
+___|___|O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |___|___
 ___|___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___
 ___|___|___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___|___
 ___|___|___|___|O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___|___|___
-___|___|___|___|___|O  |O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |___|___|___|___|___
-___|___|___|___|___|___|___|O  |O  |O  |I  |I  |I  |I  |O  |O  |O  |O  |___|___|___|___|___|___
+___|___|___|___|___|O  |O  |O  |I  |I  |I  |I  |I  |I  |I  |I  |O  |O  |O  |___|___|___|___|___
+___|___|___|___|___|___|___|O  |O  |O  |I  |I  |I  |I  |O  |O  |O  |___|___|___|___|___|___|___
 ___|___|___|___|___|___|___|___|___|O  |O  |O  |O  |O  |O  |___|___|___|___|___|___|___|___|___

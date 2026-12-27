@@ -10,14 +10,14 @@
   <XSize>6</XSize>
   <YSize>6</YSize>
   <ModuleType>MainGun</ModuleType>
-  <Name>Rem Disintegrator Array</Name>
+  <Name>Rem Aegis Storm</Name>
   <Restrictions>IO</Restrictions>
 
-  <IconTexturePath>Modules/Aegis</IconTexturePath>3
+  <IconTexturePath>Modules/Aegis</IconTexturePath>
   <TechLevel>4</TechLevel>
 
-  <NameIndex>43164</NameIndex>
-  <DescriptionIndex>43165</DescriptionIndex>
+  <NameIndex>65214</NameIndex>
+  <DescriptionIndex>65216</DescriptionIndex>
 
   <!-- Mass and Health -->
   <Mass>12000</Mass>
@@ -31,7 +31,7 @@
   <FieldOfFire>360</FieldOfFire>
    
   <!-- Description -->
-  <Description>This massively powerful directed energy weapon strikes fear into the hearts of capital ship commanders everywhere.</Description>
+  <Description>Remnant's most powerful weapon. Purple lightning that sweeps slowly onto its target, stays on 10 seconds, splits and jumps between ships.</Description>
 
 
 </ShipModule>

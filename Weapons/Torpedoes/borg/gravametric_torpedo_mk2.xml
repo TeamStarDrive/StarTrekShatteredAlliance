@@ -45,7 +45,7 @@
   <DamageAmount>22000</DamageAmount>
   <Scale>3.2</Scale>
   <MuzzleFlash>Yes</MuzzleFlash>
-  <ProjectileSpeed>3500</ProjectileSpeed>
+  <ProjectileSpeed>2529</ProjectileSpeed>
   <ProjectileRadius>10</ProjectileRadius>
   <ExplosionRadius>100</ExplosionRadius> 
   <Light>Green</Light>

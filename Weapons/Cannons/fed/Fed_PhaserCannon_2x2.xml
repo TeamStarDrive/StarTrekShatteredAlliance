@@ -19,7 +19,7 @@
   <Tag_Cannon>true</Tag_Cannon>
   
   <UID>Fed_PhaserCannon_2x2</UID>
-  <Range>5000</Range>
+  <Range>4250</Range>
   <PowerRequiredToFire>90</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
   <SalvoCount>3</SalvoCount>

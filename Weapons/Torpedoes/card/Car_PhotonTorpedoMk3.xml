@@ -17,10 +17,10 @@
   
   <UID>Car_PhotonTorpedoMk3</UID>
   <FireDelay>7</FireDelay>
-  <Range>12000</Range>
+  <Range>10200</Range>
   <PowerRequiredToFire>1500</PowerRequiredToFire>
   <OrdinanceRequiredToFire>10</OrdinanceRequiredToFire>
-  <HitPoints>50</HitPoints>
+  <HitPoints>60</HitPoints>
   <SalvoCount>4</SalvoCount>
   <SalvoTimer>7</SalvoTimer>
   
@@ -33,7 +33,7 @@
   <DamageAmount>20000</DamageAmount>
   <Scale>2.4</Scale>
   <MuzzleFlash>Yes</MuzzleFlash>
-  <ProjectileSpeed>2700</ProjectileSpeed>
+  <ProjectileSpeed>1951</ProjectileSpeed>
   <ProjectileRadius>10</ProjectileRadius>
   <ExplosionRadius>30</ExplosionRadius> <!-- This projectile explodes -->
   <Animated>1</Animated>

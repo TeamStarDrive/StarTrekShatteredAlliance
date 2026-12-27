@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- Remnant Heavy Arc Guard: a thick, fast lightning point-defence beam for the 2x2 turrets. Zaps incoming torpedoes and missiles. -->
+  <Tag_Energy>true</Tag_Energy>
+  <Tag_Beam>true</Tag_Beam>
+  <Tag_PD>true</Tag_PD>
+  <TruePD>true</TruePD>
+  <UID>Rem_ArcGuardHeavy</UID>
+  <IsBeam>true</IsBeam>
+  <FireDelay>0.15</FireDelay>
+  <Range>4000</Range>
+  <BeamDuration>1</BeamDuration>
+  <PowerRequiredToFire>0</PowerRequiredToFire>
+  <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
+  <ToggleSoundName>sd_weapon_beam_fusion_med</ToggleSoundName>
+  <!-- the full, thick purple lightning look: bigger and brighter than the 2x1 Arc Guard -->
+  <BeamTexture>Rem_lightning_beam_full_purple</BeamTexture>
+  <DamageAmount>10</DamageAmount>
+  <BeamThickness>14</BeamThickness>
+  <BeamPowerCostPerSecond>25</BeamPowerCostPerSecond>
+  <WeaponRotation>30</WeaponRotation>
+  <WeaponType>Remnant Weapons</WeaponType>
+  <WeaponHitEffect>Beam_Hit_Armor</WeaponHitEffect>
+  <WeaponShieldHitEffect>Beam_Hit_Shield</WeaponShieldHitEffect>
+  <WeaponDeathEffect></WeaponDeathEffect>
+</Weapon>

@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UID>Rem_ChainHeavy</UID>
+  <Version>2</Version>
+  <Cost>240</Cost>
+  <TechLevel>4</TechLevel>
+  <XSize>3</XSize>
+  <YSize>8</YSize>
+  <ModuleType>MainGun</ModuleType>
+  <Name>Rem Storm Array</Name>
+  <Restrictions>O</Restrictions>
+  <IconTexturePath>Modules/Rem_ChainHeavy</IconTexturePath>
+  <NameIndex>65202</NameIndex>
+  <DescriptionIndex>65209</DescriptionIndex>
+  <Mass>205</Mass>
+  <HealthMax>20880</HealthMax>
+  <PowerDraw>25</PowerDraw>
+  <WeaponType>Rem_ChainHeavy</WeaponType>
+  <FieldOfFire>20</FieldOfFire>
+  <AccuracyPercent>0.28</AccuracyPercent>
+  <Description>Heavy thick lightning for big ships. Arcs through up to 4 more ships nearby. Does not hit fighters.</Description>
+</ShipModule>

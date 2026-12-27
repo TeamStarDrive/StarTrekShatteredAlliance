@@ -22,7 +22,7 @@
   
   <UID>Fed_station_torpedo_launcher_mk2</UID>
   <FireDelay>16</FireDelay>
-  <Range>17000</Range>
+  <Range>14450</Range>
   <PowerRequiredToFire>16000</PowerRequiredToFire>
   <OrdinanceRequiredToFire>200</OrdinanceRequiredToFire>
   <HitPoints>375</HitPoints>  
@@ -36,7 +36,7 @@
   <DamageAmount>1918002</DamageAmount>
   <Scale>3</Scale>
   <MuzzleFlash>Yes</MuzzleFlash>
-  <ProjectileSpeed>2500</ProjectileSpeed>
+  <ProjectileSpeed>1806</ProjectileSpeed>
   <ProjectileRadius>10</ProjectileRadius>
   <ExplosionRadius>100</ExplosionRadius> <!-- This projectile explodes -->
   <OffPowerMod>0.5</OffPowerMod>

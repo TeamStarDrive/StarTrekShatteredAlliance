@@ -6,7 +6,7 @@
   <UID>S8472_ADVANCED_prototype_beam</UID>
   <IsBeam>true</IsBeam>
   <FireDelay>4.2</FireDelay>
-  <Range>11157</Range>
+  <Range>9483</Range>
   <PowerRequiredToFire>100</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
   <BeamDuration>2.81</BeamDuration>

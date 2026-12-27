@@ -19,7 +19,7 @@
   <Tag_Cannon>true</Tag_Cannon>
   
   <UID>vul_phased_cannon_mk3</UID>
-  <Range>7000</Range>
+  <Range>5950</Range>
   <PowerRequiredToFire>1500</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
   <SalvoCount>5</SalvoCount>

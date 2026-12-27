@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema"> 
   <Version>2</Version>
   <UID>SmallStations</UID>
@@ -9,7 +9,10 @@
   <LeadsTo>
     <LeadsToTech>
       <UID>Battle_Stations</UID>
-    </LeadsToTech>  
+    </LeadsToTech>
+    <LeadsToTech>
+      <UID>OrbitalHabitats</UID>
+    </LeadsToTech>
   </LeadsTo>
   <ModulesUnlocked>
     <UnlockedMod>
@@ -26,12 +29,6 @@
     <UnlockedMod>
       <ModuleUID>Cors_ArmoredMissile</ModuleUID>
       <Type>Corsair</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>ResearchLab</ModuleUID>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>ProcessingUnit</ModuleUID>
     </UnlockedMod>
   </ModulesUnlocked>
   <BuildingsUnlocked />

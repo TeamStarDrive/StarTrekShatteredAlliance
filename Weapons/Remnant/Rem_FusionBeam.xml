@@ -18,11 +18,11 @@
   
   
   <!-- Projectile Information -->
-  <BeamTexture>Rem_lightning_beam_simple_purple</BeamTexture>
+  <BeamTexture>Rem_lightning_beam_fire_purple</BeamTexture>
   <EffectVsShields>0.90</EffectVsShields> 
   
   <DamageAmount>28.05</DamageAmount>
-  <BeamThickness>100</BeamThickness>
+  <BeamThickness>60</BeamThickness>
   <BeamPowerCostPerSecond>1504</BeamPowerCostPerSecond>
   <WeaponRotation>2</WeaponRotation>
 

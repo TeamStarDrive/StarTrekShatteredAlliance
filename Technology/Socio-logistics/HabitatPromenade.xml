@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema">
+  <Version>2</Version>
+  <UID>HabitatPromenade</UID>
+  <TechnologyType>Economic</TechnologyType>
+  <Cost>8500</Cost>
+  <NameIndex>65462</NameIndex>
+  <DescriptionIndex>65463</DescriptionIndex>
+  <ModulesUnlocked>
+    <UnlockedMod>
+      <ModuleUID>Stn_Promenade</ModuleUID>
+      <Type>fed</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Stn_Promenade</ModuleUID>
+      <Type>Klingon</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Stn_Promenade</ModuleUID>
+      <Type>Romulan</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Stn_Promenade</ModuleUID>
+      <Type>Cardassia</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Stn_Promenade</ModuleUID>
+      <Type>dominion</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Stn_Promenade</ModuleUID>
+      <Type>vulcan</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Stn_Promenade</ModuleUID>
+      <Type>FreeBorg</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Stn_Promenade</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Stn_Promenade</ModuleUID>
+      <Type>Terran</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Stn_Promenade</ModuleUID>
+      <Type>Vulfen</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Stn_Promenade</ModuleUID>
+      <Type>Cordrazine</Type>
+    </UnlockedMod>
+  </ModulesUnlocked>
+  <BuildingsUnlocked />
+  <BonusUnlocked />
+  <TroopsUnlocked />
+  <HullsUnlocked />
+</Technology>

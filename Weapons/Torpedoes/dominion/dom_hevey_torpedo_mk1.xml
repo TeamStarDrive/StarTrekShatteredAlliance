@@ -20,11 +20,11 @@
   <ExcludesCorvettes>true</ExcludesCorvettes>
 
   <UID>dom_hevey_torpedo_mk1</UID>
-  <Range>10000</Range>
+  <Range>8500</Range>
   <PowerRequiredToFire>1500</PowerRequiredToFire>
   <OrdinanceRequiredToFire>20</OrdinanceRequiredToFire>
   <RotationRadsPerSecond>2</RotationRadsPerSecond>
-  <HitPoints>50</HitPoints>
+  <HitPoints>90</HitPoints>
   <SalvoCount>2</SalvoCount>
   <SalvoTimer>7</SalvoTimer>
 
@@ -33,7 +33,7 @@
   <!-- Projectile Information -->
   <DamageAmount>29000</DamageAmount>
   <MuzzleFlash>Yes</MuzzleFlash>
-  <ProjectileSpeed>1700</ProjectileSpeed>
+  <ProjectileSpeed>1228</ProjectileSpeed>
   <ExplosionRadius>90</ExplosionRadius> <!-- This projectile explodes -->
 
   <!-- Animation Information -->

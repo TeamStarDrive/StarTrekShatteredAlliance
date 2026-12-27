@@ -29,8 +29,8 @@
   <RepairDifficulty>2</RepairDifficulty>
 
   <PowerDraw>700</PowerDraw>
-  <MaxPopIncrease>125</MaxPopIncrease>
+  <MaxPopIncrease>140</MaxPopIncrease>
   <NameIndex>65382</NameIndex>
-  <DescriptionIndex>65383</DescriptionIndex>
-  <Description>A whole residential deck of family apartments, like those on the Deep Space Nine habitat ring. Raises the most people the planet can hold. Fits on platforms only.</Description>
+  <DescriptionIndex>65129</DescriptionIndex>
+  <Description>A whole deck of family apartments, like the Deep Space Nine habitat ring. Gives +140 million max population. Fits on platforms only.</Description>
 </ShipModule>

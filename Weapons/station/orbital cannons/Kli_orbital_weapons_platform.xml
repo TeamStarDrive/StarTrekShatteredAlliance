@@ -20,7 +20,7 @@
   <Tag_Cannon>true</Tag_Cannon>
   
   <UID>Kli_orbital_weapons_platform</UID>
-  <Range>7000</Range>
+  <Range>5950</Range>
   <PowerRequiredToFire>1800</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
   <SalvoCount>1</SalvoCount>

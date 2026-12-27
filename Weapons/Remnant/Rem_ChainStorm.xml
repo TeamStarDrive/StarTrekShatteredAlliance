@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- Remnant storm turret: smaller heavy chain lightning for Carriers and troop ships. Strong, thick, 1 jump, skips fighters. -->
+  <Tag_Beam>true</Tag_Beam>
+  <UID>Rem_ChainStorm</UID>
+  <IsBeam>true</IsBeam>
+  <FireDelay>8</FireDelay>
+  <Range>10000</Range>
+  <PowerRequiredToFire>0</PowerRequiredToFire>
+  <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
+  <BeamDuration>2.7</BeamDuration>
+  <ExcludesFighters>true</ExcludesFighters>
+  <FireCueName>sd_weapon_flame_start_01</FireCueName>
+  <ToggleSoundName>sd_weapon_phasor_01</ToggleSoundName>
+  <BeamTexture>Rem_lightning_beam_fullhelix_blue</BeamTexture>
+  <EffectVsArmor>1.2</EffectVsArmor>
+  <DamageAmount>400</DamageAmount>
+  <BeamThickness>140</BeamThickness>
+  <BeamPowerCostPerSecond>9000</BeamPowerCostPerSecond>
+  <ShieldPenChance>0</ShieldPenChance>
+  <WeaponRotation>2</WeaponRotation>
+  <ChainLightning>true</ChainLightning>
+  <ChainPulses>4</ChainPulses>
+  <ChainPulseInterval>0.4</ChainPulseInterval>
+  <ChainsPerPulse>2</ChainsPerPulse>
+  <ChainJumps>4</ChainJumps>
+  <ChainFalloff>20</ChainFalloff>
+  <ChainJumpRange>1500</ChainJumpRange>
+  <ChainColor>35,85,210</ChainColor>
+  <WeaponType>Remnant Weapons</WeaponType>
+  <WeaponHitEffect>Beam_Hit_Armor</WeaponHitEffect>
+  <WeaponShieldHitEffect>Beam_Hit_Shield</WeaponShieldHitEffect>
+  <WeaponDeathEffect></WeaponDeathEffect>
+</Weapon>

@@ -9,7 +9,7 @@
   <UID>Car_PhasorTurret3x3</UID>
   <IsBeam>true</IsBeam>
   <FireDelay>2.6</FireDelay>
-  <Range>6000</Range>
+  <Range>5100</Range>
   <PowerRequiredToFire>0</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
   <BeamDuration>0.4</BeamDuration>

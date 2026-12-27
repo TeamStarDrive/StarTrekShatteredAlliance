@@ -33,11 +33,11 @@
   <SalvoTimer>0.6</SalvoTimer>
   <FireCone>1</FireCone>
   <ProjectileSpeed>3500</ProjectileSpeed>
-  <Light>Green</Light>
+  <Light>Purple</Light>
   
-  <ProjectileTexturePath>Rem_lightning_head_green</ProjectileTexturePath>
-  <ModelPath>projLong</ModelPath>
-  <Scale>0.6</Scale>
+  <ProjectileTexturePath>projTear_03_purple</ProjectileTexturePath>
+  <ModelPath>projTear</ModelPath>
+  <Scale>1.3</Scale>
 
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
   <WeaponType>Remnant Weapons</WeaponType>

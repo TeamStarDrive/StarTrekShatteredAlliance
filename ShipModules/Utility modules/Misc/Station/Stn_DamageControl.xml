@@ -32,6 +32,6 @@
   <BonusRepairRate>600</BonusRepairRate>
   <Regenerate>30</Regenerate>
   <NameIndex>65430</NameIndex>
-  <DescriptionIndex>65431</DescriptionIndex>
-  <Description>Damage control teams on standby with spare parts and bulkhead seals. Makes the station repair itself faster. Fits on platforms only.</Description>
+  <DescriptionIndex>65112</DescriptionIndex>
+  <Description>Damage control teams on standby with spare parts. Gives 30 health regeneration and +600 repair rate. Fits on platforms only.</Description>
 </ShipModule>

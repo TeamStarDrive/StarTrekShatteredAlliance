@@ -21,10 +21,10 @@
   
   <UID>S8472_HeavyPhotonTorpedoMk2</UID>
   <FireDelay>10</FireDelay>
-  <Range>14000</Range>
+  <Range>11900</Range>
   <PowerRequiredToFire>3000</PowerRequiredToFire>
   <OrdinanceRequiredToFire>20</OrdinanceRequiredToFire>
-  <HitPoints>65</HitPoints>
+  <HitPoints>120</HitPoints>
   <SalvoCount>3</SalvoCount>
   <SalvoTimer>7</SalvoTimer>
   
@@ -37,7 +37,7 @@
   <DamageAmount>45000</DamageAmount>
   <Scale>0.66</Scale>
   <MuzzleFlash>Yes</MuzzleFlash>
-  <ProjectileSpeed>1500</ProjectileSpeed>
+  <ProjectileSpeed>1084</ProjectileSpeed>
   <ProjectileRadius>10</ProjectileRadius>
   <ExplosionRadius>100</ExplosionRadius> <!-- This projectile explodes -->
   <Animated>1</Animated>

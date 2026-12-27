@@ -24,7 +24,7 @@
   <PowerRequiredToFire>900</PowerRequiredToFire>
   <OrdinanceRequiredToFire>10</OrdinanceRequiredToFire>
   <RotationRadsPerSecond>2</RotationRadsPerSecond>
-  <HitPoints>15</HitPoints>
+  <HitPoints>45</HitPoints>
   <SalvoCount>3</SalvoCount>
   <SalvoTimer>7</SalvoTimer>
 
@@ -33,7 +33,7 @@
   <!-- Projectile Information -->
   <DamageAmount>15000</DamageAmount>
   <MuzzleFlash>Yes</MuzzleFlash>
-  <ProjectileSpeed>2700</ProjectileSpeed>
+  <ProjectileSpeed>1951</ProjectileSpeed>
 
   <!-- Animation Information -->
   <Light>Green</Light>

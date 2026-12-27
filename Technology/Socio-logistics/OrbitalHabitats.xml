@@ -10,53 +10,24 @@
     <LeadsToTech>
       <UID>HabitatExpansion</UID>
     </LeadsToTech>
+    <LeadsToTech>
+      <UID>ReplicatorSystems</UID>
+    </LeadsToTech>
+    <LeadsToTech>
+      <UID>RecreationFacilities</UID>
+    </LeadsToTech>
+    <LeadsToTech>
+      <UID>HabitatLaboratories</UID>
+    </LeadsToTech>
+    <LeadsToTech>
+      <UID>HabitatSecurity</UID>
+    </LeadsToTech>
+      <LeadsToTech>
+      <UID>HabitatMedical</UID>
+    </LeadsToTech>
   </LeadsTo>
   <ModulesUnlocked>
     <UnlockedMod>
-      <ModuleUID>Stn_HabitatQuarters_Small</ModuleUID>
-      <Type>fed</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Stn_HabitatQuarters_Small</ModuleUID>
-      <Type>Klingon</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Stn_HabitatQuarters_Small</ModuleUID>
-      <Type>Romulan</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Stn_HabitatQuarters_Small</ModuleUID>
-      <Type>Cardassia</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Stn_HabitatQuarters_Small</ModuleUID>
-      <Type>dominion</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Stn_HabitatQuarters_Small</ModuleUID>
-      <Type>vulcan</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Stn_HabitatQuarters_Small</ModuleUID>
-      <Type>FreeBorg</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Stn_HabitatQuarters_Small</ModuleUID>
-      <Type>Species8472</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Stn_HabitatQuarters_Small</ModuleUID>
-      <Type>Terran</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Stn_HabitatQuarters_Small</ModuleUID>
-      <Type>Vulfen</Type>
-    </UnlockedMod>
-    <UnlockedMod>
-      <ModuleUID>Stn_HabitatQuarters_Small</ModuleUID>
-      <Type>Cordrazine</Type>
-    </UnlockedMod>
-    <UnlockedMod>
       <ModuleUID>Stn_CrewQuarters</ModuleUID>
       <Type>fed</Type>
     </UnlockedMod>
@@ -100,7 +71,7 @@
       <ModuleUID>Stn_CrewQuarters</ModuleUID>
       <Type>Cordrazine</Type>
     </UnlockedMod>
-      <UnlockedMod>
+    <UnlockedMod>
       <ModuleUID>Stn_TenForward</ModuleUID>
       <Type>fed</Type>
     </UnlockedMod>
@@ -142,6 +113,50 @@
     </UnlockedMod>
     <UnlockedMod>
       <ModuleUID>Stn_TenForward</ModuleUID>
+      <Type>Cordrazine</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Stn_HabitatBunks</ModuleUID>
+      <Type>fed</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Stn_HabitatBunks</ModuleUID>
+      <Type>Klingon</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Stn_HabitatBunks</ModuleUID>
+      <Type>Romulan</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Stn_HabitatBunks</ModuleUID>
+      <Type>Cardassia</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Stn_HabitatBunks</ModuleUID>
+      <Type>dominion</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Stn_HabitatBunks</ModuleUID>
+      <Type>vulcan</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Stn_HabitatBunks</ModuleUID>
+      <Type>FreeBorg</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Stn_HabitatBunks</ModuleUID>
+      <Type>Species8472</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Stn_HabitatBunks</ModuleUID>
+      <Type>Terran</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Stn_HabitatBunks</ModuleUID>
+      <Type>Vulfen</Type>
+    </UnlockedMod>
+    <UnlockedMod>
+      <ModuleUID>Stn_HabitatBunks</ModuleUID>
       <Type>Cordrazine</Type>
     </UnlockedMod>
   </ModulesUnlocked>

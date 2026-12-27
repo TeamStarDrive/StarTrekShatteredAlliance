@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<Weapon xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!-- Remnant Arc Guard: a tiny, fast lightning point-defence beam. Zaps incoming torpedoes and missiles. -->
+  <Tag_Energy>true</Tag_Energy>
+  <Tag_Beam>true</Tag_Beam>
+  <Tag_PD>true</Tag_PD>
+  <TruePD>true</TruePD>
+  <UID>Rem_ArcGuardSmall</UID>
+  <IsBeam>true</IsBeam>
+  <FireDelay>0.15</FireDelay>
+  <Range>2000</Range>
+  <BeamDuration>0.8</BeamDuration>
+  <PowerRequiredToFire>0</PowerRequiredToFire>
+  <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
+  <ToggleSoundName>sd_weapon_beam_fusion_med</ToggleSoundName>
+  <!-- the jagged lightning look of the Remnant fire beams, in deep blue -->
+  <BeamTexture>Rem_lightning_beam_fire_blue</BeamTexture>
+  <DamageAmount>2.5</DamageAmount>
+  <BeamThickness>5</BeamThickness>
+  <BeamPowerCostPerSecond>6</BeamPowerCostPerSecond>
+  <WeaponRotation>20</WeaponRotation>
+  <WeaponType>Remnant Weapons</WeaponType>
+  <WeaponHitEffect>Beam_Hit_Armor</WeaponHitEffect>
+  <WeaponShieldHitEffect>Beam_Hit_Shield</WeaponShieldHitEffect>
+  <WeaponDeathEffect></WeaponDeathEffect>
+</Weapon>

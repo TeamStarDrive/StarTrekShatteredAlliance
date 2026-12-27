@@ -22,11 +22,11 @@
 
 
   <UID>borg_hevey_torp_mk2</UID>
-  <Range>11000</Range>
+  <Range>9350</Range>
   <PowerRequiredToFire>1900</PowerRequiredToFire>
   <OrdinanceRequiredToFire>40</OrdinanceRequiredToFire>
   <RotationRadsPerSecond>2</RotationRadsPerSecond>
-  <HitPoints>100</HitPoints>
+  <HitPoints>120</HitPoints>
   <SalvoCount>2</SalvoCount>
   <SalvoTimer>10</SalvoTimer>
 
@@ -37,7 +37,7 @@
   <!-- Projectile Information -->
   <DamageAmount>42000</DamageAmount>
   <MuzzleFlash>Yes</MuzzleFlash>
-  <ProjectileSpeed>1800</ProjectileSpeed>
+  <ProjectileSpeed>1300</ProjectileSpeed>
   <ExplosionRadius>100</ExplosionRadius>
 
   <!-- Animation Information -->

@@ -3,10 +3,10 @@
   <Tag_Energy>true</Tag_Energy>
   <Tag_Cannon>true</Tag_Cannon>
   <UID>IG_MesonGun_Ground</UID>
-  <Range>96000</Range>
+  <Range>72000</Range>
   <PowerRequiredToFire>0</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <SalvoCount>3</SalvoCount>
+  <SalvoCount>4</SalvoCount>
   <SalvoTimer>0.14</SalvoTimer>
   <FireCueName>sd_weapon_pulse_alt2_01</FireCueName>
   <DieCue>sd_weapon_flakcannon_explode_01</DieCue>
@@ -16,7 +16,7 @@
   <Frames>4</Frames>
   <AnimationPath>ig_blaster_green/ig_blaster_green_cc_</AnimationPath>
   <LoopAnimation>1</LoopAnimation>
-  <DamageAmount>20715</DamageAmount>
+  <DamageAmount>18644</DamageAmount>
   <ProjectileSpeed>6500</ProjectileSpeed>
   <Light>Green</Light>
   <Scale>6.0</Scale>
@@ -26,5 +26,5 @@
   <ModelPath>projTear</ModelPath>
   <WeaponEffectType>DisruptorCannon</WeaponEffectType>
   <WeaponType>IG Weapons</WeaponType>
-  <FireDelay>2</FireDelay>
+  <FireDelay>2.4</FireDelay>
 </Weapon>

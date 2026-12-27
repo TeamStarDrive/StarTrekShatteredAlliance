@@ -31,6 +31,6 @@
   <PowerDraw>220</PowerDraw>
   <Income>0.8</Income>
   <NameIndex>65312</NameIndex>
-  <DescriptionIndex>65313</DescriptionIndex>
-  <Description>A park and promenade where visitors spend freely. Adds credits every turn. Fits on stations only.</Description>
+  <DescriptionIndex>65124</DescriptionIndex>
+  <Description>A park and promenade where visitors spend freely. Gives +0.8 credits per turn. Fits on platforms only.</Description>
 </ShipModule>

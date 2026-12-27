@@ -6,8 +6,8 @@
   <Tag_Cannon>true</Tag_Cannon>
 
   <UID>Rem_PlasmaThrower</UID>
-  <FireDelay>0.2</FireDelay>
-  <Range>800</Range>
+  <FireDelay>0.3</FireDelay>
+  <Range>5800</Range>
   <PowerRequiredToFire>0</PowerRequiredToFire>
   <OrdinanceRequiredToFire>1.6</OrdinanceRequiredToFire>
   <!-- name of XACT audio cue to play on firing this weapon -->
@@ -15,15 +15,15 @@
   <ToggleSoundName>sd_weapon_flame_loop_01</ToggleSoundName>
   <Name>PlasmaThrower</Name>
   <!-- Projectile Information -->
-  <DamageAmount>210</DamageAmount>
+  <DamageAmount>120</DamageAmount>
   
-  <ProjectileSpeed>1500</ProjectileSpeed>
+  <ProjectileSpeed>6500</ProjectileSpeed>
  
   <ProjectileTexturePath>blank</ProjectileTexturePath>
   <ModelPath>projTear</ModelPath>
   <WeaponType>Remnant Weapons</WeaponType>
   <FireCone>5</FireCone>
-  <WeaponTrailEffect>PlasmaGreen</WeaponTrailEffect>
+  <WeaponTrailEffect>PlasmaGreenFire</WeaponTrailEffect>
   <WeaponHitEffect></WeaponHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>  
   <ProjectileRadius>5</ProjectileRadius>

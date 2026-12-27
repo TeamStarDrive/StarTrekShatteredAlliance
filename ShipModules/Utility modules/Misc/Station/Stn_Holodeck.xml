@@ -31,6 +31,6 @@
   <PowerDraw>700</PowerDraw>
   <Income>3</Income>
   <NameIndex>65432</NameIndex>
-  <DescriptionIndex>65433</DescriptionIndex>
-  <Description>A holodeck where programs turn a bare room into a beach, a ballpark or a bar on old Earth, and crews pay to step inside. Adds credits every turn. Fits on platforms only.</Description>
+  <DescriptionIndex>65119</DescriptionIndex>
+  <Description>Programs turn a bare room into a beach, a ballpark or a bar, and crews pay to step in. Gives +3 credits per turn. Fits on platforms only.</Description>
 </ShipModule>

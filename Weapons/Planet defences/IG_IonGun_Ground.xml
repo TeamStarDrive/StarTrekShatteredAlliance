@@ -3,11 +3,11 @@
   <Tag_Energy>true</Tag_Energy>
   <Tag_Cannon>true</Tag_Cannon>
   <UID>IG_IonGun_Ground</UID>
-  <Range>72000</Range>
+  <Range>54000</Range>
   <PowerRequiredToFire>0</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <SalvoCount>3</SalvoCount>
-  <SalvoTimer>0.14</SalvoTimer>
+  <SalvoCount>4</SalvoCount>
+  <SalvoTimer>0.13</SalvoTimer>
   <FireCueName>sd_weapon_pulse_alt2_01</FireCueName>
   <DieCue>sd_weapon_flakcannon_explode_01</DieCue>
   <InFlightCue>sd_weapon_photon_flight_01</InFlightCue>
@@ -16,7 +16,7 @@
   <Frames>4</Frames>
   <AnimationPath>ig_blaster_cyan/ig_blaster_cyan_cc_</AnimationPath>
   <LoopAnimation>1</LoopAnimation>
-  <DamageAmount>18360</DamageAmount>
+  <DamageAmount>13770</DamageAmount>
   <ProjectileSpeed>6500</ProjectileSpeed>
   <Light>Blue</Light>
   <Scale>6.0</Scale>

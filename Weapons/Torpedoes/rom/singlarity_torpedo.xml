@@ -33,7 +33,7 @@
   <!-- Projectile Information -->
   <DamageAmount>170000</DamageAmount>
   <MuzzleFlash>Yes</MuzzleFlash>
-  <ProjectileSpeed>2300</ProjectileSpeed>
+  <ProjectileSpeed>1662</ProjectileSpeed>
 
   <!-- Animation Information -->
   <Light>Green</Light>

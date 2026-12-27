@@ -633,3 +633,27 @@
   Name: RemnSparkTrail
   Emitters:
     - Emitter: { Particle: Sparks, Rate: 20, InheritMoveVelocity: 1 }
+
+- ParticleEffect: # Projectile Trail effect, green fire stream
+  Name: PlasmaGreenFire
+  Emitters:
+    - Emitter: { Particle: GreenFireFlame, Rate: 40 }
+    - Emitter: { Particle: GreenFireCore, Rate: 60 }
+    - Emitter: { Particle: GreenFireSparks, Rate: 25 }
+
+- ParticleEffect: # Remnant Dark Matter drone: thin faint purple trail
+  Name: DarkDroneTrail
+  Emitters:
+    - Emitter: { Particle: DarkDroneEmber, Rate: 170 }
+
+- ParticleEffect: # Remnant Dark Matter drone: small purple hit flash
+  Name: DarkDroneHit
+  Emitters:
+    - Emitter: { Particle: DarkDroneBurst, Rate: 20 }
+
+- ParticleEffect: # Remnant Nuker trail, red
+  Name: RemnNukeTrail
+  Emitters:
+    - Emitter: { Particle: RemnNukeFlare, Rate: 25}
+    - Emitter: { Particle: IonTrail, Rate: 120, ColorSource: EmpireColor }
+    - Emitter: { Particle: RemnNukeBubble, Rate: 25 }

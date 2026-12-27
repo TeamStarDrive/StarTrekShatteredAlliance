@@ -9,7 +9,7 @@
   <UID>Vul_PhasorTurret3x3</UID>
   <IsBeam>true</IsBeam>
   <FireDelay>2.6</FireDelay>
-  <Range>6400</Range>
+  <Range>5440</Range>
   <PowerRequiredToFire>0</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
   <BeamDuration>0.4</BeamDuration>

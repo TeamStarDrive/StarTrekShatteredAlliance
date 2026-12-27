@@ -30,7 +30,8 @@
 
   <PowerDraw>700</PowerDraw>
   <MaxPopIncrease>50</MaxPopIncrease>
+  <HealPerTurn>2</HealPerTurn>
   <NameIndex>65384</NameIndex>
-  <DescriptionIndex>65385</DescriptionIndex>
-  <Description>A sickbay with biobeds and a surgical ward, where the station doctors look after everyone aboard. Raises the most people the planet can hold. Fits on platforms only.</Description>
+  <DescriptionIndex>65131</DescriptionIndex>
+  <Description>A sickbay with biobeds and a surgical ward for everyone aboard. Gives +50 million max population and heals 2 troops per turn. Fits on platforms only.</Description>
 </ShipModule>

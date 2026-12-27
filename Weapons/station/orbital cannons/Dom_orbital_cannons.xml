@@ -20,7 +20,7 @@
   <Tag_Cannon>true</Tag_Cannon>
   
   <UID>Dom_orbital_cannons</UID>
-  <Range>7200</Range>
+  <Range>6120</Range>
   <PowerRequiredToFire>2000</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
   <SalvoCount>1</SalvoCount>

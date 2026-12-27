@@ -43,16 +43,16 @@
   <EMPDamage>350</EMPDamage>
   
 
-  <Light>Purple</Light>
-  <ProjectileTexturePath>Rem_darkmatter_spark</ProjectileTexturePath>
+  <Light>Red</Light>
+  <ProjectileTexturePath>Rem_darkmatter_spark_red</ProjectileTexturePath>
   <ModelPath>projBall</ModelPath>
   <ShieldPenChance>35</ShieldPenChance>
   
   <!-- Effects are defined in 3DParticles/ParticleEffects.yaml -->
   <WeaponType>Remnant Weapons</WeaponType>
-  <WeaponHitEffect></WeaponHitEffect>
+  <WeaponHitEffect>DarkDroneHit</WeaponHitEffect>
   <WeaponDeathEffect></WeaponDeathEffect>
-  <WeaponTrailEffect>CurveTrailProj</WeaponTrailEffect>
+  <WeaponTrailEffect>DarkDroneTrail</WeaponTrailEffect>
   <MuzzleFlash>EcannonMuzzle</MuzzleFlash>
 
   <ExcludesFighters>true</ExcludesFighters>

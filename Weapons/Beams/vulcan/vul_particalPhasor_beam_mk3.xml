@@ -6,7 +6,7 @@
   <UID>vul_particalPhasor_beam_mk3</UID>
   <IsBeam>true</IsBeam>
   <FireDelay>6</FireDelay>
-  <Range>10000</Range>
+  <Range>8500</Range>
   <PowerRequiredToFire>80</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
   <BeamDuration>2.4</BeamDuration>

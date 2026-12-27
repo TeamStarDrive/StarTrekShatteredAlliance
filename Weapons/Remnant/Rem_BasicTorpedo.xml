@@ -34,7 +34,7 @@
   
   <!-- Projectile Information -->
   <DamageAmount>19375</DamageAmount>
-  <ProjectileSpeed>1400</ProjectileSpeed>
+  <ProjectileSpeed>1012</ProjectileSpeed>
   <ExplosionRadius>96</ExplosionRadius> <!-- This Projectile Explodes -->
   
   <ModelPath>torpedo</ModelPath>

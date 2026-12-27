@@ -31,6 +31,6 @@
   <PowerDraw>720</PowerDraw>
   <PlusFlatResearchAmount>0.09</PlusFlatResearchAmount>
   <NameIndex>65402</NameIndex>
-  <DescriptionIndex>65403</DescriptionIndex>
-  <Description>A sealed lab for studying alien life, whose cultured samples also feed the station. Adds research every turn. Fits on platforms only.</Description>
+  <DescriptionIndex>65134</DescriptionIndex>
+  <Description>A sealed lab for studying alien life, whose cultured samples also feed the station. Gives +0.09 research per turn. Fits on platforms only.</Description>
 </ShipModule>

@@ -31,6 +31,6 @@
   <PowerDraw>380</PowerDraw>
   <PlusFlatFoodAmount>0.055</PlusFlatFoodAmount>
   <NameIndex>65306</NameIndex>
-  <DescriptionIndex>65307</DescriptionIndex>
-  <Description>Replicator banks that turn raw matter into meals for the planet below. Adds food every turn. Fits on stations only.</Description>
+  <DescriptionIndex>65114</DescriptionIndex>
+  <Description>Replicator banks that turn raw matter into meals for the planet below. Gives +0.055 food per turn. Fits on platforms only.</Description>
 </ShipModule>

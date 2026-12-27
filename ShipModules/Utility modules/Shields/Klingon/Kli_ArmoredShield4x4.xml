@@ -31,9 +31,9 @@
   <ExplosiveResist>0.25</ExplosiveResist>
 
   <!-- for shield items -->
-  <ShieldPowerMax>67500</ShieldPowerMax>
+  <ShieldPowerMax>54000</ShieldPowerMax>
   <ShieldRechargeDelay>20</ShieldRechargeDelay>
-  <ShieldRechargeRate>512</ShieldRechargeRate>
+  <ShieldRechargeRate>410</ShieldRechargeRate>
   <ShieldRadius>290</ShieldRadius>
   <ShieldRechargeCombatRate>200</ShieldRechargeCombatRate>
   <ShieldEnergyResist>0.44</ShieldEnergyResist>

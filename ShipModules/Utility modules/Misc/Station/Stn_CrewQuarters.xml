@@ -31,6 +31,6 @@
   <PowerDraw>250</PowerDraw>
   <MaxPopIncrease>36</MaxPopIncrease>
   <NameIndex>65380</NameIndex>
-  <DescriptionIndex>65381</DescriptionIndex>
-  <Description>Crew quarters of the kind found on any starship, stacked into a habitat. Raises the most people the planet can hold. Fits on platforms only.</Description>
+  <DescriptionIndex>65109</DescriptionIndex>
+  <Description>Crew quarters of the kind found on any starship, stacked into a habitat. Gives +36 million max population. Fits on platforms only.</Description>
 </ShipModule>

@@ -20,7 +20,7 @@
   <Tag_Cannon>true</Tag_Cannon>
   
   <UID>Vul_orbital_cannons_mk2</UID>
-  <Range>9900</Range>
+  <Range>8415</Range>
   <PowerRequiredToFire>1800</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
   <SalvoCount>2</SalvoCount>

@@ -1,0 +1,36 @@
+﻿<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <DroneModule>false</DroneModule>
+  <FighterModule>false</FighterModule>
+  <CorvetteModule>false</CorvetteModule>
+  <FrigateModule>false</FrigateModule>
+  <DestroyerModule>false</DestroyerModule>
+  <CruiserModule>false</CruiserModule>
+  <BattleshipModule>false</BattleshipModule>
+  <CapitalModule>false</CapitalModule>
+  <FreighterModule>false</FreighterModule>
+  <PlatformModule>true</PlatformModule>
+  <StationModule>false</StationModule>
+
+  <Cost>25</Cost>
+  <TechLevel>4</TechLevel>
+  <XSize>2</XSize>
+  <YSize>2</YSize>
+  <ModuleType>Special</ModuleType>
+  <Name>Habitat Bunks</Name>
+  <Restrictions>I</Restrictions>
+  <UID>Stn_HabitatBunks</UID>
+  <Version>2</Version>
+
+  <IconTexturePath>Modules/Stn_HabitatBunks</IconTexturePath>
+  <Mass>60</Mass>
+  <HealthMax>400</HealthMax>
+  <RepairDifficulty>2</RepairDifficulty>
+
+  <PowerDraw>60</PowerDraw>
+  <MaxPopIncrease>10</MaxPopIncrease>
+  <NameIndex>65264</NameIndex>
+  <DescriptionIndex>65265</DescriptionIndex>
+  <Description>Cramped bunk rooms in a small 2x2 block. Adds +0.1 to the most people the planet can hold. Fits on platforms only.</Description>
+</ShipModule>

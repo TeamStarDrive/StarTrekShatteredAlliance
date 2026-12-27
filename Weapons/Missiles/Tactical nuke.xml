@@ -33,7 +33,7 @@
 <!-- Projectile stats -->
   <DamageAmount>60000</DamageAmount>
   <EMPDamage>16000</EMPDamage>
-  <ProjectileSpeed>1750</ProjectileSpeed>
+  <ProjectileSpeed>1265</ProjectileSpeed>
   <ExplosionRadius>196</ExplosionRadius> <!-- This projectile explodes -->
   <EffectVsShields>0.85</EffectVsShields>
   

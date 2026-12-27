@@ -8,52 +8,52 @@
   <DescriptionIndex>65361</DescriptionIndex>
   <LeadsTo>
     <LeadsToTech>
-      <UID>HabitatMegastructure</UID>
+      <UID>HabitatGardens</UID>
     </LeadsToTech>
   </LeadsTo>
   <ModulesUnlocked>
     <UnlockedMod>
-      <ModuleUID>Stn_Arboretum</ModuleUID>
+      <ModuleUID>Stn_ResidentialDeck</ModuleUID>
       <Type>fed</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_Arboretum</ModuleUID>
+      <ModuleUID>Stn_ResidentialDeck</ModuleUID>
       <Type>Klingon</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_Arboretum</ModuleUID>
+      <ModuleUID>Stn_ResidentialDeck</ModuleUID>
       <Type>Romulan</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_Arboretum</ModuleUID>
+      <ModuleUID>Stn_ResidentialDeck</ModuleUID>
       <Type>Cardassia</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_Arboretum</ModuleUID>
+      <ModuleUID>Stn_ResidentialDeck</ModuleUID>
       <Type>dominion</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_Arboretum</ModuleUID>
+      <ModuleUID>Stn_ResidentialDeck</ModuleUID>
       <Type>vulcan</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_Arboretum</ModuleUID>
+      <ModuleUID>Stn_ResidentialDeck</ModuleUID>
       <Type>FreeBorg</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_Arboretum</ModuleUID>
+      <ModuleUID>Stn_ResidentialDeck</ModuleUID>
       <Type>Species8472</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_Arboretum</ModuleUID>
+      <ModuleUID>Stn_ResidentialDeck</ModuleUID>
       <Type>Terran</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_Arboretum</ModuleUID>
+      <ModuleUID>Stn_ResidentialDeck</ModuleUID>
       <Type>Vulfen</Type>
     </UnlockedMod>
     <UnlockedMod>
-      <ModuleUID>Stn_Arboretum</ModuleUID>
+      <ModuleUID>Stn_ResidentialDeck</ModuleUID>
       <Type>Cordrazine</Type>
     </UnlockedMod>
   </ModulesUnlocked>

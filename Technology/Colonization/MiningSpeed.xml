@@ -9,7 +9,11 @@
   <MaxLevel>5</MaxLevel>
   <NameIndex>4924</NameIndex>
   <DescriptionIndex>4925</DescriptionIndex>
-  <LeadsTo />
+  <LeadsTo>
+    <LeadsToTech>
+      <UID>DeepSpaceMining</UID>
+    </LeadsToTech>
+  </LeadsTo>
   <ModulesUnlocked />
   <BuildingsUnlocked />
   <BonusUnlocked>

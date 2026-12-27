@@ -16,7 +16,7 @@
   <UID>S8472_FireDrone</UID>
   <HitPoints>40</HitPoints>
   <FireDelay>13</FireDelay>
-  <Range>6000</Range>
+  <Range>5100</Range>
   <PowerRequiredToFire>0</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
   <ProjectileCount>6</ProjectileCount>
@@ -26,7 +26,7 @@
   <TerminalPhaseSpeedMod>1.4</TerminalPhaseSpeedMod>
   <DelayedIgnition>0.5</DelayedIgnition>
   <DamageAmount>11250</DamageAmount>
-  <ProjectileSpeed>3600</ProjectileSpeed>
+  <ProjectileSpeed>2601</ProjectileSpeed>
   <ProjectileRadius>10</ProjectileRadius>
   <RotationRadsPerSecond>4</RotationRadsPerSecond>
   <CanCollideProjectiles>true</CanCollideProjectiles>

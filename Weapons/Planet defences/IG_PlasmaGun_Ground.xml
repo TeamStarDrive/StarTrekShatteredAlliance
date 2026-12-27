@@ -3,11 +3,11 @@
   <Tag_Energy>true</Tag_Energy>
   <Tag_Cannon>true</Tag_Cannon>
   <UID>IG_PlasmaGun_Ground</UID>
-  <Range>88000</Range>
+  <Range>66000</Range>
   <PowerRequiredToFire>0</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
-  <SalvoCount>3</SalvoCount>
-  <SalvoTimer>0.14</SalvoTimer>
+  <SalvoCount>4</SalvoCount>
+  <SalvoTimer>0.16</SalvoTimer>
   <FireCueName>sd_weapon_pulse_alt2_01</FireCueName>
   <DieCue>sd_weapon_flakcannon_explode_01</DieCue>
   <InFlightCue>sd_weapon_photon_flight_01</InFlightCue>
@@ -16,7 +16,7 @@
   <Frames>4</Frames>
   <AnimationPath>ig_blaster_lime/ig_blaster_lime_cc_</AnimationPath>
   <LoopAnimation>1</LoopAnimation>
-  <DamageAmount>15765</DamageAmount>
+  <DamageAmount>13006</DamageAmount>
   <ProjectileSpeed>6500</ProjectileSpeed>
   <Light>Green</Light>
   <Scale>6.0</Scale>
@@ -26,5 +26,5 @@
   <ModelPath>projTear</ModelPath>
   <WeaponEffectType>DisruptorCannon</WeaponEffectType>
   <WeaponType>IG Weapons</WeaponType>
-  <FireDelay>2</FireDelay>
+  <FireDelay>2.2</FireDelay>
 </Weapon>

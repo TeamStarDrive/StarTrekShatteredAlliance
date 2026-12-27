@@ -6,7 +6,7 @@
   <UID>borg_gravametric_distortion_beam</UID>
   <IsBeam>true</IsBeam>
   <FireDelay>2</FireDelay>
-  <Range>12500</Range>
+  <Range>10625</Range>
   <PowerRequiredToFire>90</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
   <BeamDuration>3.5</BeamDuration>

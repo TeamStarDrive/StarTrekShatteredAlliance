@@ -34,6 +34,6 @@
   <Income>3.5</Income>
   <PlusFlatResearchAmount>0.2</PlusFlatResearchAmount>
   <NameIndex>65374</NameIndex>
-  <DescriptionIndex>65375</DescriptionIndex>
-  <Description>A whole city district in orbit. Raises the most people the planet can hold and adds food, credits and research every turn. Fits on platforms only.</Description>
+  <DescriptionIndex>65116</DescriptionIndex>
+  <Description>A whole city district in orbit. Gives +200 million max population, +0.2 food per turn, +3.5 credits per turn and +0.2 research per turn. Fits on platforms only.</Description>
 </ShipModule>

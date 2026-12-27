@@ -21,11 +21,11 @@
 
 
   <UID>borg_torpedo</UID>
-  <Range>5000</Range>
+  <Range>4250</Range>
   <PowerRequiredToFire>600</PowerRequiredToFire>
   <OrdinanceRequiredToFire>10</OrdinanceRequiredToFire>
   <RotationRadsPerSecond>2</RotationRadsPerSecond>
-  <HitPoints>10</HitPoints>
+  <HitPoints>30</HitPoints>
   <SalvoCount>2</SalvoCount>
   <SalvoTimer>7</SalvoTimer>
 
@@ -35,7 +35,7 @@
   <!-- Projectile Information -->
   <DamageAmount>11000</DamageAmount>
   <MuzzleFlash>Yes</MuzzleFlash>
-  <ProjectileSpeed>2700</ProjectileSpeed>
+  <ProjectileSpeed>1951</ProjectileSpeed>
 
 
   <!-- Animation Information -->

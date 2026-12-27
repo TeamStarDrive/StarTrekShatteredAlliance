@@ -29,9 +29,9 @@
   <RepairDifficulty>2</RepairDifficulty>
 
   <PowerDraw>500</PowerDraw>
-  <TroopCapacity>2</TroopCapacity>
-  <MechanicalBoardingDefense>30</MechanicalBoardingDefense>
+  <TroopCapacity>6</TroopCapacity>
+  <MechanicalBoardingDefense>40</MechanicalBoardingDefense>
   <NameIndex>65424</NameIndex>
-  <DescriptionIndex>65425</DescriptionIndex>
-  <Description>Racks of phasers, rifles and spare power cells behind a locked door, for the security officers to draw in an emergency. Adds a couple of troops and makes boarding the station harder. Fits on platforms only.</Description>
+  <DescriptionIndex>65106</DescriptionIndex>
+  <Description>Racks of phasers and rifles for the security officers to draw in an emergency. Gives +6 troops and +40 boarding defence. Fits on platforms only.</Description>
 </ShipModule>

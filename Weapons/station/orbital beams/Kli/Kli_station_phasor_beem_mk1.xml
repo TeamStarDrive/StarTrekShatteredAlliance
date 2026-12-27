@@ -7,7 +7,7 @@
   <UID>Kli_station_phasor_beem_mk1</UID>
   <IsBeam>true</IsBeam>
   <FireDelay>2</FireDelay>
-  <Range>14300</Range>
+  <Range>12155</Range>
   <PowerRequiredToFire>400</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
   <BeamDuration>5</BeamDuration>

@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <DroneModule>false</DroneModule>
+
+  <Cost>40</Cost>
+  <!-- Tech Level -->
+  <TechLevel>8</TechLevel>
+ 
+  
+  <!-- common traits shared by all ship modules -->
+  <XSize>2</XSize>
+  <YSize>2</YSize>
+  <ModuleType>Turret</ModuleType>
+  <Name>Rem Heavy Arc Guard</Name>
+  <Restrictions>IO</Restrictions>
+  <UID>Rem_ArcGuard_2x2</UID> 
+  <Version>2</Version>
+
+
+
+  <IconTexturePath>Modules/EnergyPD2x2</IconTexturePath>
+
+
+  <NameIndex>65253</NameIndex>
+  <DescriptionIndex>65261</DescriptionIndex>
+
+
+  <!-- Mass and Health -->
+  <Mass>14</Mass>
+  <HealthMax>3800</HealthMax>
+
+  <!-- Power Drawn -->
+  <PowerDraw>10</PowerDraw>
+
+
+  <!-- Crew Reqs -->
+  <CrewRequired>12</CrewRequired>
+  
+  
+
+ 
+  <!-- for Weapons -->
+  <WeaponType>Rem_ArcGuardHeavy</WeaponType>
+  <FieldOfFire>150</FieldOfFire>
+
+  <!-- Description -->
+  <Description>Remnant Heavy Arc Guard (2x2)</Description>
+  
+
+</ShipModule>

@@ -31,6 +31,6 @@
   <PowerDraw>180</PowerDraw>
   <Income>0.75</Income>
   <NameIndex>65434</NameIndex>
-  <DescriptionIndex>65309</DescriptionIndex>
-  <Description>Holodecks that residents pay to use. Adds credits every turn. Fits on stations only.</Description>
+  <DescriptionIndex>65121</DescriptionIndex>
+  <Description>Holodecks that residents pay to use. Gives +0.75 credits per turn. Fits on platforms only.</Description>
 </ShipModule>

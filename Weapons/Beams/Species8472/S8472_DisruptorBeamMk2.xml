@@ -6,7 +6,7 @@
   <UID>S8472_DisruptorBeamMk2</UID>
   <IsBeam>true</IsBeam>
   <FireDelay>6</FireDelay>
-  <Range>8000</Range>
+  <Range>6800</Range>
   <PowerRequiredToFire>70</PowerRequiredToFire>
   <OrdinanceRequiredToFire>0</OrdinanceRequiredToFire>
   <BeamDuration>3.5</BeamDuration>

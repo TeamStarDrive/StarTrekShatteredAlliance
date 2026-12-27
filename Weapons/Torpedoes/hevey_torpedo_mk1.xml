@@ -34,7 +34,7 @@
   <!-- Projectile Information -->
   <DamageAmount>174000</DamageAmount>
   <MuzzleFlash>Yes</MuzzleFlash>
-  <ProjectileSpeed>1700</ProjectileSpeed>
+  <ProjectileSpeed>1228</ProjectileSpeed>
   <ExplosionRadius>90</ExplosionRadius> <!-- This projectile explodes -->
 
   <!-- Animation Information -->

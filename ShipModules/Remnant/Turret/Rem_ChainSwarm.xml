@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<ShipModule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UID>Rem_ChainSwarm</UID>
+  <Version>2</Version>
+  <OffPowerMod>0.35</OffPowerMod>
+  <Cost>30</Cost>
+  <TechLevel>3</TechLevel>
+  <XSize>2</XSize>
+  <YSize>2</YSize>
+  <ModuleType>Turret</ModuleType>
+  <Name>Rem Swarm Arc</Name>
+  <Restrictions>O</Restrictions>
+  <IconTexturePath>Modules/Rem_ChainSwarm</IconTexturePath>
+  <NameIndex>65200</NameIndex>
+  <DescriptionIndex>65235</DescriptionIndex>
+  <Mass>8</Mass>
+  <HealthMax>3120</HealthMax>
+  <PowerDraw>5</PowerDraw>
+  <WeaponType>Rem_ChainSwarm</WeaponType>
+  <FieldOfFire>120</FieldOfFire>
+  <Description>Light lightning that leaps through up to 10 more targets. Hits only fighters and corvettes.</Description>
+</ShipModule>

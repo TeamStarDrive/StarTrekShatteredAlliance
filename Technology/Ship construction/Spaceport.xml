@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Technology xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/ XMLSchema"> 
   <Version>2</Version>
   <UID>Spaceport</UID>
@@ -11,7 +11,7 @@
       <UID>Shipyards</UID>
     </LeadsToTech>
     <LeadsToTech>
-      <UID>MediumFreighters</UID>
+      <UID>OrbitalResourceStrategy</UID>
     </LeadsToTech>
   </LeadsTo>
   <BuildingsUnlocked>
@@ -19,9 +19,6 @@
       <Name>Space Port</Name>
     </UnlockedBuilding>
   </BuildingsUnlocked>
-  <ModulesUnlocked>
-    <UnlockedMod>
-      <ModuleUID>ResearchArray</ModuleUID>
-    </UnlockedMod>	  
+  <ModulesUnlocked>	  
   </ModulesUnlocked>  
 </Technology>

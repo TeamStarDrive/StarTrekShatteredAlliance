@@ -29,8 +29,8 @@
   <RepairDifficulty>2</RepairDifficulty>
 
   <PowerDraw>1000</PowerDraw>
-  <Income>4.3</Income>
+  <Income>4.6</Income>
   <NameIndex>65398</NameIndex>
-  <DescriptionIndex>65399</DescriptionIndex>
-  <Description>Embassies and trade missions side by side, where diplomats do business. Adds credits from trade and diplomacy. Fits on platforms only.</Description>
+  <DescriptionIndex>65113</DescriptionIndex>
+  <Description>Embassies and trade missions side by side, where diplomats do business. Gives +4.6 credits per turn. Fits on platforms only.</Description>
 </ShipModule>

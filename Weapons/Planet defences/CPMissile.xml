@@ -34,7 +34,7 @@
   <InFlightCue>sd_weapon_rocket_flight_01</InFlightCue>
   <!-- Projectile Information -->
   <DamageAmount>55500</DamageAmount>
-  <ProjectileSpeed>1600</ProjectileSpeed>
+  <ProjectileSpeed>1156</ProjectileSpeed>
   <DelayedIgnition>1</DelayedIgnition>
   <MirvWeapon>CPMissileMirv</MirvWeapon>
   <MirvSeparationDistance>4000</MirvSeparationDistance>    

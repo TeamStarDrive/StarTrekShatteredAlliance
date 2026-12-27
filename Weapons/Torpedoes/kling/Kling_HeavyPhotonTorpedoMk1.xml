@@ -21,11 +21,11 @@
 
 
   <UID>Kling_HeavyPhotonTorpedoMk1</UID>
-  <Range>10000</Range>
+  <Range>8500</Range>
   <PowerRequiredToFire>1600</PowerRequiredToFire>
   <OrdinanceRequiredToFire>150</OrdinanceRequiredToFire>
   <RotationRadsPerSecond>2</RotationRadsPerSecond>
-  <HitPoints>55</HitPoints>
+  <HitPoints>90</HitPoints>
   <SalvoCount>4</SalvoCount>
   <SalvoTimer>8</SalvoTimer>
 
@@ -35,7 +35,7 @@
   <!-- Projectile Information -->
   <DamageAmount>35000</DamageAmount>
   <MuzzleFlash>Yes</MuzzleFlash>
-  <ProjectileSpeed>2200</ProjectileSpeed>
+  <ProjectileSpeed>1590</ProjectileSpeed>
 
   <!-- Animation Information -->
   <Light>Red</Light>

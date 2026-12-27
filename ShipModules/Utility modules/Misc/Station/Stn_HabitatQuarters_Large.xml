@@ -31,6 +31,6 @@
   <PowerDraw>300</PowerDraw>
   <MaxPopIncrease>80</MaxPopIncrease>
   <NameIndex>65302</NameIndex>
-  <DescriptionIndex>65303</DescriptionIndex>
-  <Description>Living quarters for a station habitat. Raises the most people the planet can hold. Fits on stations only.</Description>
+  <DescriptionIndex>65117</DescriptionIndex>
+  <Description>Living quarters for a station habitat. Gives +80 million max population. Fits on platforms only.</Description>
 </ShipModule>
