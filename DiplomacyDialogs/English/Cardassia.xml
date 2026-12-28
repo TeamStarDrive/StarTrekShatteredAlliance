@@ -1,4 +1,4 @@
-﻿<DiplomacyDialog>
+<DiplomacyDialog>
   <Dialogs>
     <!--<RaceOpinion>-->
 	<DialogLine>
@@ -114,23 +114,11 @@
       <Default>The Vulcans are disciplined and orderly. Cardassia respects order.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Positive_vulcan</DialogType>
-      <Default>The Vulcans are disciplined and orderly. Cardassia respects order.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Neutral_Vulcan</DialogType>
       <Default>The Vulcans claim logic, yet they meddle in the affairs of others. The Union is unconvinced.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Neutral_vulcan</DialogType>
-      <Default>The Vulcans claim logic, yet they meddle in the affairs of others. The Union is unconvinced.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Negative_Vulcan</DialogType>
-      <Default>Vulcan condescension is insufferable. They lecture others on logic while hiding their own interests.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_vulcan</DialogType>
       <Default>Vulcan condescension is insufferable. They lecture others on logic while hiding their own interests.</Default>
     </DialogLine>
     <DialogLine>
@@ -162,15 +150,7 @@
       <Default>The Dominion is powerful, and the Union understands power. We acknowledge its strength and the benefits of cooperation.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Positive_dominion</DialogType>
-      <Default>The Dominion is powerful, and the Union understands power. We acknowledge its strength and the benefits of cooperation.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Neutral_Dominion</DialogType>
-      <Default>The Dominion is a presence the Union can neither ignore nor fully trust.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Neutral_dominion</DialogType>
       <Default>The Dominion is a presence the Union can neither ignore nor fully trust.</Default>
     </DialogLine>
     <DialogLine>
@@ -178,15 +158,7 @@
       <Default>The Dominion shattered Cardassia and cost us millions of lives. The Union will never forgive it.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Negative_dominion</DialogType>
-      <Default>The Dominion shattered Cardassia and cost us millions of lives. The Union will never forgive it.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Positive_Borg</DialogType>
-      <Default>The Borg are efficient, and efficiency is admirable. The Union can respect it, from a distance.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Positive_FreeBorg</DialogType>
       <Default>The Borg are efficient, and efficiency is admirable. The Union can respect it, from a distance.</Default>
     </DialogLine>
     <DialogLine>
@@ -194,15 +166,7 @@
       <Default>The Borg are beyond reasoning. The Union avoids them.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Neutral_FreeBorg</DialogType>
-      <Default>The Borg are beyond reasoning. The Union avoids them.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Negative_Borg</DialogType>
-      <Default>The Borg would erase Cardassian identity. Cardassia will never be assimilated.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_FreeBorg</DialogType>
       <Default>The Borg would erase Cardassian identity. Cardassia will never be assimilated.</Default>
     </DialogLine>
     <DialogLine>
@@ -210,23 +174,11 @@
       <Default>Starfleet has shown the Union unexpected courtesy and fairness since the peace. Cardassia can work with such an organization.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Positive_fed</DialogType>
-      <Default>Starfleet has shown the Union unexpected courtesy and fairness since the peace. Cardassia can work with such an organization.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Neutral_StarFleet</DialogType>
       <Default>Starfleet is the Federation's sanctimonious fleet. The Union has no quarrel with it at present, but it watches.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Neutral_fed</DialogType>
-      <Default>Starfleet is the Federation's sanctimonious fleet. The Union has no quarrel with it at present, but it watches.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Negative_StarFleet</DialogType>
-      <Default>Starfleet lectures the Union about morality while its officers interfere in Cardassian affairs. The Union will not be lectured.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_fed</DialogType>
       <Default>Starfleet lectures the Union about morality while its officers interfere in Cardassian affairs. The Union will not be lectured.</Default>
     </DialogLine>
     <DialogLine>
@@ -252,6 +204,30 @@
     <DialogLine>
       <DialogType>Opinion_Negative_Cardassia</DialogType>
       <Default>A Cardassian who weakens the Union is a traitor to Cardassia. Traitors are dealt with swiftly.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Hydran</DialogType>
+      <Default>The Hydrans have shown the Union respect. Cardassia values such friends.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Hydran</DialogType>
+      <Default>The Union has not yet made up its mind about the Hydrans. Central Command watches.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Hydran</DialogType>
+      <Default>The Hydrans are an obstacle to the Union, and obstacles are removed.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Vulfen</DialogType>
+      <Default>The Vulfen are strong and they keep their word. The Union respects both.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Vulfen</DialogType>
+      <Default>The Vulfen are of little interest to the Union at present.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Vulfen</DialogType>
+      <Default>The Vulfen are a pack of animals in the Union's way. Animals are put down.</Default>
     </DialogLine>
 	<!--</RaceOpinion>-->
     <!--<NAPactoffer>-->
@@ -687,6 +663,10 @@
       <Default>We are not fools. We see what you are doing. Prepare... for war. (Treaties Canceled)</Default>
     </DialogLine>
     <DialogLine>
+      <DialogType>Spy_Success_Caught</DialogType>
+      <Default>The Obsidian Order has detected your espionage against the Union. Be warned: there will be consequences.</Default>
+    </DialogLine>
+    <DialogLine>
       <DialogType>Killed_Spy_1</DialogType>
       <Default>Spying will not serve you, you know. Your agent did not survive questioning. The Obsidian Order is thorough.</Default>
     </DialogLine>
@@ -866,13 +846,17 @@
     </DialogLine>
     <DialogLine>
       <DialogType>AboutUS</DialogType>
-      <DL_Xeno>You wish to know about Cardassians? Then know this: we study, we adapt, and we prevail.</DL_Xeno>
       <DL_Agg>You wish to know about Cardassians? We are a people of discipline and duty. If you do not fear us, you should.</DL_Agg>
+      <DL_Hon>You wish to know about Cardassians? Duty to the State and to family is everything to us. Prove yourself a worthy ally, and Cardassia will remember it.</DL_Hon>
+      <DL_Pac>You wish to know about Cardassians? We have known hardship and war. Peace would allow Cardassia to heal, and we will not refuse it.</DL_Pac>
       <DL_Ruth>You wish to know about Cardassians? We serve the State. We let nothing stand in our way. We mean to bring about the rise of a greater Cardassian Union.</DL_Ruth>
-      <DL_Exp>You wish to know about Cardassians? Many worlds lie beyond the Union's borders. We intend to change that.</DL_Exp>
-      <DL_Mil>You wish to know about Cardassians? The pride of the Union is its fleet! Each warship is a blade held to the throat of our enemies.</DL_Mil>
-      <DL_Ind>You wish to know about Cardassians? You will learn that the Union is far stronger than we appear. Discipline and order give us strength.</DL_Ind>
-      <DL_Gen>You wish to know about Cardassians? The greatest empires are both wise and strong, patient and ruthless. We... are the Cardassian Union!</DL_Gen>
+      <DL_Xeno>You wish to know about Cardassians? We trust no one easily. Keep to your own borders, and the Union will keep to its own.</DL_Xeno>
+      <DL_Cunn>You wish to know about Cardassians? The Obsidian Order knows what you will do before you do. Information is the Union's finest weapon.</DL_Cunn>
+      <DL_Exp>Many worlds lie beyond the Union's borders. We intend to change that.</DL_Exp>
+      <DL_Tech>The Union's scientists and engineers keep Cardassia ahead of its rivals. Progress is not optional.</DL_Tech>
+      <DL_Mil>The pride of the Union is its fleet! Each warship is a blade held to the throat of our enemies.</DL_Mil>
+      <DL_Ind>You will learn that the Union is far stronger than we appear. Discipline and order give us strength.</DL_Ind>
+      <DL_Gen>The greatest empires are both wise and strong, patient and ruthless. We... are the Cardassian Union!</DL_Gen>
     </DialogLine>
     <DialogLine>
       <DialogType>Racial_Inquiry_1</DialogType>

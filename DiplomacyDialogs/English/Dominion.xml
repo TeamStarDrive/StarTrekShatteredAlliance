@@ -1,4 +1,4 @@
-﻿<DiplomacyDialog>
+<DiplomacyDialog>
   <Dialogs>
     <!--<RaceOpinion>-->
 	<DialogLine>
@@ -114,23 +114,11 @@
       <Default>The Vulcans value order and logic. The Dominion finds this commendable.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Positive_vulcan</DialogType>
-      <Default>The Vulcans value order and logic. The Dominion finds this commendable.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Neutral_Vulcan</DialogType>
       <Default>The Vulcans claim logic, but their loyalty lies with the Federation. The Dominion observes.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Neutral_vulcan</DialogType>
-      <Default>The Vulcans claim logic, but their loyalty lies with the Federation. The Dominion observes.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Negative_Vulcan</DialogType>
-      <Default>The Vulcans stand with the Federation against the order the Dominion offers. This is illogical.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_vulcan</DialogType>
       <Default>The Vulcans stand with the Federation against the order the Dominion offers. This is illogical.</Default>
     </DialogLine>
     <DialogLine>
@@ -162,15 +150,7 @@
       <Default>Another Dominion is still the Dominion. The will of the Founders is one.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Positive_dominion</DialogType>
-      <Default>Another Dominion is still the Dominion. The will of the Founders is one.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Neutral_Dominion</DialogType>
-      <Default>Another Dominion government may pursue different methods, but the Great Link is one.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Neutral_dominion</DialogType>
       <Default>Another Dominion government may pursue different methods, but the Great Link is one.</Default>
     </DialogLine>
     <DialogLine>
@@ -178,15 +158,7 @@
       <Default>A Dominion that defies the Founders is no Dominion. Order will be restored.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Negative_dominion</DialogType>
-      <Default>A Dominion that defies the Founders is no Dominion. Order will be restored.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Positive_Borg</DialogType>
-      <Default>The Borg impose order, as the Dominion does. We respect the similarity.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Positive_FreeBorg</DialogType>
       <Default>The Borg impose order, as the Dominion does. We respect the similarity.</Default>
     </DialogLine>
     <DialogLine>
@@ -194,15 +166,7 @@
       <Default>The Borg are an alien force. The Dominion keeps its distance.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Neutral_FreeBorg</DialogType>
-      <Default>The Borg are an alien force. The Dominion keeps its distance.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Negative_Borg</DialogType>
-      <Default>The Borg would assimilate what the Founders have claimed. Only the Dominion may bring order.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_FreeBorg</DialogType>
       <Default>The Borg would assimilate what the Founders have claimed. Only the Dominion may bring order.</Default>
     </DialogLine>
     <DialogLine>
@@ -210,23 +174,11 @@
       <Default>Starfleet has shown courage. Some solids may yet be taught to see the wisdom of the Dominion.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Positive_fed</DialogType>
-      <Default>Starfleet has shown courage. Some solids may yet be taught to see the wisdom of the Dominion.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Neutral_StarFleet</DialogType>
       <Default>Starfleet is the Federation's military arm. The Dominion observes it carefully.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Neutral_fed</DialogType>
-      <Default>Starfleet is the Federation's military arm. The Dominion observes it carefully.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Negative_StarFleet</DialogType>
-      <Default>Starfleet disrupts the order the Dominion brings and spreads the lie that solids can govern themselves. It will be crushed.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_fed</DialogType>
       <Default>Starfleet disrupts the order the Dominion brings and spreads the lie that solids can govern themselves. It will be crushed.</Default>
     </DialogLine>
     <DialogLine>
@@ -254,16 +206,28 @@
       <Default>The Cardassians rebelled against their rightful protectors. Betrayal is not forgotten.</Default>
     </DialogLine>
     <DialogLine>
+      <DialogType>Opinion_Positive_Hydran</DialogType>
+      <Default>The Hydran Kingdom understands hierarchy and order. The Founders approve.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Hydran</DialogType>
+      <Default>The Dominion has little knowledge of the Hydrans. The Founders will observe.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Hydran</DialogType>
+      <Default>The Hydrans resist order. The Jem'Hadar will teach them obedience.</Default>
+    </DialogLine>
+    <DialogLine>
       <DialogType>Opinion_Positive_Vulfen</DialogType>
-      <Default>Hideous and stupid, but mostly harmless! </Default>
+      <Default>The Vulfen obey the strongest of their pack. The Founders find this orderly.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Neutral_Vulfen</DialogType>
-      <Default>Well, one of them tried to mate with one of my Owlwoks once and it was pretty funny. But other than that, no opinion!</Default>
+      <Default>The Dominion has little knowledge of the Vulfen. The Founders will observe.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Negative_Vulfen</DialogType>
-      <Default>We hate them with every fiber of our being. </Default>
+      <Default>The Vulfen howl at order itself. The Jem'Hadar will teach them to kneel.</Default>
     </DialogLine>
 	<!--</RaceOpinion>-->
     <!--<NAPactoffer>-->
@@ -699,6 +663,10 @@
       <Default>We are not fools. We see what you are doing. Prepare... for war. (Treaties Canceled)</Default>
     </DialogLine>
     <DialogLine>
+      <DialogType>Spy_Success_Caught</DialogType>
+      <Default>A Founder has seen through your espionage. The Dominion will not forget, and there will be consequences.</Default>
+    </DialogLine>
+    <DialogLine>
       <DialogType>Killed_Spy_1</DialogType>
       <Default>Spying will not serve you, you know. Your agent did not survive questioning. The Vorta are thorough.</Default>
     </DialogLine>
@@ -878,13 +846,17 @@
     </DialogLine>
     <DialogLine>
       <DialogType>AboutUS</DialogType>
-      <DL_Xeno>You wish to know about the Dominion? Then know this: we observe, we adapt, and we prevail.</DL_Xeno>
       <DL_Agg>You wish to know about the Dominion? The Jem'Hadar are bred for war, and they do not fear death. If you do not fear us, you should.</DL_Agg>
+      <DL_Hon>You wish to know about the Dominion? The Vorta keep every promise made in the Founders' name. Be loyal, and you will find the Dominion generous.</DL_Hon>
+      <DL_Pac>You wish to know about the Dominion? We want only order. Where order is accepted peacefully, there is no need for the Jem'Hadar.</DL_Pac>
       <DL_Ruth>You wish to know about the Dominion? We bring order. We let nothing stand in our way. The Founders mean to bring order to every corner of the galaxy.</DL_Ruth>
-      <DL_Exp>You wish to know about the Dominion? Many worlds lie beyond our borders. The Founders intend to change that.</DL_Exp>
-      <DL_Mil>You wish to know about the Dominion? The pride of the Dominion is the Jem'Hadar fleet! Each warship is a blade held to the throat of our enemies.</DL_Mil>
-      <DL_Ind>You wish to know about the Dominion? You will learn that the Dominion is far stronger than we appear. Order gives us strength.</DL_Ind>
-      <DL_Gen>You wish to know about the Dominion? The greatest empires are both wise and strong, patient and ruthless. We... are the Dominion!</DL_Gen>
+      <DL_Xeno>You wish to know about the Dominion? The Founders have been hunted by solids before, and they do not forget. Keep your distance.</DL_Xeno>
+      <DL_Cunn>You wish to know about the Dominion? A Founder may wear any face, anywhere. We always know more than you think.</DL_Cunn>
+      <DL_Exp>Many worlds lie beyond our borders. The Founders intend to change that.</DL_Exp>
+      <DL_Tech>Our geneticists and engineers created the Jem'Hadar and the Vorta. The Dominion is a monument to what science can achieve.</DL_Tech>
+      <DL_Mil>The pride of the Dominion is the Jem'Hadar fleet! Each warship is a blade held to the throat of our enemies.</DL_Mil>
+      <DL_Ind>You will learn that the Dominion is far stronger than we appear. Order gives us strength.</DL_Ind>
+      <DL_Gen>The greatest empires are both wise and strong, patient and ruthless. We... are the Dominion!</DL_Gen>
     </DialogLine>
     <DialogLine>
       <DialogType>Racial_Inquiry_1</DialogType>

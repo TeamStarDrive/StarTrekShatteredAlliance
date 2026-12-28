@@ -1,4 +1,4 @@
-﻿<DiplomacyDialog>
+<DiplomacyDialog>
   <Dialogs>
     <!--<RaceOpinion>-->
 	<DialogLine>
@@ -114,23 +114,11 @@
       <Default>Fellow Vulcans share our devotion to logic. Cooperation between us is the most efficient course.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Positive_vulcan</DialogType>
-      <Default>Fellow Vulcans share our devotion to logic. Cooperation between us is the most efficient course.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Neutral_Vulcan</DialogType>
       <Default>Another Vulcan government may reach different conclusions through logic. This is acceptable.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Neutral_vulcan</DialogType>
-      <Default>Another Vulcan government may reach different conclusions through logic. This is acceptable.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Negative_Vulcan</DialogType>
-      <Default>Any Vulcan who abandons logic for emotion or ambition has abandoned the path of Surak. This is regrettable.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_vulcan</DialogType>
       <Default>Any Vulcan who abandons logic for emotion or ambition has abandoned the path of Surak. This is regrettable.</Default>
     </DialogLine>
     <DialogLine>
@@ -162,15 +150,7 @@
       <Default>The Dominion has shown a willingness to negotiate. A lasting peace is the logical outcome.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Positive_dominion</DialogType>
-      <Default>The Dominion has shown a willingness to negotiate. A lasting peace is the logical outcome.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Neutral_Dominion</DialogType>
-      <Default>The Dominion remains a distant power in the Gamma Quadrant. Vulcan observes, and calculates.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Neutral_dominion</DialogType>
       <Default>The Dominion remains a distant power in the Gamma Quadrant. Vulcan observes, and calculates.</Default>
     </DialogLine>
     <DialogLine>
@@ -178,15 +158,7 @@
       <Default>The Dominion imposes order through fear and engineered servitude. This is unethical and, in the long term, unsustainable.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Negative_dominion</DialogType>
-      <Default>The Dominion imposes order through fear and engineered servitude. This is unethical and, in the long term, unsustainable.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Positive_Borg</DialogType>
-      <Default>Those who have been freed from the Collective have proven valuable. Their regained individuality deserves our support.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Positive_FreeBorg</DialogType>
       <Default>Those who have been freed from the Collective have proven valuable. Their regained individuality deserves our support.</Default>
     </DialogLine>
     <DialogLine>
@@ -194,15 +166,7 @@
       <Default>The Borg are a force beyond our current understanding. Vulcan advises caution and distance.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Neutral_FreeBorg</DialogType>
-      <Default>The Borg are a force beyond our current understanding. Vulcan advises caution and distance.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Negative_Borg</DialogType>
-      <Default>The Borg assimilate by force. Their claim that resistance is futile is incorrect, and Vulcan will resist.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_FreeBorg</DialogType>
       <Default>The Borg assimilate by force. Their claim that resistance is futile is incorrect, and Vulcan will resist.</Default>
     </DialogLine>
     <DialogLine>
@@ -210,23 +174,11 @@
       <Default>Starfleet embodies ideals that Vulcan helped to found. Its officers are a credit to the Federation, and we are honored to serve alongside them.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Positive_fed</DialogType>
-      <Default>Starfleet embodies ideals that Vulcan helped to found. Its officers are a credit to the Federation, and we are honored to serve alongside them.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Neutral_StarFleet</DialogType>
       <Default>Starfleet is an organization of considerable capability, though the emotional impulsiveness of its officers occasionally compromises efficiency. Vulcan holds no strong opinion.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Neutral_fed</DialogType>
-      <Default>Starfleet is an organization of considerable capability, though the emotional impulsiveness of its officers occasionally compromises efficiency. Vulcan holds no strong opinion.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Negative_StarFleet</DialogType>
-      <Default>Starfleet's willingness to act on emotion rather than logic has endangered both its crews and its mission. Vulcan finds this deeply concerning.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_fed</DialogType>
       <Default>Starfleet's willingness to act on emotion rather than logic has endangered both its crews and its mission. Vulcan finds this deeply concerning.</Default>
     </DialogLine>
     <DialogLine>
@@ -254,16 +206,28 @@
       <Default>The Cardassian Union's occupation and oppression of Bajor was unjustifiable. Vulcan will not overlook it.</Default>
     </DialogLine>
     <DialogLine>
+      <DialogType>Opinion_Positive_Hydran</DialogType>
+      <Default>The Hydrans have shown restraint and discipline. Vulcan finds them agreeable partners.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Hydran</DialogType>
+      <Default>We have insufficient data on the Hydran Kingdom. Vulcan reserves judgment.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Hydran</DialogType>
+      <Default>The Hydrans' reliance on force is illogical and dangerous. Vulcan cannot condone it.</Default>
+    </DialogLine>
+    <DialogLine>
       <DialogType>Opinion_Positive_Vulfen</DialogType>
-      <Default>We sometimes question how the Vulfar are even capable of spaceflight. But they are strong and fierce and we like them. </Default>
+      <Default>The Vulfen are direct, and directness is efficient. Vulcan finds them agreeable.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Neutral_Vulfen</DialogType>
-      <Default>We do not think much on the Vulfar.</Default>
+      <Default>We have insufficient data on the Vulfen. Judgment is reserved.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Negative_Vulfen</DialogType>
-      <Default>Those dogs are not fit to live.</Default>
+      <Default>The Vulfen's reliance on ferocity is illogical and dangerous. Vulcan cannot condone it.</Default>
     </DialogLine>
 	<!--</RaceOpinion>-->
     <!--<NAPactoffer>-->
@@ -699,6 +663,10 @@
       <Default>We are aware of what is occurring. It is logical to prepare... for war. (Treaties Canceled)</Default>
     </DialogLine>
     <DialogLine>
+      <DialogType>Spy_Success_Caught</DialogType>
+      <Default>We have detected your espionage against Vulcan. It is a breach of trust, and there will be consequences.</Default>
+    </DialogLine>
+    <DialogLine>
       <DialogType>Killed_Spy_1</DialogType>
       <Default>Espionage will not yield you an advantage. The agent you sent is no longer a concern. Consider this a warning.</Default>
     </DialogLine>
@@ -878,13 +846,17 @@
     </DialogLine>
     <DialogLine>
       <DialogType>AboutUS</DialogType>
-      <DL_Xeno>You wish to know about Vulcans? Then know this: we welcome diversity in all its forms. Infinite diversity in infinite combinations.</DL_Xeno>
       <DL_Agg>You wish to know about Vulcans? We prefer logic to violence, but we are capable of both. If you intend us harm, you should reconsider.</DL_Agg>
+      <DL_Hon>You wish to know about Vulcans? We keep our word, and we expect others to keep theirs. Prove yourself trustworthy, and Vulcan will be a steadfast ally.</DL_Hon>
+      <DL_Pac>You wish to know about Vulcans? We follow the teachings of Surak, which hold that peace is the logical goal of every civilization. Vulcan will not begin a war.</DL_Pac>
       <DL_Ruth>You wish to know about Vulcans? We follow the teachings of Surak. We allow nothing to stand in the way of logic and order. We intend to see reason prevail across the galaxy.</DL_Ruth>
-      <DL_Exp>You wish to know about Vulcans? There are many worlds beyond our borders that have yet to be explored. It is logical that we explore them.</DL_Exp>
-      <DL_Mil>You wish to know about Vulcans? The strength of Vulcan lies in its fleet, which is disciplined, precise and unhindered by emotion.</DL_Mil>
-      <DL_Ind>You wish to know about Vulcans? You will find that we are more capable than we appear. Discipline and logic give us strength, in peace and in battle.</DL_Ind>
-      <DL_Gen>You wish to know about Vulcans? The greatest civilizations are both wise and strong. We are Vulcan. Live long and prosper.</DL_Gen>
+      <DL_Xeno>You wish to know about Vulcans? We are a private people, and we are cautious in our dealings with outsiders. Maintain your distance, and we will maintain ours.</DL_Xeno>
+      <DL_Cunn>You wish to know about Vulcans? The High Command is well informed. It is logical to know the intentions of others before they act upon them.</DL_Cunn>
+      <DL_Exp>There are many worlds beyond our borders that have yet to be explored. It is logical that we explore them.</DL_Exp>
+      <DL_Tech>The pursuit of knowledge is central to Vulcan culture. Scientific advancement is both our duty and our strength.</DL_Tech>
+      <DL_Mil>The strength of Vulcan lies in its fleet, which is disciplined, precise and unhindered by emotion.</DL_Mil>
+      <DL_Ind>You will find that we are more capable than we appear. Discipline and logic give us strength, in peace and in battle.</DL_Ind>
+      <DL_Gen>The greatest civilizations are both wise and strong. We are Vulcan. Live long and prosper.</DL_Gen>
     </DialogLine>
     <DialogLine>
       <DialogType>Racial_Inquiry_1</DialogType>

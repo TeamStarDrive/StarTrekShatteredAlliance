@@ -29,7 +29,7 @@
   <UID>Fed_frigate_shealds</UID> 
   <Version>2</Version>
 
-  <IconTexturePath>Modules/frigate_shealds</IconTexturePath>
+  <IconTexturePath>Modules/Fed_frigate_shealds</IconTexturePath>
   <Mass>46</Mass>
   <HealthMax>45824</HealthMax>
   

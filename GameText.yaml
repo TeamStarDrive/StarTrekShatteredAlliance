@@ -22294,3 +22294,21 @@ BB_Tech_IGTurret_Meson_Name:
 BB_Tech_IGTurret_Meson_Desc:
  Id: 65281
  ENG: "Unlocks the IG Meson Gun Turret for planets. Fires 4-shot bursts: soft attack 130, hard attack 70, defence 20. Costs 450 production."
+BB_Tech_Legendery_Tech_Name:
+ Id: 65282
+ ENG: "Temporal Wreckage Analysis"
+BB_Tech_Legendery_Tech_Desc:
+ Id: 65283
+ ENG: "Unlocks the Starfury fighter hull and +30% shield power. Needs Ascension researched first. Found with the Temporal Debris Field."
+BB_Tech_Legendery_Tech_Mk2_Name:
+ Id: 65284
+ ENG: "Chronal Rift Schematics"
+BB_Tech_Legendery_Tech_Mk2_Desc:
+ Id: 65285
+ ENG: "Unlocks the Omega-class destroyer and Shadow Fighter hulls, and +30% shield power. Follows Temporal Wreckage Analysis."
+BB_Tech_Legendery_Tech_Mk3_Name:
+ Id: 65286
+ ENG: "Vortex Core Technology"
+BB_Tech_Legendery_Tech_Mk3_Desc:
+ Id: 65287
+ ENG: "Unlocks the Shadow Scout and Excalibur hulls, and +30% shield power. Follows Temporal Wreckage Analysis."

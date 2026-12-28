@@ -24,7 +24,7 @@
   <UID>Fed_Fighter_Shield</UID> 
   <Version>2</Version>
 
-  <IconTexturePath>Modules/Fighter_Shield</IconTexturePath>
+  <IconTexturePath>Modules/Fed_Fighter_Shield</IconTexturePath>
   <Mass>9</Mass>
   <HealthMax>692</HealthMax>
   

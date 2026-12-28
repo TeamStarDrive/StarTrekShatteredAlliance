@@ -114,23 +114,11 @@
       <Default>The Vulcans may lack passion, but they are not without strength. They have been useful allies.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Positive_vulcan</DialogType>
-      <Default>The Vulcans may lack passion, but they are not without strength. They have been useful allies.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Neutral_Vulcan</DialogType>
       <Default>The Vulcans are cold and logical. We do not understand them, and they do not understand us.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Neutral_vulcan</DialogType>
-      <Default>The Vulcans are cold and logical. We do not understand them, and they do not understand us.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Negative_Vulcan</DialogType>
-      <Default>Vulcans! They lecture us about logic while they hide from battle. Their arrogance sickens us!</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_vulcan</DialogType>
       <Default>Vulcans! They lecture us about logic while they hide from battle. Their arrogance sickens us!</Default>
     </DialogLine>
     <DialogLine>
@@ -162,15 +150,7 @@
       <Default>The Dominion has proven itself a worthy foe. If it keeps to honorable terms, we may yet welcome the peace.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Positive_dominion</DialogType>
-      <Default>The Dominion has proven itself a worthy foe. If it keeps to honorable terms, we may yet welcome the peace.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Neutral_Dominion</DialogType>
-      <Default>The Dominion watches from the Gamma Quadrant. We watch them in return.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Neutral_dominion</DialogType>
       <Default>The Dominion watches from the Gamma Quadrant. We watch them in return.</Default>
     </DialogLine>
     <DialogLine>
@@ -178,15 +158,7 @@
       <Default>The Jem'Hadar and their Founders think they can rule the Klingon Empire. They shall learn that a Klingon bows to no one!</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Negative_dominion</DialogType>
-      <Default>The Jem'Hadar and their Founders think they can rule the Klingon Empire. They shall learn that a Klingon bows to no one!</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Positive_Borg</DialogType>
-      <Default>The Borg are a worthy challenge, and a glorious death awaits any warrior who faces them.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Positive_FreeBorg</DialogType>
       <Default>The Borg are a worthy challenge, and a glorious death awaits any warrior who faces them.</Default>
     </DialogLine>
     <DialogLine>
@@ -194,15 +166,7 @@
       <Default>The Borg are cold and without honor. We neither respect nor fear them.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Neutral_FreeBorg</DialogType>
-      <Default>The Borg are cold and without honor. We neither respect nor fear them.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Negative_Borg</DialogType>
-      <Default>The Borg would take our souls and our honor! We shall never be assimilated! Today is a good day to die!</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_FreeBorg</DialogType>
       <Default>The Borg would take our souls and our honor! We shall never be assimilated! Today is a good day to die!</Default>
     </DialogLine>
     <DialogLine>
@@ -210,23 +174,11 @@
       <Default>Starfleet has fought beside us, and its warriors have honor. We are proud to call them allies.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Positive_fed</DialogType>
-      <Default>Starfleet has fought beside us, and its warriors have honor. We are proud to call them allies.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Neutral_StarFleet</DialogType>
       <Default>Starfleet speaks of peace and exploration, but it will fight when it must. We shall see how it holds up in battle.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Neutral_fed</DialogType>
-      <Default>Starfleet speaks of peace and exploration, but it will fight when it must. We shall see how it holds up in battle.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Negative_StarFleet</DialogType>
-      <Default>Starfleet speaks of peace while it meddles in our affairs! Its officers lecture us on morality! We will not be lectured!</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_fed</DialogType>
       <Default>Starfleet speaks of peace while it meddles in our affairs! Its officers lecture us on morality! We will not be lectured!</Default>
     </DialogLine>
     <DialogLine>
@@ -252,6 +204,30 @@
     <DialogLine>
       <DialogType>Opinion_Negative_Cardassia</DialogType>
       <Default>The Cardassians are cowards who hide behind their Obsidian Order! We have fought them before, and we shall fight them again!</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Hydran</DialogType>
+      <Default>The Hydrans fight with courage. We are glad to call them allies.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Hydran</DialogType>
+      <Default>We know the Hydrans, but not well. We shall see how they fight.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Hydran</DialogType>
+      <Default>The Hydrans fight like cowards! They shall be taken in battle!</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Vulfen</DialogType>
+      <Default>The Vulfen howl well, and they do not flinch. We would hunt beside them.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Vulfen</DialogType>
+      <Default>The Vulfen are beasts of the pack. We have no quarrel with them yet.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Vulfen</DialogType>
+      <Default>The Vulfen snarl like targs and fight like pups. They shall learn what a Klingon blade is!</Default>
     </DialogLine>
 	<!--</RaceOpinion>-->
     <!--<NAPactoffer>-->
@@ -687,6 +663,10 @@
       <Default>We are not fools. We see what is going on here. To us, this means... prepare for war! (Treaties Canceled)</Default>
     </DialogLine>
     <DialogLine>
+      <DialogType>Spy_Success_Caught</DialogType>
+      <Default>We have caught on to your sneaking and spying! Be warned, there will be consequences!</Default>
+    </DialogLine>
+    <DialogLine>
       <DialogType>Killed_Spy_1</DialogType>
       <Default>Spying gets you nowhere, you know? The petaQ you sent died an honorless death.</Default>
     </DialogLine>
@@ -866,13 +846,17 @@
     </DialogLine>
     <DialogLine>
       <DialogType>AboutUS</DialogType>
-      <DL_Xeno>You wish to know about Klingons? Then know this: we fight, we win, and you lose.</DL_Xeno>
       <DL_Agg>You wish to know about Klingons? We are warriors of the purest blood. If you do not fear us, you should.</DL_Agg>
+      <DL_Hon>You wish to know about Klingons? Honor is everything to us. Prove yourself worthy in battle, and the Empire will stand beside you.</DL_Hon>
+      <DL_Pac>You wish to know about Klingons? A true warrior knows when to sheathe the blade. We do not seek war without cause, but we will never fear it.</DL_Pac>
       <DL_Ruth>You wish to know about Klingons? We fight for honor and glory. We let nothing stand in our way. We mean to bring about the rise of the glorious Klingon Empire.</DL_Ruth>
-      <DL_Exp>You wish to know about Klingons? There are many worlds that are not within the Klingon Empire's borders. We will change that.</DL_Exp>
-      <DL_Mil>You wish to know about Klingons? The might and pride of the Empire is our fleet! Each Great House can cut down an enemy like the mighty Sword of Kahless!</DL_Mil>
-      <DL_Ind>You wish to know about Klingons? Soon you shall learn that the Empire is so much stronger than we appear. Our belief gives us strength on the battlefield.</DL_Ind>
-      <DL_Gen>You wish to know about Klingons? The greatest empires are both wise and strong, fleet and hardy. We... are the mighty Klingon Empire!</DL_Gen>
+      <DL_Xeno>You wish to know about Klingons? Then know this: we fight, we win, and you lose.</DL_Xeno>
+      <DL_Cunn>You wish to know about Klingons? A wise warrior studies his enemy before the battle. The Empire's spies see more than you know.</DL_Cunn>
+      <DL_Exp>There are many worlds that are not within the Klingon Empire's borders. We will change that.</DL_Exp>
+      <DL_Tech>Our engineers forge the finest weapons and ships in the quadrant. Strong steel and cunning design win wars.</DL_Tech>
+      <DL_Mil>The might and pride of the Empire is our fleet! Each Great House can cut down an enemy like the mighty Sword of Kahless!</DL_Mil>
+      <DL_Ind>Soon you shall learn that the Empire is so much stronger than we appear. Our belief gives us strength on the battlefield.</DL_Ind>
+      <DL_Gen>The greatest empires are both wise and strong, fleet and hardy. We... are the mighty Klingon Empire!</DL_Gen>
     </DialogLine>
     <DialogLine>
       <DialogType>Racial_Inquiry_1</DialogType>

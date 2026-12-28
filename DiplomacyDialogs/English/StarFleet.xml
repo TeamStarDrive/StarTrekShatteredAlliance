@@ -1,4 +1,4 @@
-﻿<DiplomacyDialog>
+<DiplomacyDialog>
   <Dialogs>
     <!--<RaceOpinion>-->
 	<DialogLine>
@@ -114,23 +114,11 @@
       <Default>The Vulcans were among the founders of the Federation. Their logic and wisdom have guided us for centuries. Live long and prosper.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Positive_vulcan</DialogType>
-      <Default>The Vulcans were among the founders of the Federation. Their logic and wisdom have guided us for centuries. Live long and prosper.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Neutral_Vulcan</DialogType>
       <Default>The Vulcans are a disciplined people, but their counsel is not always our own. Starfleet respects them, as we respect all.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Neutral_vulcan</DialogType>
-      <Default>The Vulcans are a disciplined people, but their counsel is not always our own. Starfleet respects them, as we respect all.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Negative_Vulcan</DialogType>
-      <Default>The Vulcans have grown aloof, and their logic has led them to decisions that betray the principle of IDIC. We are disappointed.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_vulcan</DialogType>
       <Default>The Vulcans have grown aloof, and their logic has led them to decisions that betray the principle of IDIC. We are disappointed.</Default>
     </DialogLine>
     <DialogLine>
@@ -162,15 +150,7 @@
       <Default>The Dominion has surprised us. It seems even the Founders can be reasoned with. Starfleet welcomes a lasting peace.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Positive_dominion</DialogType>
-      <Default>The Dominion has surprised us. It seems even the Founders can be reasoned with. Starfleet welcomes a lasting peace.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Neutral_Dominion</DialogType>
-      <Default>The Dominion remains a powerful, distant presence in the Gamma Quadrant. Starfleet is wary, but willing to observe.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Neutral_dominion</DialogType>
       <Default>The Dominion remains a powerful, distant presence in the Gamma Quadrant. Starfleet is wary, but willing to observe.</Default>
     </DialogLine>
     <DialogLine>
@@ -178,15 +158,7 @@
       <Default>The Dominion believes that order can be imposed through fear, and it has cost millions of lives. Starfleet will never submit to the Founders.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Negative_dominion</DialogType>
-      <Default>The Dominion believes that order can be imposed through fear, and it has cost millions of lives. Starfleet will never submit to the Founders.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Positive_Borg</DialogType>
-      <Default>The Borg have shown us that even a collective can change. Starfleet remembers Seven of Nine, and we have hope for those who wish to regain their individuality.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Positive_FreeBorg</DialogType>
       <Default>The Borg have shown us that even a collective can change. Starfleet remembers Seven of Nine, and we have hope for those who wish to regain their individuality.</Default>
     </DialogLine>
     <DialogLine>
@@ -194,15 +166,7 @@
       <Default>The Borg are a force beyond our understanding. Starfleet keeps its distance and its shields raised.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Neutral_FreeBorg</DialogType>
-      <Default>The Borg are a force beyond our understanding. Starfleet keeps its distance and its shields raised.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Negative_Borg</DialogType>
-      <Default>The Borg have assimilated countless worlds. Their only offer is that resistance is futile. Starfleet disagrees, and always will.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_FreeBorg</DialogType>
       <Default>The Borg have assimilated countless worlds. Their only offer is that resistance is futile. Starfleet disagrees, and always will.</Default>
     </DialogLine>
     <DialogLine>
@@ -210,23 +174,11 @@
       <Default>Fellow Starfleet officers share our oath and our ideals, and we are proud to serve alongside them. The Federation is stronger for it.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Positive_fed</DialogType>
-      <Default>Fellow Starfleet officers share our oath and our ideals, and we are proud to serve alongside them. The Federation is stronger for it.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Neutral_StarFleet</DialogType>
       <Default>Another Starfleet command may see the best course differently than we do, but we share the same uniform and the same oath. We have no complaints.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Neutral_fed</DialogType>
-      <Default>Another Starfleet command may see the best course differently than we do, but we share the same uniform and the same oath. We have no complaints.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Negative_StarFleet</DialogType>
-      <Default>A Starfleet command that abandons its principles dishonors the uniform. We hold ourselves to a higher standard, and we will hold them to it as well.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_fed</DialogType>
       <Default>A Starfleet command that abandons its principles dishonors the uniform. We hold ourselves to a higher standard, and we will hold them to it as well.</Default>
     </DialogLine>
     <DialogLine>
@@ -254,16 +206,28 @@
       <Default>The Cardassian Union has a long history of conquest and oppression. Starfleet will not forgive what was done to the Bajorans, nor stand by while it is repeated.</Default>
     </DialogLine>
     <DialogLine>
+      <DialogType>Opinion_Positive_Hydran</DialogType>
+      <Default>The Hydrans have proven honorable neighbors, and Starfleet is glad to count them among our friends.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Hydran</DialogType>
+      <Default>We have only limited contact with the Hydran Kingdom. Starfleet reserves judgment.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Hydran</DialogType>
+      <Default>The Hydrans' disregard for the safety of others is troubling. Starfleet will not stand by if they threaten the peace.</Default>
+    </DialogLine>
+    <DialogLine>
       <DialogType>Opinion_Positive_Vulfen</DialogType>
-      <Default>The Vulfen? Why, they are our best friends! Strong, loyal, obedient, and yes, dumb as rocks, but still. </Default>
+      <Default>The Vulfen have shown us courage and honesty. Starfleet is glad to call them friends.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Neutral_Vulfen</DialogType>
-      <Default>Oh, the Vulfar? We've seen them about but we really don't have much to say about them. We keep our distance.</Default>
+      <Default>Starfleet has had little contact with the Vulfen. We hope to learn more about them.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Negative_Vulfen</DialogType>
-      <Default>Vile beasts, those Vulfar. We really do not like them one bit. </Default>
+      <Default>The Vulfen's aggression endangers the peace of this sector. Starfleet will defend those in their path.</Default>
     </DialogLine>
 	<!--</RaceOpinion>-->
     <!--<NAPactoffer>-->
@@ -699,6 +663,10 @@
       <Default>We are well aware of what is going on here. This means we must prepare... for war. (Treaties Canceled)</Default>
     </DialogLine>
     <DialogLine>
+      <DialogType>Spy_Success_Caught</DialogType>
+      <Default>We have detected your espionage against the Federation. Be advised that there will be consequences.</Default>
+    </DialogLine>
+    <DialogLine>
       <DialogType>Killed_Spy_1</DialogType>
       <Default>Spying will not get you anywhere, you know. The agent you sent is no longer a concern to us. Let this be a warning.</Default>
     </DialogLine>
@@ -878,13 +846,17 @@
     </DialogLine>
     <DialogLine>
       <DialogType>AboutUS</DialogType>
-      <DL_Xeno>You wish to know about the Federation? Then know this: we seek out new life and new civilizations, and we welcome them.</DL_Xeno>
       <DL_Agg>You wish to know about the Federation? We are explorers and peacekeepers, but we will defend our own. If you intend us harm, think twice.</DL_Agg>
+      <DL_Hon>You wish to know about the Federation? We hold ourselves to a code of honor and integrity. Prove yourself a friend, and you will find none more loyal.</DL_Hon>
+      <DL_Pac>You wish to know about the Federation? We seek peace above all. Diplomacy is our first resort, and we will always extend a hand before raising a fist.</DL_Pac>
       <DL_Ruth>You wish to know about the Federation? We stand for peace, justice and the rights of all sentient beings. We let nothing stand in the way of those ideals. We mean to see them flourish across the galaxy.</DL_Ruth>
-      <DL_Exp>You wish to know about the Federation? There are many worlds beyond our borders that have yet to be explored. We mean to go where no one has gone before.</DL_Exp>
-      <DL_Mil>You wish to know about the Federation? The strength and pride of Starfleet is its fleet! Each starship is a shield for the peace, and a match for any threat to it.</DL_Mil>
-      <DL_Ind>You wish to know about the Federation? Soon you shall learn that we are far stronger than we appear. Our unity gives us strength, in peace and in battle.</DL_Ind>
-      <DL_Gen>You wish to know about the Federation? The greatest civilizations are both wise and strong, curious and resilient. We... are the United Federation of Planets!</DL_Gen>
+      <DL_Xeno>You wish to know about the Federation? Our principle of non-interference makes us cautious in dealing with outsiders. Respect our borders, and we will respect yours.</DL_Xeno>
+      <DL_Cunn>You wish to know about the Federation? Starfleet Intelligence keeps a close watch on the balance of power. We would rather prevent a crisis than answer one.</DL_Cunn>
+      <DL_Exp>There are many worlds beyond our borders that have yet to be explored. We mean to go where no one has gone before.</DL_Exp>
+      <DL_Tech>Our scientists and engineers drive our progress. Every discovery makes the Federation stronger and the galaxy safer.</DL_Tech>
+      <DL_Mil>The strength and pride of Starfleet is its fleet! Each starship is a shield for the peace, and a match for any threat to it.</DL_Mil>
+      <DL_Ind>Soon you shall learn that we are far stronger than we appear. Our unity gives us strength, in peace and in battle.</DL_Ind>
+      <DL_Gen>The greatest civilizations are both wise and strong, curious and resilient. We... are the United Federation of Planets!</DL_Gen>
     </DialogLine>
     <DialogLine>
       <DialogType>Racial_Inquiry_1</DialogType>

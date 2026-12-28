@@ -1,4 +1,4 @@
-﻿<DiplomacyDialog>
+<DiplomacyDialog>
   <Dialogs>
     <!--<RaceOpinion>-->
 	<DialogLine>
@@ -114,23 +114,11 @@
       <Default>The Vulcans value discipline, patience, and reason. These qualities are familiar to us, even if their rigid doctrines often obscure practical necessity.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Positive_vulcan</DialogType>
-      <Default>The Vulcans value discipline, patience, and reason. These qualities are familiar to us, even if their rigid doctrines often obscure practical necessity.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Neutral_Vulcan</DialogType>
       <Default>The Vulcans remain an influential and calculating people. We will observe their conduct before deciding whether cooperation serves the Empire.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Neutral_vulcan</DialogType>
-      <Default>The Vulcans remain an influential and calculating people. We will observe their conduct before deciding whether cooperation serves the Empire.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Negative_Vulcan</DialogType>
-      <Default>Vulcan logic is too often a convenient disguise for arrogance and political manipulation. Their history with our people has not been forgotten.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_vulcan</DialogType>
       <Default>Vulcan logic is too often a convenient disguise for arrogance and political manipulation. Their history with our people has not been forgotten.</Default>
     </DialogLine>
     <DialogLine>
@@ -162,15 +150,7 @@
       <Default>The Dominion is a power worth understanding. Its strength is real, and the Empire has found that even an adversary of such caliber can be a useful partner.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Positive_dominion</DialogType>
-      <Default>The Dominion is a power worth understanding. Its strength is real, and the Empire has found that even an adversary of such caliber can be a useful partner.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Neutral_Dominion</DialogType>
-      <Default>The Dominion's intentions are difficult to separate from its ambitions. The Empire will remain cautious, and the Tal Shiar will remain attentive.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Neutral_dominion</DialogType>
       <Default>The Dominion's intentions are difficult to separate from its ambitions. The Empire will remain cautious, and the Tal Shiar will remain attentive.</Default>
     </DialogLine>
     <DialogLine>
@@ -178,15 +158,7 @@
       <Default>The Founders sought to infiltrate and divide the powers of the quadrant, the Empire included. The Senate does not forgive such attempts, and the Tal Shiar will not be deceived twice.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Negative_dominion</DialogType>
-      <Default>The Founders sought to infiltrate and divide the powers of the quadrant, the Empire included. The Senate does not forgive such attempts, and the Tal Shiar will not be deceived twice.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Positive_Borg</DialogType>
-      <Default>The Borg possess an immense collective intelligence and formidable technology. Their capabilities are worthy of study, though proximity to them carries obvious risks.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Positive_FreeBorg</DialogType>
       <Default>The Borg possess an immense collective intelligence and formidable technology. Their capabilities are worthy of study, though proximity to them carries obvious risks.</Default>
     </DialogLine>
     <DialogLine>
@@ -194,15 +166,7 @@
       <Default>The Borg are difficult to assess by conventional political standards. We will monitor their movements and avoid unnecessary engagement.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Neutral_FreeBorg</DialogType>
-      <Default>The Borg are difficult to assess by conventional political standards. We will monitor their movements and avoid unnecessary engagement.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Negative_Borg</DialogType>
-      <Default>The Borg are an existential threat to every independent civilization. Their pursuit of assimilation cannot be negotiated with; they must be resisted.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_FreeBorg</DialogType>
       <Default>The Borg are an existential threat to every independent civilization. Their pursuit of assimilation cannot be negotiated with; they must be resisted.</Default>
     </DialogLine>
     <DialogLine>
@@ -210,23 +174,11 @@
       <Default>Starfleet possesses capable officers and considerable resources. Its commitment to exploration can create opportunities, though its idealism must never be mistaken for weakness.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Positive_fed</DialogType>
-      <Default>Starfleet possesses capable officers and considerable resources. Its commitment to exploration can create opportunities, though its idealism must never be mistaken for weakness.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Neutral_StarFleet</DialogType>
       <Default>Starfleet's intentions are difficult to separate from the Federation's broader ambitions. We will maintain a cautious and measured relationship.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Neutral_fed</DialogType>
-      <Default>Starfleet's intentions are difficult to separate from the Federation's broader ambitions. We will maintain a cautious and measured relationship.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Negative_StarFleet</DialogType>
-      <Default>Starfleet's interference in matters beyond its jurisdiction is intolerable. Its officers presume that moral certainty grants them authority over others.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_fed</DialogType>
       <Default>Starfleet's interference in matters beyond its jurisdiction is intolerable. Its officers presume that moral certainty grants them authority over others.</Default>
     </DialogLine>
     <DialogLine>
@@ -254,16 +206,28 @@
       <Default>The Cardassians' appetite for control and their disregard for the consequences of their actions make them dangerous neighbors. Their promises are worth little without leverage.</Default>
     </DialogLine>
     <DialogLine>
+      <DialogType>Opinion_Positive_Hydran</DialogType>
+      <Default>The Hydran Kingdom understands the value of discipline and tradition. The Empire respects that.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Hydran</DialogType>
+      <Default>The Hydrans are a distant power. The Senate observes.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Hydran</DialogType>
+      <Default>The Hydrans' ambitions are a threat to the Empire's interests. They will be answered.</Default>
+    </DialogLine>
+    <DialogLine>
       <DialogType>Opinion_Positive_Vulfen</DialogType>
-      <Default>We like them because they are straightfoward, if a little delusional.</Default>
+      <Default>The Vulfen are blunt but loyal, and the Empire can use loyalty. We welcome them.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Neutral_Vulfen</DialogType>
-      <Default>We have nothing to say about these Vulfar.</Default>
+      <Default>The Vulfen are a distant, unsubtle people. We have formed no assessment of them.</Default>
     </DialogLine>
     <DialogLine>
       <DialogType>Opinion_Negative_Vulfen</DialogType>
-      <Default>A blight on the galaxy, SING. One which we intend to cure.</Default>
+      <Default>The Vulfen mistake savagery for strategy. The Empire will correct that error.</Default>
     </DialogLine>
 	<!--</RaceOpinion>-->
     <!--<NAPactoffer>-->
@@ -699,6 +663,10 @@
       <Default>We are aware of your activities. The Empire will take whatever measures are necessary to protect its security. Prepare for war. (Treaties Canceled)</Default>
     </DialogLine>
     <DialogLine>
+      <DialogType>Spy_Success_Caught</DialogType>
+      <Default>The Tal Shiar has detected your espionage against the Empire. There will be consequences.</Default>
+    </DialogLine>
+    <DialogLine>
       <DialogType>Killed_Spy_1</DialogType>
       <Default>Your operative has been neutralized. Let this serve as a reminder that Imperial intelligence is not easily deceived.</Default>
     </DialogLine>
@@ -878,13 +846,17 @@
     </DialogLine>
     <DialogLine>
       <DialogType>AboutUS</DialogType>
-      <DL_Xeno>You wish to know about Romulans? Then know this: we observe, we wait, and we prevail.</DL_Xeno>
       <DL_Agg>You wish to know about Romulans? We are a people of patience and resolve. If you do not fear us, you should.</DL_Agg>
+      <DL_Hon>You wish to know about Romulans? The Empire's word, once given, is binding. Prove yourself loyal, and the Empire will reward you.</DL_Hon>
+      <DL_Pac>You wish to know about Romulans? We prefer a quiet frontier to a costly war. Do not give us cause to choose otherwise.</DL_Pac>
       <DL_Ruth>You wish to know about Romulans? We serve the Empire. We let nothing stand in our way. We mean to see the Romulan Star Empire rise above all rivals.</DL_Ruth>
-      <DL_Exp>You wish to know about Romulans? There are many worlds beyond the Empire's borders. We intend to change that.</DL_Exp>
-      <DL_Mil>You wish to know about Romulans? The pride of the Empire is its fleet. Each Warbird is a blade held to the throat of our enemies.</DL_Mil>
-      <DL_Ind>You wish to know about Romulans? You will learn that the Empire is far stronger than we appear. Patience and discipline are our greatest weapons.</DL_Ind>
-      <DL_Gen>You wish to know about Romulans? The greatest empires are both wise and patient, subtle and strong. We... are the Romulan Star Empire.</DL_Gen>
+      <DL_Xeno>You wish to know about Romulans? We have long kept to ourselves behind the Neutral Zone, and we prefer it that way. Do not intrude.</DL_Xeno>
+      <DL_Cunn>You wish to know about Romulans? The Tal Shiar knows what others believe they have hidden. Do not mistake our silence for ignorance.</DL_Cunn>
+      <DL_Exp>There are many worlds beyond the Empire's borders. We intend to change that.</DL_Exp>
+      <DL_Tech>The Empire's engineers gave us the cloaking device and the Warbird. We will not fall behind any rival.</DL_Tech>
+      <DL_Mil>The pride of the Empire is its fleet. Each Warbird is a blade held to the throat of our enemies.</DL_Mil>
+      <DL_Ind>You will learn that the Empire is far stronger than we appear. Patience and discipline are our greatest weapons.</DL_Ind>
+      <DL_Gen>The greatest empires are both wise and patient, subtle and strong. We... are the Romulan Star Empire.</DL_Gen>
     </DialogLine>
     <DialogLine>
       <DialogType>Racial_Inquiry_1</DialogType>

@@ -22,7 +22,7 @@
   <Name>Fed_orbital_weapons_platform</Name>
   <Restrictions>O</Restrictions>
   <UID>Fed_orbital_weapons_platform</UID>
-  <IconTexturePath>Modules/orbital_weapons_platform</IconTexturePath>
+  <IconTexturePath>Modules/Fed_orbital_weapons_platform</IconTexturePath>
   <Mass>29</Mass>
   <HealthMax>28321</HealthMax>
   <Description>A phaser array for automated defence platforms in orbit, fed from the platform's own power grid.</Description>

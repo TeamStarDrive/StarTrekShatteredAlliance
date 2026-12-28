@@ -20,7 +20,7 @@
   <Name>Starfleet Point-Defence Battery</Name>
   <Restrictions>O</Restrictions>
   <UID>Fed_orbital_antifighter_2x2</UID>
-  <IconTexturePath>Modules/orbc_fed_2</IconTexturePath>
+  <IconTexturePath>Modules/Fed_orbital_antifighter_2x2</IconTexturePath>
   <Mass>5000</Mass>
   <HealthMax>12000</HealthMax>
   <Description>A rapid-fire phaser battery that guards a starbase ring against fighters and small craft. Built for stations: three times the toughness and firepower of a ship's point-defence gun.</Description>

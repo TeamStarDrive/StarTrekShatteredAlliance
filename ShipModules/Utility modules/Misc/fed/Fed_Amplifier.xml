@@ -26,7 +26,7 @@
     <UID>Fed_Amplifier</UID> 
   <Version>2</Version>
 
-    <IconTexturePath>Modules/Amplifier</IconTexturePath>
+    <IconTexturePath>Modules/Fed_Amplifier</IconTexturePath>
     <NameIndex>30448</NameIndex>
     <DescriptionIndex>30449</DescriptionIndex>
     <!-- Mass and Health -->

@@ -13,7 +13,7 @@
     <UID>Fed_AdvAmplifier</UID> 
   <Version>2</Version>
 
-    <IconTexturePath>Modules/AdvAmplifier</IconTexturePath>
+    <IconTexturePath>Modules/Fed_AdvAmplifier</IconTexturePath>
     <NameIndex>30434</NameIndex>
     <DescriptionIndex>30435</DescriptionIndex>
     <!-- Mass and Health -->

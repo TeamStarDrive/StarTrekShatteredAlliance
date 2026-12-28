@@ -27,7 +27,7 @@
   <UID>Fed_freighter_sheaild</UID> 
   <Version>2</Version>
 
-  <IconTexturePath>Modules/freighter_sheaild</IconTexturePath>
+  <IconTexturePath>Modules/Fed_freighter_sheaild</IconTexturePath>
   <Mass>16</Mass>
   <HealthMax>4415</HealthMax>
   

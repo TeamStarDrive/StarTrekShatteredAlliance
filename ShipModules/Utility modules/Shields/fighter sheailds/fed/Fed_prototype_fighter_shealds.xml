@@ -26,7 +26,7 @@
   <UID>Fed_prototype_fighter_shealds</UID> 
   <Version>2</Version>
 
-  <IconTexturePath>Modules/prototype_fighter_shealds</IconTexturePath>
+  <IconTexturePath>Modules/Fed_prototype_fighter_shealds</IconTexturePath>
   <Mass>10</Mass>
   <HealthMax>3875</HealthMax>
   

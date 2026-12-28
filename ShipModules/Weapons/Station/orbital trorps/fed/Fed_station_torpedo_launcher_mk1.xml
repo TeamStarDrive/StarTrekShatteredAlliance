@@ -21,7 +21,7 @@
   <UID>Fed_station_torpedo_launcher_mk1</UID> 
   <Version>2</Version>
 
-  <IconTexturePath>Modules/orbt_fed_2</IconTexturePath>
+  <IconTexturePath>Modules/Fed_station_torpedo_launcher_mk1</IconTexturePath>
   <Mass>19500</Mass>
   <HealthMax>60500</HealthMax>
   <Description>A launcher for a Starbase's garrison, kept loaded in case of attack. Of the Starfleet orbital torpedo weapons, it fires the fastest, but has the slowest shots.</Description>

@@ -16,7 +16,7 @@
 
   <Restrictions>IO</Restrictions>
   <Name>Fed_Shield_10KW</Name>
-  <IconTexturePath>Modules/shield_3x3</IconTexturePath>
+  <IconTexturePath>Modules/Fed_Shield_10KW</IconTexturePath>
   <Mass>81</Mass>
   <HealthMax>21618</HealthMax>
   <PowerDraw>95</PowerDraw>

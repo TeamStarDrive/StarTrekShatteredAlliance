@@ -5,7 +5,7 @@
     <Outcome>
       <Chance>100</Chance>
       <TitleText>The Chroniton Observatory Is Online</TitleText>
-      <DescriptionText>Starfleet Temporal Investigations powered up the Chroniton Observatory and the array screamed. A time vortex, a rolling tunnel of chronal distortion, has opened on the edge of explored space, and something came through it. Telemetry places wreckage at the coordinates now marked on your map. Starfleet Science reports hull fragments that match no Federation, Klingon or Romulan design. Automated defence drones, apparently left on station by whatever passed through, have been detected on the surface. Send a team before the vortex pulls the wreckage back.</DescriptionText>
+      <DescriptionText>Starfleet Temporal Investigations powered up the Chroniton Observatory and the array screamed. A time vortex, a rolling tunnel of chronal distortion, has opened on the edge of explored space, and something came through it. Telemetry places wreckage at the coordinates now marked on your map. Starfleet Science reports hull fragments that match no Federation, Klingon or Romulan design. Automated defence drones, apparently left on station by whatever passed through, have been detected on the surface. Send a team before the vortex pulls the wreckage back. NEXT STEP: move a troop onto the marked tile on that planet. Keep it there and the next event starts on the following turn.</DescriptionText>
       <SelectRandomPlanet>true</SelectRandomPlanet>
       <ReplaceWith>Temporal Debris Field</ReplaceWith>
       <TroopsToSpawn>

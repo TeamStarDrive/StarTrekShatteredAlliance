@@ -23,7 +23,7 @@
   <UID>Fed_orbital_defence_torpedo</UID> 
   <Version>2</Version>
 
-  <IconTexturePath>Modules/orbt_fed_1</IconTexturePath>
+  <IconTexturePath>Modules/Fed_orbital_defence_torpedo</IconTexturePath>
   <Mass>19500</Mass>
   <HealthMax>50500</HealthMax>
   <Description>A fixed torpedo tube for stations and garrisons. Of the Starfleet orbital torpedo weapons, it fires the fastest and is the sturdiest for its size, but hits the softest.</Description>

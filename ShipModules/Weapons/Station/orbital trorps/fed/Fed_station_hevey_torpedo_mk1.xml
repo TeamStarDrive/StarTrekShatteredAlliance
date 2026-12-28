@@ -21,7 +21,7 @@
   <UID>Fed_station_hevey_torpedo_mk1</UID> 
   <Version>2</Version>
 
-  <IconTexturePath>Modules/orbt_fed_3</IconTexturePath>
+  <IconTexturePath>Modules/Fed_station_hevey_torpedo_mk1</IconTexturePath>
   <Mass>14000</Mass>
   <HealthMax>70500</HealthMax>
   <Description>The heaviest battery on a Starbase. Its torpedoes use a subspace compression pulse with a randomised phase pattern, which no shield can predict. Of the Starfleet orbital torpedo weapons, it hits the hardest and is the cheapest for its size, but fires the slowest.</Description>

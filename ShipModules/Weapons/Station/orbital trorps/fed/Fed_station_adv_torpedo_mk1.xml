@@ -21,7 +21,7 @@
   <UID>Fed_station_adv_torpedo_mk1</UID> 
   <Version>2</Version>
 
-  <IconTexturePath>Modules/orbt_fed_5</IconTexturePath>
+  <IconTexturePath>Modules/Fed_station_adv_torpedo_mk1</IconTexturePath>
   <Mass>14500</Mass>
   <HealthMax>84500</HealthMax>
   <Description>A battery of quantum torpedoes, with the vacuum-energy cores held in a shielded magazine. Of the Starfleet orbital torpedo weapons, it reaches the farthest and fires the fastest, but is the costliest for its size.</Description>

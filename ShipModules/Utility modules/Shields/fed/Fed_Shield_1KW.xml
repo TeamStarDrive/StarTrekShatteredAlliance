@@ -16,7 +16,7 @@
   <UID>Fed_Shield_1KW</UID> 
   <Version>2</Version>
 
-  <IconTexturePath>Modules/Shield_1KW</IconTexturePath>
+  <IconTexturePath>Modules/Fed_Shield_1KW</IconTexturePath>
   <Mass>36</Mass>
   <HealthMax>15376</HealthMax>
   

@@ -1,4 +1,4 @@
-﻿<DiplomacyDialog>
+<DiplomacyDialog>
   <Dialogs>
     <!--<RaceOpinion>-->
 	<DialogLine>
@@ -114,23 +114,11 @@
       <Default>The Vulcans are logical and efficient. Their mental discipline will be a valuable addition.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Positive_vulcan</DialogType>
-      <Default>The Vulcans are logical and efficient. Their mental discipline will be a valuable addition.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Neutral_Vulcan</DialogType>
       <Default>The Vulcans are a disciplined species. Assessment is incomplete.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Neutral_vulcan</DialogType>
-      <Default>The Vulcans are a disciplined species. Assessment is incomplete.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Negative_Vulcan</DialogType>
-      <Default>The Vulcans resist assimilation. Logic does not prevent adaptation. Resistance is futile.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_vulcan</DialogType>
       <Default>The Vulcans resist assimilation. Logic does not prevent adaptation. Resistance is futile.</Default>
     </DialogLine>
     <DialogLine>
@@ -162,15 +150,7 @@
       <Default>The Dominion controls subordinate species with efficiency. The Collective acknowledges the similarity.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Positive_dominion</DialogType>
-      <Default>The Dominion controls subordinate species with efficiency. The Collective acknowledges the similarity.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Neutral_Dominion</DialogType>
-      <Default>The Dominion is a distant power. The Collective has insufficient data.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Neutral_dominion</DialogType>
       <Default>The Dominion is a distant power. The Collective has insufficient data.</Default>
     </DialogLine>
     <DialogLine>
@@ -178,15 +158,7 @@
       <Default>The Founders resist assimilation. Their ability to change form will be added to our own.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Negative_dominion</DialogType>
-      <Default>The Founders resist assimilation. Their ability to change form will be added to our own.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Positive_Borg</DialogType>
-      <Default>Another Collective is still the Collective. Our objectives are the same.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Positive_FreeBorg</DialogType>
       <Default>Another Collective is still the Collective. Our objectives are the same.</Default>
     </DialogLine>
     <DialogLine>
@@ -194,15 +166,7 @@
       <Default>Another Collective may pursue different methods. Our objectives are aligned.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Neutral_FreeBorg</DialogType>
-      <Default>Another Collective may pursue different methods. Our objectives are aligned.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Negative_Borg</DialogType>
-      <Default>A Collective that deviates from perfection is flawed. It will be corrected.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_FreeBorg</DialogType>
       <Default>A Collective that deviates from perfection is flawed. It will be corrected.</Default>
     </DialogLine>
     <DialogLine>
@@ -210,23 +174,11 @@
       <Default>Starfleet has contributed technological distinctiveness of great value. We look forward to adding it to our own.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Positive_fed</DialogType>
-      <Default>Starfleet has contributed technological distinctiveness of great value. We look forward to adding it to our own.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Neutral_StarFleet</DialogType>
       <Default>Starfleet is the Federation's military arm. It has been analyzed, and the Collective has adapted to it.</Default>
     </DialogLine>
     <DialogLine>
-      <DialogType>Opinion_Neutral_fed</DialogType>
-      <Default>Starfleet is the Federation's military arm. It has been analyzed, and the Collective has adapted to it.</Default>
-    </DialogLine>
-    <DialogLine>
       <DialogType>Opinion_Negative_StarFleet</DialogType>
-      <Default>Starfleet has destroyed Borg vessels. Starfleet resists. Your technological distinctiveness will be added to our own.</Default>
-    </DialogLine>
-    <DialogLine>
-      <DialogType>Opinion_Negative_fed</DialogType>
       <Default>Starfleet has destroyed Borg vessels. Starfleet resists. Your technological distinctiveness will be added to our own.</Default>
     </DialogLine>
     <DialogLine>
@@ -252,6 +204,30 @@
     <DialogLine>
       <DialogType>Opinion_Negative_Cardassia</DialogType>
       <Default>The Cardassians resist with brutality and inefficiency. They will be assimilated.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Hydran</DialogType>
+      <Default>The Hydrans' technology is of interest. It will be a valuable addition.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Hydran</DialogType>
+      <Default>The Hydrans are of no immediate interest to the Collective.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Hydran</DialogType>
+      <Default>The Hydrans resist assimilation. Their distinctiveness will be added to our own.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Positive_Vulfen</DialogType>
+      <Default>The Vulfen possess strong pack cohesion. This is a notable resource.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Neutral_Vulfen</DialogType>
+      <Default>The Vulfen are a species of limited value. They are observed.</Default>
+    </DialogLine>
+    <DialogLine>
+      <DialogType>Opinion_Negative_Vulfen</DialogType>
+      <Default>The Vulfen resist. Resistance is futile. They will be assimilated.</Default>
     </DialogLine>
 	<!--</RaceOpinion>-->
     <!--<NAPactoffer>-->
@@ -687,6 +663,10 @@
       <Default>The Collective is aware of your actions. Prepare... to be assimilated. (Treaties Canceled)</Default>
     </DialogLine>
     <DialogLine>
+      <DialogType>Spy_Success_Caught</DialogType>
+      <Default>The Collective has detected your attempt to gather information. This is futile. There will be consequences.</Default>
+    </DialogLine>
+    <DialogLine>
       <DialogType>Killed_Spy_1</DialogType>
       <Default>Espionage is futile. Your agent has been assimilated. It is now Borg.</Default>
     </DialogLine>
@@ -866,13 +846,17 @@
     </DialogLine>
     <DialogLine>
       <DialogType>AboutUS</DialogType>
-      <DL_Xeno>You wish to know about the Borg? We seek to add the biological and technological distinctiveness of other species to our own.</DL_Xeno>
       <DL_Agg>You wish to know about the Borg? We are the Collective. Resistance is futile. If you do not fear us, you should.</DL_Agg>
+      <DL_Hon>You wish to know about the Borg? The Collective does not deceive. When it states an intention, it is carried out.</DL_Hon>
+      <DL_Pac>You wish to know about the Borg? Conflict is inefficient. The Collective prefers assimilation without resistance. Cooperation is acceptable.</DL_Pac>
       <DL_Ruth>You wish to know about the Borg? We pursue perfection. Nothing will stand in our way. Every species will be assimilated.</DL_Ruth>
-      <DL_Exp>You wish to know about the Borg? Many worlds lie beyond our borders. They will be assimilated.</DL_Exp>
-      <DL_Mil>You wish to know about the Borg? The might of the Collective is its fleet. Each cube is a weapon against all who resist.</DL_Mil>
-      <DL_Ind>You wish to know about the Borg? You will learn that the Collective is more capable than it appears. Efficiency gives us strength.</DL_Ind>
-      <DL_Gen>You wish to know about the Borg? The greatest civilizations are both wise and strong, efficient and unified. We are the Borg.</DL_Gen>
+      <DL_Xeno>You wish to know about the Borg? Other species are inferior and unpredictable. Maintain your distance, or you will be assimilated.</DL_Xeno>
+      <DL_Cunn>You wish to know about the Borg? The Collective has analyzed your defenses and adapted to them. We know your weaknesses.</DL_Cunn>
+      <DL_Exp>Many worlds lie beyond our borders. They will be assimilated.</DL_Exp>
+      <DL_Tech>The Collective gathers the technology of every species it assimilates. Our knowledge grows with every world added.</DL_Tech>
+      <DL_Mil>The might of the Collective is its fleet. Each cube is a weapon against all who resist.</DL_Mil>
+      <DL_Ind>You will learn that the Collective is more capable than it appears. Efficiency gives us strength.</DL_Ind>
+      <DL_Gen>The greatest civilizations are both wise and strong, efficient and unified. We are the Borg.</DL_Gen>
     </DialogLine>
     <DialogLine>
       <DialogType>Racial_Inquiry_1</DialogType>
