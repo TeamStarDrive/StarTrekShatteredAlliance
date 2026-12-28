@@ -4,8 +4,8 @@
   <UID>IGTurret_Neutron</UID>
   <TechnologyType>GroundCombat</TechnologyType>
   <Cost>3000</Cost>
-  <NameIndex>64854</NameIndex>
-  <DescriptionIndex>64619</DescriptionIndex>
+  <NameIndex>65276</NameIndex>
+  <DescriptionIndex>65277</DescriptionIndex>
   <LeadsTo>
     <LeadsToTech>
       <UID>IGTurret_Plasma</UID>

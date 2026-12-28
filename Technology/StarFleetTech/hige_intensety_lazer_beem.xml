@@ -20,11 +20,7 @@
       <ModuleUID>IG_UVLaser</ModuleUID>
     </UnlockedMod>
   </ModulesUnlocked>
-  <BuildingsUnlocked>
-    <UnlockedBuilding>
-      <Name>IG UV Laser Turret</Name>
-    </UnlockedBuilding>
-  </BuildingsUnlocked>
+  <BuildingsUnlocked />
   <BonusUnlocked />
   <TroopsUnlocked />
   <HullsUnlocked />

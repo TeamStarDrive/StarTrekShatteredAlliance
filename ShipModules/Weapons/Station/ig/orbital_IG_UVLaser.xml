@@ -21,7 +21,7 @@
   <Name>Orbital UV Laser</Name>
   <Restrictions>O</Restrictions>
   <UID>orbital_IG_UVLaser</UID>
-  <IconTexturePath>Modules/IG_UVLaser</IconTexturePath>
+  <IconTexturePath>Modules/orbital_IG_UVLaser</IconTexturePath>
   <Mass>13</Mass>
   <HealthMax>26000</HealthMax>
   <Description>Ultraviolet laser bolts in three-shot bursts, with more punch than the pulse laser. IG line orbital mount.</Description>

@@ -21,7 +21,7 @@
   <Name>Orbital Meson Gun</Name>
   <Restrictions>O</Restrictions>
   <UID>orbital_IG_MesonGun</UID>
-  <IconTexturePath>Modules/IG_MesonGun</IconTexturePath>
+  <IconTexturePath>Modules/orbital_IG_MesonGun</IconTexturePath>
   <Mass>28</Mass>
   <HealthMax>50240</HealthMax>
   <Description>The ultimate IG weapon on an orbital mount. Sprays short-lived micro-singularities that cripple whole fleets.</Description>

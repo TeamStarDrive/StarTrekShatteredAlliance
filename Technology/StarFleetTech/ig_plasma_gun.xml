@@ -16,11 +16,7 @@
       <ModuleUID>IG_PlasmaGun</ModuleUID>
     </UnlockedMod>
   </ModulesUnlocked>
-  <BuildingsUnlocked>
-    <UnlockedBuilding>
-      <Name>IG Plasma Gun Turret</Name>
-    </UnlockedBuilding>
-  </BuildingsUnlocked>
+  <BuildingsUnlocked />
   <BonusUnlocked />
   <TroopsUnlocked />
   <HullsUnlocked />

@@ -21,7 +21,7 @@
   <Name>Orbital Neutron Gun</Name>
   <Restrictions>O</Restrictions>
   <UID>orbital_IG_NeutronGun</UID>
-  <IconTexturePath>Modules/IG_NeutronGun</IconTexturePath>
+  <IconTexturePath>Modules/orbital_IG_NeutronGun</IconTexturePath>
   <Mass>23</Mass>
   <HealthMax>42000</HealthMax>
   <Description>Neutron bolts fired in bursts that punch through most defences. IG line orbital mount.</Description>

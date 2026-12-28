@@ -21,7 +21,7 @@
   <Name>Orbital Plasma Gun</Name>
   <Restrictions>O</Restrictions>
   <UID>orbital_IG_PlasmaGun</UID>
-  <IconTexturePath>Modules/IG_PlasmaGun</IconTexturePath>
+  <IconTexturePath>Modules/orbital_IG_PlasmaGun</IconTexturePath>
   <Mass>28</Mass>
   <HealthMax>50240</HealthMax>
   <Description>A burst of superheated plasma bolts. Devastating against capital ships. IG line orbital mount.</Description>

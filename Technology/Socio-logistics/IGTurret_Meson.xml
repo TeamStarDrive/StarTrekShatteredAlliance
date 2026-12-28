@@ -4,8 +4,8 @@
   <UID>IGTurret_Meson</UID>
   <TechnologyType>GroundCombat</TechnologyType>
   <Cost>4500</Cost>
-  <NameIndex>64856</NameIndex>
-  <DescriptionIndex>64623</DescriptionIndex>
+  <NameIndex>65280</NameIndex>
+  <DescriptionIndex>65281</DescriptionIndex>
   <LeadsTo />
   <ModulesUnlocked />
   <BuildingsUnlocked>

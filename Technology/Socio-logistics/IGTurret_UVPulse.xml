@@ -4,8 +4,8 @@
   <UID>IGTurret_UVPulse</UID>
   <TechnologyType>GroundCombat</TechnologyType>
   <Cost>1900</Cost>
-  <NameIndex>64852</NameIndex>
-  <DescriptionIndex>64615</DescriptionIndex>
+  <NameIndex>65270</NameIndex>
+  <DescriptionIndex>65271</DescriptionIndex>
   <LeadsTo>
     <LeadsToTech>
       <UID>IGTurret_Ion</UID>

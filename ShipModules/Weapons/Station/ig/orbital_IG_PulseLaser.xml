@@ -21,7 +21,7 @@
   <Name>Orbital Pulse Laser</Name>
   <Restrictions>O</Restrictions>
   <UID>orbital_IG_PulseLaser</UID>
-  <IconTexturePath>Modules/IG_PulseLaser</IconTexturePath>
+  <IconTexturePath>Modules/orbital_IG_PulseLaser</IconTexturePath>
   <Mass>8</Mass>
   <HealthMax>20240</HealthMax>
   <Description>A rapid five-shot burst of long thin laser bolts from an omni-directional orbital mount. The first of the IG line on platforms and stations.</Description>

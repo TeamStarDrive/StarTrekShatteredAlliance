@@ -22252,3 +22252,45 @@ BB_Module_HabitatPark_Name:
 BB_Module_HabitatPark_Desc:
  Id: 65267
  ENG: "A small green park under a dome. Adds +0.4 credits and +0.05 food every turn. Fits on platforms only."
+BB_Tech_IGTurret_Pulse_Name:
+ Id: 65268
+ ENG: "Pulse Laser Turret"
+BB_Tech_IGTurret_Pulse_Desc:
+ Id: 65269
+ ENG: "Unlocks the IG Pulse Laser Turret for planets. Fires 5-shot bursts: soft attack 60, hard attack 30, defence 20. Costs 100 production."
+BB_Tech_IGTurret_UVPulse_Name:
+ Id: 65270
+ ENG: "UV Pulse Laser Turret"
+BB_Tech_IGTurret_UVPulse_Desc:
+ Id: 65271
+ ENG: "Unlocks the IG UV Pulse Laser Turret for planets. Fires 5-shot bursts: soft attack 80, hard attack 40, defence 20. Costs 200 production."
+BB_Tech_IGTurret_UV_Name:
+ Id: 65272
+ ENG: "UV Laser Turret"
+BB_Tech_IGTurret_UV_Desc:
+ Id: 65273
+ ENG: "Unlocks the IG UV Laser Turret for planets. Fires 4-shot bursts: soft attack 70, hard attack 35, defence 20. Costs 150 production."
+BB_Tech_IGTurret_Ion_Name:
+ Id: 65274
+ ENG: "Ion Gun Turret"
+BB_Tech_IGTurret_Ion_Desc:
+ Id: 65275
+ ENG: "Unlocks the IG Ion Gun Turret for planets. Fires 4-shot bursts: soft attack 90, hard attack 45, defence 20. Costs 250 production."
+BB_Tech_IGTurret_Neutron_Name:
+ Id: 65276
+ ENG: "Neutron Gun Turret"
+BB_Tech_IGTurret_Neutron_Desc:
+ Id: 65277
+ ENG: "Unlocks the IG Neutron Gun Turret for planets. Fires 4-shot bursts: soft attack 100, hard attack 50, defence 20. Costs 300 production."
+BB_Tech_IGTurret_Plasma_Name:
+ Id: 65278
+ ENG: "Plasma Gun Turret"
+BB_Tech_IGTurret_Plasma_Desc:
+ Id: 65279
+ ENG: "Unlocks the IG Plasma Gun Turret for planets. Fires 4-shot bursts: soft attack 110, hard attack 55, defence 20. Costs 350 production."
+BB_Tech_IGTurret_Meson_Name:
+ Id: 65280
+ ENG: "Meson Gun Turret"
+BB_Tech_IGTurret_Meson_Desc:
+ Id: 65281
+ ENG: "Unlocks the IG Meson Gun Turret for planets. Fires 4-shot bursts: soft attack 130, hard attack 70, defence 20. Costs 450 production."
