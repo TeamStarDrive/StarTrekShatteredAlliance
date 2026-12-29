@@ -10,8 +10,8 @@
   <BeamDuration>2.1</BeamDuration>
   <ToggleSoundName>sd_weapon_phasor_01</ToggleSoundName>
   <BeamTexture>Rem_lightning_beam_fire_blue</BeamTexture>
-  <DamageAmount>2000</DamageAmount>
-  <EffectVsShields>3</EffectVsShields>
+  <DamageAmount>300</DamageAmount>
+  <EffectVsShields>1.5</EffectVsShields>
   <BeamThickness>34</BeamThickness>
   <!-- Crackling arc: no jumps, the beam re-strikes itself 5 times a second so it flickers and redraws -->
   <ChainLightning>true</ChainLightning>

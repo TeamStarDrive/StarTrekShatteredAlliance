@@ -300,8 +300,8 @@
       <TraitIndex>82</TraitIndex>
       <Category>HistoryAndTradition</Category>
       <Cost>2</Cost>
-      <Description>83</Description>
-      <ShipCostMod>-0.2</ShipCostMod>
+      <Description>119462</Description>
+      <ShipCostMod>-0.1</ShipCostMod>
     <Excludes>
 		<string>Costly Ships</string>
 		<string>Drone Shipyards</string>
@@ -746,9 +746,10 @@
     <TraitIndex>119400</TraitIndex>
     <Category>HistoryAndTradition</Category>
     <Cost>2</Cost>
-    <Description>119401</Description>
-    <DiplomacyMod>0.2</DiplomacyMod>
-    <ResearchBenefitFromAlliance>0.05</ResearchBenefitFromAlliance>
+    <Description>119458</Description>
+    <DiplomacyMod>0.35</DiplomacyMod>
+    <ResearchMod>0.05</ResearchMod>
+    <ResearchBenefitFromAlliance>0.1</ResearchBenefitFromAlliance>
     <TaxMod>0.1</TaxMod>
     <Excludes>
 		<string>Isolationist Doctrine</string>
@@ -1098,9 +1099,9 @@
     <TraitIndex>119452</TraitIndex>
     <Category>Sociological</Category>
     <Cost>1</Cost>
-    <Description>119453</Description>
-    <ShipCostMod>-0.25</ShipCostMod>
-    <ModHpModifier>-0.25</ModHpModifier>
+    <Description>119460</Description>
+    <ShipCostMod>-0.15</ShipCostMod>
+    <ModHpModifier>-0.15</ModHpModifier>
     <Excludes>
 		<string>Naval Tradition</string>
 		<string>Drone Shipyards</string>
@@ -1114,8 +1115,8 @@
     <TraitIndex>119454</TraitIndex>
     <Category>Sociological</Category>
     <Cost>1</Cost>
-    <Description>119455</Description>
-    <ShipCostMod>0.25</ShipCostMod>
+    <Description>119459</Description>
+    <ShipCostMod>0.15</ShipCostMod>
     <ModHpModifier>0.25</ModHpModifier>
     <Excludes>
 		<string>Naval Tradition</string>
@@ -1130,8 +1131,8 @@
     <TraitIndex>119456</TraitIndex>
     <Category>Sociological</Category>
     <Cost>3</Cost>
-    <Description>119457</Description>
-    <ShipCostMod>-0.3</ShipCostMod>
+    <Description>119461</Description>
+    <ShipCostMod>-0.15</ShipCostMod>
     <Excludes>
 		<string>Naval Tradition</string>
 		<string>Costly Ships</string>

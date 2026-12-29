@@ -46,8 +46,8 @@
   <HealthMax>114712</HealthMax>
   <RepairDifficulty>6</RepairDifficulty>
   <Deflection>90</Deflection>
-  <PlasmaResist>1</PlasmaResist>
-  <ExplosiveResist>1.39</ExplosiveResist>
-  <BeamResist>0.9</BeamResist>
-  <EnergyResist>0.9</EnergyResist>
+  <PlasmaResist>0.4</PlasmaResist>
+  <ExplosiveResist>0.6</ExplosiveResist>
+  <BeamResist>0.5</BeamResist>
+  <EnergyResist>0.5</EnergyResist>
 </ShipModule>

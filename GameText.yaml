@@ -22312,3 +22312,39 @@ BB_Tech_Legendery_Tech_Mk3_Name:
 BB_Tech_Legendery_Tech_Mk3_Desc:
  Id: 65287
  ENG: "Unlocks the Shadow Scout and Excalibur hulls, and +30% shield power. Follows Temporal Wreckage Analysis."
+BB_ST_Trait_Federation_Charter_Desc_v2:
+ Id: 119458
+ ENG: "Founded on open diplomacy and shared science, the Federation makes friends easily. Other races start +35 warmer towards you, your research is 5% higher, allies add 10% more to it, and taxes are 10% higher."
+BB_ST_Trait_Starfleet_Standards_Desc_v2:
+ Id: 119459
+ ENG: "Renowned across the galaxy as the best, Starfleet Standards demand that every hull is over-engineered to survive the unknown. Ships cost 15% more to build, and module hit points are 25% higher."
+BB_ST_Trait_Forced_Labour_Desc_v2:
+ Id: 119460
+ ENG: "Conquered peoples work the shipyards for nothing, and nobody checks the welds. Ships cost 15% less to build, and module hit points are 15% lower."
+BB_ST_Trait_Drone_Shipyards_Desc_v2:
+ Id: 119461
+ ENG: "Drones build ships as a single mind, with no waste and no rest. Ships cost 15% less to build."
+BB_ST_Trait_Naval_Tradition_Desc_v2:
+ Id: 119462
+ ENG: "Generations of shipwrights have streamlined the fleet yards. Ships cost 10% less to build."
+BB_Module_Rem_DarkArc_Desc4:
+ Id: 65288
+ ENG: "Dark blue lightning that crawls out, then pulses 12 times for 300 each, 3,600 a shot, 1.5 times against shields. Range 6,500. Frigates and up."
+BB_Module_Rem_DarkArcFast_Desc4:
+ Id: 65289
+ ENG: "Quick dark blue lightning for fighters. Reaches its target in half a second, then pulses 8 times for 300, 2,400 a shot, 1.5 times against shields. Range 6,500."
+BB_Module_Rem_ArcGuardSmall_Desc3:
+ Id: 65290
+ ENG: "Tiny lightning point defence, range 2,000. Burns through a light Mk1 torpedo in about 2 seconds, so many get past. Does not hit ships."
+BB_Module_Rem_ArcGuard_Desc4:
+ Id: 65291
+ ENG: "Small lightning point defence, range 2,500. Burns through a light Mk1 torpedo in about 1 second, so some get past. Does not hit ships."
+BB_Module_Rem_HeavyArcGuard_Desc4:
+ Id: 65292
+ ENG: "Heavier lightning point defence, range 4,000. Burns through a light Mk1 torpedo in about 0.5 seconds, a heavy one in 1.7 to 2.5. Does not hit ships."
+BB_Module_Rem_AncientShield2kw_Desc2:
+ Id: 65293
+ ENG: "An ancient small shield generator. Holds 40,000 shield power and blocks 40% of beam, energy and kinetic fire."
+BB_Module_Rem_AncientShield2kw_Desc3:
+ Id: 65294
+ ENG: "An ancient small shield generator. Holds 76,800 shield power, twice a Starfleet frigate shield, and blocks 40% of beam, energy and kinetic fire."

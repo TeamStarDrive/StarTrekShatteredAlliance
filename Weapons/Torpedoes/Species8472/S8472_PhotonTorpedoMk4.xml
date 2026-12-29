@@ -17,7 +17,7 @@
   <Tag_Torpedo>true</Tag_Torpedo>
   <Tag_Cannon>false</Tag_Cannon>
   <ExcludesFighters>true</ExcludesFighters>  
-  <ExcludesCorvettes>true</ExcludesCorvettes>  
+  <ExcludesCorvettes>false</ExcludesCorvettes>  
   
   <UID>S8472_PhotonTorpedoMk4</UID>
   <FireDelay>10</FireDelay>

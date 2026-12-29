@@ -18,7 +18,7 @@
   <Tag_Torpedo>true</Tag_Torpedo>
   <Tag_Cannon>false</Tag_Cannon>
   <ExcludesFighters>true</ExcludesFighters>  
-  <ExcludesCorvettes>true</ExcludesCorvettes>  
+  <ExcludesCorvettes>false</ExcludesCorvettes>  
   
   <UID>advanced_energy_torpoedo</UID>
   <FireDelay>56</FireDelay>

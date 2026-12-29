@@ -43,11 +43,11 @@
 
   <!-- Mass and Health -->
   <Mass>6</Mass>
-  <HealthMax>20200</HealthMax>
+  <HealthMax>30000</HealthMax>
   <RepairDifficulty>3</RepairDifficulty>
   <Deflection>60</Deflection>
   <ExplosiveResist>0.35</ExplosiveResist>
 
-  <BeamResist>0.75</BeamResist>
-  <EnergyResist>0.75</EnergyResist>
+  <BeamResist>0.4</BeamResist>
+  <EnergyResist>0.4</EnergyResist>
 </ShipModule>

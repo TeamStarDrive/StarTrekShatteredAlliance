@@ -18,7 +18,7 @@
   <Tag_Torpedo>true</Tag_Torpedo>
   <Tag_Cannon>false</Tag_Cannon>
   <ExcludesFighters>true</ExcludesFighters>  
-  <ExcludesCorvettes>true</ExcludesCorvettes>
+  <ExcludesCorvettes>false</ExcludesCorvettes>
 
   <UID>hevey_torpedo_mk2</UID>
   <Range>11000</Range>
