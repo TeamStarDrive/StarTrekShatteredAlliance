@@ -11,11 +11,7 @@
       <UID>Lightning_Storm</UID>
     </LeadsToTech>
   </LeadsTo>
-  <ModulesUnlocked>
-  <UnlockedMod>
-      <ModuleUID>Hellstorm</ModuleUID>
-    </UnlockedMod>
-  </ModulesUnlocked>
+  <ModulesUnlocked />
   <BuildingsUnlocked />
   <BonusUnlocked />
   <TroopsUnlocked />

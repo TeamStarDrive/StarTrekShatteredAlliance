@@ -3,7 +3,7 @@ HullName=Species8472/S8472_HeavyCruiser
 VisibleName=Scourge
 Role=frigate
 Style=Species8472
-Size=7,36
+Size=8,36
 MeshOffset=0,0
 IconPath=ShipIcons/S8472_HeavyCruiser
 ModelPath=mod Model/Species8472/Species8472_HeavyCruiser
@@ -12,39 +12,39 @@ IsShipyard=false
 IsOrbitalDefense=false
 #Thruster PosX,PosY,PosZ,Scale
 Slots
-O  |___|___|IO |___|___|O  
-O  |___|___|IO |___|___|O  
-O  |___|___|IO |___|___|O  
-O  |___|___|IO |___|___|O  
-___|O  |___|IO |___|O  |___
-___|O  |___|IO |___|O  |___
-___|O  |___|IO |___|O  |___
-___|O  |___|IO |___|O  |___
-___|O  |___|IO |___|O  |___
-___|O  |___|IO |___|O  |___
-___|___|IO |IO |IO |___|___
-___|___|IO |IO |IO |___|___
-___|___|IO |IO |IO |___|___
-___|___|IO |IO |IO |___|___
-O  |___|IO |IO |IO |___|O  
-___|O  |IO |IO |IO |O  |___
-O  |O  |IO |IO |IO |O  |O  
-___|O  |IO |IO |IO |O  |___
-___|O  |IO |IOC|IO |O  |___
-O  |O  |IO |I  |IO |O  |O  
-O  |IO |IO |I  |IO |IO |O  
-O  |IO |I  |I  |I  |IO |O  
-O  |IO |I  |I  |I  |IO |O  
-O  |IO |I  |I  |I  |IO |O  
-O  |IO |I  |I  |I  |IO |O  
-O  |IE |IE |IE |IE |IE |O  
-O  |IE |IE |IE |IE |IE |O  
-___|O  |IE |IE |IE |O  |___
-___|O  |IO |I  |IO |O  |___
-___|O  |IO |I  |IO |O  |___
-___|O  |IO |I  |IO |O  |___
-___|O  |IO |IO |IO |O  |___
-___|___|IO |IO |IO |___|___
-___|E  |E  |E  |E  |E  |___
-___|E  |E  |E  |E  |E  |___
-___|E  |E  |E  |E  |E  |___
+O  |___|___|IO |IO |___|___|O  
+O  |___|___|IO |IO |___|___|O  
+O  |___|___|IO |IO |___|___|O  
+O  |___|___|IO |IO |___|___|O  
+___|O  |___|IO |IO |___|O  |___
+___|O  |___|IO |IO |___|O  |___
+___|O  |___|IO |IO |___|O  |___
+___|O  |___|IO |IO |___|O  |___
+___|O  |___|IO |IO |___|O  |___
+___|O  |___|IO |IO |___|O  |___
+___|___|IO |IO |IO |IO |___|___
+___|___|IO |IO |IO |IO |___|___
+___|___|IO |IO |IO |IO |___|___
+___|___|IO |IO |IO |IO |___|___
+O  |___|IO |IO |IO |IO |___|O  
+___|O  |IO |IO |IO |IO |O  |___
+O  |O  |IO |IO |IO |IO |O  |O  
+___|O  |IO |IO |IO |IO |O  |___
+___|O  |IO |IO |IOC|IO |O  |___
+O  |O  |IO |I  |I  |IO |O  |O  
+O  |IO |IO |I  |I  |IO |IO |O  
+O  |IO |I  |I  |I  |I  |IO |O  
+O  |IO |I  |I  |I  |I  |IO |O  
+O  |IO |I  |I  |I  |I  |IO |O  
+O  |IO |I  |I  |I  |I  |IO |O  
+O  |IE |IE |IE |IE |IE |IE |O  
+O  |IE |IE |IE |IE |IE |IE |O  
+___|O  |IE |IE |IE |IE |O  |___
+___|O  |IO |I  |I  |IO |O  |___
+___|O  |IO |I  |I  |IO |O  |___
+___|O  |IO |I  |I  |IO |O  |___
+___|O  |IO |IO |IO |IO |O  |___
+___|___|IO |IO |IO |IO |___|___
+___|E  |E  |E  |E  |E  |E  |___
+___|E  |E  |E  |E  |E  |E  |___
+___|E  |E  |E  |E  |E  |E  |___

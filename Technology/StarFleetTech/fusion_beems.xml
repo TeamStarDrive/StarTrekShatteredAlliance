@@ -12,9 +12,6 @@
     </LeadsToTech>
   </LeadsTo>
   <ModulesUnlocked>
-    <UnlockedMod>
-      <ModuleUID>FusionBeam2x4</ModuleUID>
-    </UnlockedMod>
   
     <UnlockedMod>
       <ModuleUID>IG_UVPulseLaser</ModuleUID>

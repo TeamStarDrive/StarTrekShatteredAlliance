@@ -34,7 +34,7 @@
   <Version>2</Version>
 
   <TexturePath>Textures/transparent</TexturePath>
-  <IconTexturePath>Modules/AncientArmor_2x2</IconTexturePath>
+  <IconTexturePath>Modules/Cors_AncientArmor_2x2</IconTexturePath>
 
 
   <NameIndex>43002</NameIndex>

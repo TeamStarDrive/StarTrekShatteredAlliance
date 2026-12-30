@@ -3,7 +3,7 @@ HullName=Species8472/S8472_Raider
 VisibleName=Lancer
 Role=corvette
 Style=Species8472
-Size=5,14
+Size=6,14
 MeshOffset=0,0
 IconPath=ShipIcons/S8472_Raider
 ModelPath=mod Model/Species8472/Species8472_Raider
@@ -12,17 +12,17 @@ IsShipyard=false
 IsOrbitalDefense=false
 #Thruster PosX,PosY,PosZ,Scale
 Slots
-___|___|IO |___|___
-___|___|IO |___|___
-___|___|IO |___|___
-___|IO |IO |IO |___
-___|IO |IO |IO |___
-___|IO |IO |IO |___
-___|___|IO |___|___
-IO |___|IC |___|IO 
-IO |IO |IO |IO |IO 
-___|IO |IO |IO |___
-___|IE |IE |IE |___
-___|E  |IE |E  |___
-___|E  |E  |E  |___
-___|___|E  |___|___
+___|___|IO |IO |___|___
+___|___|IO |IO |___|___
+___|___|IO |IO |___|___
+___|IO |IO |IO |IO |___
+___|IO |IO |IO |IO |___
+___|IO |IO |IO |IO |___
+___|___|IO |IO |___|___
+IO |___|I  |IC |___|IO 
+IO |IO |IO |IO |IO |IO 
+___|IO |IO |IO |IO |___
+___|IE |IE |IE |IE |___
+___|E  |IE |IE |E  |___
+___|E  |E  |E  |E  |___
+___|___|E  |E  |___|___

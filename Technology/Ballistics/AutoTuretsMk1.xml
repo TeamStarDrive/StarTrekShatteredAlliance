@@ -16,9 +16,6 @@
       <ModuleUID>auto_turets_mk1</ModuleUID>
     </UnlockedMod>
     <!-- fork?
-    <UnlockedMod>
-      <ModuleUID>FlakTurret3x3</ModuleUID>
-    </UnlockedMod>
     -->
   </ModulesUnlocked>
   <BuildingsUnlocked />

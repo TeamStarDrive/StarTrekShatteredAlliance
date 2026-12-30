@@ -22348,3 +22348,6 @@ BB_Module_Rem_AncientShield2kw_Desc2:
 BB_Module_Rem_AncientShield2kw_Desc3:
  Id: 65294
  ENG: "An ancient small shield generator. Holds 76,800 shield power, twice a Starfleet frigate shield, and blocks 40% of beam, energy and kinetic fire."
+BB_Tech_PortalWreckageSalvage_Desc3:
+ Id: 131522
+ ENG: "The wreckage of the Remnant Portal yielded a fully intact Remnant mainframe. Lets us build the Remnant Mainframe Complex, and the salvaged plates let us research Ancient Armour."

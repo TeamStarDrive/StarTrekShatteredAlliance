@@ -3,7 +3,7 @@ HullName=Species8472/S8472_Frigate
 VisibleName=Tendril
 Role=frigate
 Style=Species8472
-Size=7,27
+Size=8,27
 MeshOffset=0,0
 IconPath=ShipIcons/S8472_Frigate
 ModelPath=mod Model/Species8472/Species8472_Frigate
@@ -12,30 +12,30 @@ IsShipyard=false
 IsOrbitalDefense=false
 #Thruster PosX,PosY,PosZ,Scale
 Slots
-___|___|___|O  |___|___|___
-___|___|___|O  |___|___|___
-___|___|___|O  |___|___|___
-___|___|O  |O  |O  |___|___
-___|___|O  |IO |O  |___|___
-___|___|O  |IO |O  |___|___
-___|O  |IO |IO |IO |O  |___
-___|O  |IO |IO |IO |O  |___
-___|O  |IO |I  |IO |O  |___
-O  |O  |IO |I  |IO |O  |O  
-O  |IO |IO |I  |IO |IO |O  
-O  |IE |IE |I  |IE |IE |O  
-O  |IE |IE |IO |IE |IE |O  
-___|O  |IO |IOC|IO |O  |___
-___|___|IO |IO |IO |___|___
-___|O  |IO |IO |IO |O  |___
-___|O  |IO |IO |IO |O  |___
-___|O  |IO |I  |IO |O  |___
-___|O  |IO |I  |IO |O  |___
-___|O  |IO |I  |IO |O  |___
-___|O  |IO |I  |IO |O  |___
-___|O  |IO |I  |IO |O  |___
-___|O  |IO |I  |IO |O  |___
-___|O  |IE |IE |IE |O  |___
-___|IE |IE |IE |IE |IE |___
-___|E  |E  |E  |E  |E  |___
-___|E  |E  |E  |E  |E  |___
+___|___|___|O  |O  |___|___|___
+___|___|___|O  |O  |___|___|___
+___|___|___|O  |O  |___|___|___
+___|___|O  |O  |O  |O  |___|___
+___|___|O  |IO |IO |O  |___|___
+___|___|O  |IO |IO |O  |___|___
+___|O  |IO |IO |IO |IO |O  |___
+___|O  |IO |IO |IO |IO |O  |___
+___|O  |IO |I  |I  |IO |O  |___
+O  |O  |IO |I  |I  |IO |O  |O  
+O  |IO |IO |I  |I  |IO |IO |O  
+O  |IE |IE |I  |I  |IE |IE |O  
+O  |IE |IE |IO |IO |IE |IE |O  
+___|O  |IO |IO |IOC|IO |O  |___
+___|___|IO |IO |IO |IO |___|___
+___|O  |IO |IO |IO |IO |O  |___
+___|O  |IO |IO |IO |IO |O  |___
+___|O  |IO |I  |I  |IO |O  |___
+___|O  |IO |I  |I  |IO |O  |___
+___|O  |IO |I  |I  |IO |O  |___
+___|O  |IO |I  |I  |IO |O  |___
+___|O  |IO |I  |I  |IO |O  |___
+___|O  |IO |I  |I  |IO |O  |___
+___|O  |IE |IE |IE |IE |O  |___
+___|IE |IE |IE |IE |IE |IE |___
+___|E  |E  |E  |E  |E  |E  |___
+___|E  |E  |E  |E  |E  |E  |___
