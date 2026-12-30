@@ -18,6 +18,7 @@
   <XSize>4</XSize>
   <YSize>4</YSize>
   <ModuleType>Special</ModuleType>
+  <ModuleCategory>Housing</ModuleCategory>
   <Name>Habitat Quarters (Large)</Name>
   <Restrictions>I</Restrictions>
   <UID>Stn_HabitatQuarters_Large</UID>

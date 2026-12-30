@@ -18,6 +18,7 @@
   <XSize>5</XSize>
   <YSize>5</YSize>
   <ModuleType>Special</ModuleType>
+  <ModuleCategory>Commerce</ModuleCategory>
   <Name>Customs Office</Name>
   <Restrictions>I</Restrictions>
   <UID>Stn_CustomsOffice</UID>

@@ -18,6 +18,7 @@
   <XSize>3</XSize>
   <YSize>3</YSize>
   <ModuleType>Special</ModuleType>
+  <ModuleCategory>Housing</ModuleCategory>
   <Name>Crew Quarters</Name>
   <Restrictions>I</Restrictions>
   <UID>Stn_CrewQuarters</UID>

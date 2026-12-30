@@ -18,6 +18,7 @@
   <XSize>6</XSize>
   <YSize>6</YSize>
   <ModuleType>Special</ModuleType>
+  <ModuleCategory>Commerce</ModuleCategory>
   <Name>Promenade</Name>
   <Restrictions>I</Restrictions>
   <UID>Stn_Promenade</UID>

@@ -18,6 +18,7 @@
   <XSize>6</XSize>
   <YSize>6</YSize>
   <ModuleType>Special</ModuleType>
+  <ModuleCategory>Commerce</ModuleCategory>
   <Name>Embassy Row</Name>
   <Restrictions>I</Restrictions>
   <UID>Stn_EmbassyRow</UID>

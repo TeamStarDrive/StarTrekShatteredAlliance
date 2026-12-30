@@ -18,6 +18,7 @@
   <XSize>6</XSize>
   <YSize>6</YSize>
   <ModuleType>Special</ModuleType>
+  <ModuleCategory>Food</ModuleCategory>
   <Name>Arboretum</Name>
   <Restrictions>I</Restrictions>
   <UID>Stn_Arboretum</UID>

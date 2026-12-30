@@ -18,6 +18,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Special</ModuleType>
+  <ModuleCategory>Housing</ModuleCategory>
   <Name>Habitat Bunks</Name>
   <Restrictions>I</Restrictions>
   <UID>Stn_HabitatBunks</UID>

@@ -18,6 +18,7 @@
   <XSize>4</XSize>
   <YSize>4</YSize>
   <ModuleType>Special</ModuleType>
+  <ModuleCategory>Commerce</ModuleCategory>
   <Name>Holodeck Suite</Name>
   <Restrictions>I</Restrictions>
   <UID>Stn_Holodeck_Large</UID>

@@ -18,6 +18,7 @@
   <XSize>2</XSize>
   <YSize>2</YSize>
   <ModuleType>Special</ModuleType>
+  <ModuleCategory>Food</ModuleCategory>
   <Name>Habitat Park</Name>
   <Restrictions>I</Restrictions>
   <UID>Stn_HabitatPark</UID>

@@ -18,6 +18,7 @@
   <XSize>4</XSize>
   <YSize>4</YSize>
   <ModuleType>Special</ModuleType>
+  <ModuleCategory>Food</ModuleCategory>
   <Name>Food Replicator (Large)</Name>
   <Restrictions>I</Restrictions>
   <UID>Stn_FoodReplicator_Large</UID>

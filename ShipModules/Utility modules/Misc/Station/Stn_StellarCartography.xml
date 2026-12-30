@@ -18,6 +18,7 @@
   <XSize>6</XSize>
   <YSize>6</YSize>
   <ModuleType>Special</ModuleType>
+  <ModuleCategory>Research</ModuleCategory>
   <Name>Stellar Cartography</Name>
   <Restrictions>I</Restrictions>
   <UID>Stn_StellarCartography</UID>
