@@ -27,10 +27,10 @@
     <TexturePath>Textures/transparent</TexturePath>
     <IconTexturePath>Modules/Organic_cristal_Armor_Med</IconTexturePath>
     <NameIndex>30316</NameIndex>
-    <DescriptionIndex>30317</DescriptionIndex>
+    <DescriptionIndex>31095</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>32000</Mass>
-    <HealthMax>67230</HealthMax>
+    <HealthMax>236651</HealthMax>
     <RepairDifficulty>1.5</RepairDifficulty>
     <Deflection>0</Deflection>
     <!-- Armor resistance -->
@@ -41,6 +41,6 @@
     <PlasmaResist>-0.05</PlasmaResist>
 
     <!-- Description -->
-    <Description>Crystal grown through living tissue, a Gamma Quadrant answer to a problem the Alpha Quadrant solves with metal. Strong protection against kinetic rounds, beams, energy fire, plasma and explosions.</Description>
+    <Description>Crystal grown through living tissue, a Gamma Quadrant answer to a problem the Alpha Quadrant solves with metal. Strong protection against beams, energy fire and explosions.</Description>
     <APResist>2</APResist>    
 </ShipModule>

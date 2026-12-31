@@ -27,10 +27,10 @@
     <TexturePath>Textures/transparent</TexturePath>
     <IconTexturePath>Modules/Organic_cristal_Armor_Med</IconTexturePath>
     <NameIndex>30310</NameIndex>
-    <DescriptionIndex>30311</DescriptionIndex>
+    <DescriptionIndex>31092</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>32000</Mass>
-    <HealthMax>42768</HealthMax>
+    <HealthMax>150545</HealthMax>
     <RepairDifficulty>1.5</RepairDifficulty>
     <Deflection>0</Deflection>
     <!-- Armor resistance -->
@@ -41,6 +41,6 @@
     <PlasmaResist>-0.05</PlasmaResist>
 
     <!-- Description -->
-    <Description>A crystal grown on living tissue, which heals as a warrior does, by enduring. Strong protection against kinetic rounds, beams, energy fire, plasma and explosions.</Description>
+    <Description>A crystal grown on living tissue, which heals as a warrior does, by enduring. Strong protection against beams, energy fire and explosions.</Description>
     <APResist>2</APResist>    
 </ShipModule>

@@ -22,7 +22,7 @@
   <Restrictions>O</Restrictions>
   <UID>Rom_orbital_cannons_mk4</UID>
   <IconTexturePath>Modules/orbc_romulan_5</IconTexturePath>
-  <Mass>50000</Mass>
+  <Mass>5000</Mass>
   <HealthMax>58612</HealthMax>
   <Description>The largest battery of the fortresses that guard the Senate. Of the Romulan orbital cannon weapons, it hits the hardest and reaches the farthest.</Description>
   

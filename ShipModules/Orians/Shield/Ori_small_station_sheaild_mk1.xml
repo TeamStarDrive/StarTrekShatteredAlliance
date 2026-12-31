@@ -28,25 +28,25 @@
   <Mass>9000</Mass>
   <HealthMax>56188</HealthMax>
   
-  <Description>A shield for small stations, with high resistance and a wide protection radius.</Description>
+  <Description>A shield for small stations with a wide protection radius. Good protection against beams and energy fire, but weak against kinetic rounds.</Description>
   
   
   <PowerDraw>900</PowerDraw>
 
   <NameIndex>43428</NameIndex>
-  <DescriptionIndex>64373</DescriptionIndex>
+  <DescriptionIndex>31122</DescriptionIndex>
 
   <!-- for shield items -->
-  <ShieldPowerMax>550000</ShieldPowerMax>
+  <ShieldPowerMax>900000</ShieldPowerMax>
   <ShieldRechargeDelay>10</ShieldRechargeDelay>
-  <ShieldRechargeRate>1200</ShieldRechargeRate>
+  <ShieldRechargeRate>10000</ShieldRechargeRate>
   <ShieldRadius>340</ShieldRadius>
   <ShieldRechargeCombatRate>600</ShieldRechargeCombatRate>
-  <ShieldEnergyResist>0.39</ShieldEnergyResist>
-  <ShieldBeamResist>0.39</ShieldBeamResist>
+  <ShieldEnergyResist>0.22</ShieldEnergyResist>
+  <ShieldBeamResist>0.25</ShieldBeamResist>
   <ShieldExplosiveResist>0.39</ShieldExplosiveResist>
-  <ShieldKineticResist>0.4</ShieldKineticResist>
-  <PlasmaResist>0.43</PlasmaResist>
+  <ShieldKineticResist>-0.22</ShieldKineticResist>
+  <PlasmaResist>0</PlasmaResist>
   <Deflection>200</Deflection>
-  <ShieldKineticResist>0.6</ShieldKineticResist>
+  <ShieldKineticResist>-0.22</ShieldKineticResist>
 </ShipModule>

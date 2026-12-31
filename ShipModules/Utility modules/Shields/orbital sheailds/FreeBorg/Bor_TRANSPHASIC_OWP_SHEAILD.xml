@@ -27,23 +27,23 @@
   <Mass>7000</Mass>
   <HealthMax>60188</HealthMax>
   
-  <Description>A platform field that records the phase compression pulse of enemy weapons and remodulates against them. Strong protection against kinetic rounds, beams, energy fire and plasma. Of the Borg platform shields, size for size, it covers the widest area, but draws the most power.</Description>
+  <Description>A platform field that records the phase compression pulse of enemy weapons and remodulates against them. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Borg platform shields, size for size, it holds the most energy and recharges the fastest, but is the costliest to build.</Description>
   
   
   <PowerDraw>450</PowerDraw>
 
   <NameIndex>30684</NameIndex>
-  <DescriptionIndex>30685</DescriptionIndex>
+  <DescriptionIndex>31155</DescriptionIndex>
 
   <!-- for shield items -->
-  <ShieldPowerMax>80000</ShieldPowerMax>
+  <ShieldPowerMax>384000</ShieldPowerMax>
   <ShieldRechargeDelay>5</ShieldRechargeDelay>
-  <ShieldRechargeRate>3360</ShieldRechargeRate>
+  <ShieldRechargeRate>3840</ShieldRechargeRate>
   <ShieldRadius>150</ShieldRadius>
   <ShieldRechargeCombatRate>800</ShieldRechargeCombatRate>
-  <ShieldEnergyResist>0.69</ShieldEnergyResist>
-  <ShieldBeamResist>0.69</ShieldBeamResist>
-  <ShieldKineticResist>0.67</ShieldKineticResist>
-  <PlasmaResist>1.03</PlasmaResist>
+  <ShieldEnergyResist>0.48</ShieldEnergyResist>
+  <ShieldBeamResist>0.51</ShieldBeamResist>
+  <ShieldKineticResist>-0.22</ShieldKineticResist>
+  <PlasmaResist>0</PlasmaResist>
   <Deflection>90</Deflection>
 </ShipModule>

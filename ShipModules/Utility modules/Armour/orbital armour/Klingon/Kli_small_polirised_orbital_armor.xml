@@ -42,12 +42,12 @@
 
 
   <NameIndex>30408</NameIndex>
-  <DescriptionIndex>30409</DescriptionIndex>
+  <DescriptionIndex>30973</DescriptionIndex>
 
 
   <!-- Mass and Health -->
   <Mass>4</Mass>
-  <HealthMax>4776</HealthMax>
+  <HealthMax>12475</HealthMax>
   <RepairDifficulty>1</RepairDifficulty>
   <Deflection>0</Deflection>          
   <!-- Armor resistance -->
@@ -57,7 +57,7 @@
   <ExplosiveResist>0.17</ExplosiveResist>
 
   <!-- Description -->
-  <Description>Polarised plate for the ring of a fortress station, built to withstand a long siege. Some protection against kinetic rounds and explosions.</Description>
+  <Description>Polarised plate for the ring of a fortress station, built to withstand a long siege. Good protection against explosions, some protection against beams and energy fire.</Description>
   <APResist>1</APResist>
   
 

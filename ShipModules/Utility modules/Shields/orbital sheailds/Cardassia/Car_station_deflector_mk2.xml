@@ -28,24 +28,24 @@
   <Mass>12000</Mass>
   <HealthMax>99188</HealthMax>
   
-  <Description>The deflector of the Union's greatest fortress stations, tuned to bounce the heaviest energy fire. Strong protection against kinetic rounds, beams, energy fire and plasma. Of the Cardassian station shields, size for size, it recharges the fastest and covers the widest area, but is the costliest to build.</Description>
+  <Description>The deflector of the Union's greatest fortress stations, tuned to bounce the heaviest energy fire. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Cardassian station shields, size for size, it holds the most energy and recharges the fastest, but is the costliest to build.</Description>
   
   
   <PowerDraw>1600</PowerDraw>
 
   <NameIndex>30734</NameIndex>
-  <DescriptionIndex>30735</DescriptionIndex>
+  <DescriptionIndex>31160</DescriptionIndex>
 
   <!-- for shield items -->
-  <ShieldPowerMax>1200000</ShieldPowerMax>
+  <ShieldPowerMax>3456000</ShieldPowerMax>
   <ShieldRechargeDelay>10</ShieldRechargeDelay>
-  <ShieldRechargeRate>7360</ShieldRechargeRate>
+  <ShieldRechargeRate>34560</ShieldRechargeRate>
   <ShieldRadius>520</ShieldRadius>
   <ShieldRechargeCombatRate>1300</ShieldRechargeCombatRate>
-  <ShieldEnergyResist>0.79</ShieldEnergyResist>
-  <ShieldBeamResist>0.79</ShieldBeamResist>
-  <ShieldKineticResist>0.77</ShieldKineticResist>
-  <PlasmaResist>0.73</PlasmaResist>
-  <Deflection>60</Deflection>
-  <ShieldKineticResist>0.6</ShieldKineticResist>
+  <ShieldEnergyResist>0.68</ShieldEnergyResist>
+  <ShieldBeamResist>0.6</ShieldBeamResist>
+  <ShieldKineticResist>-0.2</ShieldKineticResist>
+  <PlasmaResist>0</PlasmaResist>
+  <Deflection>400</Deflection>
+  <ShieldKineticResist>-0.2</ShieldKineticResist>
 </ShipModule>

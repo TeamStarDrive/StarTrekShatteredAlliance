@@ -27,10 +27,10 @@
     <TexturePath>Textures/transparent</TexturePath>
     <IconTexturePath>Modules/Organic_cristal_Armor_Med</IconTexturePath>
     <NameIndex>30320</NameIndex>
-    <DescriptionIndex>30321</DescriptionIndex>
+    <DescriptionIndex>31097</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>32000</Mass>
-    <HealthMax>100980</HealthMax>
+    <HealthMax>355452</HealthMax>
     <RepairDifficulty>1.5</RepairDifficulty>
     <Deflection>0</Deflection>
     <!-- Armor resistance -->
@@ -41,6 +41,6 @@
     <PlasmaResist>-0.05</PlasmaResist>
 
     <!-- Description -->
-    <Description>Crystal threaded with assimilated organic tissue, which the nanoprobes keep repairing from within. Strong protection against kinetic rounds, beams, energy fire, plasma and explosions.</Description>
+    <Description>Crystal threaded with assimilated organic tissue, which the nanoprobes keep repairing from within. Strong protection against beams, energy fire and explosions.</Description>
     <APResist>2</APResist>    
 </ShipModule>

@@ -42,12 +42,12 @@
 
 
   <NameIndex>30414</NameIndex>
-  <DescriptionIndex>30415</DescriptionIndex>
+  <DescriptionIndex>30976</DescriptionIndex>
 
 
   <!-- Mass and Health -->
   <Mass>4</Mass>
-  <HealthMax>7507</HealthMax>
+  <HealthMax>19608</HealthMax>
   <RepairDifficulty>1</RepairDifficulty>
   <Deflection>0</Deflection>          
   <!-- Armor resistance -->
@@ -57,7 +57,7 @@
   <ExplosiveResist>0.12</ExplosiveResist>
 
   <!-- Description -->
-  <Description>Polarised plate for the rings of the stations in the Omarion Nebula, which hides the Founders' homeworld. Some protection against kinetic rounds and explosions.</Description>
+  <Description>Polarised plate for the rings of the stations in the Omarion Nebula, which hides the Founders' homeworld. Some protection against explosions.</Description>
   <APResist>1</APResist>
   
 

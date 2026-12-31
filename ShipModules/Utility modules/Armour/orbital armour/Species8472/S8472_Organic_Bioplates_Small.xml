@@ -47,15 +47,15 @@
 
   <!-- Mass and Health -->
   <Mass>3</Mass>
-  <HealthMax>22500</HealthMax>
+  <HealthMax>84599</HealthMax>
   <RepairDifficulty>2</RepairDifficulty>
   <Deflection>50</Deflection>              
   <!-- Armor resistance -->
-  <KineticResist>0.3</KineticResist>
-    <BeamResist>0.45</BeamResist>
+  <KineticResist>0.4</KineticResist>
+    <BeamResist>0.6</BeamResist>
     <EnergyResist>0.45</EnergyResist>    
-    <PlasmaResist>0.3</PlasmaResist>
-    <ExplosiveResist>0.3</ExplosiveResist>
+    <PlasmaResist>0.4</PlasmaResist>
+    <ExplosiveResist>0.4</ExplosiveResist>
 
   <!-- Description -->
   <Description>Armour grown from living chitin that mends itself between battles.</Description>

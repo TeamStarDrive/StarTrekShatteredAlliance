@@ -42,12 +42,12 @@
 
 
   <NameIndex>30332</NameIndex>
-  <DescriptionIndex>30333</DescriptionIndex>
+  <DescriptionIndex>31089</DescriptionIndex>
 
 
   <!-- Mass and Health -->
   <Mass>3</Mass>
-  <HealthMax>30000</HealthMax>
+  <HealthMax>118801</HealthMax>
   <RepairDifficulty>1.5</RepairDifficulty>
   <Deflection>0</Deflection>              
   <!-- Armor resistance -->
@@ -58,7 +58,7 @@
     <PlasmaResist>-0.05</PlasmaResist>
 
   <!-- Description -->
-  <Description>A bio-crystalline plate in a pattern recalling the Kir'Shara, the artefact that kept the teachings of Surak. Strong protection against every kind of fire.</Description>
+  <Description>A bio-crystalline plate in a pattern recalling the Kir'Shara, the artefact that kept the teachings of Surak. Strong protection against beams, energy fire and explosions.</Description>
   <APResist>2</APResist>  
 
 </ShipModule>

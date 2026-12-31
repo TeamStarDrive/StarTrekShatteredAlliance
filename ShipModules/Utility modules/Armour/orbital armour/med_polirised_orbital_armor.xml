@@ -30,7 +30,7 @@
     <DescriptionIndex>18719</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>90400</Mass>
-    <HealthMax>50600</HealthMax>
+    <HealthMax>104999</HealthMax>
     <RepairDifficulty>1</RepairDifficulty>
     <Deflection>0</Deflection>
     <!-- Armor resistance -->

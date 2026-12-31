@@ -22,7 +22,7 @@
   <Restrictions>O</Restrictions>
   <UID>Fed_orbital_cannons_mk4</UID>
   <IconTexturePath>Modules/Fed_orbital_cannons_mk4</IconTexturePath>
-  <Mass>50000</Mass>
+  <Mass>5000</Mass>
   <HealthMax>58612</HealthMax>
   <Description>The largest phaser battery on a Starbase, with an emitter spread wide to cover a whole sector of sky. Of the Starfleet orbital cannon weapons, it hits the hardest and reaches the farthest.</Description>
   

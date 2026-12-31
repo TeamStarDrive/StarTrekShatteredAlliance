@@ -28,19 +28,19 @@
     <TexturePath>Textures/transparent</TexturePath>
     <IconTexturePath>Modules/large_polirised_orbital_armor</IconTexturePath>
     <NameIndex>30378</NameIndex>
-    <DescriptionIndex>30379</DescriptionIndex>
+    <DescriptionIndex>30986</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>15400</Mass>
-    <HealthMax>149378</HealthMax>
+    <HealthMax>359662</HealthMax>
     <RepairDifficulty>1</RepairDifficulty>
     <Deflection>50</Deflection>            
     <!-- Armor resistance -->
     <KineticResist>-0.05</KineticResist>
-    <BeamResist>0.4</BeamResist>  
+    <BeamResist>0</BeamResist>  
     <PlasmaResist>-0.05</PlasmaResist>
-    <ExplosiveResist>0.4</ExplosiveResist>
+    <ExplosiveResist>0.12</ExplosiveResist>
 
     <!-- Description -->
-    <Description>Polarised plating, a current run through the hull to stiffen it against impact. It was in use before shields, and still guards the rings of starbases. Strong protection against beams, plasma and explosions, good protection against kinetic rounds.</Description>
+    <Description>Polarised plating, a current run through the hull to stiffen it against impact. It was in use before shields, and still guards the rings of starbases. Some protection against explosions.</Description>
     <APResist>1</APResist>
 </ShipModule>

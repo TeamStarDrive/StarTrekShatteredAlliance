@@ -20,7 +20,7 @@
   
   <!-- Projectile Information -->
   <BeamTexture>beam_purple3</BeamTexture>
-  <DamageAmount>9825</DamageAmount>
+  <DamageAmount>1779</DamageAmount>
   <ShieldPenChance>0.2</ShieldPenChance>
   <BeamThickness>40</BeamThickness>
   <BeamPowerCostPerSecond>9620</BeamPowerCostPerSecond>

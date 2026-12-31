@@ -27,10 +27,10 @@
     <TexturePath>Textures/transparent</TexturePath>
     <IconTexturePath>Modules/Organic_Bioplates_Med</IconTexturePath>
     <NameIndex>30272</NameIndex>
-    <DescriptionIndex>30273</DescriptionIndex>
+    <DescriptionIndex>31073</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>28000</Mass>
-    <HealthMax>26460</HealthMax>
+    <HealthMax>85276</HealthMax>
     <RepairDifficulty>2</RepairDifficulty>
     <Deflection>60</Deflection>
     <!-- Armor resistance -->
@@ -41,6 +41,6 @@
     <ExplosiveResist>0.4</ExplosiveResist>
 
     <!-- Description -->
-    <Description>Living plate regrown from reclaimed waste. A people short of resources learn to waste nothing, armour included. Strong protection against every kind of fire.</Description>
+    <Description>Living plate regrown from reclaimed waste. A people short of resources learn to waste nothing, armour included. Strong protection against beams, energy fire and explosions.</Description>
     <APResist>1</APResist>    
 </ShipModule>

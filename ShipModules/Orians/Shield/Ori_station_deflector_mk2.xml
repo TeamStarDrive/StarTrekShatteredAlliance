@@ -28,25 +28,25 @@
   <Mass>12000</Mass>
   <HealthMax>99188</HealthMax>
   
-  <Description>An improved station deflector with higher resistance and a wide protection radius.</Description>
+  <Description>An improved station deflector with a wide protection radius. Strong protection against beams and energy fire, but weak against kinetic rounds.</Description>
   
   
   <PowerDraw>1600</PowerDraw>
 
   <NameIndex>43430</NameIndex>
-  <DescriptionIndex>64377</DescriptionIndex>
+  <DescriptionIndex>31164</DescriptionIndex>
 
   <!-- for shield items -->
-  <ShieldPowerMax>1500000</ShieldPowerMax>
+  <ShieldPowerMax>4320000</ShieldPowerMax>
   <ShieldRechargeDelay>10</ShieldRechargeDelay>
-  <ShieldRechargeRate>9200</ShieldRechargeRate>
+  <ShieldRechargeRate>43200</ShieldRechargeRate>
   <ShieldRadius>520</ShieldRadius>
   <ShieldRechargeCombatRate>1300</ShieldRechargeCombatRate>
-  <ShieldEnergyResist>0.79</ShieldEnergyResist>
-  <ShieldBeamResist>0.79</ShieldBeamResist>
+  <ShieldEnergyResist>0.68</ShieldEnergyResist>
+  <ShieldBeamResist>0.6</ShieldBeamResist>
   <ShieldExplosiveResist>0.79</ShieldExplosiveResist>
-  <ShieldKineticResist>0.77</ShieldKineticResist>
-  <PlasmaResist>0.73</PlasmaResist>
-  <Deflection>60</Deflection>
-  <ShieldKineticResist>0.6</ShieldKineticResist>
+  <ShieldKineticResist>-0.2</ShieldKineticResist>
+  <PlasmaResist>0</PlasmaResist>
+  <Deflection>400</Deflection>
+  <ShieldKineticResist>-0.2</ShieldKineticResist>
 </ShipModule>

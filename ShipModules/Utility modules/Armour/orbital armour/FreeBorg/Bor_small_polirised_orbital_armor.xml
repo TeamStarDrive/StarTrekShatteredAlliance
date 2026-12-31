@@ -42,12 +42,12 @@
 
 
   <NameIndex>30418</NameIndex>
-  <DescriptionIndex>30419</DescriptionIndex>
+  <DescriptionIndex>30978</DescriptionIndex>
 
 
   <!-- Mass and Health -->
   <Mass>4</Mass>
-  <HealthMax>11276</HealthMax>
+  <HealthMax>29452</HealthMax>
   <RepairDifficulty>1</RepairDifficulty>
   <Deflection>0</Deflection>          
   <!-- Armor resistance -->
@@ -57,7 +57,7 @@
   <ExplosiveResist>0.17</ExplosiveResist>
 
   <!-- Description -->
-  <Description>Plate for the ring of a Borg node, holding its shape while the drones repair what the enemy has damaged. Some protection against kinetic rounds and explosions.</Description>
+  <Description>Plate for the ring of a Borg node, holding its shape while the drones repair what the enemy has damaged. Good protection against explosions, some protection against beams and energy fire.</Description>
   <APResist>1</APResist>
   
 

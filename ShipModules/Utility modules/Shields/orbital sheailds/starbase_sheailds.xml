@@ -28,24 +28,24 @@
   <Mass>11000</Mass>
   <HealthMax>86188</HealthMax>
   
-  <Description>A monstrous shield for starbases, with very high resistance and a massive protection radius.</Description>
+  <Description>A monstrous shield for starbases with a massive protection radius. Strong protection against beams and energy fire, but weak against kinetic rounds.</Description>
   
   
   <PowerDraw>1400</PowerDraw>
 
   <NameIndex>19199</NameIndex>
-  <DescriptionIndex>19039</DescriptionIndex>
+  <DescriptionIndex>31140</DescriptionIndex>
 
   <!-- for shield items -->
-  <ShieldPowerMax>2410000</ShieldPowerMax>
+  <ShieldPowerMax>1728000</ShieldPowerMax>
   <ShieldRechargeDelay>10</ShieldRechargeDelay>
-  <ShieldRechargeRate>6200</ShieldRechargeRate>
+  <ShieldRechargeRate>26000</ShieldRechargeRate>
   <ShieldRadius>480</ShieldRadius>
   <ShieldRechargeCombatRate>1000</ShieldRechargeCombatRate>
-  <ShieldEnergyResist>0.59</ShieldEnergyResist>
-  <ShieldBeamResist>0.59</ShieldBeamResist>
-  <ShieldKineticResist>0.59</ShieldKineticResist>
-  <PlasmaResist>0.63</PlasmaResist>
+  <ShieldEnergyResist>0.38</ShieldEnergyResist>
+  <ShieldBeamResist>0.3</ShieldBeamResist>
+  <ShieldKineticResist>-0.3</ShieldKineticResist>
+  <PlasmaResist>0</PlasmaResist>
   <Deflection>350</Deflection>
-  <ShieldKineticResist>1.6</ShieldKineticResist>
+  <ShieldKineticResist>-0.3</ShieldKineticResist>
 </ShipModule>

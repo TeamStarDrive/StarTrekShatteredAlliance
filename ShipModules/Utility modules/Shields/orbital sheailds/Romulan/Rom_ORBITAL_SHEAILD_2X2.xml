@@ -27,23 +27,23 @@
   <Mass>5000</Mass>
   <HealthMax>46188</HealthMax>
   
-  <Description>A shield for the pickets that watch the Neutral Zone. Strong protection against kinetic rounds, beams, energy fire and plasma. Of the Romulan platform shields, size for size, it holds the most energy and recharges the fastest, but covers the narrowest area.</Description>
+  <Description>A shield for the pickets that watch the Neutral Zone. Strong protection against beams, good protection against energy fire, but weak against kinetic rounds. Of the Romulan platform shields, size for size, it draws the least power and has the sturdiest housing, but holds the least energy.</Description>
   
   
   <PowerDraw>100</PowerDraw>
 
   <NameIndex>30648</NameIndex>
-  <DescriptionIndex>30649</DescriptionIndex>
+  <DescriptionIndex>31108</DescriptionIndex>
 
   <!-- for shield items -->
-  <ShieldPowerMax>48000</ShieldPowerMax>
+  <ShieldPowerMax>32000</ShieldPowerMax>
   <ShieldRechargeDelay>5</ShieldRechargeDelay>
-  <ShieldRechargeRate>1760</ShieldRechargeRate>
+  <ShieldRechargeRate>240</ShieldRechargeRate>
   <ShieldRadius>90</ShieldRadius>
   <ShieldRechargeCombatRate>400</ShieldRechargeCombatRate>
-  <ShieldEnergyResist>0.39</ShieldEnergyResist>
-  <ShieldBeamResist>0.39</ShieldBeamResist>
-  <ShieldKineticResist>0.37</ShieldKineticResist>
-  <PlasmaResist>1.03</PlasmaResist>
+  <ShieldEnergyResist>0.28</ShieldEnergyResist>
+  <ShieldBeamResist>0.31</ShieldBeamResist>
+  <ShieldKineticResist>-0.22</ShieldKineticResist>
+  <PlasmaResist>0</PlasmaResist>
   <Deflection>90</Deflection>
 </ShipModule>

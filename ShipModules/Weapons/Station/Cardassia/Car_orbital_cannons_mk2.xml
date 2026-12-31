@@ -22,7 +22,7 @@
   <Restrictions>O</Restrictions>
   <UID>Car_orbital_cannons_mk2</UID>
   <IconTexturePath>Modules/orbc_cardassian_3</IconTexturePath>
-  <Mass>50000</Mass>
+  <Mass>5000</Mass>
   <HealthMax>18609</HealthMax>
   <Description>A battery of cannons spread around a station's habitat ring. Of the Cardassian orbital cannon weapons, it has the fastest shots.</Description>
   

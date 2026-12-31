@@ -42,23 +42,23 @@
 
 
   <NameIndex>30290</NameIndex>
-  <DescriptionIndex>30291</DescriptionIndex>
+  <DescriptionIndex>30998</DescriptionIndex>
 
 
   <!-- Mass and Health -->
   <Mass>3</Mass>
-  <HealthMax>22500</HealthMax>
+  <HealthMax>84599</HealthMax>
   <RepairDifficulty>2</RepairDifficulty>
   <Deflection>50</Deflection>              
   <!-- Armor resistance -->
   <KineticResist>-0.05</KineticResist>
-    <BeamResist>0.3</BeamResist>
+    <BeamResist>0.4</BeamResist>
     <EnergyResist>0.3</EnergyResist>    
     <PlasmaResist>-0.05</PlasmaResist>
-    <ExplosiveResist>0.3</ExplosiveResist>
+    <ExplosiveResist>0.4</ExplosiveResist>
 
   <!-- Description -->
-  <Description>Plate that repairs itself in a slow, disciplined cycle, named for the healing trance in which a Vulcan mends injuries. Strong protection against every kind of fire.</Description>
+  <Description>Plate that repairs itself in a slow, disciplined cycle, named for the healing trance in which a Vulcan mends injuries. Strong protection against beams, energy fire and explosions.</Description>
   <APResist>1</APResist>  
 
 </ShipModule>

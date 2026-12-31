@@ -22,7 +22,7 @@
   <Restrictions>O</Restrictions>
   <UID>S8472_orbital_cannons_mk3</UID>
   <IconTexturePath>Modules/orbc_s8472_4</IconTexturePath>
-  <Mass>50000</Mass>
+  <Mass>5000</Mass>
   <HealthMax>38612</HealthMax>
   <Description>A heavy battery of bio-plasma organs on a hive station.</Description>
   

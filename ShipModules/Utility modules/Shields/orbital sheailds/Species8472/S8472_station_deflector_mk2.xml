@@ -37,15 +37,15 @@
   <DescriptionIndex>31031</DescriptionIndex>
 
   <!-- for shield items -->
-  <ShieldPowerMax>900000</ShieldPowerMax>
+  <ShieldPowerMax>2592000</ShieldPowerMax>
   <ShieldRechargeDelay>10</ShieldRechargeDelay>
-  <ShieldRechargeRate>5520</ShieldRechargeRate>
+  <ShieldRechargeRate>25920</ShieldRechargeRate>
   <ShieldRadius>520</ShieldRadius>
   <ShieldRechargeCombatRate>975</ShieldRechargeCombatRate>
-  <ShieldEnergyResist>0.79</ShieldEnergyResist>
-  <ShieldBeamResist>0.79</ShieldBeamResist>
-  <ShieldKineticResist>0.77</ShieldKineticResist>
-  <PlasmaResist>0.73</PlasmaResist>
-  <Deflection>60</Deflection>
-  <ShieldKineticResist>0.6</ShieldKineticResist>
+  <ShieldEnergyResist>0.68</ShieldEnergyResist>
+  <ShieldBeamResist>0.6</ShieldBeamResist>
+  <ShieldKineticResist>-0.2</ShieldKineticResist>
+  <PlasmaResist>0</PlasmaResist>
+  <Deflection>400</Deflection>
+  <ShieldKineticResist>-0.2</ShieldKineticResist>
 </ShipModule>

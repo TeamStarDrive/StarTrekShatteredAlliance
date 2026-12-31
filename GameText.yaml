@@ -22351,3 +22351,372 @@ BB_Module_Rem_AncientShield2kw_Desc3:
 BB_Tech_PortalWreckageSalvage_Desc3:
  Id: 131522
  ENG: "The wreckage of the Remnant Portal yielded a fully intact Remnant mainframe. Lets us build the Remnant Mainframe Complex, and the salvaged plates let us research Ancient Armour."
+BB_ModuleDesc_Fed_small_polirised_orbital_armor_v2:
+ Id: 30972
+ ENG: "Polarised plating, a current run through the hull to stiffen it against impact. It was in use before shields, and still guards the rings of starbases. Some protection against explosions."
+BB_ModuleDesc_Kli_small_polirised_orbital_armor_v2:
+ Id: 30973
+ ENG: "Polarised plate for the ring of a fortress station, built to withstand a long siege. Good protection against explosions, some protection against beams and energy fire."
+BB_ModuleDesc_Rom_small_polirised_orbital_armor_v2:
+ Id: 30974
+ ENG: "Polarised plate for the ring of a Neutral Zone station, built to take a surprise. Some protection against explosions."
+BB_ModuleDesc_Car_small_polirised_orbital_armor_v2:
+ Id: 30975
+ ENG: "Polarised plating for a station's habitat ring, tuned to bleed off energy fire and built to hold through a long siege. Some protection against explosions."
+BB_ModuleDesc_Dom_small_polirised_orbital_armor_v2:
+ Id: 30976
+ ENG: "Polarised plate for the rings of the stations in the Omarion Nebula, which hides the Founders' homeworld. Some protection against explosions."
+BB_ModuleDesc_Vul_small_polirised_orbital_armor_v2:
+ Id: 30977
+ ENG: "Polarised plate for the ring of a Vulcan station, tuned to hold its shape under load. Some protection against explosions."
+BB_ModuleDesc_Bor_small_polirised_orbital_armor_v2:
+ Id: 30978
+ ENG: "Plate for the ring of a Borg node, holding its shape while the drones repair what the enemy has damaged. Good protection against explosions, some protection against beams and energy fire."
+BB_ModuleDesc_Fed_med_polirised_orbital_armor_v2:
+ Id: 30979
+ ENG: "Polarised plating, a current run through the hull to stiffen it against impact. It was in use before shields, and still guards the rings of starbases. Some protection against explosions."
+BB_ModuleDesc_Kli_med_polirised_orbital_armor_v2:
+ Id: 30980
+ ENG: "Polarised plate for the ring of a fortress station, built to withstand a long siege. Good protection against explosions, some protection against beams and energy fire."
+BB_ModuleDesc_Rom_med_polirised_orbital_armor_v2:
+ Id: 30981
+ ENG: "Polarised plate for the ring of a Neutral Zone station, built to take a surprise. Some protection against explosions."
+BB_ModuleDesc_Car_med_polirised_orbital_armor_v2:
+ Id: 30982
+ ENG: "Polarised plating for a station's habitat ring, tuned to bleed off energy fire and built to hold through a long siege. Some protection against explosions."
+BB_ModuleDesc_Dom_med_polirised_orbital_armor_v2:
+ Id: 30983
+ ENG: "Polarised plate for the rings of the stations in the Omarion Nebula, which hides the Founders' homeworld. Some protection against explosions."
+BB_ModuleDesc_Vul_med_polirised_orbital_armor_v2:
+ Id: 30984
+ ENG: "Polarised plate for the ring of a Vulcan station, tuned to hold its shape under load. Some protection against explosions."
+BB_ModuleDesc_Bor_med_polirised_orbital_armor_v2:
+ Id: 30985
+ ENG: "Plate for the ring of a Borg node, holding its shape while the drones repair what the enemy has damaged. Good protection against explosions, some protection against beams and energy fire."
+BB_ModuleDesc_Fed_large_polirised_orbital_armor_v2:
+ Id: 30986
+ ENG: "Polarised plating, a current run through the hull to stiffen it against impact. It was in use before shields, and still guards the rings of starbases. Some protection against explosions."
+BB_ModuleDesc_Kli_large_polirised_orbital_armor_v2:
+ Id: 30987
+ ENG: "Polarised plate for the ring of a fortress station, built to withstand a long siege. Good protection against explosions, some protection against beams and energy fire."
+BB_ModuleDesc_Rom_large_polirised_orbital_armor_v2:
+ Id: 30988
+ ENG: "Polarised plate for the ring of a Neutral Zone station, built to take a surprise. Some protection against explosions."
+BB_ModuleDesc_Car_large_polirised_orbital_armor_v2:
+ Id: 30989
+ ENG: "Polarised plating for a station's habitat ring, tuned to bleed off energy fire and built to hold through a long siege. Some protection against explosions."
+BB_ModuleDesc_Dom_large_polirised_orbital_armor_v2:
+ Id: 30990
+ ENG: "Polarised plate for the rings of the stations in the Omarion Nebula, which hides the Founders' homeworld. Some protection against explosions."
+BB_ModuleDesc_Vul_large_polirised_orbital_armor_v2:
+ Id: 30991
+ ENG: "Polarised plate for the ring of a Vulcan station, tuned to hold its shape under load. Some protection against explosions."
+BB_ModuleDesc_Bor_large_polirised_orbital_armor_v2:
+ Id: 30992
+ ENG: "Plate for the ring of a Borg node, holding its shape while the drones repair what the enemy has damaged. Good protection against explosions, some protection against beams and energy fire."
+BB_ModuleDesc_Fed_Organic_Bioplates_Small_v2:
+ Id: 30993
+ ENG: "Plate grown on a bio-neural substrate, a living gel that senses damage and lays down new material at the edge of a breach. The substrate is tuned to the ship's own power grid, and the plate knits itself whole between engagements. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Kli_Organic_Bioplates_Small_v2:
+ Id: 30994
+ ENG: "Klingons are born with two of every organ, and so is this plate. When one layer is wounded, a spare takes its place. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Rom_Organic_Bioplates_Small_v2:
+ Id: 30995
+ ENG: "Plate grown in the manner of the Remans, whose labour built much of the Empire, and mended by the same slow patience. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Car_Organic_Bioplates_Small_v2:
+ Id: 30996
+ ENG: "Living plate regrown from reclaimed waste. A people short of resources learn to waste nothing, armour included. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Dom_Organic_Bioplates_Small_v2:
+ Id: 30997
+ ENG: "Plate grown to order in the Dominion's habit of breeding what it needs, the way it bred the Jem'Hadar, and left to mend itself. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Vul_Organic_Bioplates_Small_v2:
+ Id: 30998
+ ENG: "Plate that repairs itself in a slow, disciplined cycle, named for the healing trance in which a Vulcan mends injuries. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Bor_Organic_Bioplates_Small_v2:
+ Id: 30999
+ ENG: "A regenerative hull, tended by nanoprobes. A cube can lose most of its mass and keep working, because its systems are decentralised and redundant. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Fed_Organic_Bioplates_Med_v2:
+ Id: 31070
+ ENG: "Plate grown on a bio-neural substrate, a living gel that senses damage and lays down new material at the edge of a breach. The substrate is tuned to the ship's own power grid, and the plate knits itself whole between engagements. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Kli_Organic_Bioplates_Med_v2:
+ Id: 31071
+ ENG: "Klingons are born with two of every organ, and so is this plate. When one layer is wounded, a spare takes its place. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Rom_Organic_Bioplates_Med_v2:
+ Id: 31072
+ ENG: "Plate grown in the manner of the Remans, whose labour built much of the Empire, and mended by the same slow patience. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Car_Organic_Bioplates_Med_v2:
+ Id: 31073
+ ENG: "Living plate regrown from reclaimed waste. A people short of resources learn to waste nothing, armour included. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Dom_Organic_Bioplates_Med_v2:
+ Id: 31074
+ ENG: "Plate grown to order in the Dominion's habit of breeding what it needs, the way it bred the Jem'Hadar, and left to mend itself. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Vul_Organic_Bioplates_Med_v2:
+ Id: 31075
+ ENG: "Plate that repairs itself in a slow, disciplined cycle, named for the healing trance in which a Vulcan mends injuries. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Bor_Organic_Bioplates_Med_v2:
+ Id: 31076
+ ENG: "A regenerative hull, tended by nanoprobes. A cube can lose most of its mass and keep working, because its systems are decentralised and redundant. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Fed_Organic_Bioplates_Large_v2:
+ Id: 31077
+ ENG: "Plate grown on a bio-neural substrate, a living gel that senses damage and lays down new material at the edge of a breach. The substrate is tuned to the ship's own power grid, and the plate knits itself whole between engagements. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Kli_Organic_Bioplates_Large_v2:
+ Id: 31078
+ ENG: "Klingons are born with two of every organ, and so is this plate. When one layer is wounded, a spare takes its place. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Rom_Organic_Bioplates_Large_v2:
+ Id: 31079
+ ENG: "Plate grown in the manner of the Remans, whose labour built much of the Empire, and mended by the same slow patience. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Car_Organic_Bioplates_Large_v2:
+ Id: 31080
+ ENG: "Living plate regrown from reclaimed waste. A people short of resources learn to waste nothing, armour included. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Dom_Organic_Bioplates_Large_v2:
+ Id: 31081
+ ENG: "Plate grown to order in the Dominion's habit of breeding what it needs, the way it bred the Jem'Hadar, and left to mend itself. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Vul_Organic_Bioplates_Large_v2:
+ Id: 31082
+ ENG: "Plate that repairs itself in a slow, disciplined cycle, named for the healing trance in which a Vulcan mends injuries. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Bor_Organic_Bioplates_Large_v2:
+ Id: 31083
+ ENG: "A regenerative hull, tended by nanoprobes. A cube can lose most of its mass and keep working, because its systems are decentralised and redundant. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Fed_Organic_cristal_Small_v2:
+ Id: 31084
+ ENG: "A crystal lattice seeded on a bio-neural scaffold, which seals hairline cracks as they open. A trickle of power through the scaffold keeps the crystal growing back to its original pattern. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Kli_Organic_cristal_Small_v2:
+ Id: 31085
+ ENG: "A crystal grown on living tissue, which heals as a warrior does, by enduring. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Rom_Organic_cristal_Small_v2:
+ Id: 31086
+ ENG: "Crystal grown through living tissue from the dilithium dust of the Remus mines. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Car_Organic_cristal_Small_v2:
+ Id: 31087
+ ENG: "Crystal grown through a living scaffold from reclaimed material, which seals cracks as they open. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Dom_Organic_cristal_Small_v2:
+ Id: 31088
+ ENG: "Crystal grown through living tissue, a Gamma Quadrant answer to a problem the Alpha Quadrant solves with metal. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Vul_Organic_cristal_Small_v2:
+ Id: 31089
+ ENG: "A bio-crystalline plate in a pattern recalling the Kir'Shara, the artefact that kept the teachings of Surak. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Bor_Organic_cristal_Small_v2:
+ Id: 31090
+ ENG: "Crystal threaded with assimilated organic tissue, which the nanoprobes keep repairing from within. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Fed_Organic_cristal_Armor_Med_v2:
+ Id: 31091
+ ENG: "A crystal lattice seeded on a bio-neural scaffold, which seals hairline cracks as they open. A trickle of power through the scaffold keeps the crystal growing back to its original pattern. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Kli_Organic_cristal_Armor_Med_v2:
+ Id: 31092
+ ENG: "A crystal grown on living tissue, which heals as a warrior does, by enduring. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Rom_Organic_cristal_Armor_Med_v2:
+ Id: 31093
+ ENG: "Crystal grown through living tissue from the dilithium dust of the Remus mines. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Car_Organic_cristal_Armor_Med_v2:
+ Id: 31094
+ ENG: "Crystal grown through a living scaffold from reclaimed material, which seals cracks as they open. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Dom_Organic_cristal_Armor_Med_v2:
+ Id: 31095
+ ENG: "Crystal grown through living tissue, a Gamma Quadrant answer to a problem the Alpha Quadrant solves with metal. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Vul_Organic_cristal_Armor_Med_v2:
+ Id: 31096
+ ENG: "A bio-crystalline plate in a pattern recalling the Kir'Shara, the artefact that kept the teachings of Surak. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Bor_Organic_cristal_Armor_Med_v2:
+ Id: 31097
+ ENG: "Crystal threaded with assimilated organic tissue, which the nanoprobes keep repairing from within. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Fed_Organic_cristal_Armor_Large_v2:
+ Id: 31098
+ ENG: "A crystal lattice seeded on a bio-neural scaffold, which seals hairline cracks as they open. A trickle of power through the scaffold keeps the crystal growing back to its original pattern. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Kli_Organic_cristal_Armor_Large_v2:
+ Id: 31099
+ ENG: "A crystal grown on living tissue, which heals as a warrior does, by enduring. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Rom_Organic_cristal_Armor_Large_v2:
+ Id: 31100
+ ENG: "Crystal grown through living tissue from the dilithium dust of the Remus mines. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Car_Organic_cristal_Armor_Large_v2:
+ Id: 31101
+ ENG: "Crystal grown through a living scaffold from reclaimed material, which seals cracks as they open. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Dom_Organic_cristal_Armor_Large_v2:
+ Id: 31102
+ ENG: "Crystal grown through living tissue, a Gamma Quadrant answer to a problem the Alpha Quadrant solves with metal. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Vul_Organic_cristal_Armor_Large_v2:
+ Id: 31103
+ ENG: "A bio-crystalline plate in a pattern recalling the Kir'Shara, the artefact that kept the teachings of Surak. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_Bor_Organic_cristal_Armor_Large_v2:
+ Id: 31104
+ ENG: "Crystal threaded with assimilated organic tissue, which the nanoprobes keep repairing from within. Strong protection against beams, energy fire and explosions."
+BB_ModuleDesc_ORBITAL_SHEAILD_2X2_v2:
+ Id: 31105
+ ENG: "A huge shield for orbital platforms with a wide protection radius. Good protection against beams and energy fire, but weak against kinetic rounds."
+BB_ModuleDesc_Fed_ORBITAL_SHEAILD_2X2_v2:
+ Id: 31106
+ ENG: "A deflector for pickets and defence stations, powered from the station's own grid. Strong protection against beams, good protection against energy fire, but weak against kinetic rounds. Of the Starfleet platform shields, size for size, it draws the least power and has the sturdiest housing, but holds the least energy."
+BB_ModuleDesc_Kli_ORBITAL_SHEAILD_2X2_v2:
+ Id: 31107
+ ENG: "A deflector generator for outposts on the frontier. Good protection against beams and energy fire, but weak against kinetic rounds. Of the Klingon platform shields, size for size, it draws the least power and has the sturdiest housing, but holds the least energy."
+BB_ModuleDesc_Rom_ORBITAL_SHEAILD_2X2_v2:
+ Id: 31108
+ ENG: "A shield for the pickets that watch the Neutral Zone. Strong protection against beams, good protection against energy fire, but weak against kinetic rounds. Of the Romulan platform shields, size for size, it draws the least power and has the sturdiest housing, but holds the least energy."
+BB_ModuleDesc_Car_ORBITAL_SHEAILD_2X2_v2:
+ Id: 31109
+ ENG: "A field for the pickets and defence stations that guarded Union worlds. Good protection against beams and energy fire, but weak against kinetic rounds. Of the Cardassian platform shields, size for size, it draws the least power and has the sturdiest housing, but holds the least energy."
+BB_ModuleDesc_Dom_ORBITAL_SHEAILD_2X2_v2:
+ Id: 31110
+ ENG: "A shield for the pickets and outposts on the border of Dominion space. Good protection against beams and energy fire, but weak against kinetic rounds. Of the Dominion platform shields, size for size, it draws the least power and has the sturdiest housing, but holds the least energy."
+BB_ModuleDesc_Vul_ORBITAL_SHEAILD_2X2_v2:
+ Id: 31111
+ ENG: "A deflector for the sentinel stations that watch Vulcan space. Good protection against beams and energy fire, but weak against kinetic rounds. Of the Vulcan platform shields, size for size, it draws the least power and has the sturdiest housing, but holds the least energy."
+BB_ModuleDesc_Bor_ORBITAL_SHEAILD_2X2_v2:
+ Id: 31112
+ ENG: "A field for outlying nodes, sampling every shot and learning from it. Strong protection against beams, good protection against energy fire, but weak against kinetic rounds. Of the Borg platform shields, size for size, it draws the least power and has the sturdiest housing, but holds the least energy."
+BB_ModuleDesc_Ori_ORBITAL_SHEAILD_2X2_v2:
+ Id: 31113
+ ENG: "A huge shield for orbital platforms with a wide protection radius. Good protection against beams and energy fire, but weak against kinetic rounds."
+BB_ModuleDesc_small_station_sheaild_mk1_v2:
+ Id: 31114
+ ENG: "A shield for small stations with a wide protection radius. Good protection against beams and energy fire, but weak against kinetic rounds."
+BB_ModuleDesc_Fed_small_station_sheaild_mk1_v2:
+ Id: 31115
+ ENG: "A shield emitter for outposts and relay stations, tied to the station's structural integrity field. Strong protection against beams, good protection against energy fire, but weak against kinetic rounds. Of the Starfleet station shields, size for size, it draws the least power and is the cheapest to build, but holds the least energy."
+BB_ModuleDesc_Kli_small_station_sheaild_mk1_v2:
+ Id: 31116
+ ENG: "A shield emitter for a small Klingon station. Good protection against beams and energy fire, but weak against kinetic rounds. Of the Klingon station shields, size for size, it draws the least power and is the cheapest to build, but holds the least energy."
+BB_ModuleDesc_Rom_small_station_sheaild_mk1_v2:
+ Id: 31117
+ ENG: "A shield emitter for a listening post, whose first job is to be forgotten. Strong protection against beams, good protection against energy fire, but weak against kinetic rounds. Of the Romulan station shields, size for size, it draws the least power and is the cheapest to build, but holds the least energy."
+BB_ModuleDesc_Car_small_station_sheaild_mk1_v2:
+ Id: 31118
+ ENG: "A projector for the pylons of a Nor-pattern station, where the ore processing plant sits. Good protection against beams and energy fire, but weak against kinetic rounds. Of the Cardassian station shields, size for size, it draws the least power and is the cheapest to build, but holds the least energy."
+BB_ModuleDesc_Dom_small_station_sheaild_mk1_v2:
+ Id: 31119
+ ENG: "A shield emitter for a ketracel-white depot, which the Dominion guards as it guards nothing else. Good protection against beams and energy fire, but weak against kinetic rounds. Of the Dominion station shields, size for size, it draws the least power and is the cheapest to build, but holds the least energy."
+BB_ModuleDesc_Vul_small_station_sheaild_mk1_v2:
+ Id: 31120
+ ENG: "A deflector emitter for outposts on the edge of Vulcan space. Good protection against beams and energy fire, but weak against kinetic rounds. Of the Vulcan station shields, size for size, it draws the least power and is the cheapest to build, but holds the least energy."
+BB_ModuleDesc_Bor_small_station_sheaild_mk1_v2:
+ Id: 31121
+ ENG: "A subspace field for relay structures, adapting to whatever is fired at them. Strong protection against beams, good protection against energy fire, but weak against kinetic rounds. Of the Borg station shields, size for size, it draws the least power and is the cheapest to build, but holds the least energy."
+BB_ModuleDesc_Ori_small_station_sheaild_mk1_v2:
+ Id: 31122
+ ENG: "A shield for small stations with a wide protection radius. Good protection against beams and energy fire, but weak against kinetic rounds."
+BB_ModuleDesc_station_deflector_mk1_v2:
+ Id: 31123
+ ENG: "A deflector array for stations with a wide protection radius. Strong protection against beams and energy fire, but weak against kinetic rounds."
+BB_ModuleDesc_Fed_station_deflector_mk1_v2:
+ Id: 31124
+ ENG: "The main deflector array of a Starbase, with emitters on every pylon and rotating shield harmonics. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Starfleet station shields, size for size, it has the sturdiest housing, but draws the most power."
+BB_ModuleDesc_Kli_station_deflector_mk1_v2:
+ Id: 31125
+ ENG: "The deflector array of a Klingon station, with emitters on every arm. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Klingon station shields, size for size, it has the sturdiest housing, but draws the most power."
+BB_ModuleDesc_Rom_station_deflector_mk1_v2:
+ Id: 31126
+ ENG: "The deflector array of a Praetorate station. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Romulan station shields, size for size, it has the sturdiest housing, but draws the most power."
+BB_ModuleDesc_Car_station_deflector_mk1_v2:
+ Id: 31127
+ ENG: "The main deflector array of a Cardassian station, built to keep an occupied world's skies under guard. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Cardassian station shields, size for size, it has the sturdiest housing, but draws the most power."
+BB_ModuleDesc_Dom_station_deflector_mk1_v2:
+ Id: 31128
+ ENG: "The deflector array of a Dominion garrison station. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Dominion station shields, size for size, it has the sturdiest housing, but draws the most power."
+BB_ModuleDesc_Vul_station_deflector_mk1_v2:
+ Id: 31129
+ ENG: "The deflector array of a Vulcan station, its emitters distributed by calculation across every pylon. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Vulcan station shields, size for size, it has the sturdiest housing, but draws the most power."
+BB_ModuleDesc_Bor_station_deflector_mk1_v2:
+ Id: 31130
+ ENG: "The field of a Borg hub, tuned against every frequency it has met so far. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Borg station shields, size for size, it has the sturdiest housing, but draws the most power."
+BB_ModuleDesc_Ori_station_deflector_mk1_v2:
+ Id: 31131
+ ENG: "A deflector array for stations with a wide protection radius. Strong protection against beams and energy fire, but weak against kinetic rounds."
+BB_ModuleDesc_ORBITAL_SHEAILD_2X2_MK2_v2:
+ Id: 31132
+ ENG: "An improved orbital shield with a wide protection radius. Strong protection against beams and energy fire, but weak against kinetic rounds."
+BB_ModuleDesc_Fed_ORBITAL_SHEAILD_2X2_MK2_v2:
+ Id: 31133
+ ENG: "A platform deflector with its emitters phase-locked into one field. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Starfleet platform shields, size for size, it is the cheapest to build and the lightest, but has the flimsiest housing."
+BB_ModuleDesc_Kli_ORBITAL_SHEAILD_2X2_MK2_v2:
+ Id: 31134
+ ENG: "A defence field for a garrison, built to last until reinforcements arrive. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Klingon platform shields, size for size, it is the cheapest to build and the lightest, but has the flimsiest housing."
+BB_ModuleDesc_Rom_ORBITAL_SHEAILD_2X2_MK2_v2:
+ Id: 31135
+ ENG: "A picket field that works with a cloak, so a quiet post can wake into a fight. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Romulan platform shields, size for size, it is the cheapest to build and the lightest, but has the flimsiest housing."
+BB_ModuleDesc_Car_ORBITAL_SHEAILD_2X2_MK2_v2:
+ Id: 31136
+ ENG: "A larger field generator for the pickets, with a wider cover and a deeper store of power. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Cardassian platform shields, size for size, it is the cheapest to build and the lightest, but has the flimsiest housing."
+BB_ModuleDesc_Dom_ORBITAL_SHEAILD_2X2_MK2_v2:
+ Id: 31137
+ ENG: "A picket field that goes quiet on the sensors of anyone passing, until something worth shooting comes close. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Dominion platform shields, size for size, it is the cheapest to build and the lightest, but has the flimsiest housing."
+BB_ModuleDesc_Vul_ORBITAL_SHEAILD_2X2_MK2_v2:
+ Id: 31138
+ ENG: "A larger defence field, calculated to cover its station completely. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Vulcan platform shields, size for size, it is the cheapest to build and the lightest, but has the flimsiest housing."
+BB_ModuleDesc_Bor_ORBITAL_SHEAILD_2X2_MK2_v2:
+ Id: 31139
+ ENG: "A node field that remodulates between shots and keeps its frequencies close to the Collective's own. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Borg platform shields, size for size, it is the cheapest to build and the lightest, but has the flimsiest housing."
+BB_ModuleDesc_starbase_sheailds_v2:
+ Id: 31140
+ ENG: "A monstrous shield for starbases with a massive protection radius. Strong protection against beams and energy fire, but weak against kinetic rounds."
+BB_ModuleDesc_Fed_starbase_sheailds_v2:
+ Id: 31141
+ ENG: "The full shield grid of a large Starbase, with multiphasic emitters across the ring and the docking arms. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Starfleet station shields, size for size, it is the lightest."
+BB_ModuleDesc_Kli_starbase_sheailds_v2:
+ Id: 31142
+ ENG: "The shield grid of Ty'Gokor, the great fortress of the Klingon Empire. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Klingon station shields, size for size, it is the lightest."
+BB_ModuleDesc_Rom_starbase_sheailds_v2:
+ Id: 31143
+ ENG: "The shield grid of the great stations around Romulus. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Romulan station shields, size for size, it is the lightest."
+BB_ModuleDesc_Car_starbase_sheailds_v2:
+ Id: 31144
+ ENG: "The full shield grid of a large Nor-pattern station, covering the ring and all three pylons. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Cardassian station shields, size for size, it is the lightest."
+BB_ModuleDesc_Dom_starbase_sheailds_v2:
+ Id: 31145
+ ENG: "The shield grid of the great shipyards at Monac. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Dominion station shields, size for size, it is the lightest."
+BB_ModuleDesc_Vul_starbase_sheailds_v2:
+ Id: 31146
+ ENG: "The shield grid of a Science Academy station, designed so that research can go on under any attack. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Vulcan station shields, size for size, it is the lightest."
+BB_ModuleDesc_Bor_starbase_sheailds_v2:
+ Id: 31147
+ ENG: "The shield matrix of a Unimatrix, drawing on the records of every weapon the Collective has ever faced. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Borg station shields, size for size, it is the lightest."
+BB_ModuleDesc_TRANSPHASIC_OWP_SHEAILD_v2:
+ Id: 31148
+ ENG: "A transphasic shield for orbital weapon platforms with a wide radius. Strong protection against beams and energy fire, but weak against kinetic rounds."
+BB_ModuleDesc_Fed_TRANSPHASIC_OWP_SHEAILD_v2:
+ Id: 31149
+ ENG: "A transphasic shield for the largest platforms, with a subspace compression pulse that randomises the phase of the field. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Starfleet platform shields, size for size, it holds the most energy and recharges the fastest, but is the costliest to build."
+BB_ModuleDesc_Kli_TRANSPHASIC_OWP_SHEAILD_v2:
+ Id: 31150
+ ENG: "A shield for the great defence platforms that guard Klingon worlds. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Klingon platform shields, size for size, it holds the most energy and recharges the fastest, but is the costliest to build."
+BB_ModuleDesc_Rom_TRANSPHASIC_OWP_SHEAILD_v2:
+ Id: 31151
+ ENG: "A shield for the defence platforms of the Romulan border. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Romulan platform shields, size for size, it holds the most energy and recharges the fastest, but is the costliest to build."
+BB_ModuleDesc_Car_TRANSPHASIC_OWP_SHEAILD_v2:
+ Id: 31152
+ ENG: "The regenerative force fields that made the orbital weapon platforms of the Chin'toka system nearly invulnerable to return fire. \"Captain, I've just noticed something odd about those platforms.\" (Garak, DS9: \"Tears of the Prophets\") Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Cardassian platform shields, size for size, it holds the most energy and recharges the fastest, but is the costliest to build."
+BB_ModuleDesc_Dom_TRANSPHASIC_OWP_SHEAILD_v2:
+ Id: 31153
+ ENG: "A phase-shifted shield for the defence platforms of the Dominion. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Dominion platform shields, size for size, it holds the most energy and recharges the fastest, but is the costliest to build."
+BB_ModuleDesc_Vul_TRANSPHASIC_OWP_SHEAILD_v2:
+ Id: 31154
+ ENG: "A platform shield whose phase is held coherent across the whole field, with no gap to attack. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Vulcan platform shields, size for size, it holds the most energy and recharges the fastest, but is the costliest to build."
+BB_ModuleDesc_Bor_TRANSPHASIC_OWP_SHEAILD_v2:
+ Id: 31155
+ ENG: "A platform field that records the phase compression pulse of enemy weapons and remodulates against them. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Borg platform shields, size for size, it holds the most energy and recharges the fastest, but is the costliest to build."
+BB_ModuleDesc_station_deflector_mk2_v2:
+ Id: 31156
+ ENG: "An improved station deflector with a wide protection radius. Strong protection against beams and energy fire, but weak against kinetic rounds."
+BB_ModuleDesc_Fed_station_deflector_mk2_v2:
+ Id: 31157
+ ENG: "The deflector of the great Spacedock stations, with adaptive harmonics that follow every ship in the docking zone. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Starfleet station shields, size for size, it holds the most energy and recharges the fastest, but is the costliest to build."
+BB_ModuleDesc_Kli_station_deflector_mk2_v2:
+ Id: 31158
+ ENG: "The deflector array of the Empire's greatest fortresses. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Klingon station shields, size for size, it holds the most energy and recharges the fastest, but is the costliest to build."
+BB_ModuleDesc_Rom_station_deflector_mk2_v2:
+ Id: 31159
+ ENG: "The deflector of the fortresses that guard the Senate and its Praetor. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Romulan station shields, size for size, it holds the most energy and recharges the fastest, but is the costliest to build."
+BB_ModuleDesc_Car_station_deflector_mk2_v2:
+ Id: 31160
+ ENG: "The deflector of the Union's greatest fortress stations, tuned to bounce the heaviest energy fire. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Cardassian station shields, size for size, it holds the most energy and recharges the fastest, but is the costliest to build."
+BB_ModuleDesc_Dom_station_deflector_mk2_v2:
+ Id: 31161
+ ENG: "The deflector of the strongholds that guard the Founders' homeworld. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Dominion station shields, size for size, it holds the most energy and recharges the fastest, but is the costliest to build."
+BB_ModuleDesc_Vul_station_deflector_mk2_v2:
+ Id: 31162
+ ENG: "The deflector of Vulcan's great fortress stations, the last line of defence. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Vulcan station shields, size for size, it holds the most energy and recharges the fastest, but is the costliest to build."
+BB_ModuleDesc_Bor_station_deflector_mk2_v2:
+ Id: 31163
+ ENG: "The adaptive matrix of the largest hubs, which share frequency readings across the whole structure. Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Borg station shields, size for size, it holds the most energy and recharges the fastest, but is the costliest to build."
+BB_ModuleDesc_Ori_station_deflector_mk2_v2:
+ Id: 31164
+ ENG: "An improved station deflector with a wide protection radius. Strong protection against beams and energy fire, but weak against kinetic rounds."

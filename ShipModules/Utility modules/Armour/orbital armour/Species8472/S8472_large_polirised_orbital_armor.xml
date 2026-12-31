@@ -31,14 +31,14 @@
     <DescriptionIndex>31015</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>15400</Mass>
-    <HealthMax>147180</HealthMax>
+    <HealthMax>354370</HealthMax>
     <RepairDifficulty>1</RepairDifficulty>
     <Deflection>50</Deflection>            
     <!-- Armor resistance -->
-    <KineticResist>0.16</KineticResist>
-    <BeamResist>0.6</BeamResist>  
-    <PlasmaResist>0.4</PlasmaResist>
-    <ExplosiveResist>0.4</ExplosiveResist>
+    <KineticResist>0.06</KineticResist>
+    <BeamResist>0.172</BeamResist>  
+    <PlasmaResist>0</PlasmaResist>
+    <ExplosiveResist>0.12</ExplosiveResist>
 
     <!-- Description -->
     <Description>Layered chitin plates grown in a ring around an orbital platform.</Description>

@@ -19,7 +19,7 @@
   
   <!-- Projectile Information -->
   
-  <DamageAmount>4920</DamageAmount>
+  <DamageAmount>1227</DamageAmount>
   <ShieldPenChance>0.2</ShieldPenChance>
   <BeamThickness>48</BeamThickness>
   <BeamPowerCostPerSecond>2924</BeamPowerCostPerSecond>

@@ -42,12 +42,12 @@
 
 
   <NameIndex>30322</NameIndex>
-  <DescriptionIndex>30323</DescriptionIndex>
+  <DescriptionIndex>31084</DescriptionIndex>
 
 
   <!-- Mass and Health -->
   <Mass>3</Mass>
-  <HealthMax>30448</HealthMax>
+  <HealthMax>120575</HealthMax>
   <RepairDifficulty>1.5</RepairDifficulty>
   <Deflection>0</Deflection>              
   <!-- Armor resistance -->
@@ -58,7 +58,7 @@
     <PlasmaResist>-0.05</PlasmaResist>
 
   <!-- Description -->
-  <Description>A crystal lattice seeded on a bio-neural scaffold, which seals hairline cracks as they open. A trickle of power through the scaffold keeps the crystal growing back to its original pattern. Strong protection against every kind of fire.</Description>
+  <Description>A crystal lattice seeded on a bio-neural scaffold, which seals hairline cracks as they open. A trickle of power through the scaffold keeps the crystal growing back to its original pattern. Strong protection against beams, energy fire and explosions.</Description>
   <APResist>2</APResist>  
 
 </ShipModule>

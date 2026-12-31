@@ -28,20 +28,20 @@
     <TexturePath>Textures/transparent</TexturePath>
     <IconTexturePath>Modules/large_polirised_orbital_armor</IconTexturePath>
     <NameIndex>30380</NameIndex>
-    <DescriptionIndex>30381</DescriptionIndex>
+    <DescriptionIndex>30987</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>15400</Mass>
-    <HealthMax>46627</HealthMax>
+    <HealthMax>112265</HealthMax>
     <RepairDifficulty>1</RepairDifficulty>
     <Deflection>50</Deflection>            
     <!-- Armor resistance -->
     <KineticResist>-0.05</KineticResist>
-    <BeamResist>0.45</BeamResist>  
+    <BeamResist>0.05</BeamResist>  
     <PlasmaResist>-0.05</PlasmaResist>
-    <ExplosiveResist>0.45</ExplosiveResist>
+    <ExplosiveResist>0.17</ExplosiveResist>
 
     <!-- Description -->
-    <Description>Polarised plate for the ring of a fortress station, built to withstand a long siege. Strong protection against beams, plasma and explosions, good protection against kinetic rounds.</Description>
+    <Description>Polarised plate for the ring of a fortress station, built to withstand a long siege. Good protection against explosions, some protection against beams and energy fire.</Description>
     <APResist>1</APResist>
   <EnergyResist>0.05</EnergyResist>
 </ShipModule>

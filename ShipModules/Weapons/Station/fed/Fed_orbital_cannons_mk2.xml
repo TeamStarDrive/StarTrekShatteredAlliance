@@ -22,7 +22,7 @@
   <Restrictions>O</Restrictions>
   <UID>Fed_orbital_cannons_mk2</UID>
   <IconTexturePath>Modules/Fed_orbital_cannons_mk2</IconTexturePath>
-  <Mass>50000</Mass>
+  <Mass>5000</Mass>
   <HealthMax>18609</HealthMax>
   <Description>A battery of phaser cannons set around the ring of a Starbase. Of the Starfleet orbital cannon weapons, it has the fastest shots.</Description>
   

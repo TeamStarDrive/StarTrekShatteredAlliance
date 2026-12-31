@@ -33,7 +33,7 @@
  <!-- <ToggleSoundName>sd_weapon_vulcan_spinloop_01</ToggleSoundName> -->
 
   <!-- Projectile Information -->
-  <DamageAmount>420000</DamageAmount>
+  <DamageAmount>840000</DamageAmount>
   <Scale>4</Scale>
   <MuzzleFlash>Yes</MuzzleFlash>
   <ProjectileSpeed>1445</ProjectileSpeed>

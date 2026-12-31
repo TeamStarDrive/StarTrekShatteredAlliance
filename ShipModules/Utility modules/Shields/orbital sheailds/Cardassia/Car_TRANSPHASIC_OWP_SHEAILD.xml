@@ -27,23 +27,23 @@
   <Mass>7000</Mass>
   <HealthMax>60188</HealthMax>
   
-  <Description>The regenerative force fields that made the orbital weapon platforms of the Chin'toka system nearly invulnerable to return fire. "Captain, I've just noticed something odd about those platforms." (Garak, DS9: "Tears of the Prophets") Strong protection against kinetic rounds, beams, energy fire and plasma. Of the Cardassian platform shields, size for size, it covers the widest area, but draws the most power.</Description>
+  <Description>The regenerative force fields that made the orbital weapon platforms of the Chin'toka system nearly invulnerable to return fire. "Captain, I've just noticed something odd about those platforms." (Garak, DS9: "Tears of the Prophets") Strong protection against beams and energy fire, but weak against kinetic rounds. Of the Cardassian platform shields, size for size, it holds the most energy and recharges the fastest, but is the costliest to build.</Description>
   
   
   <PowerDraw>450</PowerDraw>
 
   <NameIndex>30678</NameIndex>
-  <DescriptionIndex>30679</DescriptionIndex>
+  <DescriptionIndex>31152</DescriptionIndex>
 
   <!-- for shield items -->
-  <ShieldPowerMax>80000</ShieldPowerMax>
+  <ShieldPowerMax>384000</ShieldPowerMax>
   <ShieldRechargeDelay>5</ShieldRechargeDelay>
-  <ShieldRechargeRate>3360</ShieldRechargeRate>
+  <ShieldRechargeRate>3840</ShieldRechargeRate>
   <ShieldRadius>150</ShieldRadius>
   <ShieldRechargeCombatRate>800</ShieldRechargeCombatRate>
-  <ShieldEnergyResist>0.69</ShieldEnergyResist>
-  <ShieldBeamResist>0.69</ShieldBeamResist>
-  <ShieldKineticResist>0.67</ShieldKineticResist>
-  <PlasmaResist>1.03</PlasmaResist>
+  <ShieldEnergyResist>0.42</ShieldEnergyResist>
+  <ShieldBeamResist>0.45</ShieldBeamResist>
+  <ShieldKineticResist>-0.22</ShieldKineticResist>
+  <PlasmaResist>0</PlasmaResist>
   <Deflection>90</Deflection>
 </ShipModule>

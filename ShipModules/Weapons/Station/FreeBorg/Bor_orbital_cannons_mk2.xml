@@ -22,7 +22,7 @@
   <Restrictions>O</Restrictions>
   <UID>Bor_orbital_cannons_mk2</UID>
   <IconTexturePath>Modules/orbc_borg_3</IconTexturePath>
-  <Mass>50000</Mass>
+  <Mass>5000</Mass>
   <HealthMax>18609</HealthMax>
   <Description>A battery of gravimetric cannons spread over a plexus. Of the Borg orbital cannon weapons, it has the fastest shots.</Description>
   

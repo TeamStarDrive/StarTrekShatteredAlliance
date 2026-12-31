@@ -31,14 +31,14 @@
     <DescriptionIndex>18717</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>15400</Mass>
-    <HealthMax>98120</HealthMax>
+    <HealthMax>236247</HealthMax>
     <RepairDifficulty>1</RepairDifficulty>
     <Deflection>50</Deflection>            
     <!-- Armor resistance -->
-    <KineticResist>0.16</KineticResist>
-    <BeamResist>0.4</BeamResist>  
-    <PlasmaResist>0.4</PlasmaResist>
-    <ExplosiveResist>0.4</ExplosiveResist>
+    <KineticResist>0.06</KineticResist>
+    <BeamResist>0</BeamResist>  
+    <PlasmaResist>0</PlasmaResist>
+    <ExplosiveResist>0.12</ExplosiveResist>
 
     <!-- Description -->
     <Description>Heavy ceramic plating for orbital platforms, polarised to shrug off energy fire.</Description>

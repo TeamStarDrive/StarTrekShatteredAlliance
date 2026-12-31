@@ -27,10 +27,10 @@
     <TexturePath>Textures/transparent</TexturePath>
     <IconTexturePath>Modules/Organic_Bioplates_Med</IconTexturePath>
     <NameIndex>30270</NameIndex>
-    <DescriptionIndex>30271</DescriptionIndex>
+    <DescriptionIndex>31072</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>28000</Mass>
-    <HealthMax>51660</HealthMax>
+    <HealthMax>166491</HealthMax>
     <RepairDifficulty>2</RepairDifficulty>
     <Deflection>60</Deflection>
     <!-- Armor resistance -->
@@ -41,6 +41,6 @@
     <ExplosiveResist>0.4</ExplosiveResist>
 
     <!-- Description -->
-    <Description>Plate grown in the manner of the Remans, whose labour built much of the Empire, and mended by the same slow patience. Strong protection against every kind of fire.</Description>
+    <Description>Plate grown in the manner of the Remans, whose labour built much of the Empire, and mended by the same slow patience. Strong protection against beams, energy fire and explosions.</Description>
     <APResist>1</APResist>    
 </ShipModule>

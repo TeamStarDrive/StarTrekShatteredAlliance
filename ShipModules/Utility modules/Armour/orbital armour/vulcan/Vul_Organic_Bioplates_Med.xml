@@ -27,10 +27,10 @@
     <TexturePath>Textures/transparent</TexturePath>
     <IconTexturePath>Modules/Organic_Bioplates_Med</IconTexturePath>
     <NameIndex>30276</NameIndex>
-    <DescriptionIndex>30277</DescriptionIndex>
+    <DescriptionIndex>31075</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>28000</Mass>
-    <HealthMax>105000</HealthMax>
+    <HealthMax>338397</HealthMax>
     <RepairDifficulty>2</RepairDifficulty>
     <Deflection>60</Deflection>
     <!-- Armor resistance -->
@@ -41,6 +41,6 @@
     <ExplosiveResist>0.4</ExplosiveResist>
 
     <!-- Description -->
-    <Description>Plate that repairs itself in a slow, disciplined cycle, named for the healing trance in which a Vulcan mends injuries. Strong protection against every kind of fire.</Description>
+    <Description>Plate that repairs itself in a slow, disciplined cycle, named for the healing trance in which a Vulcan mends injuries. Strong protection against beams, energy fire and explosions.</Description>
     <APResist>1</APResist>    
 </ShipModule>

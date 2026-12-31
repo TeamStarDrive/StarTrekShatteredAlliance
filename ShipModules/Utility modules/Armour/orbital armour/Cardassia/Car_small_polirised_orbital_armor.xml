@@ -42,12 +42,12 @@
 
 
   <NameIndex>30412</NameIndex>
-  <DescriptionIndex>30413</DescriptionIndex>
+  <DescriptionIndex>30975</DescriptionIndex>
 
 
   <!-- Mass and Health -->
   <Mass>4</Mass>
-  <HealthMax>3799</HealthMax>
+  <HealthMax>9923</HealthMax>
   <RepairDifficulty>1</RepairDifficulty>
   <Deflection>0</Deflection>          
   <!-- Armor resistance -->
@@ -57,7 +57,7 @@
   <ExplosiveResist>0.12</ExplosiveResist>
 
   <!-- Description -->
-  <Description>Polarised plating for a station's habitat ring, tuned to bleed off energy fire and built to hold through a long siege. Some protection against kinetic rounds and explosions.</Description>
+  <Description>Polarised plating for a station's habitat ring, tuned to bleed off energy fire and built to hold through a long siege. Some protection against explosions.</Description>
   <APResist>1</APResist>
   
 

@@ -42,23 +42,23 @@
 
 
   <NameIndex>30288</NameIndex>
-  <DescriptionIndex>30289</DescriptionIndex>
+  <DescriptionIndex>30997</DescriptionIndex>
 
 
   <!-- Mass and Health -->
   <Mass>3</Mass>
-  <HealthMax>11205</HealthMax>
+  <HealthMax>42130</HealthMax>
   <RepairDifficulty>2</RepairDifficulty>
   <Deflection>50</Deflection>              
   <!-- Armor resistance -->
   <KineticResist>-0.05</KineticResist>
-    <BeamResist>0.3</BeamResist>
+    <BeamResist>0.4</BeamResist>
     <EnergyResist>0.3</EnergyResist>    
     <PlasmaResist>-0.05</PlasmaResist>
-    <ExplosiveResist>0.3</ExplosiveResist>
+    <ExplosiveResist>0.4</ExplosiveResist>
 
   <!-- Description -->
-  <Description>Plate grown to order in the Dominion's habit of breeding what it needs, the way it bred the Jem'Hadar, and left to mend itself. Strong protection against every kind of fire.</Description>
+  <Description>Plate grown to order in the Dominion's habit of breeding what it needs, the way it bred the Jem'Hadar, and left to mend itself. Strong protection against beams, energy fire and explosions.</Description>
   <APResist>1</APResist>  
 
 </ShipModule>

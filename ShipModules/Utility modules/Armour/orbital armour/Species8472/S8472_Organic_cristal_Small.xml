@@ -47,7 +47,7 @@
 
   <!-- Mass and Health -->
   <Mass>3</Mass>
-  <HealthMax>30000</HealthMax>
+  <HealthMax>118801</HealthMax>
   <RepairDifficulty>1.5</RepairDifficulty>
   <Deflection>0</Deflection>              
   <!-- Armor resistance -->

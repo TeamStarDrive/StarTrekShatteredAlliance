@@ -28,20 +28,20 @@
     <TexturePath>Textures/transparent</TexturePath>
     <IconTexturePath>Modules/Organic_Bioplates_Large</IconTexturePath>
     <NameIndex>30254</NameIndex>
-    <DescriptionIndex>30255</DescriptionIndex>
+    <DescriptionIndex>31078</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>63000</Mass>
-    <HealthMax>66528</HealthMax>
+    <HealthMax>241209</HealthMax>
     <RepairDifficulty>2</RepairDifficulty>
     <Deflection>70</Deflection>                
     <!-- Armor resistance -->
     <KineticResist>-0.05</KineticResist>
-    <BeamResist>0.65</BeamResist>
+    <BeamResist>0.45</BeamResist>
     <EnergyResist>0.65</EnergyResist>    
     <PlasmaResist>-0.05</PlasmaResist>
-    <ExplosiveResist>0.65</ExplosiveResist>
+    <ExplosiveResist>0.45</ExplosiveResist>
 
     <!-- Description -->
-    <Description>Klingons are born with two of every organ, and so is this plate. When one layer is wounded, a spare takes its place. Strong protection against every kind of fire.</Description>
+    <Description>Klingons are born with two of every organ, and so is this plate. When one layer is wounded, a spare takes its place. Strong protection against beams, energy fire and explosions.</Description>
     <APResist>1</APResist>    
 </ShipModule>

@@ -28,10 +28,10 @@
     <TexturePath>Textures/transparent</TexturePath>
     <IconTexturePath>Modules/Organic_cristal_Armor_Large</IconTexturePath>
     <NameIndex>30300</NameIndex>
-    <DescriptionIndex>30301</DescriptionIndex>
+    <DescriptionIndex>31101</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>72000</Mass>
-    <HealthMax>75600</HealthMax>
+    <HealthMax>269440</HealthMax>
     <RepairDifficulty>1.5</RepairDifficulty>
     <Deflection>0</Deflection>                  
     <!-- Armor resistance -->
@@ -42,6 +42,6 @@
     <PlasmaResist>-0.05</PlasmaResist>
 
     <!-- Description -->
-    <Description>Crystal grown through a living scaffold from reclaimed material, which seals cracks as they open. Strong protection against every kind of fire.</Description>
+    <Description>Crystal grown through a living scaffold from reclaimed material, which seals cracks as they open. Strong protection against beams, energy fire and explosions.</Description>
     <APResist>2</APResist>
 </ShipModule>

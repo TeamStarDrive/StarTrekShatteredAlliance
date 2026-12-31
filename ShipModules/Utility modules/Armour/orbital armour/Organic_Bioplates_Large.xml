@@ -31,15 +31,15 @@
     <DescriptionIndex>18725</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>63000</Mass>
-    <HealthMax>140000</HealthMax>
+    <HealthMax>507595</HealthMax>
     <RepairDifficulty>2</RepairDifficulty>
     <Deflection>70</Deflection>                
     <!-- Armor resistance -->
-    <KineticResist>0.6</KineticResist>
-    <BeamResist>0.6</BeamResist>
+    <KineticResist>0.4</KineticResist>
+    <BeamResist>0.4</BeamResist>
     <EnergyResist>0.6</EnergyResist>    
-    <PlasmaResist>0.6</PlasmaResist>
-    <ExplosiveResist>0.6</ExplosiveResist>
+    <PlasmaResist>0.4</PlasmaResist>
+    <ExplosiveResist>0.4</ExplosiveResist>
 
     <!-- Description -->
     <Description>Living armour plates grown from organic tissue, which slowly knit back together after damage.</Description>

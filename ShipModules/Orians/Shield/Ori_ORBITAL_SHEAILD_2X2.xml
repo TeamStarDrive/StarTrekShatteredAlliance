@@ -27,24 +27,24 @@
   <Mass>5000</Mass>
   <HealthMax>46188</HealthMax>
   
-  <Description>A huge shield for orbital platforms, with high resistance and a wide protection radius.</Description>
+  <Description>A huge shield for orbital platforms with a wide protection radius. Good protection against beams and energy fire, but weak against kinetic rounds.</Description>
   
   
   <PowerDraw>100</PowerDraw>
 
   <NameIndex>43422</NameIndex>
-  <DescriptionIndex>64291</DescriptionIndex>
+  <DescriptionIndex>31113</DescriptionIndex>
 
   <!-- for shield items -->
-  <ShieldPowerMax>60000</ShieldPowerMax>
+  <ShieldPowerMax>40000</ShieldPowerMax>
   <ShieldRechargeDelay>5</ShieldRechargeDelay>
-  <ShieldRechargeRate>2200</ShieldRechargeRate>
+  <ShieldRechargeRate>300</ShieldRechargeRate>
   <ShieldRadius>90</ShieldRadius>
   <ShieldRechargeCombatRate>400</ShieldRechargeCombatRate>
-  <ShieldEnergyResist>0.39</ShieldEnergyResist>
-  <ShieldBeamResist>0.39</ShieldBeamResist>
+  <ShieldEnergyResist>0.22</ShieldEnergyResist>
+  <ShieldBeamResist>0.25</ShieldBeamResist>
   <ShieldExplosiveResist>0.39</ShieldExplosiveResist>
-  <ShieldKineticResist>0.4</ShieldKineticResist>
-  <PlasmaResist>1.03</PlasmaResist>
+  <ShieldKineticResist>-0.22</ShieldKineticResist>
+  <PlasmaResist>0</PlasmaResist>
   <Deflection>90</Deflection>
 </ShipModule>

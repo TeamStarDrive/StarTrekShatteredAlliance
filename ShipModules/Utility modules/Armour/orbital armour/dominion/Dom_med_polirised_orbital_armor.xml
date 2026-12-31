@@ -27,10 +27,10 @@
     <TexturePath>Textures/transparent</TexturePath>
     <IconTexturePath>Modules/med_polirised_orbital_armor</IconTexturePath>
     <NameIndex>30400</NameIndex>
-    <DescriptionIndex>30401</DescriptionIndex>
+    <DescriptionIndex>30983</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>90400</Mass>
-    <HealthMax>37798</HealthMax>
+    <HealthMax>78434</HealthMax>
     <RepairDifficulty>1</RepairDifficulty>
     <Deflection>0</Deflection>
     <!-- Armor resistance -->
@@ -40,6 +40,6 @@
     <ExplosiveResist>0.12</ExplosiveResist>
 
     <!-- Description -->
-    <Description>Polarised plate for the rings of the stations in the Omarion Nebula, which hides the Founders' homeworld. Some protection against kinetic rounds and explosions.</Description>
+    <Description>Polarised plate for the rings of the stations in the Omarion Nebula, which hides the Founders' homeworld. Some protection against explosions.</Description>
     <APResist>1</APResist>
 </ShipModule>

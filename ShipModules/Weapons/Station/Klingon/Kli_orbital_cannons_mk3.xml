@@ -22,7 +22,7 @@
   <Restrictions>O</Restrictions>
   <UID>Kli_orbital_cannons_mk3</UID>
   <IconTexturePath>Modules/orbc_klingon_4</IconTexturePath>
-  <Mass>50000</Mass>
+  <Mass>5000</Mass>
   <HealthMax>38612</HealthMax>
   <Description>A battery fitted to a great fortress, as at Ty'Gokor. Of the Klingon orbital cannon weapons, it is the cheapest for its size and has the fastest shots, but is the frailest for its size.</Description>
   

@@ -19,7 +19,7 @@
   
   <!-- Projectile Information -->
   <BeamTexture>s8472_fire4</BeamTexture>
-  <DamageAmount>1799</DamageAmount>
+  <DamageAmount>413</DamageAmount>
   <ShieldPenChance>0.2</ShieldPenChance>
   <BeamThickness>40</BeamThickness>
   <BeamPowerCostPerSecond>924</BeamPowerCostPerSecond>

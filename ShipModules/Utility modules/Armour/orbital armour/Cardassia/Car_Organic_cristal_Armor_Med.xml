@@ -27,10 +27,10 @@
     <TexturePath>Textures/transparent</TexturePath>
     <IconTexturePath>Modules/Organic_cristal_Armor_Med</IconTexturePath>
     <NameIndex>30314</NameIndex>
-    <DescriptionIndex>30315</DescriptionIndex>
+    <DescriptionIndex>31094</DescriptionIndex>
     <!-- Mass and Health -->
     <Mass>32000</Mass>
-    <HealthMax>34020</HealthMax>
+    <HealthMax>119751</HealthMax>
     <RepairDifficulty>1.5</RepairDifficulty>
     <Deflection>0</Deflection>
     <!-- Armor resistance -->
@@ -41,6 +41,6 @@
     <PlasmaResist>-0.05</PlasmaResist>
 
     <!-- Description -->
-    <Description>Crystal grown through a living scaffold from reclaimed material, which seals cracks as they open. Strong protection against kinetic rounds, beams, energy fire, plasma and explosions.</Description>
+    <Description>Crystal grown through a living scaffold from reclaimed material, which seals cracks as they open. Strong protection against beams, energy fire and explosions.</Description>
     <APResist>2</APResist>    
 </ShipModule>

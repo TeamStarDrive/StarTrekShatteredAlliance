@@ -27,23 +27,23 @@
   <Mass>7000</Mass>
   <HealthMax>60188</HealthMax>
   
-  <Description>A transphasic shield for orbital weapon platforms, with very high resistance and a wide radius.</Description>
+  <Description>A transphasic shield for orbital weapon platforms with a wide radius. Strong protection against beams and energy fire, but weak against kinetic rounds.</Description>
   
   
   <PowerDraw>450</PowerDraw>
 
   <NameIndex>18710</NameIndex>
-  <DescriptionIndex>18711</DescriptionIndex>
+  <DescriptionIndex>31148</DescriptionIndex>
 
   <!-- for shield items -->
-  <ShieldPowerMax>100000</ShieldPowerMax>
+  <ShieldPowerMax>480000</ShieldPowerMax>
   <ShieldRechargeDelay>5</ShieldRechargeDelay>
-  <ShieldRechargeRate>4200</ShieldRechargeRate>
+  <ShieldRechargeRate>4800</ShieldRechargeRate>
   <ShieldRadius>150</ShieldRadius>
   <ShieldRechargeCombatRate>800</ShieldRechargeCombatRate>
-  <ShieldEnergyResist>0.69</ShieldEnergyResist>
-  <ShieldBeamResist>0.69</ShieldBeamResist>
-  <ShieldKineticResist>0.67</ShieldKineticResist>
-  <PlasmaResist>1.03</PlasmaResist>
+  <ShieldEnergyResist>0.42</ShieldEnergyResist>
+  <ShieldBeamResist>0.45</ShieldBeamResist>
+  <ShieldKineticResist>-0.22</ShieldKineticResist>
+  <PlasmaResist>0</PlasmaResist>
   <Deflection>90</Deflection>
 </ShipModule>

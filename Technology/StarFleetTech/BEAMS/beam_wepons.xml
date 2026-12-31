@@ -6,7 +6,7 @@
   <Name>beam_wepons</Name>
   <NameIndex>18482</NameIndex>
   <DescriptionIndex>18483</DescriptionIndex>
-  <IconPath>icons_techroot_energy</IconPath>
+  <IconPath>beam_wepons</IconPath>
   <LongDescription>Our most massive ships can deploy frigate-sized vessels from these gargantuan berths.  When these "battle raiders" are destroyed, however, there is no respawn until the mothership returns to a shipyard for resupply. </LongDescription>
   <LeadsTo>
     <LeadsToTech>

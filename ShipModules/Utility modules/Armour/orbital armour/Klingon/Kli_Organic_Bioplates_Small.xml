@@ -42,23 +42,23 @@
 
 
   <NameIndex>30282</NameIndex>
-  <DescriptionIndex>30283</DescriptionIndex>
+  <DescriptionIndex>30994</DescriptionIndex>
 
 
   <!-- Mass and Health -->
   <Mass>3</Mass>
-  <HealthMax>7128</HealthMax>
+  <HealthMax>26801</HealthMax>
   <RepairDifficulty>2</RepairDifficulty>
   <Deflection>50</Deflection>              
   <!-- Armor resistance -->
   <KineticResist>-0.05</KineticResist>
-    <BeamResist>0.35</BeamResist>
+    <BeamResist>0.45</BeamResist>
     <EnergyResist>0.35</EnergyResist>    
     <PlasmaResist>-0.05</PlasmaResist>
-    <ExplosiveResist>0.35</ExplosiveResist>
+    <ExplosiveResist>0.45</ExplosiveResist>
 
   <!-- Description -->
-  <Description>Klingons are born with two of every organ, and so is this plate. When one layer is wounded, a spare takes its place. Strong protection against every kind of fire.</Description>
+  <Description>Klingons are born with two of every organ, and so is this plate. When one layer is wounded, a spare takes its place. Strong protection against beams, energy fire and explosions.</Description>
   <APResist>1</APResist>  
 
 </ShipModule>

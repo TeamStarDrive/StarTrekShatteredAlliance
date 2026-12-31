@@ -42,12 +42,12 @@
 
 
   <NameIndex>30406</NameIndex>
-  <DescriptionIndex>30407</DescriptionIndex>
+  <DescriptionIndex>30972</DescriptionIndex>
 
 
   <!-- Mass and Health -->
   <Mass>4</Mass>
-  <HealthMax>15300</HealthMax>
+  <HealthMax>39962</HealthMax>
   <RepairDifficulty>1</RepairDifficulty>
   <Deflection>0</Deflection>          
   <!-- Armor resistance -->
@@ -57,7 +57,7 @@
   <ExplosiveResist>0.12</ExplosiveResist>
 
   <!-- Description -->
-  <Description>Polarised plating, a current run through the hull to stiffen it against impact. It was in use before shields, and still guards the rings of starbases. Some protection against kinetic rounds and explosions.</Description>
+  <Description>Polarised plating, a current run through the hull to stiffen it against impact. It was in use before shields, and still guards the rings of starbases. Some protection against explosions.</Description>
   <APResist>1</APResist>
   
 

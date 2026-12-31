@@ -22,7 +22,7 @@
   <Restrictions>O</Restrictions>
   <UID>Dom_orbital_cannons_mk1</UID>
   <IconTexturePath>Modules/orbc_dominion_2</IconTexturePath>
-  <Mass>50000</Mass>
+  <Mass>5000</Mass>
   <HealthMax>18609</HealthMax>
   <Description>A heavy polaron cannon for a station's ring. Of the Dominion orbital cannon weapons, it has the fastest shots, but fires the slowest.</Description>
   
