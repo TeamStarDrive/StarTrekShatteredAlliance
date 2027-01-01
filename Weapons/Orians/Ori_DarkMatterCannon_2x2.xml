@@ -31,7 +31,7 @@
   
   <!-- Projectile Information -->
   <PowerDamage>1400</PowerDamage>
-  <DamageAmount>8355</DamageAmount>
+  <DamageAmount>792</DamageAmount>
   <ProjectileSpeed>2000</ProjectileSpeed>
   <TroopDamageChance>7</TroopDamageChance>
   <SiphonDamage>600</SiphonDamage>
