@@ -31,7 +31,7 @@
   <ShieldRechargeDelay>30</ShieldRechargeDelay>
   <ShieldRechargeRate>960</ShieldRechargeRate>
   <ShieldRadius>400</ShieldRadius>
-  <ShieldRechargeCombatRate>900</ShieldRechargeCombatRate>
+  <ShieldRechargeCombatRate>240</ShieldRechargeCombatRate>
   <ShieldEnergyResist>0.5</ShieldEnergyResist>
   <ShieldBeamResist>0.51</ShieldBeamResist>
   <ShieldKineticResist>-0.47</ShieldKineticResist>

@@ -37,7 +37,7 @@
 
   <!-- for shield items -->
   <ShieldPowerMax>192000</ShieldPowerMax>
-  <ShieldRechargeDelay>5</ShieldRechargeDelay>
+  <ShieldRechargeDelay>20</ShieldRechargeDelay>
   <ShieldRechargeRate>2889</ShieldRechargeRate>
   <ShieldRadius>120</ShieldRadius>
   <ShieldRechargeCombatRate>500</ShieldRechargeCombatRate>

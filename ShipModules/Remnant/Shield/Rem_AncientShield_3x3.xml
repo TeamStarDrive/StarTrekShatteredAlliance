@@ -23,7 +23,7 @@
   <DescriptionIndex>43191</DescriptionIndex>
   <!-- for shield items -->
   <ShieldPowerMax>764750</ShieldPowerMax>
-  <ShieldRechargeDelay>1</ShieldRechargeDelay>
+  <ShieldRechargeDelay>20</ShieldRechargeDelay>
   <ShieldRechargeRate>3335</ShieldRechargeRate>
   <ShieldRadius>150</ShieldRadius>
   <ShieldRechargeCombatRate>793</ShieldRechargeCombatRate>
